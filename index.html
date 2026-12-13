@@ -941,7 +941,7 @@
     $("ridesOut").textContent = s.rides;
     $("attrOut").textContent = s.attractions;
 
-    var tail = (r.key === "dsp" && !r.free) ? ", after the tickets it covers" : "";
+    var tail = (r.key === "dsp" && !r.free) ? " (net of the tickets it covers)" : "";
     $("winName").textContent = r.title;
     if(r.free){
       $("winSaving").innerHTML = "Effectively free: the free entries are worth more than the pass costs. Rides are then paid at the normal fare (" + fmt(m.base) + ").";
