@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seoul Transit Pass Calculator (2026): Climate Card vs T-money</title>
-<meta name="description" content="Free 2026 calculator: is the Seoul Climate Card short-term pass (1, 2, 3, 5 or 7 days) cheaper than T-money for your trip? Exact won totals, break-even rides per day, and what the pass does not cover.">
+<title>Seoul Transit Card Comparison 2026: All 6 Cards + Cost Calculator</title>
+<meta name="description" content="Free 2026 calculator comparing every card that works on Seoul subways and buses — Climate Card pass, T-money, WOWPASS, CHECK iN SEOUL, NAMANE and Discover Seoul Pass — in exact won, with card fees, FX and refund rules.">
 <link rel="canonical" href="https://igoturback77-netizen.github.io/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<meta name="author" content="Seoul Transit Pass Calculator">
+<meta name="author" content="Seoul Transit Card Comparison">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Seoul Transit Pass Calculator (2026): Climate Card vs T-money">
-<meta property="og:description" content="Enter your days and daily rides. Get the exact won total for the Climate Card short-term pass vs T-money, including the ₩3,000 physical card.">
+<meta property="og:title" content="Seoul Transit Card Comparison 2026: All 6 Cards + Cost Calculator">
+<meta property="og:description" content="All six cards that work on Seoul transport, compared on card fee, coverage, payment, FX and refunds — then priced for your exact trip in won.">
 <meta property="og:url" content="https://igoturback77-netizen.github.io/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
@@ -20,7 +20,7 @@
     --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
     --brand:#0b5c6b; --brand-soft:#e6f2f4; --pass:#0f766e; --pass-soft:#e7f6f1;
     --cash:#475569; --cash-soft:#eef1f5; --tie:#94a3b8; --tie-soft:#f1f5f9;
-    --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --warn:#8a5a00; --warn-soft:#fdf6e3; --plus:#7c3aed; --plus-soft:#f3e8ff;
     --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
   }
   @media (prefers-color-scheme: dark){
@@ -28,7 +28,7 @@
       --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
       --brand:#5fc9da; --brand-soft:#122a30; --pass:#4ade9b; --pass-soft:#122a22;
       --cash:#b6c2d1; --cash-soft:#1b242e; --tie:#7b8798; --tie-soft:#1a222b;
-      --warn:#e8c07a; --warn-soft:#2a2415;
+      --warn:#e8c07a; --warn-soft:#2a2415; --plus:#c4a6ff; --plus-soft:#241a33;
       --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
     }
   }
@@ -44,7 +44,7 @@
   .topinner{max-width:860px; margin:0 auto; padding:22px 20px 20px}
   .brandline{display:flex; align-items:center; gap:10px; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
   .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
-  h1{font-size:clamp(1.55rem,4.2vw,2.15rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
   .sub{color:var(--muted); margin:0; font-size:1rem}
   .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
   .stamp strong{color:var(--ink); font-weight:600}
@@ -59,7 +59,8 @@
     border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
   }
   .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
-  .answer p{margin:0; font-size:1.03rem}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
   .answer b{font-weight:650}
   .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
   .calc-head{padding:18px 20px 0}
@@ -75,11 +76,14 @@
   .rangeval{display:flex; justify-content:space-between; font-size:.8rem; color:var(--muted); margin-top:-2px}
   .rangebig{font-variant-numeric:tabular-nums; font-weight:700; color:var(--ink)}
   .radios{display:flex; gap:8px; flex-wrap:wrap}
+  .radios.stack{display:grid; gap:7px}
   .radios label{
     display:flex; align-items:center; gap:7px; font-size:.88rem; border:1px solid var(--line);
     padding:8px 11px; border-radius:10px; cursor:pointer; background:transparent
   }
+  .radios.stack label{align-items:flex-start; line-height:1.4}
   .radios input{accent-color:var(--brand); margin:0}
+  .radios.stack input{margin:2px 0 0}
   .checks{display:grid; gap:8px}
   .checks label{display:flex; gap:9px; align-items:flex-start; font-size:.88rem; line-height:1.4; cursor:pointer}
   .checks input{margin:3px 0 0; accent-color:var(--brand)}
@@ -87,21 +91,31 @@
   .results{border-top:1px solid var(--line); background:var(--brand-soft); padding:20px}
   @media (min-width:681px){ .results{border-top:0; border-left:1px solid var(--line)} }
   .verdict{font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--brand); margin-bottom:6px}
-  .win{font-size:1.22rem; font-weight:700; letter-spacing:-.01em; margin:0 0 6px; line-height:1.3}
-  .savings{font-size:.95rem; margin:0 0 16px}
+  .win{font-size:1.16rem; font-weight:700; letter-spacing:-.01em; margin:0 0 6px; line-height:1.3}
+  .savings{font-size:.92rem; margin:0 0 12px}
   .savings b{font-variant-numeric:tabular-nums}
-  .optrow{display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:9px 0; border-top:1px dashed var(--line); font-size:.92rem}
+  .combo{
+    font-size:.86rem; margin:0 0 14px; padding:10px 12px; border-radius:10px;
+    background:var(--card); border:1px solid var(--line); color:var(--ink)
+  }
+  .combo:empty{display:none}
+  .optrow{padding:8px 0; border-top:1px dashed var(--line)}
   .optrow:first-of-type{border-top:0}
-  .optrow .name{font-weight:600}
-  .optrow .name small{display:block; font-weight:400; color:var(--muted); font-size:.78rem}
-  .optrow .val{font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap}
+  .optmain{display:flex; justify-content:space-between; align-items:baseline; gap:12px}
+  .optrow .name{font-weight:600; font-size:.9rem}
+  .optrow .name small{display:block; font-weight:400; color:var(--muted); font-size:.76rem; line-height:1.35; margin-top:1px}
+  .optrow .val{font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap; font-size:.95rem}
   .optrow.best .val{color:var(--pass)}
-  .bar{margin-top:14px}
-  .barrow{margin-bottom:8px}
-  .barlabel{display:flex; justify-content:space-between; font-size:.76rem; color:var(--muted); margin-bottom:3px}
-  .bartrack{height:8px; border-radius:6px; background:#00000012; overflow:hidden}
-  .barfill{height:100%; border-radius:6px; background:var(--pass)}
-  .barfill.cash{background:var(--cash); opacity:.55}
+  .optrow.best .name{color:var(--pass)}
+  .optrow.plus .val{color:var(--plus)}
+  .tag{font-size:.62rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; padding:2px 6px; border-radius:6px; vertical-align:2px; display:none}
+  .tag.on{display:inline-block}
+  .tag.best{background:var(--pass-soft); color:var(--pass)}
+  .tag.plus{background:var(--plus-soft); color:var(--plus)}
+  .bartrack{height:6px; border-radius:6px; background:#00000012; overflow:hidden; margin-top:6px}
+  .barfill{height:100%; border-radius:6px; background:var(--cash); opacity:.5}
+  .optrow.best .barfill{background:var(--pass); opacity:.9}
+  .optrow.plus .barfill{background:var(--plus); opacity:.8}
   .note{font-size:.8rem; color:var(--muted); margin-top:14px}
   .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
   table{border-collapse:collapse; width:100%; font-size:.9rem; min-width:560px}
@@ -110,6 +124,15 @@
   thead th{background:var(--cash-soft); font-size:.78rem; letter-spacing:.03em; text-transform:uppercase; color:var(--muted); font-weight:700; white-space:nowrap}
   tbody tr:last-child td{border-bottom:0}
   td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .cards{min-width:780px}
+  .cards th:first-child, .cards td:first-child{position:sticky; left:0; background:var(--card); z-index:1; min-width:132px}
+  .cards thead th:first-child{background:var(--cash-soft)}
+  .cards td:first-child strong{display:block; font-size:.88rem}
+  .cards td:first-child span{display:block; color:var(--muted); font-size:.74rem; font-weight:400}
+  .cards td{font-size:.84rem}
+  .fee{font-variant-numeric:tabular-nums; font-weight:600; white-space:nowrap}
+  .yes{color:var(--pass); font-weight:600}
+  .no{color:var(--cash); opacity:.75}
   .grid td{text-align:center; padding:7px 4px; font-size:.78rem; font-weight:600}
   .grid th{text-align:center; font-size:.78rem}
   .grid td.d{text-align:left; font-weight:600; white-space:nowrap; background:var(--cash-soft)}
@@ -119,7 +142,7 @@
   .legend{display:flex; gap:16px; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:10px}
   .legend span{display:inline-flex; align-items:center; gap:6px}
   .sw{width:11px; height:11px; border-radius:3px; display:inline-block}
-  details{border:1px solid var(--line); border-radius:12px; background:var(--card); margin-bottom:10px; padding:0 16px}
+  details{border:1px solid var(--line); border-radius:12px; background:var(--card); margin:0 0 10px; padding:0 16px}
   details[open]{box-shadow:var(--shadow)}
   summary{cursor:pointer; font-weight:600; padding:14px 0; list-style:none; position:relative; padding-right:26px}
   summary::-webkit-details-marker{display:none}
@@ -132,10 +155,12 @@
   .addons p{font-size:.9rem; color:var(--muted); margin-bottom:10px}
   .addons ul{margin:0; padding-left:18px; font-size:.9rem}
   .addons li{margin-bottom:6px}
-  .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; color:var(--ink)}
+  .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; color:var(--ink); margin-bottom:12px}
   .callout strong{color:var(--warn)}
   ul.src{font-size:.88rem; padding-left:18px; color:var(--muted)}
   ul.src li{margin-bottom:7px}
+  ul.plain{padding-left:18px; font-size:.94rem}
+  ul.plain li{margin-bottom:8px}
   footer{border-top:1px solid var(--line); margin-top:10px; padding:22px 0 40px; color:var(--muted); font-size:.82rem}
   footer p{margin:0 0 6px}
   .sr{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}
@@ -146,9 +171,9 @@
 <header class="top">
   <div class="topinner">
     <div class="brandline"><span class="dot"></span>Seoul transit tools · free, no sign-up</div>
-    <h1>Seoul Transit Pass Calculator (2026): Climate Card vs T-money</h1>
-    <p class="sub">Work out in one second whether the 2026 기후동행카드 short-term pass or a pay-as-you-go T-money card costs you less — in exact won.</p>
-    <p class="stamp">Fares checked <strong>13 December 2026</strong> against the Seoul Metropolitan Government fare notice and the Shinbundang Line and Airport Railroad fare pages.</p>
+    <h1>Seoul Transit Card Comparison (2026): all 6 cards, priced for your trip</h1>
+    <p class="sub">Six cards work on Seoul subways and buses. Enter your trip and see what each one really costs — transport only, or transport plus payment, currency exchange and sightseeing.</p>
+    <p class="stamp">Card fees and fares checked <strong>13 December 2026</strong> against Seoul Metropolitan Government notices, Tmoney, Lotte Card, WOWPASS, NAMANE, Discover Seoul Pass and Seoul Metro fare pages.</p>
   </div>
 </header>
 
@@ -156,20 +181,22 @@
 
   <section class="answer" aria-labelledby="short-answer">
     <h2 id="short-answer">Short answer</h2>
-    <p>For a 2026 Seoul trip of 1–7 days, the <b>Climate Card short-term pass (₩5,000 for 1 day up to ₩20,000 for 7 days) beats T-money once you take about 4 subway or bus rides a day</b>. Because a physical card costs ₩3,000 extra, a 1-day pass only wins from <b>6 rides</b> on day one, the 3-day pass wins from <b>3 rides</b> a day, and the 7-day pass wins from <b>2 rides</b> a day without the card or <b>3 rides</b> with it. Below that, pay per ride with T-money.</p>
+    <p>For riding around Seoul in 2026, the <b>Climate Card short-term pass</b> is still the cheapest option once you take about <b>4 subway or bus rides a day</b>: a 3-day pass costs ₩10,000, or ₩13,000 with the ₩3,000 physical card, against ₩21,600 on a pay-as-you-go card. Below that, <b>T-money</b> (₩3,000 card, ₩1,550 a ride) wins.</p>
+    <p>None of that buys you a coffee or changes your cash. If you need that too, add a prepaid card: <b>CHECK iN SEOUL</b> is the cheapest at ₩5,000, <b>WOWPASS</b> has the widest machine network (about 470 kiosks) and the best-known app, and <b>NAMANE</b> (₩7,000) is the only one that prints your own photo on the plastic. All three also tap onto any Korean bus or subway at the normal fare, so on a light-riding trip one of them can replace T-money entirely.</p>
+    <p><b>Discover Seoul Pass</b> is not a transport saver — its cards ride at normal fares and its money goes on free attraction entry, so it only pays off from about three paid attractions. And the fact most guides still get wrong: <b>you cannot tap a foreign Visa or Mastercard on a Seoul gate in 2026</b>. Foreign cards work only at the new ticket machines, for a single-journey ticket or a Climate Card.</p>
   </section>
 
   <section class="calc" aria-labelledby="calc-title">
     <div class="calc-head">
-      <h2 id="calc-title">Calculator</h2>
-      <p>Prices: 1-day ₩5,000 · 2-day ₩8,000 · 3-day ₩10,000 · 5-day ₩15,000 · 7-day ₩20,000. A ride is one journey — up to 4 transfers within 30 minutes still count once.</p>
+      <h2 id="calc-title">Calculator: what each card costs for your trip</h2>
+      <p>Climate Card passes: 1 day ₩5,000 · 2 days ₩8,000 · 3 days ₩10,000 · 5 days ₩15,000 · 7 days ₩20,000, plus ₩3,000 for the physical card. A ride is one journey — up to 4 transfers within 30 minutes still count once.</p>
     </div>
     <div class="calc-body">
       <form class="controls" id="calcForm" onsubmit="return false">
         <div class="field">
           <label for="days">Trip length <span class="rangebig" id="daysOut">3 days</span></label>
-          <input type="range" id="days" name="days" min="1" max="7" step="1" value="3">
-          <div class="rangeval"><span>1 day</span><span>7 days</span></div>
+          <input type="range" id="days" name="days" min="1" max="14" step="1" value="3">
+          <div class="rangeval"><span>1 day</span><span>14 days</span></div>
         </div>
 
         <div class="field">
@@ -193,51 +220,121 @@
             <label><input type="radio" name="card" value="physical" checked> Physical card +₩3,000</label>
             <label><input type="radio" name="card" value="mobile"> Mobile card ₩0</label>
           </div>
-          <span class="hint">Most short-term visitors need the physical card (₩3,000, reusable). The mobile card needs an Android phone on OS 12+ and a Korean payment method.</span>
+          <span class="hint">iPhone users need the physical card: the mobile Climate Card runs only on Android 12+ with Mobile Tmoney or Samsung Wallet.</span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Do you also need a Korean payment / exchange card?</span>
+          <div class="radios stack" role="radiogroup" aria-label="Do you also need a Korean payment or exchange card?">
+            <label><input type="radio" name="need" value="no" checked> <span>No — transport only</span></label>
+            <label><input type="radio" name="need" value="prepaid"> <span>Yes — prepaid card + 16-currency exchange (WOWPASS, CHECK iN, NAMANE)</span></label>
+            <label><input type="radio" name="need" value="custom"> <span>Yes — and I want my own design on the card (NAMANE)</span></label>
+            <label><input type="radio" name="need" value="sightseeing"> <span>Yes — sightseeing pass with free attractions (Discover Seoul Pass)</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="attractions">Paid attractions you would visit anyway <span class="rangebig" id="attrOut">0</span></label>
+          <input type="range" id="attractions" name="attractions" min="0" max="6" step="1" value="0">
+          <div class="rangeval"><span>0</span><span>6</span></div>
+          <span class="hint">Counted at ₩25,000 a ticket. Only changes the Discover Seoul Pass line.</span>
         </div>
 
         <div class="field" style="margin-bottom:0">
-          <span class="grouplabel">Extras this trip (paid on top, not covered by the pass)</span>
+          <span class="grouplabel">Extras this trip (paid on top by most cards)</span>
           <div class="checks">
-            <label><input type="checkbox" id="xAirport"> <span>Incheon Airport round trip by AREX all-stop train <span class="amt">₩9,500</span><span class="hint">The pass covers Seoul → airport; the ride back from the airport does not.</span></span></label>
-            <label><input type="checkbox" id="xSbd"> <span>Shinbundang Line round trip, e.g. Gangnam ↔ Jeongja <span class="amt">₩5,500</span><span class="hint">Never covered — a ₩700–₩2,200 line surcharge is added per trip.</span></span></label>
+            <label><input type="checkbox" id="xAirport"> <span>Incheon Airport round trip by AREX all-stop train <span class="amt">₩9,500</span><span class="hint">The Climate pass covers Seoul → airport; the ride back from the airport does not.</span></span></label>
+            <label><input type="checkbox" id="xSbd"> <span>Shinbundang Line round trip, e.g. Gangnam ↔ Jeongja <span class="amt">₩5,500</span><span class="hint">Never covered by the pass — a ₩700–₩2,200 section surcharge is added per trip.</span></span></label>
             <label><input type="checkbox" id="xDay"> <span>Day trip outside Seoul, e.g. Incheon or Suwon <span class="amt">₩3,100</span><span class="hint">Subway outside Seoul is outside the pass area.</span></span></label>
           </div>
         </div>
       </form>
 
       <div class="results" aria-live="polite">
-        <div class="verdict" id="verdict">Cheaper for your trip</div>
+        <div class="verdict" id="verdict">Cheapest for your trip</div>
         <p class="win" id="winName">Climate Card</p>
         <p class="savings" id="winSaving"></p>
-
-        <div class="optrow best" id="rowClimate">
-          <span class="name">Climate Card <small id="climateDetail">3-day pass + ₩3,000 card</small></span>
-          <span class="val" id="climateTotal">₩13,000</span>
-        </div>
-        <div class="optrow" id="rowCash">
-          <span class="name">T-money, pay per ride <small id="cashDetail">12 rides × ₩1,550</small></span>
-          <span class="val" id="cashTotal">₩18,600</span>
-        </div>
-
-        <div class="bar" aria-hidden="true">
-          <div class="barrow">
-            <div class="barlabel"><span>Climate Card</span><span id="barClimateLbl"></span></div>
-            <div class="bartrack"><div class="barfill" id="barClimate" style="width:70%"></div></div>
-          </div>
-          <div class="barrow">
-            <div class="barlabel"><span>T-money</span><span id="barCashLbl"></span></div>
-            <div class="bartrack"><div class="barfill cash" id="barCash" style="width:100%"></div></div>
-          </div>
-        </div>
+        <p class="combo" id="combo"></p>
+        <div id="cardRows"></div>
         <p class="note" id="breakdown"></p>
       </div>
     </div>
   </section>
 
+  <section aria-labelledby="allcards">
+    <h2 id="allcards">All six cards at a glance</h2>
+    <p>The table is plain HTML, so you can read it without the calculator. Every figure is the 2026 adult price; a “+” means a one-off cost on top of the fare.</p>
+    <div class="tablewrap">
+      <table class="cards">
+        <caption>Cards that work on Seoul subways and buses, December 2026. Fees are for one card per person.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Card</th>
+            <th scope="col">Card fee</th>
+            <th scope="col">Where it rides</th>
+            <th scope="col">Payment &amp; currency</th>
+            <th scope="col">Moving / refunding money</th>
+            <th scope="col">Best for</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Climate Card</strong><span>기후동행카드 short-term pass</span></td>
+            <td class="fee">₩3,000 physical<br>₩0 mobile (Android 12+)</td>
+            <td>Seoul subway inside Seoul and Seoul-licensed city, village and night buses — <b>unlimited</b> rides, unlimited transfers. No taxi, no Shinbundang Line, no GTX, no buses licensed outside Seoul.</td>
+            <td class="no">None. A pass card only; it cannot buy anything.</td>
+            <td>Pass balance refunded through T-money Card&amp;Pay; the ₩3,000 card is not refunded. 1 card per person.</td>
+            <td>4 or more rides a day in Seoul</td>
+          </tr>
+          <tr>
+            <td><strong>T-money</strong><span>standard, Travel, Travel+</span></td>
+            <td class="fee">₩3,000 standard<br>₩4,000 Travel<br>₩6,000 Travel+</td>
+            <td>Nationwide: every subway, city bus, taxi, airport and express bus. Seoul subway ₩1,550, Seoul city bus ₩1,500.</td>
+            <td>Convenience-store payments where the T-money mark is shown. No currency exchange; top-ups are normally Korean cash.</td>
+            <td>Refund at CU, GS25, 7-Eleven and others for a ₩500 fee (limits by balance); the card fee is never returned.</td>
+            <td>Simplest choice, all of Korea</td>
+          </tr>
+          <tr>
+            <td><strong>WOWPASS</strong><span>Orange Square</span></td>
+            <td class="fee">₩6,000<br>₩5,500 pre-booked in the app<br>+₩500 first load to transit</td>
+            <td>Nationwide through its built-in T-money balance: subway, bus, taxi, airport bus.</td>
+            <td class="yes">Yes — prepaid shopping plus 16 currencies exchanged at about 470 kiosks (Nov 2026). App top-up by foreign card.</td>
+            <td>Balance limit ₩1,000,000. Shopping → transit in the app for ₩500. <b>Transit → shopping is impossible</b>, so do not overfill transit.</td>
+            <td>One card for money and rides; widest kiosk network</td>
+          </tr>
+          <tr>
+            <td><strong>CHECK iN SEOUL</strong><span>Lotte Card</span></td>
+            <td class="fee">₩5,000</td>
+            <td>Nationwide through its built-in eZL balance: subway, bus, taxi.</td>
+            <td class="yes">Yes — prepaid plus 16 currencies at about 200 kiosks (Oct 2026). VISA prepaid version for big spending.</td>
+            <td>Limit ₩500,000 local card, ₩2,000,000 as VISA prepaid. <b>Both directions free</b> in the app, so leftover ride money comes back.</td>
+            <td>Cheapest prepaid; getting ride money back</td>
+          </tr>
+          <tr>
+            <td><strong>NAMANE</strong><span>custom design card</span></td>
+            <td class="fee">₩7,000 custom<br>₩6,000–10,000 character</td>
+            <td>Nationwide through Rail+: subway, bus, taxi, airport limousine, KTX at counters, toll gates, 41 station car parks.</td>
+            <td class="yes">Yes — prepaid shopping on the KB card network, plus your own photo and 14 characters printed on the card.</td>
+            <td>Pay and transit balances ₩500,000 each. Both directions free in the app in ₩100 steps. Transit balance is not refunded if lost.</td>
+            <td>A card worth keeping as a souvenir</td>
+          </tr>
+          <tr>
+            <td><strong>Discover Seoul Pass</strong><span>official Seoul tourist pass</span></td>
+            <td class="fee">in the pass price<br>₩49,000–₩130,000</td>
+            <td>Not a transport pass. The Card Pass rides at <b>normal fares</b> after you load money; the Mobile Pass has no transit function at all.</td>
+            <td>Card Pass doubles as a prepaid shopping card. Pass price buys free entry to partner attractions.</td>
+            <td>Transit and prepaid balances load separately from the pass. Pass validity starts when you first use a benefit.</td>
+            <td>3 or more paid attractions</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">All three prepaid cards (WOWPASS, CHECK iN SEOUL, NAMANE) keep two separate balances — shopping money and ride money. Loading the card does not load the gates: you must move money into the transit balance first. None of them is a discount pass, so their fares are exactly the T-money fares.</p>
+  </section>
+
   <section aria-labelledby="prices">
     <h2 id="prices">2026 Climate Card short-term pass prices</h2>
-    <p>Seoul sells the pass only for 1, 2, 3, 5 and 7 days. There is no 4-day or 6-day pass, so for those lengths you combine two passes or pay one day with T-money.</p>
+    <p>Seoul sells the pass only for 1, 2, 3, 5 and 7 days. There is no 4-day or 6-day pass, so for those lengths you buy two passes — a 4-day trip is a 3-day plus a 1-day pass (₩15,000), a 6-day trip is a 5-day plus a 1-day pass (₩20,000).</p>
     <div class="tablewrap">
       <table>
         <caption>Official prices, Seoul Metropolitan Government (in effect 1 October 2026).</caption>
@@ -254,39 +351,58 @@
         </tbody>
       </table>
     </div>
-    <p class="note">Break-even uses a ₩1,550 subway tap-in. A city bus ride is ₩1,500, so bus-heavy days need very slightly more rides. The youth 7-day price runs until 31 December 2026 (last charge 25 December 2026).</p>
+    <p class="note">Break-even uses a ₩1,550 subway tap-in. A city bus ride is ₩1,500, so bus-heavy days need very slightly more rides. The youth 7-day price has run since 1 September 2026 and is published as available until 1 January 2027.</p>
   </section>
 
   <section aria-labelledby="grid">
     <h2 id="grid">Who wins for your trip length?</h2>
-    <p>The table below runs the full comparison: subway at ₩1,550 a ride, a ₩3,000 physical card on the Climate Card side, no airport or Shinbundang extras, and the cheapest possible mix of passes for each length.</p>
+    <p>The table below runs the comparison: subway at ₩1,550 a ride, the ₩3,000 physical card on the Climate Card side, no airport or Shinbundang extras, and the cheapest combination of passes for each length.</p>
     <div class="tablewrap">
       <table class="grid">
-        <caption>Cheaper option by trip length (rows) and rides per day (columns), December 2026.</caption>
+        <caption>Cheaper card by trip length (rows) and rides per day (columns), December 2026.</caption>
         <thead>
           <tr><th scope="col">Days</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
         </thead>
         <tbody>
-<tr><td class="d">1</td><td class="c-tie">Same</td><td class="c-tie">Same</td><td class="c-tie">Same</td><td class="c-cash">T-money</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
-<tr><td class="d">2</td><td class="c-tie">Same</td><td class="c-tie">Same</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
-<tr><td class="d">3</td><td class="c-tie">Same</td><td class="c-tie">Same</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
-<tr><td class="d">4</td><td class="c-tie">Same</td><td class="c-tie">Same</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
-<tr><td class="d">5</td><td class="c-tie">Same</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
-<tr><td class="d">6</td><td class="c-tie">Same</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
-<tr><td class="d">7</td><td class="c-tie">Same</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
+<tr><td class="d">1</td><td class="c-cash">T-money</td><td class="c-cash">T-money</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
+<tr><td class="d">2</td><td class="c-cash">T-money</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
+<tr><td class="d">3</td><td class="c-cash">T-money</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
+<tr><td class="d">4</td><td class="c-cash">T-money</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
+<tr><td class="d">5</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
+<tr><td class="d">6</td><td class="c-cash">T-money</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
+<tr><td class="d">7</td><td class="c-cash">T-money</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td><td class="c-pass">Pass</td></tr>
         </tbody>
       </table>
     </div>
     <div class="legend">
       <span><span class="sw" style="background:var(--pass)"></span>Climate Card cheaper</span>
       <span><span class="sw" style="background:var(--cash)"></span>T-money cheaper</span>
-      <span><span class="sw" style="background:var(--tie)"></span>Same total (no pass needed)</span>
     </div>
-    <p class="note">"Same" means a pass does not save you money at that volume — for 1–3 rides a day the pass and pay-per-ride cost the same or T-money is cheaper, so you may as well skip the ₩3,000 card.</p>
+    <p class="note">Look at the light cells on the top row: on a 1-day trip even 3 rides a day do not justify the pass, because the ₩3,000 card pushes it to ₩8,000 against ₩7,650 for three T-money rides. On a 5-day or 7-day trip 2 rides a day is already enough.</p>
+  </section>
+
+  <section aria-labelledby="gate">
+    <h2 id="gate">Paying at the gate in 2026: what a foreign card can and cannot do</h2>
+    <div class="callout"><strong>You still cannot tap a foreign Visa or Mastercard on a Seoul subway gate or bus reader.</strong> As of December 2026 the gates read Korean transit cards and Korean-issued cards with a transit chip only. Open-loop tap-to-ride is planned for Seoul city buses in 2027, with no subway date announced.</div>
+    <p>What a foreign card can do is pay at a machine. Since 17 March 2026 there are 440 new ticket machines in 273 stations on Lines 1–8 that take Visa, Mastercard, JCB, UnionPay and American Express, plus Kakao Pay and Naver Pay. They sell two things: a single-journey ticket, and a Climate Card short-term pass or top-up. A service fee of about 3.7% on average is added.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>How to pay for a Seoul ride as a visitor, December 2026.</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col">Foreign card accepted?</th><th scope="col">Where you get it</th><th scope="col">Works on</th></tr></thead>
+        <tbody>
+          <tr><td>Tap your own bank card at the gate</td><td class="no">No, not yet</td><td>—</td><td>Nothing</td></tr>
+          <tr><td>Single-journey ticket</td><td class="yes">Yes, at new machines</td><td>Stations on Lines 1–8</td><td>Subway only, no transfers</td></tr>
+          <tr><td>Climate Card short-term pass</td><td class="yes">Yes, at new machines</td><td>Stations on Lines 1–8</td><td>Seoul subway and Seoul-licensed buses</td></tr>
+          <tr><td>T-money card</td><td class="no">Buy with cash; top up with cash</td><td>Convenience stores, stations</td><td>Nationwide subway, bus, taxi</td></tr>
+          <tr><td>WOWPASS, CHECK iN SEOUL, NAMANE</td><td class="yes">Yes — that is their point</td><td>Airport and city kiosks, app</td><td>Nationwide subway, bus, taxi</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">A single-journey ticket costs ₩100 more than the card fare (₩1,650 for 10 km) plus a ₩500 deposit you get back at the exit machine. It gives no transfer discount and no youth fare, so two or three rides already make a stored-value card cheaper.</p>
   </section>
 
   <section aria-labelledby="coverage">
-    <h2 id="coverage">What the pass covers — and what it does not</h2>
+    <h2 id="coverage">What the Climate Card covers — and what it does not</h2>
     <div class="tablewrap">
       <table>
         <caption>Scope of the 2026 Climate Card short-term pass (from 1 October 2026).</caption>
@@ -294,7 +410,7 @@
         <tbody>
           <tr>
             <td>Seoul subway, all lines inside Seoul</td>
-            <td>Subway outside Seoul — Gimpo, Goyang, Gwacheon, Guri, Seongnam, Hanam, Namyangju, Incheon</td>
+            <td>Subway outside Seoul — Gimpo, Goyang, Gwacheon, Guri, Seongnam, Hanam, Namyangju, Incheon. Getting off outside Seoul means the whole ride is charged at the exit</td>
           </tr>
           <tr>
             <td>Seoul-licensed city, village, night, circular and 반딧불이 buses, even when they cross the city line</td>
@@ -302,10 +418,10 @@
           </tr>
           <tr>
             <td>Riding to Incheon Airport T1 or T2 and getting off there — the pass is valid for that arrival</td>
-            <td>Riding <em>from</em> Incheon Airport into Seoul, GTX, and the Shinbundang Line</td>
+            <td>Riding <em>from</em> Incheon Airport into Seoul, GTX, the Shinbundang Line and taxis</td>
           </tr>
           <tr>
-            <td>Unlimited rides while the pass is active</td>
+            <td>Unlimited rides and unlimited transfers while the pass is active</td>
             <td>Ttareungyi shared bikes and the Hangang Bus</td>
           </tr>
         </tbody>
@@ -314,28 +430,40 @@
     <p class="note">The Incheon Airport rule is the one most guides get wrong: a pass holder can end a journey at the airport, but cannot start one there. Shinbundang Line trips charge an extra ₩700–₩2,200 on top of the ₩1,550 base fare, and the pass pays none of it.</p>
   </section>
 
-  <section aria-labelledby="how">
-    <h2 id="how">How to buy and start the pass</h2>
-    <ul>
-      <li><strong>Physical card, ₩3,000.</strong> Buy at the new transit-card machines inside Seoul Metro lines 1–8, or at convenience stores near Line 9, the Ui-Sinseol Line and the Sillim Line. Register the card on the T-money Card&amp;Pay site before charging — one card per person.</li>
-      <li><strong>Mobile card, free.</strong> Android 12 or newer, the Mobile T-money or Samsung Wallet app, paid by bank transfer or a Korean credit or debit card in your own name.</li>
-      <li><strong>Charging starts the pass.</strong> The day you charge is day one. There is no advance charging, and the pass runs from the first train (about 04:00) until the last train of the final day (usually 04:00 the next morning).</li>
-      <li><strong>The 30-day pass is gone.</strong> Seoul ended the 30-day Climate Card on 1 October 2026 and moved monthly commuters to the 모두의카드 / 기후동행패스. Only the 1–7 day short-term passes remain.</li>
+  <section aria-labelledby="buy">
+    <h2 id="buy">Where to buy each card</h2>
+    <ul class="plain">
+      <li><strong>Climate Card, ₩3,000.</strong> The new transit-card machines inside Lines 1–8 stations, or convenience stores near Line 9, the Ui-Sinseol Line and the Sillim Line. Charging works without registering, but register it on the T-money Card&amp;Pay site (one card per person) if you want refunds and loss reports — then charge at a station machine, or from your phone with the Mobile Tmoney app, which can also load a physical card since late 2025.</li>
+      <li><strong>Climate Card mobile, free.</strong> Mobile Tmoney or Samsung Wallet, Android 12 or newer, paid by bank transfer or a card in your own name. It is a separate card from the physical one; you cannot link them.</li>
+      <li><strong>T-money, ₩3,000.</strong> Any convenience store (CU, GS25, 7-Eleven, emart24) or a station service desk, no ID needed. The ₩4,000 T-money Travel Card adds partner discounts and is sold at convenience stores and the staffed bus counters at Incheon Airport; the ₩6,000 Travel Card+ adds the WOWPASS payment chip.</li>
+      <li><strong>WOWPASS, ₩6,000.</strong> Any WOWPASS kiosk with your passport, or pre-book in the app for ₩5,500 and collect at an SKT counter. Register the card in the app for balance, loss reports and the transit top-up.</li>
+      <li><strong>CHECK iN SEOUL, ₩5,000.</strong> Kiosks at Incheon and Gimpo airports, Seoul Station Lotte Mart, Myeongdong Lotte Department Store and other tourist routes — about 200 machines. Apply in the app first if you want the VISA prepaid version; only some kiosks issue it. Free when bundled with an LG U+ SIM.</li>
+      <li><strong>NAMANE, ₩7,000.</strong> NAMANE kiosks at the airports, Seoul Station, Myeongdong and Hongdae. Design the card in the app or website first, scan the QR at the kiosk, and the card prints in about two minutes. No passport scan is needed.</li>
+      <li><strong>Discover Seoul Pass, ₩49,000–₩130,000.</strong> Online at discoverseoulpass.com, at airport counters and at tourist information centres. Choose the Card Pass if you want the transit and prepaid functions; the Mobile Pass has no transit function.</li>
     </ul>
-    <p class="callout"><strong>Money-saving detail:</strong> if you land with a contactless Visa or Mastercard, you can usually tap it straight at Seoul gates and pay the T-money card fare — no ₩2,500–₩4,000 T-money card purchase. That makes T-money comparatively cheaper for light travel days.</p>
   </section>
 
   <section aria-labelledby="faq">
     <h2 id="faq">FAQ</h2>
 
     <details>
-      <summary>Is the Seoul Climate Card worth it for tourists in 2026?</summary>
-      <div class="body"><p>Yes, for most sightseeing trips. A 3-day pass at ₩10,000 needs about 3 subway rides a day to beat T-money, and a 7-day pass at ₩20,000 needs only 2. Add the ₩3,000 physical card and the 7-day break-even rises to 3 rides a day.</p></div>
+      <summary>Which card is cheapest for a Seoul trip in 2026?</summary>
+      <div class="body"><p>For rides alone, the Climate Card short-term pass wins from about 4 rides a day, or 3 rides a day on trips of 3 days or more once the ₩3,000 card is counted. Below that, T-money at ₩1,550 a ride. If you also need to pay in shops and change money, CHECK iN SEOUL (₩5,000) is the cheapest prepaid card and WOWPASS the most widely available.</p></div>
+    </details>
+
+    <details>
+      <summary>Do I still need WOWPASS or T-money if I buy the Climate Card?</summary>
+      <div class="body"><p>Only for things the pass does not cover: taxis, the Shinbundang Line, GTX, buses licensed outside Seoul, the ride from Incheon Airport into the city, and any shopping. Many travellers carry the Climate Card for rides plus one prepaid card for money, which the calculator prices as two cards.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I tap my Visa or Mastercard at a Seoul subway gate in 2026?</summary>
+      <div class="body"><p>No. Gates and bus readers accept Korean transit cards and Korean-issued cards with a transit chip. Foreign cards work at the 440 new ticket machines in 273 stations on Lines 1–8, where you can buy a single-journey ticket or a Climate Card, with an average 3.7% service fee. Tap-to-ride with foreign cards is planned for city buses in 2027; no subway date has been announced.</p></div>
     </details>
 
     <details>
       <summary>How much does the Climate Card short-term pass cost in 2026?</summary>
-      <div class="body"><p>₩5,000 for 1 day, ₩8,000 for 2 days, ₩10,000 for 3 days, ₩15,000 for 5 days and ₩20,000 for 7 days. A physical card costs ₩3,000 once, and a 7-day youth pass for ages 13–18 is ₩13,000 through 31 December 2026.</p></div>
+      <div class="body"><p>₩5,000 for 1 day, ₩8,000 for 2 days, ₩10,000 for 3 days, ₩15,000 for 5 days and ₩20,000 for 7 days. The physical card costs ₩3,000 once and is reusable. A 7-day youth pass for ages 13–18 is ₩13,000, published as available until 1 January 2027.</p></div>
     </details>
 
     <details>
@@ -345,7 +473,7 @@
 
     <details>
       <summary>Does the Climate Card work to Incheon Airport?</summary>
-      <div class="body"><p>One way only. You can start a journey inside Seoul and get off at Incheon Airport T1 or T2 with the pass. You cannot start a journey at the airport with it, so the trip into Seoul is paid separately — ₩4,750 by all-stop train from T1 to Seoul Station.</p></div>
+      <div class="body"><p>One way only. You can start a journey inside Seoul and get off at Incheon Airport T1 or T2 with the pass. You cannot start a journey at the airport with it, so the trip into Seoul is paid separately — ₩4,750 by all-stop train from T1 to Seoul Station. A Discover Seoul Pass All-Inclusive includes one AREX one-way trip.</p></div>
     </details>
 
     <details>
@@ -355,17 +483,27 @@
 
     <details>
       <summary>Is a 4-day or 6-day pass available?</summary>
-      <div class="body"><p>No. Seoul sells only 1, 2, 3, 5 and 7-day passes, so a 4-day trip is cheapest as a 3-day pass plus one day of T-money (about ₩17,650 with the card), and a 6-day trip as a 5-day pass plus one T-money day.</p></div>
+      <div class="body"><p>Not as a single pass. Seoul sells only 1, 2, 3, 5 and 7-day passes, so a 4-day trip is a 3-day plus a 1-day pass (₩15,000 before the card) and a 6-day trip a 5-day plus a 1-day pass (₩20,000). The calculator does this combination for you.</p></div>
     </details>
 
     <details>
-      <summary>Can I use a foreign credit card to pay?</summary>
-      <div class="body"><p>For the physical card, yes — top-up machines inside stations accept cash and credit or debit cards, though not corporate cards. The mobile card is harder for visitors: it needs a Korean bank transfer or a Korean card in your own name, so most short-term visitors buy the ₩3,000 physical card.</p></div>
+      <summary>WOWPASS or CHECK iN SEOUL — which should I pick?</summary>
+      <div class="body"><p>WOWPASS has the bigger network (about 470 kiosks against 200), the better-known app and a ₩1,000,000 balance. CHECK iN SEOUL costs ₩5,000 instead of ₩6,000, lets you move ride money back to shopping money for free, and offers a VISA prepaid version with a ₩2,000,000 limit; WOWPASS moves money to the transit balance for ₩500 and cannot move it back. If you want your leftover ride balance returned at the end of the trip, CHECK iN SEOUL is the better card.</p></div>
     </details>
 
     <details>
-      <summary>What is cheaper for a 3-day Seoul trip?</summary>
-      <div class="body"><p>The 3-day Climate Card at ₩10,000, or ₩13,000 with the physical card, wins from 3 rides a day. At 4 rides a day T-money costs ₩18,600 over 3 days, so the pass saves ₩5,600. Below 3 rides a day, pay per ride.</p></div>
+      <summary>Is the NAMANE card worth the ₩7,000?</summary>
+      <div class="body"><p>If you want a card with your own photo on it, it is the only option, and its Rail+ transit works more widely than the others — airport limousine, KTX bought at station counters, toll gates and 41 station car parks. It also needs no passport scan. On cost alone it is the most expensive of the prepaid cards.</p></div>
+    </details>
+
+    <details>
+      <summary>Is the Discover Seoul Pass a transport pass?</summary>
+      <div class="body"><p>No. Its value is free entry to partner attractions, and only the Card Pass has a transit function — a stored-value balance you top up yourself at normal fares. A 72-hour pass is ₩90,000 and a 120-hour pass ₩130,000, so it only makes sense if you would otherwise buy about three or more paid tickets. Everyone who buys one since 1 July 2026 also gets a free 5-day eSIM; the 24-hour and 48-hour passes were dropped in the first half of 2026.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I top up T-money with my foreign card?</summary>
+      <div class="body"><p>Not at a station or convenience store — T-money top-ups are normally Korean cash. Foreign cards are accepted at the new Lines 1–8 machines, but only for single-journey tickets and Climate Card passes. For card top-up by foreign card, use one of the prepaid cards or the Mobile Tmoney app.</p></div>
     </details>
 
     <details>
@@ -375,7 +513,7 @@
 
     <details>
       <summary>Is the 30-day Climate Card still sold?</summary>
-      <div class="body"><p>No. The 30-day pass stopped on 1 October 2026, with charging closed on 31 August 2026. Monthly riders moved to the 모두의카드 / 기후동행패스. Only the 1, 2, 3, 5 and 7-day short-term passes remain on sale.</p></div>
+      <div class="body"><p>No. The 30-day pass stopped on 1 October 2026 — the last charge was 31 August and the last use 29 September. Monthly commuters were moved to 모두의카드 / 기후동행패스, which is limited to Seoul residents. Only the 1, 2, 3, 5 and 7-day short-term passes remain, and those are still sold to visitors.</p></div>
     </details>
   </section>
 
@@ -385,6 +523,7 @@
     <p style="margin-bottom:8px">In the meantime, book directly with the operators:</p>
     <ul>
       <li><a href="https://www.airportrailroad.com/" rel="noopener nofollow">Airport Railroad (AREX)</a> — official fares and timetables for the train to and from Incheon Airport</li>
+      <li><a href="https://www.discoverseoulpass.com/" rel="noopener nofollow">Discover Seoul Pass</a> — official pass prices and the attraction list</li>
       <li><a href="https://english.visitkorea.or.kr/" rel="noopener nofollow">Korea Tourism Organization</a> — official visitor information</li>
       <li><a href="https://english.seoul.go.kr/" rel="noopener nofollow">Seoul Metropolitan Government</a> — official city notices</li>
     </ul>
@@ -392,28 +531,37 @@
 
   <section aria-labelledby="method">
     <h2 id="method">How these numbers were calculated</h2>
-    <p>Every total is built from published adult fares, with no rounding for effect:</p>
-    <ul>
-      <li><strong>T-money:</strong> rides × ₩1,550 (subway) or ₩1,500 (bus). One fare covers up to 4 transfers made within 30 minutes between 07:00 and 21:00, or 60 minutes overnight; beyond 10 km the fare rises ₩100 per 5 km, which the calculator ignores.</li>
-      <li><strong>Climate Card:</strong> the cheapest mix of passes for the number of days, plus ₩3,000 if you need a physical card. Days too light to justify a pass are charged at the T-money fare, so short trips are never overcharged.</li>
-      <li><strong>Extras:</strong> AREX round trip ₩9,500 (₩4,750 each way, 서울역 ↔ T1), with the outbound leg absorbed by the pass; Shinbundang Line round trip Gangnam ↔ Jeongja ₩5,500; an out-of-Seoul day trip ₩3,100. None of these change the verdict except the airport leg, because they are paid either way — they are shown so the total is honest.</li>
-      <li><strong>Not included:</strong> the ₩100 surcharge on single-journey tickets and their ₩500 refundable deposit, distance surcharges, the 20% pre-06:30 discount, and any fare change after 13 December 2026.</li>
+    <p>Every total is built from published adult prices, with no rounding for effect:</p>
+    <ul class="plain">
+      <li><strong>Per-ride cards (T-money, WOWPASS, CHECK iN SEOUL, NAMANE, Discover Seoul Pass Card):</strong> rides × ₩1,550 (subway) or ₩1,500 (bus), plus the card's one-off fee, plus extras. One fare covers up to 4 transfers made within 30 minutes between 07:00 and 21:00, or 60 minutes overnight; beyond 10 km the fare rises ₩100 per 5 km, which the calculator ignores.</li>
+      <li><strong>WOWPASS</strong> also carries the ₩500 fee for moving money into the transit balance, which every user pays once before the first ride.</li>
+      <li><strong>Climate Card:</strong> the cheapest combination of passes that covers the whole trip (a pass for every day, since the pass card cannot pay a single fare), plus ₩3,000 if you need the physical card, plus extras. If that total is higher than riding per ride, the calculator says so and recommends T-money instead.</li>
+      <li><strong>Discover Seoul Pass:</strong> Pick 3 Basic ₩49,000 for trips up to 5 days (3 attractions, 5-day validity) or the 120-hour All-Inclusive ₩130,000 for longer trips, plus normal-fare rides, minus the ₩25,000 a ticket for the attractions you said you would visit anyway. Choose the 72-hour All-Inclusive at ₩90,000 instead if you plan six or more attractions or want the AREX trip included.</li>
+      <li><strong>Extras:</strong> AREX round trip ₩9,500 (₩4,750 each way, Seoul Station ↔ T1), with the outbound leg absorbed by the Climate pass; Shinbundang Line round trip Gangnam ↔ Jeongja ₩5,500; an out-of-Seoul day trip ₩3,100.</li>
+      <li><strong>Not included:</strong> the average 3.7% fee when paying with a foreign card at a station machine, exchange-rate margins on cash loading, the ₩500 refund fee when you cash out a T-money balance, distance surcharges, the 20% pre-06:30 discount, and any price change after 13 December 2026.</li>
     </ul>
     <h3>Sources</h3>
     <ul class="src">
       <li><a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener nofollow">Seoul Metropolitan Government — 기후동행카드(단기권) 소개</a> (pass prices, coverage, card types)</li>
-      <li><a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short" rel="noopener nofollow">Seoul Metropolitan Government — Climate Card short-term pass FAQ</a> (youth pass, end of 30-day pass)</li>
-      <li><a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021" rel="noopener nofollow">Seoul price information — subway and bus fares</a> (₩1,550 subway, ₩1,500 bus)</li>
+      <li><a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short" rel="noopener nofollow">Seoul Metropolitan Government — Climate Card short-term pass FAQ</a> (youth pass, scope from 1 October 2026)</li>
+      <li><a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop" rel="noopener nofollow">Seoul Metropolitan Government — Climate Card 30-day closure FAQ</a> (end date, 모두의카드 transfer)</li>
+      <li><a href="https://english.seoul.go.kr/climate-cards-and-single-journey-transit-tickets-now-accepting-international-credit-cards-no-cash-needed/" rel="noopener nofollow">Seoul Metropolitan Government — foreign cards at transit machines</a> (440 machines, 273 stations, 3.7% fee)</li>
+      <li><a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021" rel="noopener nofollow">Seoul price information — subway and bus fares</a> (₩1,550 subway, ₩1,500 bus, ₩1,650 single ticket)</li>
+      <li><a href="https://tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev" rel="noopener nofollow">Tmoney — travel cards for foreigners</a> (₩3,000 / ₩4,000 / ₩6,000, Korea Tour Card discontinued)</li>
+      <li><a href="https://wowpass.oopy.io/en" rel="noopener nofollow">WOWPASS — official FAQ</a> (₩6,000 fee, 16 currencies, ₩1,000,000 limit, one-way balance transfer)</li>
+      <li><a href="https://www.lguplus.com/korea-sim/kor/pc/support/faq?tab=check-in-seoul" rel="noopener nofollow">CHECK iN SEOUL — official FAQ</a> (eZL transit, balance rules, youth discount, withdrawal)</li>
+      <li><a href="https://namanecard.com/ko" rel="noopener nofollow">NAMANE — official site</a> (₩7,000 custom card, Rail+ coverage, balances)</li>
+      <li><a href="https://www.discoverseoulpass.com/app/cs/index/faq" rel="noopener nofollow">Discover Seoul Pass — official FAQ</a> (pass types, activation, Card vs Mobile Pass)</li>
       <li><a href="https://www.shinbundang.co.kr/dxline/dxline4_1.jsp" rel="noopener nofollow">Shinbundang Line — fares and section surcharges</a></li>
       <li><a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener nofollow">Airport Railroad — AREX fares</a></li>
     </ul>
-    <p class="note">An independent calculator, not affiliated with the Seoul Metropolitan Government, T-money or the Airport Railroad. Fares change; check the official pages above before you rely on a total.</p>
+    <p class="note">An independent calculator, not affiliated with the Seoul Metropolitan Government, Tmoney, Orange Square, Lotte Card, NAMANE or the Seoul Tourism Organization. Prices change; check the official pages above before you rely on a total.</p>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Seoul Transit Pass Calculator — free, no account, no tracking scripts, no ads.</p>
+    <p>Seoul Transit Card Comparison — free, no account, no tracking scripts, no ads.</p>
     <p>Page last updated 13 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
   </div>
 </footer>
@@ -424,26 +572,28 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Seoul Transit Pass Calculator (2026)",
+      "name": "Seoul Transit Card Comparison and Calculator (2026)",
       "url": "https://igoturback77-netizen.github.io/",
       "applicationCategory": "TravelApplication",
       "operatingSystem": "Any",
-      "browserRequirements": "Requires JavaScript for the interactive calculator; all fares and break-even figures are also published as static tables.",
+      "browserRequirements": "Requires JavaScript for the interactive calculator; all card fees, fares and break-even figures are also published as static tables.",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "dateModified": "2026-12-13",
-      "description": "Calculates whether the 2026 Seoul Climate Card short-term pass (1, 2, 3, 5 or 7 days) or a pay-as-you-go T-money card is cheaper for a trip, in exact won, including the ₩3,000 physical card.",
+      "description": "Compares all six cards that work on Seoul subways and buses in 2026 — Climate Card short-term pass, T-money, WOWPASS, CHECK iN SEOUL, NAMANE and Discover Seoul Pass — on card fee, coverage, payment, currency exchange and refunds, and prices each one for the visitor's trip in exact won.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
       "featureList": [
-        "Climate Card vs T-money total cost for 1 to 7 days",
-        "Break-even rides per day by pass length",
-        "Cheapest mix of passes for 4 and 6 day trips",
-        "Airport, Shinbundang Line and out-of-Seoul extras"
+        "Total cost for six Seoul transit cards over 1 to 14 days",
+        "Card fee, transit network, payment, FX and refund comparison",
+        "Break-even rides per day for each Climate Card pass length",
+        "Cheapest pass combination for 4, 6 and 8-14 day trips",
+        "Prepaid plus transport combination for travellers who also need to pay in shops",
+        "Discover Seoul Pass net cost against attraction tickets"
       ],
       "about": {
         "@type": "Thing",
-        "name": "Seoul public transport fares 2026",
-        "description": "Seoul Climate Card short-term pass prices: 1 day ₩5,000, 2 days ₩8,000, 3 days ₩10,000, 5 days ₩15,000, 7 days ₩20,000. T-money subway fare ₩1,550, city bus ₩1,500."
+        "name": "Seoul public transport cards and fares 2026",
+        "description": "Climate Card short-term pass: 1 day ₩5,000, 2 days ₩8,000, 3 days ₩10,000, 5 days ₩15,000, 7 days ₩20,000, physical card ₩3,000. T-money subway ₩1,550, city bus ₩1,500. WOWPASS card ₩6,000, CHECK iN SEOUL ₩5,000, NAMANE ₩7,000, Discover Seoul Pass ₩49,000–₩130,000."
       }
     },
     {
@@ -451,13 +601,23 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is the Seoul Climate Card worth it for tourists in 2026?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, for most sightseeing trips. A 3-day pass at ₩10,000 needs about 3 subway rides a day to beat T-money, and a 7-day pass at ₩20,000 needs only 2. Add the ₩3,000 physical card and the 7-day break-even rises to 3 rides a day." }
+          "name": "Which card is cheapest for a Seoul trip in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For rides alone, the Climate Card short-term pass wins from about 4 rides a day, or 3 rides a day on trips of 3 days or more once the ₩3,000 card is counted. Below that, T-money at ₩1,550 a ride. If you also need to pay in shops and change money, CHECK iN SEOUL (₩5,000) is the cheapest prepaid card and WOWPASS the most widely available." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I still need WOWPASS or T-money if I buy the Climate Card?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Only for things the pass does not cover: taxis, the Shinbundang Line, GTX, buses licensed outside Seoul, the ride from Incheon Airport into the city, and any shopping. Many travellers carry the Climate Card for rides plus one prepaid card for money." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I tap my Visa or Mastercard at a Seoul subway gate in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Gates and bus readers accept Korean transit cards and Korean-issued cards with a transit chip. Foreign cards work at the 440 new ticket machines in 273 stations on Lines 1–8, where you can buy a single-journey ticket or a Climate Card, with an average 3.7% service fee. Tap-to-ride with foreign cards is planned for city buses in 2027; no subway date has been announced." }
         },
         {
           "@type": "Question",
           "name": "How much does the Climate Card short-term pass cost in 2026?",
-          "acceptedAnswer": { "@type": "Answer", "text": "₩5,000 for 1 day, ₩8,000 for 2 days, ₩10,000 for 3 days, ₩15,000 for 5 days and ₩20,000 for 7 days. A physical card costs ₩3,000 once, and a 7-day youth pass for ages 13–18 is ₩13,000 through 31 December 2026." }
+          "acceptedAnswer": { "@type": "Answer", "text": "₩5,000 for 1 day, ₩8,000 for 2 days, ₩10,000 for 3 days, ₩15,000 for 5 days and ₩20,000 for 7 days. The physical card costs ₩3,000 once and is reusable. A 7-day youth pass for ages 13–18 is ₩13,000, published as available until 1 January 2027." }
         },
         {
           "@type": "Question",
@@ -477,17 +637,27 @@
         {
           "@type": "Question",
           "name": "Is a 4-day or 6-day Climate Card available?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Seoul sells only 1, 2, 3, 5 and 7-day passes, so a 4-day trip is cheapest as a 3-day pass plus one day of T-money (about ₩17,650 with the card), and a 6-day trip as a 5-day pass plus one T-money day." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Not as a single pass. Seoul sells only 1, 2, 3, 5 and 7-day passes, so a 4-day trip is a 3-day plus a 1-day pass (₩15,000 before the card) and a 6-day trip a 5-day plus a 1-day pass (₩20,000)." }
         },
         {
           "@type": "Question",
-          "name": "Can I use a foreign credit card to pay for the Climate Card?",
-          "acceptedAnswer": { "@type": "Answer", "text": "For the physical card, yes — top-up machines inside stations accept cash and credit or debit cards, though not corporate cards. The mobile card is harder for visitors: it needs a Korean bank transfer or a Korean card in your own name, so most short-term visitors buy the ₩3,000 physical card." }
+          "name": "WOWPASS or CHECK iN SEOUL — which should I pick?",
+          "acceptedAnswer": { "@type": "Answer", "text": "WOWPASS has the bigger network (about 470 kiosks against 200), the better-known app and a ₩1,000,000 balance. CHECK iN SEOUL costs ₩5,000 instead of ₩6,000, lets you move ride money back to shopping money for free, and offers a VISA prepaid version with a ₩2,000,000 limit; WOWPASS moves money to the transit balance for ₩500 and cannot move it back. If you want leftover ride money returned at the end of the trip, CHECK iN SEOUL is the better card." }
         },
         {
           "@type": "Question",
-          "name": "What is cheaper for a 3-day Seoul trip?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The 3-day Climate Card at ₩10,000, or ₩13,000 with the physical card, wins from 3 rides a day. At 4 rides a day T-money costs ₩18,600 over 3 days, so the pass saves ₩5,600. Below 3 rides a day, pay per ride." }
+          "name": "Is the NAMANE card worth the ₩7,000?",
+          "acceptedAnswer": { "@type": "Answer", "text": "If you want a card with your own photo on it, it is the only option, and its Rail+ transit works more widely than the others — airport limousine, KTX bought at station counters, toll gates and 41 station car parks. It also needs no passport scan. On cost alone it is the most expensive of the prepaid cards." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the Discover Seoul Pass a transport pass?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Its value is free entry to partner attractions, and only the Card Pass has a transit function — a stored-value balance you top up yourself at normal fares. A 72-hour pass is ₩90,000 and a 120-hour pass ₩130,000, so it only makes sense if you would otherwise buy about three or more paid tickets." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I top up T-money with my foreign card?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not at a station or convenience store — T-money top-ups are normally Korean cash. Foreign cards are accepted at the new Lines 1–8 machines, but only for single-journey tickets and Climate Card passes. For card top-up by foreign card, use one of the prepaid cards or the Mobile Tmoney app." }
         },
         {
           "@type": "Question",
@@ -497,7 +667,7 @@
         {
           "@type": "Question",
           "name": "Is the 30-day Climate Card still sold in 2026?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. The 30-day pass stopped on 1 October 2026, with charging closed on 31 August 2026. Monthly riders moved to the 모두의카드 / 기후동행패스. Only the 1, 2, 3, 5 and 7-day short-term passes remain on sale." }
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The 30-day pass stopped on 1 October 2026 — the last charge was 31 August and the last use 29 September. Monthly commuters were moved to 모두의카드 / 기후동행패스, which is limited to Seoul residents. Only the 1, 2, 3, 5 and 7-day short-term passes remain." }
         }
       ]
     }
@@ -508,150 +678,310 @@
 <script>
 (function(){
   "use strict";
+
   var PASS = {1:5000, 2:8000, 3:10000, 5:15000, 7:20000};
-  var LENS = [7, 5, 3, 2, 1];          // largest first, for tie-breaks
-  var CARD_FEE = 3000;
-  var EX = {
-    airportTMoney: 9500,   // AREX round trip Seoul Stn <-> T1
-    airportClimate: 4750,  // only the airport -> Seoul leg is uncovered
-    sbd: 5500,             // Gangnam <-> Jeongja round trip
-    daytrip: 3100          // outside-Seoul round trip
+  var LENS = [7, 5, 3, 2, 1];
+  var FEE = {climate: 3000, tmoney: 3000, wowpass: 6000, checkin: 5000, namane: 7000};
+  var WOW_TRANSFER = 500;
+  var TICKET = 25000;
+  var EX = { airport: 9500, airportPass: 4750, sbd: 5500, daytrip: 3100 };
+
+  var NAMES = {
+    climate: "Climate Card",
+    tmoney: "T-money",
+    wowpass: "WOWPASS",
+    checkin: "CHECK iN SEOUL",
+    namane: "NAMANE",
+    dsp: "Discover Seoul Pass"
   };
+  var ORDER = ["climate", "tmoney", "wowpass", "checkin", "namane", "dsp"];
 
-  var fmt = function(n){ return "₩" + Math.round(n).toLocaleString("en-US"); };
+  function fmt(n){
+    var v = Math.round(n);
+    if(v < 0) return "−₩" + Math.abs(v).toLocaleString("en-US");
+    return "₩" + v.toLocaleString("en-US");
+  }
 
-  // Cheapest combination of passes, allowing individual days to be paid per ride.
-  function bestMix(days, cashDay){
-    var INF = Infinity, dp = [0], choice = [null], i, L, c;
+  // Cheapest combination of 1/2/3/5/7-day passes that covers exactly `days` days.
+  function bestPass(days){
+    var INF = 1e15, dp = [0], pick = [null], i, k, L, c;
     for(i = 1; i <= days; i++){
-      dp[i] = cashDay + dp[i-1];
-      choice[i] = { kind: "cash", len: 1 };
-      for(var k = 0; k < LENS.length; k++){
+      dp[i] = INF; pick[i] = null;
+      for(k = 0; k < LENS.length; k++){
         L = LENS[k];
-        if(L <= i){
-          c = PASS[L] + dp[i-L];
-          if(c < dp[i]){ dp[i] = c; choice[i] = { kind: "pass", len: L }; }
-        }
+        if(L <= i && dp[i - L] + PASS[L] < dp[i]){ dp[i] = dp[i - L] + PASS[L]; pick[i] = L; }
       }
     }
-    var passes = [], cashDays = 0;
-    i = days;
-    while(i > 0){
-      c = choice[i];
-      if(c.kind === "pass"){ passes.push(c.len); i -= c.len; }
-      else { cashDays++; i -= 1; }
+    var list = [], n = days;
+    while(n > 0){ list.push(pick[n]); n -= pick[n]; }
+    list.sort(function(a, b){ return b - a; });
+    return { cost: dp[days], passes: list };
+  }
+
+  function passText(list){
+    var seen = {}, parts = [], keys, i, n;
+    for(i = 0; i < list.length; i++){ seen[list[i]] = (seen[list[i]] || 0) + 1; }
+    keys = Object.keys(seen).sort(function(a, b){ return b - a; });
+    for(i = 0; i < keys.length; i++){
+      n = keys[i];
+      parts.push((seen[n] > 1 ? seen[n] + " × " : "") + n + "-day pass");
     }
-    passes.sort(function(a,b){ return b-a; });
-    var fee = passes.length ? CARD_FEE : 0;
-    return { cost: dp[days] + fee, passes: passes, cashDays: cashDays, fee: fee };
+    return parts.join(" + ");
+  }
+
+  function dspInfo(days){
+    if(days <= 5) return { price: 49000, label: "Pick 3 Basic", cover: 3 };
+    return { price: 130000, label: "120-hour All-Inclusive", cover: 6 };
+  }
+
+  function compute(s){
+    var rides = s.days * s.rides;
+    var base = rides * s.fare;
+    var exAll = 0;
+    if(s.airport) exAll += EX.airport;
+    if(s.sbd) exAll += EX.sbd;
+    if(s.daytrip) exAll += EX.daytrip;
+    var exPass = exAll - (s.airport ? (EX.airport - EX.airportPass) : 0);
+
+    var bp = bestPass(s.days);
+    var d = dspInfo(s.days);
+    var covered = Math.min(s.attractions, d.cover);
+
+    var t = {};
+    t.climate = bp.cost + s.cardFee + exPass;
+    t.tmoney  = FEE.tmoney + base + exAll;
+    t.wowpass = FEE.wowpass + WOW_TRANSFER + base + exAll;
+    t.checkin = FEE.checkin + base + exAll;
+    t.namane  = FEE.namane + base + exAll;
+    var dspRaw = d.price + base + exAll - covered * TICKET;
+    t.dsp     = Math.max(0, dspRaw);
+
+    return {
+      t: t, rides: rides, base: base, exAll: exAll, exPass: exPass,
+      bp: bp, dsp: d, covered: covered, cardFee: s.cardFee, dspRaw: dspRaw
+    };
+  }
+
+  function details(k, s, m){
+    var fee = fmt(s.fare);
+    var extra = m.exAll ? " + " + fmt(m.exAll) + " extras" : "";
+    if(k === "climate"){
+      return passText(m.bp.passes) + " · " + (s.cardFee ? "₩3,000 card" : "mobile card ₩0") +
+        " · unlimited Seoul rides" + (m.exPass ? " + " + fmt(m.exPass) + " extras" : "");
+    }
+    if(k === "tmoney"){
+      return m.rides + " rides × " + fee + " + ₩3,000 card" + extra;
+    }
+    if(k === "wowpass"){
+      return m.rides + " rides × " + fee + " + ₩6,000 card + ₩500 transit load" + extra;
+    }
+    if(k === "checkin"){
+      return m.rides + " rides × " + fee + " + ₩5,000 card" + extra;
+    }
+    if(k === "namane"){
+      return m.rides + " rides × " + fee + " + ₩7,000 card" + extra;
+    }
+    return m.dsp.label + " " + fmt(m.dsp.price) + " − " + m.covered +
+      " × ₩25,000 ticket + " + m.rides + " rides × " + fee + extra +
+      (m.dspRaw <= 0 ? " · pays for itself" : "");
+  }
+
+  function recommend(s, m){
+    var t = m.t;
+    var transitKey = t.climate <= t.tmoney ? "climate" : "tmoney";
+    var transitVal = t[transitKey];
+    var transitName = NAMES[transitKey];
+
+    var prepaids = [
+      { k: "checkin", fee: FEE.checkin },
+      { k: "wowpass", fee: FEE.wowpass + WOW_TRANSFER },
+      { k: "namane", fee: FEE.namane }
+    ].sort(function(a, b){ return a.fee - b.fee; });
+    var cheap = prepaids[0];
+
+    function secondBest(used){
+      var best = Infinity, name = "";
+      for(var i = 0; i < ORDER.length; i++){
+        var k = ORDER[i];
+        if(used.indexOf(k) !== -1) continue;
+        if(t[k] < best){ best = t[k]; name = NAMES[k]; }
+      }
+      return { val: best, name: name };
+    }
+
+    if(s.need === "no"){
+      var sec = secondBest([transitKey]);
+      return {
+        key: transitKey, plus: null, total: transitVal, used: [transitKey],
+        title: transitName,
+        second: sec,
+        text: "Transport only. If you also want a card for shopping and currency exchange, switch the answer above."
+      };
+    }
+
+    if(s.need === "prepaid"){
+      var alone = prepaids.slice().sort(function(a, b){ return t[a.k] - t[b.k]; })[0];
+      var splitVal = transitVal + cheap.fee;
+      if(t[alone.k] <= splitVal){
+        return {
+          key: alone.k, plus: null, total: t[alone.k], used: [alone.k],
+          title: NAMES[alone.k] + " alone",
+          second: secondBest([alone.k]),
+          text: "One card does both jobs: rides at the normal fare, plus prepaid shopping and 16-currency exchange. You save the fee of a second card."
+        };
+      }
+      return {
+        key: transitKey, plus: cheap.k, total: splitVal, used: [transitKey, cheap.k],
+        title: transitName + " + " + NAMES[cheap.k],
+        second: secondBest([transitKey, cheap.k]),
+        text: "Two cards, still the cheapest route: " + NAMES[cheap.k] + " (₩" +
+          cheap.fee.toLocaleString("en-US") + ") for money and rides on the " + transitName +
+          " for the subway. Both together cost " + fmt(splitVal) + "."
+      };
+    }
+
+    if(s.need === "custom"){
+      var splitN = transitVal + FEE.namane;
+      if(t.namane <= splitN){
+        return {
+          key: "namane", plus: null, total: t.namane, used: ["namane"],
+          title: "NAMANE with your own design",
+          second: secondBest(["namane"]),
+          text: "One custom card for rides and shopping. If you would rather ride on a pass, add ₩" +
+            FEE.namane.toLocaleString("en-US") + " for a second card that only pays."
+        };
+      }
+      return {
+        key: transitKey, plus: "namane", total: splitN, used: [transitKey, "namane"],
+        title: transitName + " + NAMANE design",
+        second: secondBest([transitKey, "namane"]),
+        text: "Cheapest route: ride on the " + transitName + " and keep the printed NAMANE (₩7,000) for money, so the design card is not also carrying your fares."
+      };
+    }
+
+    // sightseeing
+    var tickets = s.attractions * TICKET;
+    var noPass = transitVal + tickets;
+    if(t.dsp <= noPass){
+      return {
+        key: "dsp", plus: null, total: t.dsp, used: ["dsp"],
+        title: "Discover Seoul Pass",
+        free: m.dspRaw <= 0,
+        second: { val: noPass, name: transitName + " + tickets at the door" },
+        text: m.dspRaw <= 0
+          ? "At " + s.attractions + " paid attractions the free entries are worth more than the pass costs: it pays for itself, and rides are then paid at the normal fare."
+          : "Net of " + m.covered + " × ₩25,000 tickets, the pass beats " + transitName +
+            " plus the same tickets bought separately (" + fmt(noPass) + "). Rides are still paid at the normal fare."
+      };
+    }
+    return {
+      key: transitKey, plus: null, total: transitVal, used: [transitKey],
+      title: transitName,
+      second: { val: t.dsp, name: "Discover Seoul Pass" },
+      text: "With " + s.attractions + " paid attraction" + (s.attractions === 1 ? "" : "s") +
+        ", the sightseeing pass (" + fmt(t.dsp) + " net) costs more than " + transitName +
+        " plus the tickets you would buy anyway (" + fmt(tickets) + ")."
+    };
   }
 
   var $ = function(id){ return document.getElementById(id); };
-  var daysEl = $("days"), ridesEl = $("rides");
+
+  function radio(name){
+    var list = document.getElementsByName(name), i;
+    for(i = 0; i < list.length; i++){ if(list[i].checked) return list[i].value; }
+    return null;
+  }
 
   function read(){
-    var fare = 1550;
-    var radios = document.getElementsByName("fare");
-    for(var i=0;i<radios.length;i++){ if(radios[i].checked) fare = parseInt(radios[i].value,10); }
-    var card = "physical";
-    var cr = document.getElementsByName("card");
-    for(var j=0;j<cr.length;j++){ if(cr[j].checked) card = cr[j].value; }
+    var card = radio("card");
     return {
-      days: parseInt(daysEl.value,10),
-      rides: parseInt(ridesEl.value,10),
-      fare: fare,
-      fee: card === "physical" ? CARD_FEE : 0,
+      days: parseInt($("days").value, 10),
+      rides: parseInt($("rides").value, 10),
+      fare: parseInt(radio("fare"), 10),
+      need: radio("need"),
+      attractions: parseInt($("attractions").value, 10),
+      cardFee: card === "physical" ? FEE.climate : 0,
       airport: $("xAirport").checked,
       sbd: $("xSbd").checked,
       daytrip: $("xDay").checked
     };
   }
 
-  function passText(passes, cashDays, days){
-    if(!passes.length){
-      return days === 1 ? "no pass, pay per ride" : days + " days — no pass, pay per ride";
+  var rows = {};
+
+  function buildRows(){
+    var host = $("cardRows");
+    for(var i = 0; i < ORDER.length; i++){
+      (function(k){
+        var div = document.createElement("div");
+        div.className = "optrow";
+        div.id = "row-" + k;
+        div.innerHTML =
+          '<div class="optmain">' +
+            '<span class="name">' + NAMES[k] + ' <span class="tag" id="tag-' + k + '"></span>' +
+            '<small id="det-' + k + '"></small></span>' +
+            '<span class="val" id="val-' + k + '">–</span>' +
+          '</div>' +
+          '<div class="bartrack"><div class="barfill" id="bar-' + k + '" style="width:0%"></div></div>';
+        host.appendChild(div);
+        rows[k] = div;
+      })(ORDER[i]);
     }
-    var parts = [], seen = {}, i, n;
-    for(i=0;i<passes.length;i++){
-      n = passes[i];
-      seen[n] = (seen[n] || 0) + 1;
-    }
-    var keys = Object.keys(seen).sort(function(a,b){ return b-a; });
-    for(i=0;i<keys.length;i++){
-      n = keys[i];
-      parts.push((seen[n] > 1 ? seen[n] + " × " : "") + n + "-day pass");
-    }
-    if(cashDays > 0) parts.push(cashDays + " day" + (cashDays>1?"s":"") + " pay-per-ride");
-    return parts.join(" + ");
   }
 
   function render(){
     var s = read();
-    var cashDay = s.rides * s.fare;
-    var tmBase = s.days * cashDay;
-
-    var tmExtras = 0, clExtras = 0;
-    if(s.airport){ tmExtras += EX.airportTMoney; clExtras += EX.airportClimate; }
-    if(s.sbd){ tmExtras += EX.sbd; clExtras += EX.sbd; }
-    if(s.daytrip){ tmExtras += EX.daytrip; clExtras += EX.daytrip; }
-
-    var mix = bestMix(s.days, cashDay);
-    // mix.cost already contains the ₩3,000 card; swap it for the fee the user chose (mobile = 0)
-    var clTotal = mix.cost - mix.fee + (mix.passes.length ? s.fee : 0) + clExtras;
-    var tmTotal = tmBase + tmExtras;
-
-    var diff = Math.abs(clTotal - tmTotal);
-    var climateWins = clTotal <= tmTotal;
-    var savingPct = Math.round(diff / Math.max(clTotal, tmTotal) * 100);
+    if(s.need === "sightseeing" && s.attractions === 0){ $("attractions").value = 3; s.attractions = 3; }
+    var m = compute(s);
+    var r = recommend(s, m);
+    var t = m.t;
 
     $("daysOut").textContent = s.days + (s.days === 1 ? " day" : " days");
     $("ridesOut").textContent = s.rides;
+    $("attrOut").textContent = s.attractions;
 
-    $("winName").textContent = climateWins
-      ? (diff === 0 ? "Same price — either is fine" : "Climate Card is cheaper")
-      : "T-money is cheaper";
-    $("winSaving").innerHTML = diff === 0
-      ? "Both options cost <b>" + fmt(clTotal) + "</b> for this trip."
-      : (climateWins ? "Save <b>" + fmt(diff) + "</b> (" + savingPct + "%) against paying per ride."
-                     : "The pass would cost <b>" + fmt(diff) + "</b> more (" + savingPct + "%). Skip the pass.");
+    var tail = (r.key === "dsp" && !r.free) ? ", after the tickets it covers" : "";
+    $("winName").textContent = r.title;
+    if(r.free){
+      $("winSaving").innerHTML = "Effectively free: the free entries are worth more than the pass costs. Rides are then paid at the normal fare (" + fmt(m.base) + ").";
+    } else {
+      $("winSaving").innerHTML = "<b>" + fmt(r.total) + "</b> for " + m.rides + " rides over " +
+        s.days + (s.days === 1 ? " day" : " days") +
+        (r.plus ? " — two cards combined" : "") + tail +
+        ". The alternative: " + r.second.name + " at " + fmt(r.second.val) + ".";
+    }
 
-    $("climateTotal").textContent = fmt(clTotal);
-    $("cashTotal").textContent = fmt(tmTotal);
+    $("combo").textContent = r.text;
 
-    var cardLbl = !mix.passes.length ? "no card needed" : (s.fee ? "incl. ₩3,000 card" : "mobile card, ₩0");
-    $("climateDetail").textContent = passText(mix.passes, mix.cashDays, s.days) + " · " + cardLbl;
-    $("cashDetail").textContent = (s.days * s.rides) + " rides × " + fmt(s.fare)
-      + (tmExtras ? " + " + fmt(tmExtras) + " extras" : "");
+    var max = 0, i, k;
+    for(i = 0; i < ORDER.length; i++){ max = Math.max(max, t[ORDER[i]]); }
+    if(max <= 0) max = 1;
 
-    $("rowClimate").className = "optrow" + (climateWins ? " best" : "");
-    $("rowCash").className = "optrow" + (climateWins ? "" : " best");
-
-    var max = Math.max(clTotal, tmTotal),
-        cp = Math.round(clTotal / max * 100),
-        mp = Math.round(tmTotal / max * 100);
-    $("barClimate").style.width = cp + "%";
-    $("barCash").style.width = mp + "%";
-    $("barClimateLbl").textContent = fmt(clTotal);
-    $("barCashLbl").textContent = fmt(tmTotal);
+    for(i = 0; i < ORDER.length; i++){
+      k = ORDER[i];
+      $("val-" + k).textContent = fmt(t[k]);
+      $("det-" + k).textContent = details(k, s, m);
+      var tag = $("tag-" + k), row = rows[k];
+      row.className = "optrow";
+      tag.className = "tag";
+      if(k === r.key){ row.className = "optrow best"; tag.className = "tag on best"; tag.textContent = "Cheapest"; }
+      if(k === r.plus){ row.className = "optrow plus"; tag.className = "tag on plus"; tag.textContent = "Add this"; }
+      $("bar-" + k).style.width = Math.max(3, Math.round(t[k] / max * 100)) + "%";
+    }
 
     var bits = [];
-    if(mix.passes.length){
-      bits.push("Pass cost " + fmt(mix.cost - mix.fee) + (s.fee ? " + " + fmt(s.fee) + " card" : ""));
-    } else {
-      bits.push("No pass needed: pay-per-ride is already the lowest cost.");
-    }
-    if(clExtras) bits.push("Extras " + fmt(clExtras) + " (not covered by the pass)");
-    if(climateWins && mix.passes.length){
-      var activeDays = s.days - mix.cashDays;
-      if(activeDays > 0) bits.push("Covers " + activeDays + " day" + (activeDays>1?"s":"") + " of unlimited rides");
-    }
+    bits.push("Pass covers " + passText(m.bp.passes) + " (" + fmt(m.bp.cost) + ")" +
+      (m.cardFee ? " plus the ₩3,000 card" : ", mobile card"));
+    if(m.exPass) bits.push("Extras not covered by the pass: " + fmt(m.exPass));
+    else if(m.exAll) bits.push("Extras: " + fmt(m.exAll));
+    bits.push("Foreign-card fee (about 3.7%) and FX margins are not included.");
     $("breakdown").textContent = bits.join(" · ");
   }
 
-  daysEl.addEventListener("input", render);
-  ridesEl.addEventListener("input", render);
-  var all = document.querySelectorAll('#calcForm input');
-  for(var i = 0; i < all.length; i++){ all[i].addEventListener("change", render); }
+  buildRows();
+  var form = $("calcForm");
+  form.addEventListener("input", render);
+  form.addEventListener("change", render);
   render();
 })();
 </script>
