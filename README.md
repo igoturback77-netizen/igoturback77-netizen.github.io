@@ -16,10 +16,13 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
 ## Affiliate links
 
 Four Klook activity links carry the affiliate ID `147870` (`?aid=147870`, on `www.klook.com`
-activity URLs only — the `s.klook.com` short links are never used). They sit in the "Travel
-add-ons" section and, contextually, in the calculator result when WOWPASS or Discover Seoul Pass
-is recommended or the airport extra is ticked. Every one is marked
-`rel="sponsored noopener noreferrer"` and labelled as an affiliate link with a disclosure.
+activity URLs only — the `s.klook.com` short links are never used), and one KKday product page
+carries the campaign ID `28807` (`?cid=28807`, on the `www.kkday.com/en/product/` page). They sit
+in the "Travel add-ons" section and, contextually, in the calculator result when WOWPASS or
+Discover Seoul Pass is recommended, when the visitor says they need a prepaid card (which shows
+the CHECK iN SEOUL and WOWPASS pre-order links side by side), or when the airport extra is ticked.
+Every one is marked `rel="sponsored noopener noreferrer"` and labelled as an affiliate link with
+a disclosure.
 
 | Product | Link |
 | --- | --- |
@@ -27,13 +30,19 @@ is recommended or the airport extra is ticked. Every one is marked
 | Discover Seoul Pass | `.../activity/3819-discover-seoul-pass-seoul/?aid=147870` |
 | Korea eSIM, SKT unlimited data | `.../activity/74292-4g-esim-southkorea/?aid=147870` |
 | WOWPASS Card (pre-order) | `.../activity/86208-wowpass-card-seoul/?aid=147870` |
+| CHECK iN SEOUL card with a data eSIM | `https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807` |
 
 The links never enter the calculation: all prices and fares come from the official sources below,
 and the Climate Card short-term pass — the usual cheapest answer — has no affiliate link. The AREX
 link sells the non-stop express; the ₩4,750 airport extra in the model is the all-stop train. The
 eSIM link is a standalone data plan (2–90 days, up to 100 Mbps, a free T-money card on plans of 3
 days or more); it is separate from the free 5-day eSIM that every Discover Seoul Pass has included
-since 1 July 2026.
+since 1 July 2026. The KKday link is the "eSIM + CHECK iN SEOUL" package of product 121499 (4.4
+from 2,295 reviews, 40,000+ sold, no cancellation): the data eSIM is installed from a QR code and
+the CHECK iN SEOUL card is collected with the voucher barcode at the self-service kiosk in Incheon
+Airport T1 or T2, passport in hand. KKday also sells the card inside its LG U+ physical-SIM
+product 20721 (4.8 from 2,631 reviews), collected at the LG U+ airport counter — not linked here
+because the site already links a data eSIM and a physical SIM would replace the visitor's own.
 
 ## Cards covered and the figures used (verified 13 December 2026)
 

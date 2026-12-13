@@ -530,13 +530,14 @@
   </section>
 
   <section class="addons" aria-labelledby="addons">
-    <h2 id="addons">Travel add-ons: the airport train, an eSIM and two of the cards</h2>
-    <p class="disclosure"><strong>Affiliate disclosure:</strong> booking through these Klook links may earn a small commission for this site, at no extra cost to you — you pay the same price either way. The links do not change the calculator's numbers, the comparison table or the recommendation: every figure on this page comes from the official prices listed under Sources.</p>
+    <h2 id="addons">Travel add-ons: the airport train, an eSIM and three of the cards</h2>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> booking through these Klook and KKday links may earn a small commission for this site, at no extra cost to you — you pay the same price either way. The links do not change the calculator's numbers, the comparison table or the recommendation: every figure on this page comes from the official prices listed under Sources.</p>
     <ul class="partner">
       <li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express Train</a><span>The non-stop express between Incheon Airport and Seoul Station, 43 minutes with departures every 20–40 minutes. Note that the airport extra in the calculator is the cheaper all-stop train at ₩4,750 each way; the express is a different, faster service.</span></li>
       <li><a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">Korea eSIM — SKT unlimited data</a><span>Data-only eSIM for your phone, delivered by email within 30 minutes of payment and installed by QR code before you fly, so you land connected: 2–90 day plans on SK Telecom, 4G LTE up to 100 Mbps, unlimited data, and a <b>free T-money card on plans of 3 days or more</b>, collected at the SKT roaming centre in Incheon T1 (1F, Exit 13) or T2 (1F, Exit 6–7). Hotspot sharing is not supported and a booked plan cannot be cancelled, so check that your phone supports eSIM first.</span></li>
       <li><a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass</a><span>The same pass priced in the sightseeing row: free entry to 70+ attractions, and the All-Inclusive passes add one AREX trip, one airport limousine ride and a city tour bus day. Every pass bought since 1 July 2026 also comes with a free 5-day eSIM, so the eSIM above is worth buying separately only if you want a longer plan or a different network.</span></li>
       <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (pre-order)</a><span>The prepaid card that also carries a T-money transit balance. Pre-order and collect it with a 6-digit code at a WOWPASS machine, or at the CU store in Incheon or Busan Gimhae airport, instead of looking for a kiosk on arrival.</span></li>
+      <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">CHECK iN SEOUL card with a data eSIM (KKday)</a><span>The cheapest prepaid card in the table, ordered before you fly: pick the "eSIM + CHECK iN SEOUL" package, install the data eSIM from its QR code, then collect the card with the barcode on your voucher at a CHECK iN SEOUL self-service kiosk in Incheon Airport T1 or T2 — passport required — and top it up before your first ride. The card is the one the calculator prices: eZL transit at the normal fare plus prepaid shopping and 16-currency exchange, valid 90 days after pickup. The eSIM cannot be refunded once its QR code has been sent, so check that your phone supports eSIM before booking.</span></li>
     </ul>
     <p style="margin-top:14px">Prefer to book direct, with no commission to anyone? The operators' own pages:</p>
     <ul>
@@ -714,23 +715,19 @@
   };
   var ORDER = ["climate", "tmoney", "wowpass", "checkin", "namane", "dsp"];
 
-  // Affiliate links. Klook activity pages with the site's affiliate ID; short links
-  // (s.klook.com) are never used. They appear only as optional booking pointers and
-  // never feed a number into the calculation.
-  var KLOOK = {
-    arex: "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870",
-    dsp: "https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870",
-    wowpass: "https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870"
-  };
-  var KLOOK_NAME = {
-    arex: "AREX express train",
-    dsp: "Discover Seoul Pass",
-    wowpass: "WOWPASS card"
-  };
-  var KLOOK_WHY = {
-    arex: "non-stop to Seoul Station in 43 minutes",
-    dsp: "the pass priced in the sightseeing row",
-    wowpass: "pre-order, collect at a machine or the airport CU store"
+  // Affiliate links. Klook activity pages with the site's affiliate ID (aid=147870) and
+  // KKday product pages with the site's campaign ID (cid=28807); short links (s.klook.com)
+  // are never used. They appear only as optional booking pointers and never feed a number
+  // into the calculation.
+  var BOOK = {
+    arex: {url: "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870",
+      name: "AREX express train", via: "Klook", why: "non-stop to Seoul Station in 43 minutes"},
+    dsp: {url: "https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870",
+      name: "Discover Seoul Pass", via: "Klook", why: "the pass priced in the sightseeing row"},
+    wowpass: {url: "https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870",
+      name: "WOWPASS card", via: "Klook", why: "pre-order, collect at a machine or the airport CU store"},
+    checkin: {url: "https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807",
+      name: "CHECK iN SEOUL card", via: "KKday", why: "ordered with a data eSIM, card collected at the Incheon kiosk"}
   };
 
   function fmt(n){
@@ -1020,18 +1017,21 @@
 
   function showBooking(r, s){
     var el = $("bookHint");
-    var picks = [], i, html;
+    var picks = [], i, o, html;
+    if(s.need === "prepaid") picks.push("checkin", "wowpass");
     if(r.used.indexOf("dsp") !== -1) picks.push("dsp");
-    if(r.used.indexOf("wowpass") !== -1 || s.need === "prepaid") picks.push("wowpass");
+    if(r.used.indexOf("wowpass") !== -1 && picks.indexOf("wowpass") < 0) picks.push("wowpass");
+    if(r.used.indexOf("checkin") !== -1 && picks.indexOf("checkin") < 0) picks.push("checkin");
     if(s.airport) picks.push("arex");
     if(picks.length === 0){ el.hidden = true; el.innerHTML = ""; return; }
-    html = '<span class="bh-label">Book it on Klook</span>';
+    html = '<span class="bh-label">Where to book</span>';
     for(i = 0; i < picks.length; i++){
-      html += '<span class="bh-offer"><a href="' + KLOOK[picks[i]] +
-        '" rel="sponsored noopener noreferrer">' + KLOOK_NAME[picks[i]] + '</a> — ' +
-        KLOOK_WHY[picks[i]] + '</span>';
+      o = BOOK[picks[i]];
+      html += '<span class="bh-offer"><a href="' + o.url +
+        '" rel="sponsored noopener noreferrer">' + o.name + '</a> (' + o.via + ') — ' +
+        o.why + '</span>';
     }
-    html += '<span class="bh-small">Affiliate link: you pay the same price, and a small commission goes to this site. The totals above do not depend on it.</span>';
+    html += '<span class="bh-small">Affiliate links: you pay the same price, and a small commission goes to this site. The totals above do not depend on them.</span>';
     el.innerHTML = html;
     el.hidden = false;
   }
