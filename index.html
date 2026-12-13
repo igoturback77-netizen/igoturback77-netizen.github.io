@@ -781,9 +781,10 @@
     if(k === "namane"){
       return m.rides + " rides × " + fee + " + ₩7,000 card" + extra;
     }
-    return m.dsp.label + " " + fmt(m.dsp.price) + " − " + m.covered +
-      " × ₩25,000 ticket + " + m.rides + " rides × " + fee + extra +
-      (m.dspRaw <= 0 ? " · pays for itself" : "");
+    var dspLine = m.dsp.label + " " + fmt(m.dsp.price) +
+      (m.covered ? " − " + m.covered + " × ₩25,000 ticket" : "") +
+      " + " + m.rides + " rides × " + fee + extra;
+    return dspLine + (m.dspRaw <= 0 ? " · pays for itself" : "");
   }
 
   function recommend(s, m){
@@ -834,9 +835,9 @@
         key: transitKey, plus: cheap.k, total: splitVal, used: [transitKey, cheap.k],
         title: transitName + " + " + NAMES[cheap.k],
         second: secondBest([transitKey, cheap.k]),
-        text: "Two cards, still the cheapest route: " + NAMES[cheap.k] + " (₩" +
-          cheap.fee.toLocaleString("en-US") + ") for money and rides on the " + transitName +
-          " for the subway. Both together cost " + fmt(splitVal) + "."
+        text: "Two cards, still the cheapest route: " + transitName + " for the subway and " +
+          NAMES[cheap.k] + " (₩" + cheap.fee.toLocaleString("en-US") +
+          ") for shopping, currency and taxis. Both together cost " + fmt(splitVal) + "."
       };
     }
 
@@ -959,7 +960,7 @@
 
     for(i = 0; i < ORDER.length; i++){
       k = ORDER[i];
-      $("val-" + k).textContent = fmt(t[k]);
+      $("val-" + k).textContent = (k === "dsp" && m.dspRaw <= 0) ? "free" : fmt(t[k]);
       $("det-" + k).textContent = details(k, s, m);
       var tag = $("tag-" + k), row = rows[k];
       row.className = "optrow";
