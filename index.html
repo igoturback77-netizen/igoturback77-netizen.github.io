@@ -827,7 +827,7 @@
         return {
           key: alone.k, plus: null, total: t[alone.k], used: [alone.k],
           title: NAMES[alone.k] + " alone",
-          second: secondBest([alone.k]),
+          second: { val: splitVal, name: transitName + " + " + NAMES[cheap.k] + " (two cards)" },
           text: "One card does both jobs: rides at the normal fare, plus prepaid shopping and 16-currency exchange. You save the fee of a second card."
         };
       }
@@ -847,7 +847,7 @@
         return {
           key: "namane", plus: null, total: t.namane, used: ["namane"],
           title: "NAMANE with your own design",
-          second: secondBest(["namane"]),
+          second: { val: splitN, name: transitName + " + NAMANE (two cards)" },
           text: "One custom card for rides and shopping. If you would rather ride on a pass, add ₩" +
             FEE.namane.toLocaleString("en-US") + " for a second card that only pays."
         };
