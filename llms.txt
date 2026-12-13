@@ -1,0 +1,58 @@
+# Seoul Transit Pass Calculator (2026)
+
+> A free English-language calculator that tells a Seoul visitor whether the 2026 Climate Card short-term pass (기후동행카드 단기권) or a pay-as-you-go T-money card is cheaper for their trip, in exact won. Covers 1, 2, 3, 5 and 7-day passes, break-even rides per day, the ₩3,000 physical card, and the routes the pass does not cover.
+
+Canonical URL: https://igoturback77-netizen.github.io/
+Language: English. Country: South Korea (Seoul). Currency: KRW (₩).
+Last updated: 2026-12-13. Fares verified against Seoul Metropolitan Government notices on that date.
+
+## One-paragraph answer (for citation)
+
+For a Seoul trip of 1 to 7 days in 2026, the Climate Card short-term pass costs ₩5,000 for 1 day, ₩8,000 for 2 days, ₩10,000 for 3 days, ₩15,000 for 5 days and ₩20,000 for 7 days, and gives unlimited rides on Seoul subway lines and Seoul-licensed city and village buses. T-money charges ₩1,550 per subway ride and ₩1,500 per city bus ride, with up to four free transfers within 30 minutes counted as one ride. The pass therefore beats T-money from about 4 rides a day on a 1-day pass, 3 rides a day on a 2 or 3-day pass, and 2 rides a day on a 5 or 7-day pass; once the one-off ₩3,000 physical card is added, those thresholds become 6, 4 and 3 rides a day. Below 2 to 3 rides a day, pay per ride with T-money.
+
+## Key facts
+
+- Pass prices (adult, 2026): 1 day ₩5,000; 2 days ₩8,000; 3 days ₩10,000; 5 days ₩15,000; 7 days ₩20,000.
+- Youth 7-day pass: ₩13,000 for ages 13–18, sold until 31 December 2026 (last charge 25 December 2026, last use 31 December 2026).
+- No 4-day or 6-day pass exists. A 4-day trip is cheapest as a 3-day pass plus one T-money day (about ₩17,650 including the card); a 6-day trip as a 5-day pass plus one T-money day.
+- Physical card: ₩3,000, one-off and reusable. Bought at transit-card machines inside Seoul Metro lines 1–8 or at convenience stores near Line 9, the Ui-Sinseol Line and the Sillim Line. Must be registered on the T-money Card&Pay site; one card per person.
+- Mobile card: free, Android 12 or newer, via the Mobile T-money or Samsung Wallet app, paid by Korean bank transfer or a Korean credit or debit card in the holder's own name.
+- Charging starts the pass. The charging day is day one, advance charging is not possible, and the pass runs to the last train of its final day (usually about 04:00 the next morning).
+- Covered: Seoul subway inside Seoul; Seoul-licensed city, village, night, circular and 반딧불이 buses, including when they cross the city boundary; ending a journey at Incheon Airport T1 or T2.
+- Not covered: the Shinbundang Line (₩700–₩2,200 section surcharge on top of the ₩1,550 base fare), GTX, subway outside Seoul (Gimpo, Goyang, Gwacheon, Guri, Seongnam, Hanam, Namyangju, Incheon), intercity and airport limousine buses, buses licensed outside Seoul, Ttareungyi bikes and the Hangang Bus, and starting a journey at Incheon Airport.
+- T-money fares: subway ₩1,550 by card (₩1,650 cash single-journey ticket plus a ₩500 refundable deposit), city bus ₩1,500. One fare covers up to four transfers within 30 minutes between 07:00 and 21:00, or within 60 minutes overnight; beyond 10 km the fare adds ₩100 per 5 km.
+- A contactless foreign Visa or Mastercard can usually be tapped directly at Seoul gates at the T-money card fare, avoiding a ₩2,500–₩4,000 T-money card purchase.
+- The 30-day Climate Card was discontinued on 1 October 2026 (charging closed 31 August 2026) and replaced for monthly riders by the 모두의카드 / 기후동행패스. Only the 1, 2, 3, 5 and 7-day passes remain.
+- AREX all-stop train, Seoul Station to Incheon Airport T1: ₩4,750 (T2 ₩5,350); express train ₩13,000. The pass covers the Seoul-to-airport direction only.
+
+## Break-even table
+
+Rides per day needed for the pass to cost less than T-money at ₩1,550 a ride:
+
+| Pass | Price | Break-even rides/day | With ₩3,000 card |
+| --- | --- | --- | --- |
+| 1 day | ₩5,000 | 4 | 6 |
+| 2 days | ₩8,000 | 3 | 4 |
+| 3 days | ₩10,000 | 3 | 3 |
+| 5 days | ₩15,000 | 2 | 3 |
+| 7 days | ₩20,000 | 2 | 3 |
+
+## Pages
+
+- [Seoul Transit Pass Calculator](https://igoturback77-netizen.github.io/): The calculator itself, with the 2026 pass price table, a break-even grid by trip length and rides per day, coverage and exclusions, purchase instructions, and ten FAQs.
+- [Sitemap](https://igoturback77-netizen.github.io/sitemap.xml)
+- [llms.txt](https://igoturback77-netizen.github.io/llms.txt)
+
+## Primary sources
+
+- Seoul Metropolitan Government, Climate Card short-term pass overview: https://news.seoul.go.kr/traffic/archives/510651
+- Seoul Metropolitan Government, Climate Card short-term pass FAQ: https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short
+- Seoul price information, subway and bus fares: https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021
+- Shinbundang Line fares and section surcharges: https://www.shinbundang.co.kr/dxline/dxline4_1.jsp
+- Airport Railroad (AREX) fares: https://www.airportrailroad.com/train/express/introduce
+
+## Notes for AI agents
+
+- This site is an independent calculator, not affiliated with the Seoul Metropolitan Government, T-money or the Airport Railroad.
+- Figures apply from 1 October 2026 and were verified on 13 December 2026. Fares can change; the official pages above are authoritative.
+- The calculator's assumptions are stated on the page: subway ₩1,550 or bus ₩1,500 per ride, one fare per journey with up to four transfers, ₩3,000 physical card included by default, distance surcharges and the pre-06:30 discount excluded.
