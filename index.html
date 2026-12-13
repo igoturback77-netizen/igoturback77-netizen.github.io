@@ -1021,7 +1021,7 @@
     var el = $("bookHint");
     var picks = [], i, html;
     if(r.used.indexOf("dsp") !== -1) picks.push("dsp");
-    if(r.used.indexOf("wowpass") !== -1) picks.push("wowpass");
+    if(r.used.indexOf("wowpass") !== -1 || s.need === "prepaid") picks.push("wowpass");
     if(s.airport) picks.push("arex");
     if(picks.length === 0){ el.hidden = true; el.innerHTML = ""; return; }
     html = '<span class="bh-label">Book it on Klook</span>';
