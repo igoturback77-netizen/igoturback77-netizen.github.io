@@ -82,7 +82,7 @@ Booking through them may earn the site a small commission at no extra cost to th
 
 ## Pages
 
-- [Seoul Transit Card Comparison and Calculator](https://igoturback77-netizen.github.io/): the calculator (trip length, rides per day, fare, card type, whether a payment/exchange card is needed, attraction count, airport and line extras), the six-card comparison table, Climate Card prices and break-even grid, the foreign-card rules, coverage and exclusions, where to buy each card, and 14 FAQs.
+- [Seoul Transit Card Comparison and Calculator](https://igoturback77-netizen.github.io/): the calculator (trip length, rides per day, fare, card type, whether a payment/exchange card is needed, attraction count, airport and line extras), the six-card comparison table, Climate Card prices and break-even grid, the foreign-card rules, coverage and exclusions, where to buy each card, 14 FAQs, and a travel add-ons section with the three labelled Klook affiliate links above.
 - [Sitemap](https://igoturback77-netizen.github.io/sitemap.xml)
 - [llms.txt](https://igoturback77-netizen.github.io/llms.txt)
 
