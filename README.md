@@ -15,7 +15,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
 
 ## Affiliate links
 
-Three Klook activity links carry the affiliate ID `147870` (`?aid=147870`, on `www.klook.com`
+Four Klook activity links carry the affiliate ID `147870` (`?aid=147870`, on `www.klook.com`
 activity URLs only — the `s.klook.com` short links are never used). They sit in the "Travel
 add-ons" section and, contextually, in the calculator result when WOWPASS or Discover Seoul Pass
 is recommended or the airport extra is ticked. Every one is marked
@@ -25,11 +25,15 @@ is recommended or the airport extra is ticked. Every one is marked
 | --- | --- |
 | AREX Incheon Airport Express Train | `.../activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870` |
 | Discover Seoul Pass | `.../activity/3819-discover-seoul-pass-seoul/?aid=147870` |
+| Korea eSIM, SKT unlimited data | `.../activity/74292-4g-esim-southkorea/?aid=147870` |
 | WOWPASS Card (pre-order) | `.../activity/86208-wowpass-card-seoul/?aid=147870` |
 
 The links never enter the calculation: all prices and fares come from the official sources below,
 and the Climate Card short-term pass — the usual cheapest answer — has no affiliate link. The AREX
-link sells the non-stop express; the ₩4,750 airport extra in the model is the all-stop train.
+link sells the non-stop express; the ₩4,750 airport extra in the model is the all-stop train. The
+eSIM link is a standalone data plan (2–90 days, up to 100 Mbps, a free T-money card on plans of 3
+days or more); it is separate from the free 5-day eSIM that every Discover Seoul Pass has included
+since 1 July 2026.
 
 ## Cards covered and the figures used (verified 13 December 2026)
 
