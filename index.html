@@ -156,6 +156,16 @@
   .addons p{font-size:.9rem; color:var(--muted); margin-bottom:10px}
   .addons ul{margin:0; padding-left:18px; font-size:.9rem}
   .addons li{margin-bottom:6px}
+  .addons p.disclosure{color:var(--ink); font-size:.86rem; background:var(--brand-soft); border-radius:10px; padding:10px 12px}
+  ul.partner{list-style:none; padding:0; margin:0 0 4px; display:grid; gap:10px}
+  ul.partner li{border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:0}
+  ul.partner a{font-weight:600; font-size:.95rem}
+  ul.partner span{display:block; color:var(--muted); font-size:.82rem; line-height:1.4; margin-top:3px}
+  .bookhint{margin-top:14px; padding-top:12px; border-top:1px dashed var(--line); font-size:.85rem}
+  .bookhint[hidden]{display:none}
+  .bookhint .bh-label{display:block; font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; font-weight:700; color:var(--brand); margin-bottom:5px}
+  .bookhint .bh-offer{display:block; margin-bottom:4px}
+  .bookhint .bh-small{display:block; color:var(--muted); font-size:.75rem; margin-top:6px}
   .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; color:var(--ink); margin-bottom:12px}
   .callout strong{color:var(--warn)}
   ul.src{font-size:.88rem; padding-left:18px; color:var(--muted)}
@@ -258,6 +268,7 @@
         <p class="combo" id="combo"></p>
         <div id="cardRows"></div>
         <p class="note" id="breakdown"></p>
+        <div class="bookhint" id="bookHint" hidden></div>
       </div>
     </div>
   </section>
@@ -519,9 +530,14 @@
   </section>
 
   <section class="addons" aria-labelledby="addons">
-    <h2 id="addons">Travel add-ons</h2>
-    <p>This page is free and has no affiliate links yet. When partner links for airport transfers, data eSIMs and Seoul attraction tickets go live, they will appear here — clearly labelled, and they will never change the calculator's numbers.</p>
-    <p style="margin-bottom:8px">In the meantime, book directly with the operators:</p>
+    <h2 id="addons">Travel add-ons: the airport train and two of the cards</h2>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> booking through these Klook links may earn a small commission for this site, at no extra cost to you — you pay the same price either way. The links do not change the calculator's numbers, the comparison table or the recommendation: every figure on this page comes from the official prices listed under Sources.</p>
+    <ul class="partner">
+      <li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express Train</a><span>The non-stop express between Incheon Airport and Seoul Station, 43 minutes with departures every 20–40 minutes. Note that the airport extra in the calculator is the cheaper all-stop train at ₩4,750 each way; the express is a different, faster service.</span></li>
+      <li><a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass</a><span>The same pass priced in the sightseeing row: free entry to 70+ attractions, and the All-Inclusive passes add one AREX trip, one airport limousine ride and a city tour bus day.</span></li>
+      <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (pre-order)</a><span>The prepaid card that also carries a T-money transit balance. Pre-order and collect it with a 6-digit code at a WOWPASS machine, or at the CU store in Incheon or Busan Gimhae airport, instead of looking for a kiosk on arrival.</span></li>
+    </ul>
+    <p style="margin-top:14px">Prefer to book direct, with no commission to anyone? The operators' own pages:</p>
     <ul>
       <li><a href="https://www.airportrailroad.com/" rel="noopener nofollow">Airport Railroad (AREX)</a> — official fares and timetables for the train to and from Incheon Airport</li>
       <li><a href="https://www.discoverseoulpass.com/" rel="noopener nofollow">Discover Seoul Pass</a> — official pass prices and the attraction list</li>
@@ -562,7 +578,7 @@
 
 <footer>
   <div class="wrap">
-    <p>Seoul Transit Card Comparison — free, no account, no tracking scripts, no ads.</p>
+    <p>Seoul Transit Card Comparison — free, no account, no tracking scripts, no ad networks. A few outbound links are affiliate links, labelled where they appear.</p>
     <p>Page last updated 13 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
   </div>
 </footer>
@@ -696,6 +712,25 @@
     dsp: "Discover Seoul Pass"
   };
   var ORDER = ["climate", "tmoney", "wowpass", "checkin", "namane", "dsp"];
+
+  // Affiliate links. Klook activity pages with the site's affiliate ID; short links
+  // (s.klook.com) are never used. They appear only as optional booking pointers and
+  // never feed a number into the calculation.
+  var KLOOK = {
+    arex: "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870",
+    dsp: "https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870",
+    wowpass: "https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870"
+  };
+  var KLOOK_NAME = {
+    arex: "AREX express train",
+    dsp: "Discover Seoul Pass",
+    wowpass: "WOWPASS card"
+  };
+  var KLOOK_WHY = {
+    arex: "non-stop to Seoul Station in 43 minutes",
+    dsp: "the pass priced in the sightseeing row",
+    wowpass: "pre-order, collect at a machine or the airport CU store"
+  };
 
   function fmt(n){
     var v = Math.round(n);
@@ -978,6 +1013,26 @@
     else if(m.exAll) bits.push("Extras: " + fmt(m.exAll));
     bits.push("Foreign-card fee (about 3.7%) and FX margins are not included.");
     $("breakdown").textContent = bits.join(" · ");
+
+    showBooking(r, s);
+  }
+
+  function showBooking(r, s){
+    var el = $("bookHint");
+    var picks = [], i, html;
+    if(r.used.indexOf("dsp") !== -1) picks.push("dsp");
+    if(r.used.indexOf("wowpass") !== -1) picks.push("wowpass");
+    if(s.airport) picks.push("arex");
+    if(picks.length === 0){ el.hidden = true; el.innerHTML = ""; return; }
+    html = '<span class="bh-label">Book it on Klook</span>';
+    for(i = 0; i < picks.length; i++){
+      html += '<span class="bh-offer"><a href="' + KLOOK[picks[i]] +
+        '" rel="sponsored noopener noreferrer">' + KLOOK_NAME[picks[i]] + '</a> — ' +
+        KLOOK_WHY[picks[i]] + '</span>';
+    }
+    html += '<span class="bh-small">Affiliate link: you pay the same price, and a small commission goes to this site. The totals above do not depend on it.</span>';
+    el.innerHTML = html;
+    el.hidden = false;
   }
 
   buildRows();

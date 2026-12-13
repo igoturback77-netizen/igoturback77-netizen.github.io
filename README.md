@@ -7,10 +7,29 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   payment/exchange card, paid attractions, airport and Shinbundang extras), the six-card
   comparison table, Climate Card price and break-even grids, the foreign-card rules, coverage,
   where to buy each card, 14 FAQs, Schema.org `WebApplication` + `FAQPage` JSON-LD. Self-contained:
-  no fonts, scripts, trackers or requests to third parties.
+  no fonts, scripts, trackers or requests to third parties — the only outbound calls are the plain
+  links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
 - `sitemap.xml` — single URL.
+
+## Affiliate links
+
+Three Klook activity links carry the affiliate ID `147870` (`?aid=147870`, on `www.klook.com`
+activity URLs only — the `s.klook.com` short links are never used). They sit in the "Travel
+add-ons" section and, contextually, in the calculator result when WOWPASS or Discover Seoul Pass
+is recommended or the airport extra is ticked. Every one is marked
+`rel="sponsored noopener noreferrer"` and labelled as an affiliate link with a disclosure.
+
+| Product | Link |
+| --- | --- |
+| AREX Incheon Airport Express Train | `.../activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870` |
+| Discover Seoul Pass | `.../activity/3819-discover-seoul-pass-seoul/?aid=147870` |
+| WOWPASS Card (pre-order) | `.../activity/86208-wowpass-card-seoul/?aid=147870` |
+
+The links never enter the calculation: all prices and fares come from the official sources below,
+and the Climate Card short-term pass — the usual cheapest answer — has no affiliate link. The AREX
+link sells the non-stop express; the ₩4,750 airport extra in the model is the all-stop train.
 
 ## Cards covered and the figures used (verified 13 December 2026)
 

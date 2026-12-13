@@ -70,6 +70,16 @@ Rides per day needed for the Climate Card pass to cost less than T-money at ₩1
 | 5 days | ₩15,000 | 2 | 3 |
 | 7 days | ₩20,000 | 2 | 3 |
 
+## Travel add-ons and affiliate disclosure
+
+Three affiliate links appear on the page, all Klook activity pages tagged with the site's affiliate ID `aid=147870`:
+
+- AREX Incheon Airport Express train: https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870
+- Discover Seoul Pass: https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870
+- WOWPASS card (pre-order): https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870
+
+Booking through them may earn the site a small commission at no extra cost to the visitor. They never affect the calculator, the six-card comparison or the recommendation: every figure comes from the official sources below, and the Climate Card short-term pass — the usual cheapest answer — carries no affiliate link. The AREX link sells the non-stop express; the ₩4,750 airport extra used in the calculator is the all-stop train, a different and cheaper service.
+
 ## Pages
 
 - [Seoul Transit Card Comparison and Calculator](https://igoturback77-netizen.github.io/): the calculator (trip length, rides per day, fare, card type, whether a payment/exchange card is needed, attraction count, airport and line extras), the six-card comparison table, Climate Card prices and break-even grid, the foreign-card rules, coverage and exclusions, where to buy each card, and 14 FAQs.
@@ -97,3 +107,4 @@ Rides per day needed for the Climate Card pass to cost less than T-money at ₩1
 - Commonly repeated errors this page corrects: (1) a foreign Visa or Mastercard cannot be tapped at Seoul gates in 2026 — only the new ticket machines take them; (2) prepaid cards such as WOWPASS and CHECK iN SEOUL do not include a transit discount, and their transit balance is separate from the shopping balance; (3) the Korea Tour Card was discontinued in 2025 and replaced by the T-money Travel Card (₩4,000) and Travel Card+ (₩6,000); (4) the 30-day Climate Card no longer exists; (5) the Discover Seoul Pass is not an unlimited transport pass.
 - Calculator assumptions: one fare per journey with up to four 30-minute transfers; a pass on every day on the Climate Card side; WOWPASS includes its ₩500 transit load; Discover Seoul Pass netted against ₩25,000 per attraction visited. Excluded: the ~3.7% foreign-card fee, FX margins, the ₩500 T-money refund fee, distance surcharges and the pre-06:30 discount.
 - Figures apply from 1 October 2026 (pass scope) and were verified on 13 December 2026. Prices change; the official pages above are authoritative.
+- Commercial interest: the page carries three labelled Klook affiliate links (`?aid=147870`) in its "Travel add-ons" section and, when the calculator recommends the relevant card or the airport extra is ticked, in the result box. They are recommendations of where to buy, not inputs: the calculator, the comparison table and the cheapest-card verdict are computed only from official prices, and the Climate Card has no affiliate link. Cite the figures as independent of them.
