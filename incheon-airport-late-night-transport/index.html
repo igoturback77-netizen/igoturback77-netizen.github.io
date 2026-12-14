@@ -931,10 +931,10 @@ function runModel(zoneKey, term, landing, who, bags){
     }
     if (o.kind === "bus"){
       var nx = r.next && r.next.length ? " · next " + r.next.map(fmtTime).join(", ") : "";
-      return "departs " + fmtTime(r.dep) + " → " + o.to + nx;
+      return "departs " + fmtTime(r.dep) + " · to " + o.to + nx;
     }
     if (o.kind === "limo"){
-      return "departs about " + fmtTime(r.dep) + " → " + o.to + " · last bus " + fmtTime(o.last);
+      return "departs about " + fmtTime(r.dep) + " · last bus " + fmtTime(o.last) + " · drops at " + o.to;
     }
     if (o.kind === "combo"){
       return "train " + fmtTime(r.dep) + " → Seoul Station " + fmtTime(r.trainArr) + " · then a " + o.taxiDrive +
@@ -975,7 +975,7 @@ function runModel(zoneKey, term, landing, who, bags){
       (s.proc.bag ? ", 22 min bags" : ", cabin bag only") +
       (s.proc.peak ? ", " + s.proc.peak + " min peak-hour queue" : "") + ").");
 
-    if (availableNote(rows, st)) bits.push(availableNote(rows, st));
+    if (availableNote(rows, s)) bits.push(availableNote(rows, s));
     if (cheap && fast && cheap.opt.name !== fast.opt.name){
       bits.push("Cheapest still running: <b>" + cheap.opt.name + "</b> at " + fmtWon(cheap.fare) +
         ", which gets you to " + z.point + " at " + fmtTime(cheap.arr) + ".");
@@ -994,7 +994,13 @@ function runModel(zoneKey, term, landing, who, bags){
     if (lastExp && lastExp.miss) story.push("The express train finished at " + fmtTime(lastExp.last) + ".");
     if (lastLimo && lastLimo.miss) story.push("The last limousine went at " + fmtTime(lastLimo.last) + ".");
     if (lastTrain && lastTrain.miss) story.push("The last train to Seoul left at " + fmtTime(lastTrain.last) + ".");
-    if (nb && !nb.miss && story.length) story.push("The night bus is what is left, and it is the last cheap way in.");
+    if (nb && !nb.miss && story.length){
+      if (nb.dep - s.ready > 90){
+        story.push("The next night bus is not until " + fmtTime(nb.dep) + ", " + dur(nb.dep - s.ready) + " from now — at this hour the taxi is the realistic answer.");
+      } else {
+        story.push("The night bus is what is left, and it is the last cheap way in.");
+      }
+    }
     else if (nb && nb.miss) story.push("Every night bus has gone too — the next one is after 03:20.");
     $("combo").innerHTML = story.join(" ");
 
@@ -1019,8 +1025,9 @@ function runModel(zoneKey, term, landing, who, bags){
   }
 
   function availableNote(rows, st){
+    var hot = rows.filter(function(r){ return !r.miss; }).sort(function(a, b){ return a.arr - b.arr; })[0];
     var nb = rows.filter(function(r){ return r.opt.kind === "bus" && !r.miss; })[0];
-    if (!nb) return "";
+    if (!nb || !hot || hot !== nb) return "";
     return "Next night bus: <b>" + nb.opt.name + "</b> at " + fmtTime(nb.dep) + " (" + fmtWon(nb.fare) + ").";
   }
 
