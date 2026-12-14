@@ -990,8 +990,10 @@ function runModel(zoneKey, term, landing, who, bags){
         ", which gets you to " + z.point + " at " + fmtTime(cheap.arr) + ".");
     }
     var taxiRow = rows.filter(function(r){ return r.opt.kind === "taxi"; })[0];
-    if (taxiRow) bits.push("A metered taxi at that hour is " + fmtWon(taxiRow.fare) +
-      " and takes " + dur(taxiRow.opt.drive) + ".");
+    if (taxiRow && taxiRow !== pick && taxiRow !== fast){
+      bits.push("A metered taxi at that hour is " + fmtWon(taxiRow.fare) +
+        " and takes " + dur(taxiRow.opt.drive) + ".");
+    }
     $("winSaving").innerHTML = bits.join(" ");
 
     // narrative
