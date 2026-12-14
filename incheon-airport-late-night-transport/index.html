@@ -260,7 +260,7 @@
       </form>
 
       <div class="results" aria-live="polite">
-        <div class="verdict" id="verdict">Still running when you clear customs</div>
+        <div class="verdict" id="verdict">Best call for your arrival</div>
         <p class="win" id="winName">—</p>
         <p class="savings" id="winSaving"></p>
         <p class="combo" id="combo"></p>
@@ -959,11 +959,16 @@ function runModel(zoneKey, term, landing, who, bags){
 
     var fast = avail[0];
     var cheap = avail.slice().sort(function(a, b){ return a.fare - b.fare; })[0];
+    // Prefer a much cheaper option that arrives nearly as soon.
+    var pick = fast;
+    var alt = avail.filter(function(r){
+      return r.arr - fast.arr <= 35 && r.fare < fast.fare / 2;
+    }).sort(function(a, b){ return a.fare - b.fare; })[0];
+    if (alt) pick = alt;
 
     // headline
-    if (fast){
-      $("winName").innerHTML = fast.opt.name + " — " + fmtTime(fast.arr) +
-        (fast.opt.kind === "train" || fast.opt.kind === "limo" || fast.opt.kind === "bus" ? "" : "");
+    if (pick){
+      $("winName").innerHTML = pick.opt.name + " — " + fmtTime(pick.arr);
     } else {
       $("winName").innerHTML = "Only taxis at this hour";
     }
@@ -976,7 +981,11 @@ function runModel(zoneKey, term, landing, who, bags){
       (s.proc.peak ? ", " + s.proc.peak + " min peak-hour queue" : "") + ").");
 
     if (availableNote(rows, s)) bits.push(availableNote(rows, s));
-    if (cheap && fast && cheap.opt.name !== fast.opt.name){
+    if (fast && pick && fast !== pick){
+      bits.push("The quickest is the <b>" + fast.opt.name + "</b>, there at " + fmtTime(fast.arr) +
+        " for " + fmtWon(fast.fare) + ".");
+    }
+    if (cheap && pick && cheap.opt.name !== pick.opt.name){
       bits.push("Cheapest still running: <b>" + cheap.opt.name + "</b> at " + fmtWon(cheap.fare) +
         ", which gets you to " + z.point + " at " + fmtTime(cheap.arr) + ".");
     }
@@ -1011,6 +1020,7 @@ function runModel(zoneKey, term, landing, who, bags){
       var r = all[i], cls = "optrow", tags = "";
       if (r === fast){ cls += " best"; tags += '<span class="tag on best">' + (r === cheap ? "Fastest · cheapest" : "Fastest") + '</span>'; }
       else if (r === cheap){ cls += " plus"; tags += '<span class="tag on plus">Cheapest</span>'; }
+      else if (r === pick){ cls += " best"; tags += '<span class="tag on best">Best value</span>'; }
       if (r.miss) cls = "optrow miss";
       html += '<div class="' + cls + '">' +
         '<div class="optmain"><span class="name">' + r.opt.name + " " + tags +
