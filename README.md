@@ -1,4 +1,15 @@
-# Seoul Transit Card Comparison and Calculator (2026)
+# Seoul travel tools (2026)
+
+Two static pages, no build step, no third-party requests.
+
+- `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
+- `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
+  Calculator** (page 2, at the bottom of this file): which train, limousine, night bus or taxi is
+  still running when a flight lands late, and what it costs.
+
+---
+
+# Page 1 — Seoul Transit Card Comparison and Calculator (2026)
 
 A single static page that answers one question in exact won: **which of the six cards that
 work on Seoul transport should I buy for my trip — and what will it cost?**
@@ -11,7 +22,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — single URL.
+- `sitemap.xml` — two URLs, the root and the airport page.
 
 ## Affiliate links
 
@@ -74,3 +85,59 @@ because the site already links a data eSIM and a physical SIM would replace the 
   surcharges, the ₩100 single-journey surcharge and the pre-06:30 discount.
 
 Deployed with GitHub Pages from the `main` branch root.
+
+---
+
+# Page 2 — Incheon Airport Late-Night Transport Calculator (2026)
+
+`incheon-airport-late-night-transport/index.html`, live at
+https://igoturback77-netizen.github.io/incheon-airport-late-night-transport/
+
+One question: **my flight lands at this hour, at this terminal — what is still running into Seoul,
+and what does it cost?** Inputs are terminal, scheduled landing time, immigration lane (Korean
+e-gate / foreign automatic gate / staffed desk), checked bag or cabin only, and one of four Seoul
+zones (Seoul Station · Myeongdong, Hongdae · Sinchon, Gangnam · COEX, Jamsil · Lotte World).
+
+Each option is either offered with the next departure, arrival time and fare, or marked as gone
+with the time of its last departure. Ranking is by arrival time (fastest) and fare (cheapest).
+
+## Data used (verified 14 December 2026)
+
+| Item | Figure | Source |
+| --- | --- | --- |
+| AREX express, T1 / T2 | 22:48 / 22:40 last, 43 / 51 min to Seoul Station, ₩13,000 adult (₩9,500 child) | AREX timetable and fares |
+| AREX all-stop, T1 / T2 | 23:38 / 23:32 last to Seoul Station, 60 / 67 min, ₩4,750 / ₩5,350 — Hongdae ₩4,650 / ₩5,250, 52 / 58 min | AREX fares |
+| Later train 23:56 / 23:50 | terminates at Digital Media City — not offered as a Seoul option | AREX timetable |
+| Limousine last from T1 | 6001 23:09, 6006 23:10, 6009 23:12, 6705A 23:15, 6015 23:19, 6002 23:29 (T2 20 min earlier) | Incheon Airport bus data, operators |
+| Night buses | N6000 00:10–04:20, N6002 00:00–04:40, N6701 23:50–04:40, N6703 23:40–04:50 from T1; ₩17,000 / ₩18,000 adult | Incheon Airport, Seoul late-night buses |
+| N6001 | discontinued 1 August 2025, merged into N6002 | Incheon Airport notice, 31 July 2025 |
+| Taxi night bands | 20% 22:00–23:00 and 02:00–04:00 (₩5,800 flag, ₩120/131 m); 40% 23:00–02:00 (₩6,700 flag, ₩140/131 m); day ₩4,800, ₩100/131 m; Yeongjong toll ₩3,200; no out-of-city surcharge from ICN | Seoul city fare schedule, Incheon Airport taxi page |
+| Taxi estimates by zone | Hongdae 49,000 / 58,200 / 67,300; Seoul Station 53,900 / 64,100 / 74,200; Gangnam 57,100 / 67,900 / 78,600; Jamsil 63,300 / 75,400 / 87,300 (day / 20% / 40%, toll included) | computed from the meter above and TMAP road distances |
+| International Taxi fixed fares | ₩75,000 / 85,000 / 90,000 / 95,000 for zones B / C / D / E, toll included | Seoul price information (구간요금제) |
+| Immigration | 8 min Korean e-gate, 15 foreign automatic gate, 35 staffed desk, +22 bag, +15 (T2: +20) in 09:00–11:00 and 16:30–19:30 | Incheon Airport, Ministry of Justice, 2026 queue reports |
+| Seoul Station last trains | Line 1 00:48 / 00:12, Line 4 00:47 / 00:42 weekday; 23:44 weekend | MOLIT TAGO timetable |
+
+## Model
+
+- Ready at arrivals = landing + 15 min (gate to queue) + immigration + 22 min if a bag was checked +
+  peak-hour allowance. Walks to the AREX gates (10 min T1, 12 T2), bus stops (5 / 8) and taxi rank
+  (8 / 10) are then added per option.
+- Trains: the express uses its exact 28-departure list; the all-stop service is modelled with a
+  4-minute average wait on a 7–8 minute headway, with exact last departures.
+- Buses: exact published departures per terminal; T2 departs 20 minutes earlier and rides 20 minutes
+  longer, so both terminals reach the city at the same minute.
+- Taxi: official meter applied to TMAP road distance, band chosen by boarding time, plus the toll.
+  Labelled as a free-flow floor; congestion adds 10–20%.
+- Gangnam and Jamsil also get an "AREX all-stop + taxi from Seoul Station" option, about a third of
+  the price of a taxi from the airport.
+- Not modelled: flight delays, seat availability, child fares, the ₩100 single-ticket surcharge.
+
+## Affiliate links
+
+Five, all labelled with `rel="sponsored noopener noreferrer"` and a disclosure: Klook activity 1163
+(AREX express), 121308 (Incheon Airport Limousine Bus ticket — daytime routes only; the N-night buses
+are not sold there), 74292 (SKT eSIM with a free T-money card) and 86208 (WOWPASS), each with
+`?aid=147870`; and KKday product 121499 (CHECK iN SEOUL card with a data eSIM) with `?cid=28807`.
+Activity 121308 was opened in the browser on 14 December 2026 with `?aid=147870`; the page loads and
+the URL becomes `...?aid=147870&...&utm_campaign=147870`, so the tracking is live. The links never
+feed the model: every figure comes from the official sources listed on the page.

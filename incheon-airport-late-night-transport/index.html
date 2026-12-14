@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incheon Airport Last Train &amp; Night Bus Calculator (2026)</title>
+<meta name="description" content="Free 2026 calculator: enter your Incheon Airport landing time, terminal, immigration queue and bags, and see which AREX train, airport limousine, N6000/N6002/N6701/N6703 night bus or taxi you can still catch into Seoul — with the real last departures, fares and travel times.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/incheon-airport-late-night-transport/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Incheon Airport Late-Night Transport Calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Incheon Airport Last Train &amp; Night Bus Calculator (2026)">
+<meta property="og:description" content="Land at 23:00? The last express left at 22:48, the last all-stop train at 23:38, and four night buses run to Seoul until 04:50. Price your own arrival.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/incheon-airport-late-night-transport/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b5c6b">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0b5c6b; --brand-soft:#e6f2f4; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --tie:#94a3b8; --tie-soft:#f1f5f9;
+    --warn:#8a5a00; --warn-soft:#fdf6e3; --plus:#7c3aed; --plus-soft:#f3e8ff;
+    --stop:#b3261e; --stop-soft:#fdecea;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#5fc9da; --brand-soft:#122a30; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --tie:#7b8798; --tie-soft:#1a222b;
+      --warn:#e8c07a; --warn-soft:#2a2415; --plus:#c4a6ff; --plus-soft:#241a33;
+      --stop:#ff9b90; --stop-soft:#2a1715;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .toplink{margin-left:auto; font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:16px}
+  .field > label, .grouplabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  .radios{display:flex; gap:8px; flex-wrap:wrap}
+  .radios.stack{display:grid; gap:7px}
+  .radios label{
+    display:flex; align-items:center; gap:7px; font-size:.88rem; border:1px solid var(--line);
+    padding:8px 11px; border-radius:10px; cursor:pointer; background:transparent
+  }
+  .radios.stack label{align-items:flex-start; line-height:1.4}
+  .radios input{accent-color:var(--brand); margin:0}
+  .radios.stack input{margin:2px 0 0}
+  select, input[type="time"]{
+    width:100%; font:inherit; font-size:.92rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px
+  }
+  .timeRow{display:flex; gap:8px; align-items:center}
+  .timeRow input[type="time"]{max-width:150px}
+  .timeRow label.chk{display:flex; align-items:center; gap:6px; font-size:.82rem; color:var(--muted); font-weight:500; cursor:pointer}
+  .timeRow input[type="checkbox"]{accent-color:var(--brand)}
+  .presets{display:flex; gap:6px; align-items:center; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:8px}
+  .presets button{
+    font:inherit; font-size:.78rem; padding:3px 9px; border-radius:999px; cursor:pointer;
+    border:1px solid var(--line); background:transparent; color:var(--brand); font-weight:600
+  }
+  .results{border-top:1px solid var(--line); background:var(--brand-soft); padding:20px}
+  @media (min-width:701px){ .results{border-top:0; border-left:1px solid var(--line)} }
+  .verdict{font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--brand); margin-bottom:6px}
+  .win{font-size:1.14rem; font-weight:700; letter-spacing:-.01em; margin:0 0 6px; line-height:1.3}
+  .savings{font-size:.92rem; margin:0 0 12px}
+  .savings b{font-variant-numeric:tabular-nums}
+  .combo{
+    font-size:.86rem; margin:0 0 14px; padding:10px 12px; border-radius:10px;
+    background:var(--card); border:1px solid var(--line); color:var(--ink)
+  }
+  .combo:empty{display:none}
+  .optrow{padding:9px 0; border-top:1px dashed var(--line)}
+  .optrow:first-of-type{border-top:0}
+  .optmain{display:flex; justify-content:space-between; align-items:baseline; gap:12px}
+  .optrow .name{font-weight:600; font-size:.9rem}
+  .optrow .name small{display:block; font-weight:400; color:var(--muted); font-size:.76rem; line-height:1.4; margin-top:2px}
+  .optrow .val{font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap; font-size:.95rem}
+  .optrow.best .val{color:var(--pass)}
+  .optrow.best .name{color:var(--pass)}
+  .optrow.plus .val{color:var(--plus)}
+  .optrow.miss{opacity:.55}
+  .optrow.miss .val{font-weight:600; text-decoration:line-through; text-decoration-thickness:1px}
+  .tag{font-size:.62rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; padding:2px 6px; border-radius:6px; vertical-align:2px; display:none}
+  .tag.on{display:inline-block}
+  .tag.best{background:var(--pass-soft); color:var(--pass)}
+  .tag.plus{background:var(--plus-soft); color:var(--plus)}
+  .tag.stop{background:var(--stop-soft); color:var(--stop)}
+  .note{font-size:.8rem; color:var(--muted); margin-top:14px}
+  .note:empty{display:none}
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  table{border-collapse:collapse; width:100%; font-size:.9rem; min-width:540px}
+  caption{text-align:left; padding:14px 16px 0; color:var(--muted); font-size:.82rem}
+  th,td{padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top}
+  thead th{background:var(--cash-soft); font-size:.78rem; letter-spacing:.03em; text-transform:uppercase; color:var(--muted); font-weight:700; white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .mono{font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:600}
+  .yes{color:var(--pass); font-weight:600}
+  .no{color:var(--cash); opacity:.8}
+  .low{background:var(--warn-soft)}
+  .legend{display:flex; gap:16px; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:10px}
+  .legend span{display:inline-flex; align-items:center; gap:6px}
+  .sw{width:11px; height:11px; border-radius:3px; display:inline-block}
+  details{border:1px solid var(--line); border-radius:12px; background:var(--card); margin:0 0 10px; padding:0 16px}
+  details[open]{box-shadow:var(--shadow)}
+  summary{cursor:pointer; font-weight:600; padding:14px 0; list-style:none; position:relative; padding-right:26px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; position:absolute; right:2px; top:12px; color:var(--muted); font-weight:400; font-size:1.2rem}
+  details[open] summary::after{content:"–"}
+  details .body{padding:0 0 14px; font-size:.94rem}
+  details .body p:last-child{margin-bottom:0}
+  .addons{border:1px dashed var(--line); border-radius:var(--radius); padding:18px 20px; background:var(--card)}
+  .addons h2{font-size:1.05rem; margin-bottom:6px}
+  .addons p{font-size:.9rem; color:var(--muted); margin-bottom:10px}
+  .addons p.disclosure{color:var(--ink); font-size:.86rem; background:var(--brand-soft); border-radius:10px; padding:10px 12px}
+  ul.partner{list-style:none; padding:0; margin:0 0 4px; display:grid; gap:10px}
+  ul.partner li{border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:0}
+  ul.partner a{font-weight:600; font-size:.95rem}
+  ul.partner span{display:block; color:var(--muted); font-size:.82rem; line-height:1.45; margin-top:3px}
+  .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; margin-bottom:12px}
+  .callout strong{color:var(--warn)}
+  .callout.stop{background:var(--stop-soft)}
+  .callout.stop strong{color:var(--stop)}
+  ul.src{font-size:.88rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:7px}
+  ul.plain{padding-left:18px; font-size:.94rem}
+  ul.plain li{margin-bottom:8px}
+  .related{display:grid; gap:10px; grid-template-columns:1fr 1fr}
+  @media (max-width:620px){ .related{grid-template-columns:1fr} }
+  .related a{
+    display:block; text-decoration:none; color:inherit; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; padding:14px 16px
+  }
+  .related a strong{display:block; color:var(--brand); font-size:.98rem; margin-bottom:3px}
+  .related a span{display:block; font-size:.84rem; color:var(--muted); line-height:1.45}
+  footer{border-top:1px solid var(--line); margin-top:10px; padding:22px 0 40px; color:var(--muted); font-size:.82rem}
+  footer p{margin:0 0 6px}
+  sup{font-size:.62em; opacity:.7}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topinner">
+    <div class="brandline"><span class="dot"></span>Seoul travel tools · free, no sign-up
+      <a class="toplink" href="/">← Seoul transit card comparison</a>
+    </div>
+    <h1>Incheon Airport after dark: the last train, the night buses, and what it really costs</h1>
+    <p class="sub">Land at 21:00 and you have four ways into Seoul. Land at 23:20 and you have two. Land at 01:00 and the answer is a bus or a taxi. Enter your arrival and the calculator works out which of them is still there when you walk out of customs.</p>
+    <p class="stamp">Last departures, fares and night-taxi rates checked <strong>14 December 2026</strong> against Incheon Airport's own night-bus and taxi pages, Airport Railroad (AREX) timetables, the airport-limousine operators and the Seoul city fare schedule.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="answer" aria-labelledby="short-answer">
+    <h2 id="short-answer">Short answer</h2>
+    <p>The <b>last train to Seoul leaves Incheon Airport Terminal 1 at 23:38</b> and Terminal 2 at 23:32 — the all-stop train, ₩4,750 (₩5,350 from T2), about an hour to Seoul Station. The <b>express train stops much earlier: 22:48 from T1, 22:40 from T2</b>. Both run every day of the week at the same times.</p>
+    <p>Between the express and the all-stop sits the <b>airport limousine</b>: from T1 the last buses of the day leave at <b>23:09 (6001, Seoul Station and Myeongdong), 23:10 (6006, COEX and Jamsil), 23:12 (6009, Gangnam), 23:15 (6705A, Jamsil) and 23:29 (6002, Hongdae)</b>, all ₩17,000–18,000. They are slower than the train but drop you in your own neighbourhood, and they outlast the express by half an hour.</p>
+    <p>After that, four <b>night buses</b> run to Seoul until <b>04:50</b>: N6000 to Gangnam, N6002 to Hongdae and Cheongnyangni, N6701 to Seoul Station and Dongdaemun, N6703 to COEX and Jamsil, at <b>₩17,000–18,000</b>. There is no N6001 any more — it was merged into N6002 in August 2025, and timetables that still list it are out of date. From about <b>02:10 to 03:40 no bus leaves T1 at all</b> (01:50–03:20 from T2), which is when the taxi — <b>₩67,300 to ₩87,300</b> to these four Seoul zones at the 40% night rate, toll included — is the only answer.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-title">
+    <div class="calc-head">
+      <h2 id="calc-title">Calculator: what is still running when you get out</h2>
+      <p>Landing time, terminal, passport lane and bags decide everything. Seoul-bound services end in this order: express train 22:48, limousines 23:09–23:29, all-stop train 23:38, night buses 23:40 until 04:50.</p>
+    </div>
+    <div class="calc-body">
+      <form class="controls" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <span class="grouplabel">Terminal</span>
+          <div class="radios" role="radiogroup" aria-label="Terminal">
+            <label><input type="radio" name="term" value="1" checked> Terminal 1</label>
+            <label><input type="radio" name="term" value="2"> Terminal 2</label>
+          </div>
+          <span class="hint">Korean Air, Asiana, Air Premia, Delta, Air France and KLM use T2; most other airlines use T1.</span>
+        </div>
+
+        <div class="field">
+          <label for="land">Scheduled landing time</label>
+          <div class="timeRow">
+            <input type="time" id="land" value="23:00">
+            <label class="chk"><input type="checkbox" id="nextday"> after midnight</label>
+          </div>
+          <div class="presets"><span>Try:</span>
+            <button type="button" data-time="21:00">21:00</button>
+            <button type="button" data-time="23:00">23:00</button>
+            <button type="button" data-time="23:20">23:20</button>
+            <button type="button" data-time="01:00">01:00</button>
+          </div>
+          <span class="hint">The time on your ticket, i.e. wheels down — not the time you reach the arrivals hall.</span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Immigration lane</span>
+          <div class="radios stack" role="radiogroup" aria-label="Immigration lane">
+            <label><input type="radio" name="who" value="kr" checked> <span>Korean passport — automatic e-gate</span></label>
+            <label><input type="radio" name="who" value="auto"> <span>Foreign passport, eligible for the automatic gate (42 countries since March 2026 — includes the UK, US, Canada, Australia, Japan, Singapore and most of the EU)</span></label>
+            <label><input type="radio" name="who" value="manual"> <span>Foreign passport, staffed desk</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Bags</span>
+          <div class="radios" role="radiogroup" aria-label="Bags">
+            <label><input type="radio" name="bags" value="1" checked> Checked bag</label>
+            <label><input type="radio" name="bags" value="0"> Cabin only</label>
+          </div>
+        </div>
+
+        <div class="field" style="margin-bottom:0">
+          <label for="zone">Where in Seoul</label>
+          <select id="zone">
+            <option value="seoul" selected>Seoul Station · Myeongdong</option>
+            <option value="hongdae">Hongdae · Sinchon</option>
+            <option value="gangnam">Gangnam · COEX</option>
+            <option value="jamsil">Jamsil · Lotte World</option>
+          </select>
+          <span class="hint">Four zones that the trains and buses actually serve directly. Distances and taxi fares are measured to the zone's main station.</span>
+        </div>
+      </form>
+
+      <div class="results" aria-live="polite">
+        <div class="verdict" id="verdict">Still running when you clear customs</div>
+        <p class="win" id="winName">—</p>
+        <p class="savings" id="winSaving"></p>
+        <p class="combo" id="combo"></p>
+        <div id="rows"></div>
+        <p class="note" id="breakdown"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ends">
+    <h2 id="ends">The evening ends in this order</h2>
+    <p>Every Seoul-bound service at the airport, from the first thing to stop running to the last. Times are departures from the terminal, not arrivals in Seoul.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Last departure of the day, T1 and T2, as published in December 2026. Night buses run from late evening to dawn, so their row shows the final departure of that run.</caption>
+        <thead>
+          <tr><th scope="col">Service</th><th scope="col">To</th><th scope="col" class="num">T1 last</th><th scope="col" class="num">T2 last</th><th scope="col" class="num">Adult fare</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>AREX express train</strong></td><td>Seoul Station, non-stop</td><td class="num">22:48</td><td class="num">22:40</td><td class="num">₩13,000</td></tr>
+          <tr><td>Limousine 6001</td><td>Seoul Station · Namdaemun · Myeongdong · DDP</td><td class="num">23:09</td><td class="num">22:49</td><td class="num">₩17,000</td></tr>
+          <tr><td>Limousine 6006</td><td>COEX · Samseong · Jamsil Saenae</td><td class="num">23:10</td><td class="num">22:50</td><td class="num">₩17,000</td></tr>
+          <tr><td>Limousine 6009</td><td>Gangnam Station · Yangjae</td><td class="num">23:12</td><td class="num">22:52</td><td class="num">₩17,000</td></tr>
+          <tr><td>Limousine 6705A</td><td>Jamsil · Dongseoul</td><td class="num">23:15</td><td class="num">22:55</td><td class="num">₩18,000</td></tr>
+          <tr><td>Limousine 6015</td><td>Mapo · Gongdeok · Euljiro · Myeongdong</td><td class="num">23:19</td><td class="num">22:59</td><td class="num">₩17,000</td></tr>
+          <tr><td>Limousine 6002</td><td>Hongdae · Dongdaemun · Cheongnyangni</td><td class="num">23:29</td><td class="num">23:09</td><td class="num">₩17,000</td></tr>
+          <tr><td><strong>AREX all-stop train</strong></td><td>Seoul Station via 13 stations</td><td class="num">23:38</td><td class="num">23:32</td><td class="num">₩4,750 / ₩5,350</td></tr>
+          <tr><td>Night bus N6703</td><td>COEX · Jamsil · Gangbyeon · Gwangnaru</td><td class="num">04:50</td><td class="num">04:30</td><td class="num">₩18,000</td></tr>
+          <tr><td>Night bus N6701</td><td>Mapo · Seoul Station · Euljiro · DDP</td><td class="num">04:40</td><td class="num">04:20</td><td class="num">₩18,000</td></tr>
+          <tr><td>Night bus N6002</td><td>Hongdae · Four Seasons · Dongdaemun · Cheongnyangni</td><td class="num">04:40</td><td class="num">04:20</td><td class="num">₩17,000</td></tr>
+          <tr><td>Night bus N6000</td><td>Songjeong · Yeomchang · Gangnam Express Bus Terminal</td><td class="num">04:20</td><td class="num">04:00</td><td class="num">₩17,000</td></tr>
+          <tr><td><strong>Taxi</strong></td><td>Anywhere, 24 hours</td><td class="num">24 h</td><td class="num">24 h</td><td class="num">₩49,000–87,300</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">T2 departures run 20 minutes ahead of T1 on every bus route: the bus calls at T2 first and reaches T1 20 minutes later, so a T2 passenger and a T1 passenger on the same coach arrive in Seoul at the same minute. The limousine routes serve different neighbourhoods, which is why their last times differ.</p>
+  </section>
+
+  <section aria-labelledby="nightbus">
+    <h2 id="nightbus">The night buses: four routes, both terminals, every departure</h2>
+    <p>These are the only public transport into Seoul between midnight and 05:00. Seats are assigned and the buses are sold by ticket, not by tapping a card: buy at a ticket booth or machine in the arrivals hall, or for N6701 and N6703 in the T-money GO app. If a bus is full you wait for the next one, and near midnight that can be 90 minutes.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Incheon Airport official night-bus timetable, December 2026. Minutes after each stop are from the terminal of departure.</caption>
+        <thead>
+          <tr><th scope="col">Route</th><th scope="col">Departures from T1</th><th scope="col">Departures from T2</th><th scope="col">Stops &amp; journey time from T1</th><th scope="col" class="num">Adult / child</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>N6000</strong><br><span class="mono" style="font-weight:400;font-size:.8rem">Gangnam</span></td>
+            <td class="mono">00:10 · 00:50 · 01:30 · 02:10 · 03:40 · 04:20</td>
+            <td class="mono">23:50 · 00:30 · 01:10 · 01:50 · 03:20 · 04:00</td>
+            <td>Songjeongruk 40 min · Yeomchang 50 · Gangnam Express Bus Terminal 70</td>
+            <td class="num">₩17,000 / ₩10,000</td>
+          </tr>
+          <tr>
+            <td><strong>N6002</strong><br><span class="mono" style="font-weight:400;font-size:.8rem">Hongdae</span></td>
+            <td class="mono">00:00 · 00:30 · 01:00 · 01:40 · 04:00 · 04:40</td>
+            <td class="mono">23:40 · 00:10 · 00:40 · 01:20 · 03:40 · 04:20</td>
+            <td>Hongdae 45 min · Four Seasons 60 · Dongdaemun 75 · Cheongnyangni 90</td>
+            <td class="num">₩17,000 / ₩10,000</td>
+          </tr>
+          <tr>
+            <td><strong>N6701</strong><br><span class="mono" style="font-weight:400;font-size:.8rem">Seoul Station</span></td>
+            <td class="mono">23:50 · 00:40 · 01:40 · 03:45 · 04:40</td>
+            <td class="mono">23:30 · 00:20 · 01:20 · 03:25 · 04:20</td>
+            <td>Mapo 50 min · Seoul Station 60 · Euljiro 65 · DDP 70</td>
+            <td class="num">₩18,000 / ₩12,000</td>
+          </tr>
+          <tr>
+            <td><strong>N6703</strong><br><span class="mono" style="font-weight:400;font-size:.8rem">COEX · Jamsil</span></td>
+            <td class="mono">23:40 · 00:20 · 01:05 · 01:45 · 03:50 · 04:50</td>
+            <td class="mono">23:20 · 00:00 · 00:45 · 01:25 · 03:30 · 04:30</td>
+            <td>Seorae Village 50 min · COEX 65 · Jamsil Lotte World 70 · Gangbyeon 80 · Gwangnaru 85</td>
+            <td class="num">₩18,000 / ₩12,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="legend">
+      <span><span class="sw" style="background:var(--brand)"></span>T1 boarding: N6000 and N6002 at 1F gate 6A, N6701 and N6703 at 1F gate 3B</span>
+      <span><span class="sw" style="background:var(--cash)"></span>T2 boarding: B1 transport centre, gates 18 and 19 for N6701 and N6703</span>
+    </div>
+    <p class="note">A cheaper fare applies at intermediate stops: Songjeong Station is ₩10,000 / ₩6,000, not the full Gangnam fare. The bus that ends at Cheongnyangni is the one that replaced the old N6001 to Seoul Station — the N6001 itself has not run since 1 August 2025.</p>
+  </section>
+
+  <section aria-labelledby="gap">
+    <h2 id="gap">The 90-minute hole in the night</h2>
+    <div class="callout stop"><strong>Between about 02:10 and 03:40 nothing leaves T1.</strong> From T2 the hole runs from 01:50 to 03:20. The last of the four night buses before it is N6000 at 02:10 (T1) or N6000 at 01:50 (T2); the first one after it is N6000 at 03:40 (T1, 03:20 from T2), followed by N6701 at 03:45 and N6703 at 03:50. If your flight lands between 01:00 and 03:00 you will almost certainly be waiting an hour or more, or paying for a taxi.</div>
+    <p>The same hole exists at the other end of the night. The first all-stop train to Seoul is at 05:14 from T1 (05:08 from T2) and the first express at 05:24 (05:16). Nobody would plan around the 04:50 bus and the 05:08 train, but it is useful to know that the airport never closes and neither does the taxi rank.</p>
+    <p>One more thing that catches people: the <b>23:56 train from T1 (23:50 from T2) does go to Seoul, but not to Seoul Station</b> — it terminates at Digital Media City. If you are heading for Hongdae, Gongdeok or Seoul Station, the train you can actually use is the 23:38, and the 23:56 one will strand you at DMC with the subway already closed.</p>
+  </section>
+
+  <section aria-labelledby="arex">
+    <h2 id="arex">The train: two different services with two different closing times</h2>
+    <p>Both trains use the same line from the airport into Seoul and both leave from level B1 of each terminal, but they have separate ticket gates and separate closing times. Passengers who buy an express ticket at 23:00 find a closed gate and have to go back up and around to the all-stop side.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>AREX, December 2026. The express fare is the discounted price charged at the counter and online; the published full fare is ₩19,100 (T1) and ₩18,500 (T2).</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Express</th><th scope="col">All-stop</th></tr></thead>
+        <tbody>
+          <tr><td>To Seoul Station</td><td class="mono">43 min from T1 · 51 min from T2</td><td class="mono">60 min from T1 · 67 min from T2</td></tr>
+          <tr><td>Adult fare</td><td class="mono">₩13,000 (child ₩9,500)</td><td class="mono">₩4,750 from T1 · ₩5,350 from T2</td></tr>
+          <tr><td>Stops</td><td>Seoul Station only, reserved seat</td><td>13 stations, including Hongdae, Gongdeok and Gimpo Airport</td></tr>
+          <tr><td>How you pay</td><td>A separate ticket, at the counter, a machine or online; not a transit card</td><td>Tap any transit card, or a single-journey card for ₩100 more plus a ₩500 deposit</td></tr>
+          <tr><td>Trains a day</td><td>28, roughly every 30–40 minutes</td><td>About 134 each way, every 7–8 minutes</td></tr>
+          <tr><td>Last to Seoul</td><td class="mono">22:48 T1 · 22:40 T2</td><td class="mono">23:38 T1 · 23:32 T2</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The all-stop train is also the cheapest way to reach Hongdae directly: ₩4,650 from T1 (₩5,250 from T2) and about 52 minutes, with no change. From T2 it is one stop further and 6 minutes longer. Late at night the all-stop train is the only train still moving, so the choice that matters is not express versus all-stop, it is train versus bus.</p>
+  </section>
+
+  <section aria-labelledby="taxi">
+    <h2 id="taxi">The taxi: what the meter does after 22:00</h2>
+    <p>Seoul's mid-size taxis charge a night surcharge from <b>22:00 to 04:00</b>, and it is not one rate: <b>23:00–02:00 carries 40%</b>, while <b>22:00–23:00 and 02:00–04:00 carry 20%</b>. The surcharge is built into the meter — the flag falls at ₩5,800 instead of ₩4,800 in the 20% band and ₩6,700 in the 40% band, and the distance rate rises with it. Boarding at 22:55 rather than 23:05 is worth about 15% of the fare.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Estimated metered fare from Incheon Airport to each zone, mid-size taxi, plus the ₩3,200 Yeongjong Bridge toll. December 2026 meter rates.</caption>
+        <thead><tr><th scope="col">Zone</th><th scope="col" class="num">Distance</th><th scope="col" class="num">Day 04–22</th><th scope="col" class="num">20% night</th><th scope="col" class="num">40% night 23–02</th><th scope="col" class="num">Fixed-fare taxi</th></tr></thead>
+        <tbody>
+          <tr><td>Hongdae · Sinchon</td><td class="num">55 km</td><td class="num">₩49,000</td><td class="num">₩58,200</td><td class="num">₩67,300</td><td class="num">₩75,000</td></tr>
+          <tr><td>Seoul Station · Myeongdong</td><td class="num">62 km</td><td class="num">₩53,900</td><td class="num">₩64,100</td><td class="num">₩74,200</td><td class="num">₩85,000</td></tr>
+          <tr><td>Gangnam · COEX</td><td class="num">66 km</td><td class="num">₩57,100</td><td class="num">₩67,900</td><td class="num">₩78,600</td><td class="num">₩90,000</td></tr>
+          <tr><td>Jamsil · Lotte World</td><td class="num">74 km</td><td class="num">₩63,300</td><td class="num">₩75,400</td><td class="num">₩87,300</td><td class="num">₩95,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">These are meter floors at free-flowing traffic, computed from the official rate above and the road distance to each zone. City traffic adds time charges — budget 10–20% more between 07:00 and 10:00 or on a Friday night. The last column is Seoul's official fixed-zone fare for the International Taxi (call 1644-2255), which includes the toll, is agreed before you get in, and comes with an English-speaking driver; it is the number to fall back on when you want a price rather than an estimate.</p>
+    <div class="callout"><strong>Two rules that save arguments at the kerb.</strong> The airport is a joint business zone with Seoul, Incheon and parts of Gyeonggi, so <b>no out-of-city surcharge applies</b> on a trip from the airport into Seoul — anyone adding 20% for "leaving the city" is overcharging. And only the meter plus the toll is due; a driver offering a flat price at the exit door is running an illegal call van, not a taxi.</div>
+    <p>Cheaper than all of this at 01:00: take the all-stop train to Seoul Station for ₩4,750 and pick up a taxi there. Seoul Station to Gangnam is a 10.6 km ride (about ₩16,400 at the 40% night rate), so the whole trip lands under ₩22,000 instead of ₩78,600. The calculator above prices exactly that combination when you choose Gangnam or Jamsil.</p>
+  </section>
+
+  <section aria-labelledby="customs">
+    <h2 id="customs">How long you will actually be inside the terminal</h2>
+    <p>The calculator starts the clock at your scheduled landing time and adds the time it takes to get from the gate to the arrivals hall. Incheon Airport targets 40 minutes from arrival to exit, against the 45 minutes ICAO recommends, but the queue is what decides a late-night connection.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Planning figures for landing-to-arrivals-hall, excluding any delay to the flight itself.</caption>
+        <thead><tr><th scope="col">Lane</th><th scope="col">Immigration</th><th scope="col">+ checked bag</th><th scope="col">Typical total</th></tr></thead>
+        <tbody>
+          <tr><td>Korean passport, automatic gate</td><td class="mono">about 8 min</td><td class="mono">about 22 min</td><td class="mono">40–50 min</td></tr>
+          <tr><td>Foreign passport, automatic gate</td><td class="mono">10–15 min</td><td class="mono">about 22 min</td><td class="mono">45–60 min</td></tr>
+          <tr><td>Foreign passport, staffed desk</td><td class="mono">15–30 min, up to 60 in a peak</td><td class="mono">about 22 min</td><td class="mono">60–80 min</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="callout"><strong>Peak hours at Incheon are not a rumour.</strong> In the first half of 2026 foreign passengers queued up to <strong>1 hour 54 minutes</strong> for immigration over Lunar New Year, and there were repeated reports of 1–2 hours in the evening peak at T2, where a shortage of staffed desks left most of them empty. The worst window is roughly <strong>17:00–19:00</strong>, and 09:00–11:00 is busy too. The calculator adds 15 minutes (20 at T2) when your landing falls in either window — the rest you have to judge from the queue in front of you.</p>
+    <p>Two things that genuinely shorten it: fill in the <b>e-Arrival Card</b> on your phone before you fly (the paper form was abolished on 1 January 2026), and if you hold a passport from one of the <b>42 countries eligible for the automatic gate</b> since 16 March 2026, register once at the enrolment desk in the arrivals hall — it turns a 30-minute queue into three minutes on every later trip.</p>
+  </section>
+
+  <section aria-labelledby="lastleg">
+    <h2 id="lastleg">The last leg from Seoul Station</h2>
+    <p>If you take the train, whether a taxi is still needed depends on how late the subway runs at Seoul Station. On weekdays it runs until about 00:48, which is enough for the 23:38 train and its 00:38 arrival — but only just, and only for the directions that still have a train.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Last departures from Seoul Station, published timetable, December 2026.</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col">Direction</th><th scope="col" class="num">Weekday</th><th scope="col" class="num">Sat / Sun</th></tr></thead>
+        <tbody>
+          <tr><td>Line 4</td><td>towards Hansung Univ. of Education</td><td class="num">00:47</td><td class="num">23:44</td></tr>
+          <tr><td>Line 4</td><td>towards Sadang</td><td class="num">00:42</td><td class="num">23:44</td></tr>
+          <tr><td>Line 1</td><td>towards Dongmyo</td><td class="num">00:48</td><td class="num">00:00</td></tr>
+          <tr><td>Line 1</td><td>towards Guro</td><td class="num">00:12</td><td class="num">00:07</td></tr>
+          <tr><td>Gyeongui–Jungang</td><td>towards Munsan</td><td class="num">23:39</td><td class="num">23:38</td></tr>
+          <tr><td>AREX</td><td>towards Geomam</td><td class="num">00:00</td><td class="num">00:00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The weekend timetable is the trap: on a Saturday or Sunday the last Line 4 train leaves Seoul Station at 23:44, before the airport's own last train even arrives. If you land late on a weekend and your destination is not on Line 1 or Line 4, plan the taxi from Seoul Station — or just take the night bus, which stops where you are going.</p>
+  </section>
+
+  <section class="related" aria-label="Related tools">
+    <a href="/">
+      <strong>Seoul transit card comparison →</strong>
+      <span>The all-stop train, every bus and every taxi need a way to pay. Six cards that work on Seoul transport, priced for your trip.</span>
+    </a>
+    <a href="#calc-title">
+      <strong>Price your own arrival ↑</strong>
+      <span>Back to the calculator: terminal, landing time, lane, bags and destination zone.</span>
+    </a>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">FAQ</h2>
+
+    <details>
+      <summary>What time is the last train from Incheon Airport to Seoul?</summary>
+      <div class="body"><p>The all-stop train leaves T1 at <b>23:38</b> and T2 at <b>23:32</b>, reaching Seoul Station in about 60 and 67 minutes for ₩4,750 and ₩5,350. The express train's last departure is much earlier: <b>22:48 from T1 and 22:40 from T2</b>, ₩13,000, 43 and 51 minutes. Both run at the same times every day of the week.</p></div>
+    </details>
+
+    <details>
+      <summary>Is there a train after the last train?</summary>
+      <div class="body"><p>Only one, and it does not go all the way: T1 <b>23:56</b> and T2 <b>23:50</b> terminate at <b>Digital Media City</b>, not Seoul Station. It is useful if you are going to DMC, Hongdae or Gongdeok and the connecting subway is still running, and it is a trap if you buy it expecting Seoul Station. The first train in the morning is 05:14 from T1 and 05:08 from T2.</p></div>
+    </details>
+
+    <details>
+      <summary>What runs after the last train?</summary>
+      <div class="body"><p>Four night buses, from about 23:40 until 04:50: <b>N6000</b> to Gangnam (from T1 at 00:10, 00:50, 01:30, 02:10, 03:40, 04:20), <b>N6002</b> to Hongdae and Cheongnyangni, <b>N6701</b> to Seoul Station and Dongdaemun, and <b>N6703</b> to COEX and Jamsil. Fares are ₩17,000 on N6000 and N6002, ₩18,000 on N6701 and N6703. Taxis run all night.</p></div>
+    </details>
+
+    <details>
+      <summary>Is there still an N6001 night bus to Seoul Station?</summary>
+      <div class="body"><p>No. In the 1 August 2025 realignment Incheon Airport merged N6001 into <b>N6002</b>, which now runs T2 → T1 → Hongdae → Four Seasons Hotel → Dongdaemun → Cheongnyangni. Seoul Station is served instead by <b>N6701</b> (Mapo → Seoul Station → Euljiro → DDP). Any timetable that still shows an N6001 is from before August 2025.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I just tap my T-money card on a night bus?</summary>
+      <div class="body"><p>No. The night buses are <b>reserved-seat services sold by ticket</b>: buy one at the ticket booth or the automated machine in the arrivals hall, or for N6701 and N6703 through the T-money GO app. Staff tickets and discount tickets are not accepted. A T-money card is what you need for the all-stop train and the subway, not for these buses.</p></div>
+    </details>
+
+    <details>
+      <summary>My flight lands at 23:00. What can I still catch?</summary>
+      <div class="body"><p>Almost certainly not the express (last one 22:48) and probably not the 23:09–23:29 limousines either, because you need 40–60 minutes to clear the terminal. Realistically: the <b>23:38 all-stop train</b> if you are through the doors by about 23:28 and moving fast, or the <b>night buses from 23:40</b>, which are the safe plan. From T2 the last train is 23:32 and the first night bus is 23:20 — so at T2 the bus is the answer at this hour.</p></div>
+    </details>
+
+    <details>
+      <summary>My flight lands at 01:00. What are my options?</summary>
+      <div class="body"><p>From T1 you can take N6000 at 01:30 (Gangnam, ₩17,000), N6701 at 01:40 (Seoul Station, ₩18,000) or N6703 at 01:45 (COEX and Jamsil, ₩18,000); from T2 the same routes leave at 01:10, 01:20 and 01:25. After those, the next departure is 03:20–03:50, so if you miss them a taxi at the 40% night rate (₩74,200–87,300 to central Seoul) is the practical option.</p></div>
+    </details>
+
+    <details>
+      <summary>How much is a taxi from Incheon Airport to Seoul at night?</summary>
+      <div class="body"><p>At the 40% night rate (23:00–02:00) a mid-size taxi is roughly <b>₩67,300</b> to Hongdae, <b>₩74,200</b> to Seoul Station and Myeongdong, <b>₩78,600</b> to Gangnam and <b>₩87,300</b> to Jamsil, including the ₩3,200 bridge toll. Between 22:00 and 23:00, and again between 02:00 and 04:00, the surcharge is 20% and each figure drops by about ₩9,000–12,000. No out-of-city surcharge applies from the airport to Seoul.</p></div>
+    </details>
+
+    <details>
+      <summary>Is the airport limousine bus cheaper than the train?</summary>
+      <div class="body"><p>No — ₩17,000–18,000 against ₩4,750 on the all-stop train. What it buys is a seat, your luggage in the hold, and a stop in your own neighbourhood without a transfer, which is worth it to plenty of people at 23:00 when the subway has stopped. The limousine's last departures (23:09–23:29 from T1) are also later than the express train's 22:48.</p></div>
+    </details>
+
+    <details>
+      <summary>Do the buses from the airport take credit cards?</summary>
+      <div class="body"><p>At the ticket counters and machines you can generally pay by card, and the night buses are bought there. On board, cash and cards are not accepted for the night services because the ticket is bought before boarding. If you would rather have the fare settled before you land, the daytime limousine routes can be pre-booked online (see the booking links above); the four N-routes cannot and must be bought at the airport.</p></div>
+    </details>
+
+    <details>
+      <summary>Which terminal do I land at?</summary>
+      <div class="body"><p>T2 handles Korean Air, Asiana, Air Premia, Delta, Air France, KLM and their partners; almost everything else uses T1, including foreign low-cost carriers. It matters more than people expect at night: T2's last train is 6 minutes earlier, its buses leave 20 minutes earlier, and the walk from arrivals to the train is about 12 minutes rather than 10.</p></div>
+    </details>
+
+    <details>
+      <summary>What is the cheapest way into Seoul late at night?</summary>
+      <div class="body"><p>If a train is still running, the all-stop train at ₩4,750 — nothing else comes close. After 23:38, the night buses at ₩17,000–18,000 are a fifth of a taxi. The one trick worth knowing: the all-stop train plus a taxi from Seoul Station costs about ₩22,000 to Gangnam, against ₩78,600 for a taxi all the way from the airport, and saves a similar amount going to Jamsil.</p></div>
+    </details>
+
+    <details>
+      <summary>Is there a bus back to the airport in the middle of the night?</summary>
+      <div class="body"><p>Yes, the same four routes run in reverse: from Gangnam Express Bus Terminal at 23:20, 00:00, 01:40, 02:20, 03:00 and 03:30, from Cheongnyangni at 22:20, 23:10, 01:40, 02:10, 02:40 and 03:20, from DDP at 23:00, 01:05, 01:55 and 02:55, and from Gwangnaru at 22:20, 23:00, 01:10, 01:50, 02:35 and 03:15. Book in advance — these fill up with people catching early flights.</p></div>
+    </details>
+
+    <details>
+      <summary>What if my flight is delayed and I miss everything?</summary>
+      <div class="body"><p>The taxi rank never closes, and the airport's official International Taxi (1644-2255) quotes a fixed zone fare before you get in: ₩75,000 Hongdae, ₩85,000 Seoul Station and Myeongdong, ₩90,000 Gangnam, ₩95,000 Jamsil, toll included. In the 02:00–04:00 window the metered fare is usually lower than that, at the 20% rate.</p></div>
+    </details>
+  </section>
+
+  <section class="addons" aria-labelledby="addons">
+    <h2 id="addons">Before you fly: the ticket, a card and a data plan</h2>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> booking through these Klook and KKday links may earn a small commission for this site, at no additional cost that we hide from you — where a link costs more than the counter price, we say so. Nothing here feeds the calculator: every time and fare on this page comes from the official sources listed at the bottom.</p>
+    <ul class="partner">
+      <li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express Train</a><span>The 43-minute non-stop to Seoul Station — the same ₩13,000 product, bought in advance and redeemed at the AREX information desk on B1. Worth it only if your flight lands before <b>22:48</b> (T1) or <b>22:40</b> (T2); after that the express is finished for the night and you need the all-stop train or a bus.</span></li>
+      <li><a href="https://www.klook.com/activity/121308-incheon-airport-limousine-bus-ticket/?aid=147870" rel="sponsored noopener noreferrer">Incheon Airport Limousine Bus ticket</a><span>Covers the daytime routes — 6001 to Seoul Station and Myeongdong, 6002 to Hongdae, 6015 to Myeongdong, and others — one-way or return, valid 30 days, 4.7 from 3,700 reviews. You still exchange the voucher for a physical ticket at the T1 booth between exits 6 and 7 or the T2 B1 west booth, so allow time. The pre-booked price is about US$12.39 against the <b>₩17,000</b> counter fare, a little more, in exchange for paying by card before you travel. <b>The four N-night buses are not sold here</b> — those are bought at the airport.</span></li>
+      <li><a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">Korea eSIM — SKT unlimited data</a><span>Data from the moment you land, so you can check the bus board, call a taxi or rebook a hotel if the flight is late: 2–90 day plans on SK Telecom, 4G LTE up to 100 Mbps, unlimited data, installed by QR code before you fly. <b>Plans of 3 days or more include a free T-money card</b>, collected at the SKT roaming centre in T1 (1F, exit 13) or T2 (1F, exits 6–7) — which is exactly the card the ₩4,750 all-stop train needs. Hotspot sharing is not supported and a booked plan cannot be cancelled.</span></li>
+      <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (pre-order)</a><span>A prepaid card with a T-money balance built in, used by the airport machines and the all-stop train. Pre-order and collect it with a 6-digit code at a WOWPASS machine in the arrivals hall, then move money into the transit balance in the app (₩500) before you tap. Note the one-way rule: shopping money can go to transit, transit money cannot come back.</span></li>
+      <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">CHECK iN SEOUL card with a data eSIM (KKday)</a><span>The cheapest transit card of the lot at ₩5,000, bundled with a data eSIM: install the eSIM from its QR code, then collect the card with the voucher barcode at the CHECK iN SEOUL kiosk in T1 or T2, passport in hand. Its eZL balance taps onto the all-stop train and every city bus, and unlike WOWPASS the ride money can be moved back to shopping money for free before you leave. The eSIM is not refundable once its QR code has been sent.</span></li>
+    </ul>
+    <p style="margin-top:14px">Booking direct, with no commission to anyone:</p>
+    <ul>
+      <li><a href="https://www.airport.kr/ap_en/1507/subview.do" rel="noopener nofollow">Incheon Airport — Seoul late-night buses</a> — the official timetable and fares reproduced above</li>
+      <li><a href="https://www.airportrailroad.com/train/express/info" rel="noopener nofollow">Airport Railroad (AREX) — express timetable</a> and <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener nofollow">all-stop fares</a></li>
+      <li><a href="https://www.airportlimousine.co.kr/" rel="noopener nofollow">Airport Limousine</a> — operator timetables for 6001, 6002, 6015 and the rest</li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener nofollow">Seoul city — taxi fares</a> — the meter and the night surcharge bands</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="method">
+    <h2 id="method">How the calculator works</h2>
+    <ul class="plain">
+      <li><strong>Landing to arrivals hall:</strong> 15 minutes from the gate to the immigration queue, plus 8 minutes (Korean e-gate), 15 (foreign automatic gate) or 35 (staffed desk), plus 22 minutes if you checked a bag, plus 15 minutes (20 at T2) when the landing falls in 09:00–11:00 or 16:30–19:30. Those are planning figures from the airport's own arrival times and the 2026 queue reports — your queue may be shorter.</li>
+      <li><strong>Walks inside the terminal:</strong> 10 minutes from arrivals to the AREX gates at T1 and 12 at T2, 5 and 8 minutes to the bus stops, and 8–10 minutes to the taxi rank including the wait.</li>
+      <li><strong>Train:</strong> the express uses its exact 28-departure timetable. The all-stop train runs every 7–8 minutes, so it is modelled with a 4-minute average wait, with the last departures exact (23:38 T1 / 23:32 T2). The 23:56 / 23:50 train is not offered because it stops at Digital Media City.</li>
+      <li><strong>Limousines:</strong> last departures are exact; the wait is modelled at 12 minutes because frequencies vary from 13 to 30 minutes by route. T2 times are 20 minutes earlier and the ride 20 minutes longer, which is why both terminals reach the city at the same minute.</li>
+      <li><strong>Night buses:</strong> exact published departures for both terminals, and stop times as published from T1 (T2 is 20 minutes earlier and 20 minutes longer).</li>
+      <li><strong>Taxi:</strong> Seoul's official meter — ₩4,800 for 1.6 km then ₩100 per 131 m, ₩5,800 and ₩120 in the 20% band, ₩6,700 and ₩140 in the 40% band — applied to the road distance from the airport to each zone, plus the ₩3,200 Yeongjong Bridge toll. It is a free-flow floor: congested traffic adds 10–20%.</li>
+      <li><strong>Not included:</strong> flight delays, seat availability on the night buses, child fares, the ₩100 surcharge and ₩500 deposit on a single-journey train ticket, luggage fees, and any change after 14 December 2026.</li>
+    </ul>
+    <h3>Sources</h3>
+    <ul class="src">
+      <li><a href="https://www.airport.kr/ap_ko/982/subview.do" rel="noopener nofollow">Incheon International Airport — 서울 심야버스</a> (routes, all departures, fares, stop times, boarding gates)</li>
+      <li><a href="https://airport.kr/ap_en/1507/subview.do" rel="noopener nofollow">Incheon International Airport — Seoul late-night buses (English)</a></li>
+      <li><a href="https://www.airport.kr/ap_ko/986/subview.do" rel="noopener nofollow">Incheon International Airport — 택시이용안내</a> (night surcharge bands, taxi ranks, joint business zone)</li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener nofollow">Seoul Metropolitan Government — 서울 택시요금</a> (meter, 20%/40% bands, fixed airport zone fares)</li>
+      <li><a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200023" rel="noopener nofollow">Seoul price information — taxi</a> (구간요금제, the fixed fare table)</li>
+      <li><a href="https://www.airportrailroad.com/train/express/info" rel="noopener nofollow">Airport Railroad — express timetable</a></li>
+      <li><a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener nofollow">Airport Railroad — all-stop fares</a></li>
+      <li><a href="https://www.airportlimousine.co.kr/" rel="noopener nofollow">Airport Limousine — route timetables</a> (6001, 6015 and the daytime routes)</li>
+      <li><a href="https://www.airport.kr/co_ko/664/subview.do" rel="noopener nofollow">Incheon Airport Authority — night-bus realignment, 31 July 2025</a> (N6001 merged into N6002, N6703 extended to Gwangnaru)</li>
+      <li><a href="https://www.data.go.kr/data/15098554/fileData.do" rel="noopener nofollow">Ministry of Land, Infrastructure and Transport — TAGO subway timetable</a> (last trains at Seoul Station)</li>
+      <li><a href="https://www.khan.co.kr/article/202603181059001" rel="noopener nofollow">Kyunghyang Shinmun, 18 March 2026</a> — foreign-passenger immigration queues at T2 and the airport's 40-minute target against ICAO's 45</li>
+    </ul>
+    <p class="note">An independent calculator, not affiliated with Incheon International Airport Corporation, Airport Railroad, Seoul Metropolitan Government or any bus operator. Timetables change several times a year; check the official pages above on the day you travel.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Incheon Airport late-night transport calculator — free, no account, no tracking scripts, no ad networks. A few outbound links are affiliate links, labelled where they appear.</p>
+    <p>Page last updated 14 December 2026 · <a href="/">Seoul transit card comparison</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Incheon Airport Last Train and Night Bus Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/incheon-airport-late-night-transport/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript for the interactive calculator; every last departure, fare and taxi rate is also published as a static table.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "dateModified": "2026-12-14",
+      "description": "Takes an Incheon Airport landing time, terminal, immigration lane, baggage and Seoul destination zone, and shows which AREX train, airport limousine, N6000/N6002/N6701/N6703 night bus or taxi can still be caught, with fares and travel times.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "Last Seoul-bound AREX train by terminal and service type",
+        "Ready-at-arrivals estimate from landing time, passport lane and bags",
+        "Night bus departures N6000, N6002, N6701, N6703 from T1 and T2",
+        "Airport limousine last departures for Seoul Station, Myeongdong, Hongdae, Gangnam, COEX and Jamsil",
+        "Metered and fixed-fare taxi prices with the 20% and 40% night surcharge bands",
+        "Train plus taxi combinations that cut a late-night fare by two thirds"
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "Incheon Airport to Seoul transport after 22:00, 2026",
+        "description": "Last AREX express 22:48 from T1 and 22:40 from T2; last all-stop train to Seoul Station 23:38 from T1 and 23:32 from T2, ₩4,750 and ₩5,350; night buses N6000, N6002, N6701 and N6703 from 23:40 to 04:50 at ₩17,000–18,000; taxi ₩49,000–87,300 with a 20% surcharge 22:00–23:00 and 02:00–04:00 and 40% from 23:00 to 02:00."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What time is the last train from Incheon Airport to Seoul?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The all-stop train leaves T1 at 23:38 and T2 at 23:32, reaching Seoul Station in about 60 and 67 minutes for ₩4,750 and ₩5,350. The express train ends earlier: 22:48 from T1 and 22:40 from T2, ₩13,000, 43 and 51 minutes. The times are the same every day of the week." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a train from Incheon Airport after the last Seoul Station train?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Only one, and it does not go all the way: T1 23:56 and T2 23:50 terminate at Digital Media City, not Seoul Station. The first train in the morning is 05:14 from T1 and 05:08 from T2." }
+        },
+        {
+          "@type": "Question",
+          "name": "What public transport runs from Incheon Airport to Seoul after the last train?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Four night buses run from about 23:40 until 04:50: N6000 to Gangnam (₩17,000), N6002 to Hongdae and Cheongnyangni (₩17,000), N6701 to Seoul Station and Dongdaemun (₩18,000) and N6703 to COEX and Jamsil (₩18,000). Seats are ticketed, not tapped. Taxis run all night." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there still an N6001 night bus to Seoul Station?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. In the 1 August 2025 realignment Incheon Airport merged N6001 into N6002, which now runs T2, T1, Hongdae, Four Seasons Hotel, Dongdaemun and Cheongnyangni. Seoul Station is served by N6701 instead." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is a taxi from Incheon Airport to Seoul at night?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At the 40% night rate from 23:00 to 02:00 a mid-size taxi costs roughly ₩67,300 to Hongdae, ₩74,200 to Seoul Station and Myeongdong, ₩78,600 to Gangnam and ₩87,300 to Jamsil, including the ₩3,200 bridge toll. Between 22:00 and 23:00 and between 02:00 and 04:00 the surcharge is 20% and each figure is ₩9,000 to ₩12,000 lower. No out-of-city surcharge applies from the airport into Seoul." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does immigration take at Incheon Airport?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Incheon Airport targets 40 minutes from arrival to exit against ICAO's 45-minute recommendation. A Korean e-gate with a checked bag usually takes 40 to 50 minutes, a foreign automatic gate 45 to 60, and a staffed foreign desk 60 to 80. Foreign queues reached 1 hour 54 minutes over Lunar New Year 2026 and 1 to 2 hours in the T2 evening peak." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I tap T-money on the Incheon Airport night buses?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The night buses are reserved-seat services sold by ticket at the arrivals-hall booth or machine, or through the T-money GO app for N6701 and N6703. T-money is used for the all-stop train and the subway." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cheapest way from Incheon Airport into Seoul late at night?",
+          "acceptedAnswer": { "@type": "Answer", "text": "While trains run, the all-stop train at ₩4,750. After 23:38 the night buses at ₩17,000 to ₩18,000. A late-night trick: the all-stop train to Seoul Station plus a taxi from there costs about ₩22,000 to Gangnam, against ₩78,600 for a taxi from the airport." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a gap in the night bus timetable?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. From T1 the last departure before the gap is N6000 at 02:10 and the next is N6000 at 03:40, followed by N6701 at 03:45 and N6703 at 03:50. From T2 the gap runs from 01:50 to 03:20." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the airport limousine cheaper than the train?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No, it costs ₩17,000 to ₩18,000 against ₩4,750 on the all-stop train. It buys a seat, luggage in the hold and a stop in your own neighbourhood without a transfer, and from T1 its last departures at 23:09 to 23:29 are later than the express train's 22:48." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+/*MODEL-START*/
+var EXPRESS_RAW = {
+  1: ["05:24","06:08","06:38","07:13","08:18","08:55","09:28","10:08","10:38","11:13","11:48","12:28","12:58","13:33","14:08","14:48","15:23","15:53","16:28","17:08","17:44","18:18","18:57","19:33","20:19","21:03","21:58","22:48"],
+  2: ["05:16","06:00","06:30","07:05","08:10","08:47","09:20","10:00","10:30","11:05","11:40","12:20","12:50","13:25","14:00","14:40","15:15","15:45","16:20","17:00","17:36","18:10","18:49","19:25","20:11","20:55","21:50","22:40"]
+};
+
+var NIGHT = {
+  N6000: { fare:17000, child:10000, to:"Gangnam Express Bus Terminal (70 min)",
+    g1:"1F gate 6A", g2:"B1 gate 28 — follow the signs",
+    t1:["00:10","00:50","01:30","02:10","03:40","04:20"],
+    t2:["23:50","00:30","01:10","01:50","03:20","04:00"] },
+  N6002: { fare:17000, child:10000, to:"Hongdae 45 · Four Seasons 60 · Dongdaemun 75 · Cheongnyangni 90",
+    g1:"1F gate 6A", g2:"B1 gate 30 — follow the signs",
+    t1:["00:00","00:30","01:00","01:40","04:00","04:40"],
+    t2:["23:40","00:10","00:40","01:20","03:40","04:20"] },
+  N6701: { fare:18000, child:12000, to:"Mapo 50 · Seoul Station 60 · Euljiro 65 · DDP 70",
+    g1:"1F gate 3B", g2:"B1 gate 18", go:true,
+    t1:["23:50","00:40","01:40","03:45","04:40"],
+    t2:["23:30","00:20","01:20","03:25","04:20"] },
+  N6703: { fare:18000, child:12000, to:"Seorae 50 · COEX 65 · Jamsil 70 · Gwangnaru 85",
+    g1:"1F gate 3B", g2:"B1 gate 19", go:true,
+    t1:["23:40","00:20","01:05","01:45","03:50","04:50"],
+    t2:["23:20","00:00","00:45","01:25","03:30","04:30"] }
+};
+
+var LIMO = {
+  "6002": { fare:17000, to:"Hongdae · Dongdaemun · Cheongnyangni", travel1:50, last1:"23:29", g1:"1F gate 6A", g2:"B1 gate 30" },
+  "6001": { fare:17000, to:"Seoul Station · Namdaemun · Myeongdong", travel1:60, last1:"23:09", g1:"1F gate 5B-4", g2:"B1 gate 29" },
+  "6009": { fare:17000, to:"Gangnam Station · Yangjae", travel1:70, last1:"23:12", g1:"1F gate 4A", g2:"B1 gate 23·15" },
+  "6006": { fare:17000, to:"COEX · Samseong · Jamsil Saenae", travel1:85, last1:"23:10", g1:"1F gate 4B", g2:"B1 gate 14" }
+};
+
+var ZONES = {
+  seoul:   { label:"Seoul Station · Myeongdong", point:"Seoul Station", km:61.6, drive:63, intl:85000 },
+  hongdae: { label:"Hongdae · Sinchon", point:"Hongdae Station", km:55.2, drive:50, intl:75000 },
+  gangnam: { label:"Gangnam · COEX", point:"Gangnam Station", km:65.8, drive:68, intl:90000 },
+  jamsil:  { label:"Jamsil · Lotte World", point:"Jamsil Station", km:74.0, drive:76, intl:95000 }
+};
+
+function toMin(s){ var p = String(s).split(":"); return (+p[0]) * 60 + (+p[1]); }
+function nightList(list){ return list.map(function(s){ var v = toMin(s); return v < 720 ? v + 1440 : v; }); }
+
+var EXPRESS = { 1: EXPRESS_RAW[1].map(toMin), 2: EXPRESS_RAW[2].map(toMin) };
+(function(){ for (var k in NIGHT){ NIGHT[k].t1m = nightList(NIGHT[k].t1); NIGHT[k].t2m = nightList(NIGHT[k].t2); } })();
+
+function band(min){
+  var t = ((min % 1440) + 1440) % 1440;
+  if (t >= 1380 || t < 120) return 40;          // 23:00 - 02:00
+  if (t >= 1320 && t < 1380) return 20;         // 22:00 - 23:00
+  if (t >= 120 && t < 240) return 20;           // 02:00 - 04:00
+  return 0;                                     // 04:00 - 22:00
+}
+
+function taxiMeter(km, b){
+  var base = b === 40 ? 6700 : (b === 20 ? 5800 : 4800);
+  var unit = b === 40 ? 140 : (b === 20 ? 120 : 100);
+  var hops = Math.ceil((km - 1.6) / 0.131);
+  return Math.round((base + hops * unit) / 100) * 100;
+}
+
+function isPeak(land){
+  var t = ((land % 1440) + 1440) % 1440;
+  return (t >= 540 && t < 660) || (t >= 990 && t < 1170);   // 09:00-11:00, 16:30-19:30
+}
+
+function processing(st){
+  var legWork = 15;
+  var imm = st.who === "kr" ? 8 : (st.who === "auto" ? 15 : 35);
+  var bag = st.bags ? 22 : 0;
+  var peak = isPeak(st.landing) ? (st.term === 2 ? 20 : 15) : 0;
+  return { total: legWork + imm + bag + peak, legWork: legWork, imm: imm, bag: bag, peak: peak };
+}
+
+function optionsFor(zoneKey, term){
+  var z = ZONES[zoneKey];
+  var wArex = term === 2 ? 12 : 10;
+  var wBus  = term === 2 ? 8 : 5;
+  var wTaxi = term === 2 ? 10 : 8;
+  var out = [];
+
+  if (zoneKey === "seoul"){
+    out.push({ kind:"train", name:"AREX express train", to:"Seoul Station",
+      fare:13000, travel: term === 2 ? 51 : 43, access: wArex,
+      deps: EXPRESS[term], last: EXPRESS[term][EXPRESS[term].length - 1],
+      where:"AREX express gates, B1 (separate ticket)" });
+  }
+
+  if (zoneKey === "seoul" || zoneKey === "hongdae"){
+    var h = zoneKey === "hongdae";
+    out.push({ kind:"train", name:"AREX all-stop train", to: h ? "Hongdae Station" : "Seoul Station",
+      fare: h ? (term === 2 ? 5250 : 4650) : (term === 2 ? 5350 : 4750),
+      travel: h ? (term === 2 ? 58 : 52) : (term === 2 ? 67 : 60),
+      access: wArex, first: term === 2 ? 308 : 314, last: term === 2 ? toMin("23:32") : toMin("23:38"), wait: 4,
+      where:"AREX all-stop gates, B1 — tap a transit card" });
+  }
+
+  var limoId = { hongdae:"6002", seoul:"6001", gangnam:"6009", jamsil:"6006" }[zoneKey];
+  var L = LIMO[limoId];
+  out.push({ kind:"limo", name:"Airport limousine " + limoId, to: L.to,
+    fare: L.fare, travel: term === 2 ? L.travel1 + 20 : L.travel1, access: wBus,
+    last: term === 2 ? toMin(L.last1) - 20 : toMin(L.last1), wait: 12,
+    where: term === 2 ? L.g2 : L.g1 });
+
+  var nb = { hongdae:["N6002",{1:45,2:65}], seoul:["N6701",{1:60,2:80}],
+             gangnam:["N6000",{1:70,2:90}], jamsil:["N6703",{1:70,2:90}] }[zoneKey];
+  var N = NIGHT[nb[0]];
+  out.push({ kind:"bus", name:"Night bus " + nb[0], to: N.to,
+    fare: N.fare, travel: nb[1], access: wBus,
+    deps: term === 2 ? N.t2m : N.t1m,
+    where: (term === 2 ? N.g2 : N.g1) + (N.go ? " · ticket booth or T-money GO" : " · ticket booth only") });
+
+  if (zoneKey === "gangnam" || zoneKey === "jamsil"){
+    out.push({ kind:"combo", name:"AREX all-stop + taxi", to: z.point + ", taxi from Seoul Station",
+      trainFare: term === 2 ? 5350 : 4750,
+      trainTravel: term === 2 ? 67 : 60,
+      taxiKm: zoneKey === "gangnam" ? 10.6 : 17.7,
+      taxiDrive: zoneKey === "gangnam" ? 28 : 33,
+      access: wArex, first: term === 2 ? 308 : 314,
+      last: term === 2 ? toMin("23:32") : toMin("23:38"), wait: 4,
+      where:"AREX gates B1, then the taxi rank at Seoul Station" });
+  }
+
+  out.push({ kind:"taxi", name:"Metered taxi (mid-size)", to: z.point + " or your hotel",
+    km: z.km, drive: z.drive, toll: 3200, access: wTaxi,
+    where: term === 2 ? "B1 gate 7C" : "1F gates 5C–6D" });
+
+  out.push({ kind:"intl", name:"International Taxi (fixed fare)", to: z.point + ", toll included",
+    fare: z.intl, drive: z.drive + 5, access: wTaxi,
+    where: term === 2 ? "B1 gate 3C" : "1F gate 4C" });
+
+  return out;
+}
+
+function firstAtOrAfter(list, t){
+  for (var i = 0; i < list.length; i++){ if (list[i] >= t) return list[i]; }
+  return null;
+}
+function nextAfter(list, t, n){
+  var out = [];
+  for (var i = 0; i < list.length && out.length < n; i++){ if (list[i] > t) out.push(list[i]); }
+  return out;
+}
+
+function evaluate(o, st){
+  var r = { opt: o, board: st.ready + o.access };
+  var b;
+
+  if (o.kind === "train"){
+    if (o.deps){
+      b = firstAtOrAfter(o.deps, r.board);
+      if (b === null){ r.miss = true; r.last = o.last; r.gap = r.board - o.last; return r; }
+    } else {
+      if (r.board > o.last){ r.miss = true; r.last = o.last; r.gap = r.board - o.last; return r; }
+      b = Math.max(r.board, o.first) + o.wait;
+    }
+    r.dep = Math.round(b); r.arr = r.dep + o.travel; r.fare = o.fare;
+    return r;
+  }
+
+  if (o.kind === "bus"){
+    b = firstAtOrAfter(o.deps, r.board);
+    if (b === null || b - r.board > 480){ r.miss = true; r.last = o.deps[o.deps.length - 1]; r.gap = null; return r; }
+    if (b - r.board >= 0 && b - r.board <= 480 && b > r.board + 1 && r.board > o.deps[o.deps.length - 1]){
+      r.miss = true; r.last = o.deps[o.deps.length - 1]; r.gap = null; return r; }
+    r.dep = b; r.arr = b + o.travel[st.term === 2 ? 2 : 1]; r.fare = o.fare;
+    r.next = nextAfter(o.deps, b, 2);
+    return r;
+  }
+
+  if (o.kind === "limo"){
+    if (r.board > o.last){ r.miss = true; r.last = o.last; r.gap = r.board - o.last; return r; }
+    r.dep = Math.round(r.board + o.wait); r.arr = r.dep + o.travel; r.fare = o.fare;
+    return r;
+  }
+
+  if (o.kind === "combo"){
+    if (r.board > o.last){ r.miss = true; r.last = o.last; r.gap = r.board - o.last; return r; }
+    var tDep = Math.max(r.board, o.first) + o.wait;
+    var trainArr = Math.round(tDep) + o.trainTravel;
+    var cabAt = trainArr + 3;
+    var cabBand = band(cabAt);
+    var cabFare = taxiMeter(o.taxiKm, cabBand);
+    r.dep = Math.round(tDep); r.trainArr = trainArr;
+    r.cabBand = cabBand; r.cabFare = cabFare;
+    r.arr = cabAt + o.taxiDrive;
+    r.fare = o.trainFare + cabFare;
+    return r;
+  }
+
+  if (o.kind === "taxi"){
+    r.dep = Math.round(st.ready + o.access);
+    r.band = band(r.dep);
+    r.meter = taxiMeter(o.km, r.band);
+    r.fare = r.meter + o.toll;
+    r.arr = r.dep + o.drive;
+    return r;
+  }
+
+  if (o.kind === "intl"){
+    r.dep = Math.round(st.ready + o.access);
+    r.fare = o.fare;
+    r.arr = r.dep + o.drive;
+    return r;
+  }
+  return r;
+}
+
+function runModel(zoneKey, term, landing, who, bags){
+  var st = { zone: zoneKey, term: term, landing: landing, who: who, bags: bags };
+  var p = processing(st);
+  st.proc = p;
+  st.ready = landing + p.total;
+  var opts = optionsFor(zoneKey, term);
+  var rows = opts.map(function(o){ return evaluate(o, st); });
+  return { state: st, rows: rows };
+}
+/*MODEL-END*/
+
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function fmtTime(v){
+    var mm = ((v % 1440) + 1440) % 1440;
+    var s = pad(Math.floor(mm / 60)) + ":" + pad(mm % 60);
+    return v >= 1440 ? s + "<sup>+1</sup>" : s;
+  }
+  function fmtWon(n){ return "₩" + Math.round(n).toLocaleString("en-US"); }
+  function dur(min){
+    min = Math.max(0, Math.round(min));
+    var h = Math.floor(min / 60), m = min % 60;
+    if (!h) return m + " min";
+    return h + " h" + (m ? " " + m + " min" : "");
+  }
+  function radio(name){
+    var list = document.getElementsByName(name);
+    for (var i = 0; i < list.length; i++){ if (list[i].checked) return list[i].value; }
+    return null;
+  }
+
+  function readState(){
+    var t = $("land").value || "23:00";
+    var land = toMin(t);
+    if ($("nextday").checked) land += 1440;
+    return {
+      zone: $("zone").value,
+      term: +radio("term"),
+      landing: land,
+      who: radio("who"),
+      bags: +radio("bags")
+    };
+  }
+
+  var host = $("rows");
+
+  function detailFor(r, st){
+    var o = r.opt, t = st.term;
+    if (r.miss){
+      if (r.gap === null || r.gap === undefined){
+        return "Not running at this hour — the night buses start again at 23:40";
+      }
+      return "Last one left at " + fmtTime(r.last) + " — you would be " + dur(r.gap) + " late";
+    }
+    if (o.kind === "train"){
+      return (o.deps ? "boards " : "boards about ") + fmtTime(r.dep) + " · " + (o.deps ? o.travel : o.travel) +
+        " min ride to " + o.to + (o.deps ? " · every 30–40 min" : " · every 7–8 min");
+    }
+    if (o.kind === "bus"){
+      var nx = r.next && r.next.length ? " · next " + r.next.map(fmtTime).join(", ") : "";
+      return "departs " + fmtTime(r.dep) + " → " + o.to + nx;
+    }
+    if (o.kind === "limo"){
+      return "departs about " + fmtTime(r.dep) + " → " + o.to + " · last bus " + fmtTime(o.last);
+    }
+    if (o.kind === "combo"){
+      return "train " + fmtTime(r.dep) + " → Seoul Station " + fmtTime(r.trainArr) + " · then a " + o.taxiDrive +
+        " min taxi (" + fmtWon(r.cabFare) + (r.cabBand ? " at the " + r.cabBand + "% night rate" : "") + ")";
+    }
+    if (o.kind === "taxi"){
+      return "from the rank at " + fmtTime(r.dep) + " · " + o.drive + " min drive · " +
+        (r.band ? r.band + "% night surcharge" : "no surcharge") + " · toll ₩3,200 included";
+    }
+    return "fixed price agreed before you get in · about " + o.drive + " min";
+  }
+
+  function render(){
+    var st = readState();
+    var m = runModel(st.zone, st.term, st.landing, st.who, st.bags);
+    var s = m.state, rows = m.rows;
+
+    var avail = rows.filter(function(r){ return !r.miss; });
+    var missed = rows.filter(function(r){ return r.miss; });
+    avail.sort(function(a, b){ return a.arr - b.arr; });
+    missed.sort(function(a, b){ return a.last - b.last; });
+
+    var fast = avail[0];
+    var cheap = avail.slice().sort(function(a, b){ return a.fare - b.fare; })[0];
+
+    // headline
+    if (fast){
+      $("winName").innerHTML = fast.opt.name + " — " + fmtTime(fast.arr) +
+        (fast.opt.kind === "train" || fast.opt.kind === "limo" || fast.opt.kind === "bus" ? "" : "");
+    } else {
+      $("winName").innerHTML = "Only taxis at this hour";
+    }
+
+    var z = ZONES[st.zone];
+    var bits = [];
+    bits.push("You should be in the arrivals hall about <b>" + fmtTime(s.ready) + "</b> (" +
+      dur(s.proc.total) + " after landing: 15 min off the plane, " + s.proc.imm + " min immigration" +
+      (s.proc.bag ? ", 22 min bags" : ", cabin bag only") +
+      (s.proc.peak ? ", " + s.proc.peak + " min peak-hour queue" : "") + ").");
+
+    if (availableNote(rows, st)) bits.push(availableNote(rows, st));
+    if (cheap && fast && cheap.opt.name !== fast.opt.name){
+      bits.push("Cheapest still running: <b>" + cheap.opt.name + "</b> at " + fmtWon(cheap.fare) +
+        ", which gets you to " + z.point + " at " + fmtTime(cheap.arr) + ".");
+    }
+    var taxiRow = rows.filter(function(r){ return r.opt.kind === "taxi"; })[0];
+    if (taxiRow) bits.push("A metered taxi at that hour is " + fmtWon(taxiRow.fare) +
+      " and takes " + dur(taxiRow.opt.drive) + ".");
+    $("winSaving").innerHTML = bits.join(" ");
+
+    // narrative
+    var lastTrain = rows.filter(function(r){ return r.opt.name === "AREX all-stop train"; })[0];
+    var lastExp = rows.filter(function(r){ return r.opt.name === "AREX express train"; })[0];
+    var lastLimo = rows.filter(function(r){ return r.opt.kind === "limo"; })[0];
+    var nb = rows.filter(function(r){ return r.opt.kind === "bus"; })[0];
+    var story = [];
+    if (lastExp && lastExp.miss) story.push("The express train finished at " + fmtTime(lastExp.last) + ".");
+    if (lastLimo && lastLimo.miss) story.push("The last limousine went at " + fmtTime(lastLimo.last) + ".");
+    if (lastTrain && lastTrain.miss) story.push("The last train to Seoul left at " + fmtTime(lastTrain.last) + ".");
+    if (nb && !nb.miss && story.length) story.push("The night bus is what is left, and it is the last cheap way in.");
+    else if (nb && nb.miss) story.push("Every night bus has gone too — the next one is after 03:20.");
+    $("combo").innerHTML = story.join(" ");
+
+    // rows
+    var html = "";
+    var all = avail.concat(missed);
+    for (var i = 0; i < all.length; i++){
+      var r = all[i], cls = "optrow", tags = "";
+      if (r === fast){ cls += " best"; tags += '<span class="tag on best">' + (r === cheap ? "Fastest · cheapest" : "Fastest") + '</span>'; }
+      else if (r === cheap){ cls += " plus"; tags += '<span class="tag on plus">Cheapest</span>'; }
+      if (r.miss) cls = "optrow miss";
+      html += '<div class="' + cls + '">' +
+        '<div class="optmain"><span class="name">' + r.opt.name + " " + tags +
+        "<small>" + detailFor(r, st) + " · " + r.opt.where + "</small></span>" +
+        '<span class="val">' + (r.miss ? "gone" : fmtWon(r.fare)) + "</span></div></div>";
+    }
+    host.innerHTML = html;
+
+    $("breakdown").innerHTML = "Fares are adult, one person, and exclude seat fees and luggage. " +
+      "Arrival times are estimates: a late flight, a slow queue or a full bus moves everything. " +
+      "Check the board at the arrivals hall before you commit.";
+  }
+
+  function availableNote(rows, st){
+    var nb = rows.filter(function(r){ return r.opt.kind === "bus" && !r.miss; })[0];
+    if (!nb) return "";
+    return "Next night bus: <b>" + nb.opt.name + "</b> at " + fmtTime(nb.dep) + " (" + fmtWon(nb.fare) + ").";
+  }
+
+  var form = $("calcForm");
+  form.addEventListener("input", render);
+  form.addEventListener("change", render);
+
+  $("land").addEventListener("input", function(){
+    var v = toMin(this.value || "23:00");
+    if (v < 360) $("nextday").checked = true;
+    else if (v >= 720) $("nextday").checked = false;
+  });
+
+  var btns = document.querySelectorAll(".presets button");
+  for (var i = 0; i < btns.length; i++){
+    btns[i].addEventListener("click", function(){
+      $("land").value = this.getAttribute("data-time");
+      $("nextday").checked = toMin($("land").value) < 360;
+      render();
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

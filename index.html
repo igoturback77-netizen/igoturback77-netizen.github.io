@@ -43,7 +43,8 @@
   .wrap{max-width:860px; margin:0 auto; padding:0 20px}
   header.top{border-bottom:1px solid var(--line); background:var(--card)}
   .topinner{max-width:860px; margin:0 auto; padding:22px 20px 20px}
-  .brandline{display:flex; align-items:center; gap:10px; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .toplink{margin-left:auto; font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
   .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
   h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
   .sub{color:var(--muted); margin:0; font-size:1rem}
@@ -181,7 +182,9 @@
 
 <header class="top">
   <div class="topinner">
-    <div class="brandline"><span class="dot"></span>Seoul transit tools · free, no sign-up</div>
+    <div class="brandline"><span class="dot"></span>Seoul transit tools · free, no sign-up
+      <a class="toplink" href="/incheon-airport-late-night-transport/">Airport last train &amp; night bus →</a>
+    </div>
     <h1>Seoul Transit Card Comparison (2026): all 6 cards, priced for your trip</h1>
     <p class="sub">Six cards work on Seoul subways and buses. Enter your trip and see what each one really costs — transport only, or transport plus payment, currency exchange and sightseeing.</p>
     <p class="stamp">Card fees and fares checked <strong>13 December 2026</strong> against Seoul Metropolitan Government notices, Tmoney, Lotte Card, WOWPASS, NAMANE, Discover Seoul Pass and Seoul Metro fare pages.</p>
@@ -581,7 +584,8 @@
 <footer>
   <div class="wrap">
     <p>Seoul Transit Card Comparison — free, no account, no tracking scripts, no ad networks. A few outbound links are affiliate links, labelled where they appear.</p>
-    <p>Page last updated 13 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+    <p>Also here: <a href="/incheon-airport-late-night-transport/">Incheon Airport late-night transport calculator</a> — which train, bus or taxi is still running when you land, and what it costs.</p>
+    <p>Page last updated 14 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
   </div>
 </footer>
 
