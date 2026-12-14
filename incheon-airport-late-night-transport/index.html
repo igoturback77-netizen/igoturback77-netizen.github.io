@@ -931,7 +931,7 @@ function runModel(zoneKey, term, landing, who, bags){
     }
     if (o.kind === "bus"){
       var nx = r.next && r.next.length ? " · next " + r.next.map(fmtTime).join(", ") : "";
-      return "departs " + fmtTime(r.dep) + " · to " + o.to + nx;
+      return "departs " + fmtTime(r.dep) + " · " + o.to + nx;
     }
     if (o.kind === "limo"){
       return "departs about " + fmtTime(r.dep) + " · last bus " + fmtTime(o.last) + " · drops at " + o.to;
@@ -1028,7 +1028,7 @@ function runModel(zoneKey, term, landing, who, bags){
     var hot = rows.filter(function(r){ return !r.miss; }).sort(function(a, b){ return a.arr - b.arr; })[0];
     var nb = rows.filter(function(r){ return r.opt.kind === "bus" && !r.miss; })[0];
     if (!nb || !hot || hot !== nb) return "";
-    return "Next night bus: <b>" + nb.opt.name + "</b> at " + fmtTime(nb.dep) + " (" + fmtWon(nb.fare) + ").";
+    return "The next night bus is <b>" + nb.opt.name.replace("Night bus ", "") + "</b> at " + fmtTime(nb.dep) + " (" + fmtWon(nb.fare) + ").";
   }
 
   var form = $("calcForm");
