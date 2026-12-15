@@ -836,7 +836,6 @@
 
     $("verdict").textContent = s.eligible && s.store !== "dutyfree" && a >= MIN ? "Refund on this receipt" : "Your refund";
     $("refundLine").innerHTML = head + "<small>" + (sub ? escapeHtml(sub) : "") + "</small>";
-    $("savings").innerHTML = "";
     $("verdictText").textContent = text;
     $("bandNote").textContent = note;
 
