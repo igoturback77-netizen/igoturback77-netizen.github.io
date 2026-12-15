@@ -1,11 +1,14 @@
 # Seoul travel tools (2026)
 
-Two static pages, no build step, no third-party requests.
+Three static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
-  Calculator** (page 2, at the bottom of this file): which train, limousine, night bus or taxi is
-  still running when a flight lands late, and what it costs.
+  Calculator** (page 2): which train, limousine, night bus or taxi is still running when a flight
+  lands late, and what it costs.
+- `korea-tax-refund-calculator/index.html` — **Korea Tax Refund Calculator** (page 3, at the bottom
+  of this file): what a tax-free receipt actually pays back, which cap applies, and whether customs
+  must see the goods.
 
 ---
 
@@ -22,7 +25,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — two URLs, the root and the airport page.
+- `sitemap.xml` — three URLs, the root and the two tool pages.
 
 ## Affiliate links
 
@@ -141,3 +144,63 @@ are not sold there), 74292 (SKT eSIM with a free T-money card) and 86208 (WOWPAS
 Activity 121308 was opened in the browser on 14 December 2026 with `?aid=147870`; the page loads and
 the URL becomes `...?aid=147870&...&utm_campaign=147870`, so the tracking is live. The links never
 feed the model: every figure comes from the official sources listed on the page.
+
+---
+
+# Page 3 — Korea Tax Refund Calculator (2026)
+
+`korea-tax-refund-calculator/index.html`, live at
+https://igoturback77-netizen.github.io/korea-tax-refund-calculator/
+
+One question: **how much of the VAT on this receipt do I actually get back, and what do I have to
+do to get it?** Inputs are the receipt total (with quick picks), how many receipts at that amount,
+where you are shopping (beauty/road shops, department store or hypermarket, Daiso/convenience/small
+shop, duty-free), how you want the money (till, city desk, airport), instant refunds already taken
+this trip, checked-bag or not, and whether you are staying under six months.
+
+Output: the refund in won and an approximate USD figure, the effective share of the receipt,
+whether the tax can come off at the till, how much of the ₩5,000,000 instant cap is used, whether
+customs must see the goods, the gap to the next better band, and the route-specific procedure.
+Pressing a quick pick or changing any control recalculates immediately.
+
+## Data used (verified 15 December 2026)
+
+| Item | Figure | Source |
+| --- | --- | --- |
+| Minimum purchase | ₩15,000 per receipt, tax included (from 1 Jan 2024; ₩30,000 before) | Special Cases Regulations, Enforcement Rule Art. 2(1); KTO guide |
+| Instant refund per purchase | Under ₩1,000,000 — exactly ₩1,000,000 does not qualify | Art. 6(2)1 |
+| Instant refund per entry | ₩5,000,000 or less in total | Art. 6(2)2 |
+| City refund desk | ₩15,000–₩6,000,000 per slip; passport, slip, international credit card; 110% card hold, customs within 25 days (GTF) / 21 days (Global Blue) | KTO; GTF, NICE |
+| Airport refund | No purchase limit; collection 07:00–22:00 T1 gate 28, 07:00–21:30 T2 gates 250/253; kiosks 24h | Incheon Airport 내국세환급 |
+| Customs check | When the refund on one slip is ₩75,000 or more — goods unopened, before security | Incheon Airport, KTO |
+| Refund bands | Global Tax Free table: 80 bands from ₩15,000 (₩1,000) to ₩5,999,999 (₩480,000); ₩6,000,000+ = 90% of VAT floored to ₩100 | Global Tax Free 환급요율표 (24 Aug 2026 version) |
+| Cosmetic surgery refund | Ended with treatment supplied by 31 Dec 2025; restoration bill not in the 2 Dec 2026 amendments | 조세특례제한법 제107조의3 |
+| Cruise passengers | Instant and city refunds available from 6 April 2026 | Korea Customs Service, 3 Apr 2026 |
+| USD reference | ₩1,324.77 per US$1, 15 December 2026 | exchangerate-api.com |
+
+## Model
+
+- `refundFor(amount)`: the 80-band table by lower bound; at or above ₩6,000,000 the refund is
+  `floor(amount / 11 × 0.9 / 100) × 100` — 90% of the VAT inside the price, because VAT is 1/11 of a
+  tax-inclusive total.
+- Instant eligibility: `amount < 1,000,000` **and** `prior + amount ≤ 5,000,000` **and** the store
+  type usually offers it (beauty and department stores yes, Daiso/convenience no). Failure names
+  which of the three tests failed and redirects to the city desk or the airport.
+- Custom check flag: `refund ≥ 75,000` on the slip.
+- Multi-receipt: refund × count, how many receipts still fit inside the ₩5,000,000 instant cap, and
+  — where combining them keeps the total under ₩1,000,000 — the refund on one combined receipt
+  against the split total.
+- Next-band note: the next band's starting receipt, its refund and the gain, so a receipt sitting
+  ₩1 below a line shows what the line is worth.
+- Not modelled: individual consumption tax items, per-shop exclusions from the refundable total,
+  other operators' tables, card-refund fees and exchange spreads.
+
+## Affiliate links
+
+Four, all labelled `rel="sponsored noopener noreferrer"` with a disclosure in the "Before you fly
+back" section: Klook activity 1163 (AREX express — time for the customs desk), 86208 (WOWPASS), 74292
+(SKT eSIM) each with `?aid=147870`, and KKday product 121499 (CHECK iN SEOUL card with a data eSIM)
+with `?cid=28807`. None of them is a refund service and none feeds the calculator: every refund
+figure comes from the operator table and the regulation.
+
+Deployed with GitHub Pages from the `main` branch root.

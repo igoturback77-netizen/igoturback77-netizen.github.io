@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Tax Refund Calculator 2026: How Much You Get Back</title>
+<meta name="description" content="Free 2026 Korea tax refund calculator: enter one receipt and see the exact refund from the operator's band table, whether instant refund at the till is allowed, whether customs must check the goods, and what to do at Incheon Airport — with the ₩15,000 minimum, the ₩1,000,000 and ₩5,000,000 instant-refund caps, and the 2026 rule changes.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-tax-refund-calculator/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Korea Tax Refund Calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Tax Refund Calculator 2026: How Much You Get Back">
+<meta property="og:description" content="₩100,000 on one receipt pays ₩7,000 back; ₩1,000,000 pays ₩75,000. Enter your receipt and see the refund, the limits and the customs step.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-tax-refund-calculator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b5c6b">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0b5c6b; --brand-soft:#e6f2f4; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --tie:#94a3b8; --tie-soft:#f1f5f9;
+    --warn:#8a5a00; --warn-soft:#fdf6e3; --plus:#7c3aed; --plus-soft:#f3e8ff;
+    --stop:#b3261e; --stop-soft:#fdecea;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#5fc9da; --brand-soft:#122a30; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --tie:#7b8798; --tie-soft:#1a222b;
+      --warn:#e8c07a; --warn-soft:#2a2415; --plus:#c4a6ff; --plus-soft:#241a33;
+      --stop:#ff9b90; --stop-soft:#2a1715;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:16px}
+  .field > label, .grouplabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  input[type="range"]{width:100%; accent-color:var(--brand); margin:2px 0 0}
+  .rangeval{display:flex; justify-content:space-between; font-size:.8rem; color:var(--muted); margin-top:-2px}
+  .rangebig{font-variant-numeric:tabular-nums; font-weight:700; color:var(--ink)}
+  .radios{display:flex; gap:8px; flex-wrap:wrap}
+  .radios.stack{display:grid; gap:7px}
+  .radios label{
+    display:flex; align-items:center; gap:7px; font-size:.88rem; border:1px solid var(--line);
+    padding:8px 11px; border-radius:10px; cursor:pointer; background:transparent
+  }
+  .radios.stack label{align-items:flex-start; line-height:1.4}
+  .radios input{accent-color:var(--brand); margin:0}
+  .radios.stack input{margin:2px 0 0}
+  .presets{display:flex; gap:6px; align-items:center; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:8px}
+  .presets button{
+    font:inherit; font-size:.78rem; padding:3px 9px; border-radius:999px; cursor:pointer;
+    border:1px solid var(--line); background:transparent; color:var(--brand); font-weight:600
+  }
+  .checks{display:grid; gap:8px}
+  .checks label{display:flex; gap:9px; align-items:flex-start; font-size:.86rem; line-height:1.4; cursor:pointer}
+  .checks input{margin:3px 0 0; accent-color:var(--brand)}
+  .results{border-top:1px solid var(--line); background:var(--brand-soft); padding:20px}
+  @media (min-width:701px){ .results{border-top:0; border-left:1px solid var(--line)} }
+  .verdict{font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--brand); margin-bottom:6px}
+  .win{font-size:1.62rem; font-weight:700; letter-spacing:-.02em; margin:0 0 4px; line-height:1.2}
+  .win small{display:block; font-size:.78rem; letter-spacing:0; text-transform:none; color:var(--muted); font-weight:500; margin-top:4px}
+  .savings{font-size:.92rem; margin:0 0 12px}
+  .savings b{font-variant-numeric:tabular-nums}
+  .combo{
+    font-size:.86rem; margin:0 0 14px; padding:10px 12px; border-radius:10px;
+    background:var(--card); border:1px solid var(--line); color:var(--ink)
+  }
+  .combo:empty{display:none}
+  .optrow{padding:9px 0; border-top:1px dashed var(--line)}
+  .optrow:first-of-type{border-top:0}
+  .optmain{display:flex; justify-content:space-between; align-items:baseline; gap:12px}
+  .optrow .name{font-weight:600; font-size:.9rem}
+  .optrow .name small{display:block; font-weight:400; color:var(--muted); font-size:.76rem; line-height:1.4; margin-top:2px}
+  .optrow .val{font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap; font-size:.95rem}
+  .optrow.best .val{color:var(--pass)}
+  .optrow.best .name{color:var(--pass)}
+  .optrow.miss .val{color:var(--stop)}
+  .optrow.miss .name{color:var(--stop)}
+  .tag{font-size:.62rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; padding:2px 6px; border-radius:6px; vertical-align:2px; display:none}
+  .tag.on{display:inline-block}
+  .tag.best{background:var(--pass-soft); color:var(--pass)}
+  .tag.plus{background:var(--plus-soft); color:var(--plus)}
+  .tag.stop{background:var(--stop-soft); color:var(--stop)}
+  .note{font-size:.8rem; color:var(--muted); margin-top:14px}
+  .note:empty{display:none}
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  table{border-collapse:collapse; width:100%; font-size:.9rem; min-width:540px}
+  caption{text-align:left; padding:14px 16px 0; color:var(--muted); font-size:.82rem}
+  th,td{padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top}
+  thead th{background:var(--cash-soft); font-size:.78rem; letter-spacing:.03em; text-transform:uppercase; color:var(--muted); font-weight:700; white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .mono{font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:600}
+  .yes{color:var(--pass); font-weight:600}
+  .no{color:var(--cash); opacity:.8}
+  .low{background:var(--warn-soft)}
+  .edge{background:var(--pass-soft)}
+  .legend{display:flex; gap:16px; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:10px}
+  .legend span{display:inline-flex; align-items:center; gap:6px}
+  .sw{width:11px; height:11px; border-radius:3px; display:inline-block}
+  details{border:1px solid var(--line); border-radius:12px; background:var(--card); margin:0 0 10px; padding:0 16px}
+  details[open]{box-shadow:var(--shadow)}
+  summary{cursor:pointer; font-weight:600; padding:14px 0; list-style:none; position:relative; padding-right:26px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; position:absolute; right:2px; top:12px; color:var(--muted); font-weight:400; font-size:1.2rem}
+  details[open] summary::after{content:"–"}
+  details .body{padding:0 0 14px; font-size:.94rem}
+  details .body p:last-child{margin-bottom:0}
+  .addons{border:1px dashed var(--line); border-radius:var(--radius); padding:18px 20px; background:var(--card)}
+  .addons h2{font-size:1.05rem; margin-bottom:6px}
+  .addons p{font-size:.9rem; color:var(--muted); margin-bottom:10px}
+  .addons p.disclosure{color:var(--ink); font-size:.86rem; background:var(--brand-soft); border-radius:10px; padding:10px 12px}
+  ul.partner{list-style:none; padding:0; margin:0 0 4px; display:grid; gap:10px}
+  ul.partner li{border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:0}
+  ul.partner a{font-weight:600; font-size:.95rem}
+  ul.partner span{display:block; color:var(--muted); font-size:.82rem; line-height:1.45; margin-top:3px}
+  .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; margin-bottom:12px}
+  .callout strong{color:var(--warn)}
+  .callout.stop{background:var(--stop-soft)}
+  .callout.stop strong{color:var(--stop)}
+  ol.steps{counter-reset:s; list-style:none; padding:0; margin:0 0 12px}
+  ol.steps li{counter-increment:s; position:relative; padding:0 0 14px 38px; font-size:.95rem}
+  ol.steps li::before{
+    content:counter(s); position:absolute; left:0; top:1px; width:25px; height:25px; border-radius:50%;
+    background:var(--brand-soft); color:var(--brand); font-size:.8rem; font-weight:700;
+    display:flex; align-items:center; justify-content:center
+  }
+  ol.steps li b{display:block}
+  ul.src{font-size:.88rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:7px}
+  ul.plain{padding-left:18px; font-size:.94rem}
+  ul.plain li{margin-bottom:8px}
+  .related{display:grid; gap:10px; grid-template-columns:1fr 1fr}
+  @media (max-width:620px){ .related{grid-template-columns:1fr} }
+  .related a{
+    display:block; text-decoration:none; color:inherit; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; padding:14px 16px
+  }
+  .related a strong{display:block; color:var(--brand); font-size:.98rem; margin-bottom:3px}
+  .related a span{display:block; font-size:.84rem; color:var(--muted); line-height:1.45}
+  footer{border-top:1px solid var(--line); margin-top:10px; padding:22px 0 40px; color:var(--muted); font-size:.82rem}
+  footer p{margin:0 0 6px}
+  sup{font-size:.62em; opacity:.7}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topinner">
+    <div class="brandline"><span class="dot"></span>Seoul travel tools · free, no sign-up
+      <span class="topnav">
+        <a class="toplink" href="/incheon-airport-late-night-transport/">Airport night transport →</a>
+        <a class="toplink" href="/">Transit cards →</a>
+      </span>
+    </div>
+    <h1>Korea tax refund calculator (2026): how much of the VAT you actually get back</h1>
+    <p class="sub">Korea's VAT is 10%, but the refund is not 10%. It comes from a stepped table that pays roughly 3% to 8% of the receipt, and two caps decide whether the shop can hand it over at the till. Enter one receipt and see the exact figure, the limit you are up against, and whether customs has to look at the goods.</p>
+    <p class="stamp">Rules checked <strong>15 December 2026</strong> against the Foreign Tourist VAT and ICT Special Cases Regulations in force since 2 January 2026, Korea Tourism Organization's tax refund guide, Incheon Airport's own refund pages, the Korea Customs Service and Global Tax Free's published refund rate table.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="answer" aria-labelledby="short-answer">
+    <h2 id="short-answer">Short answer</h2>
+    <p>Spend <b>₩15,000 or more on a single receipt</b> at a shop showing a <b>Tax Free</b> or <b>Tax Refund</b> sign, show your passport when you pay, and carry the goods out of Korea <b>unopened within three months</b>. That is the whole test. What comes back is set by a stepped table, not by the 10% rate: <b>₩30,000 pays ₩2,000</b>, <b>₩100,000 pays ₩7,000</b>, <b>₩300,000 pays ₩19,000</b> and <b>₩1,000,000 pays ₩75,000</b> — between about 3% and 8% of what you spent, rising as the receipt grows.</p>
+    <p>If the receipt is <b>under ₩1,000,000</b> and your instant refunds since you entered Korea add up to <b>₩5,000,000 or less</b>, most beauty stores and department stores can take the tax off at the till, and you have nothing left to claim. A receipt of exactly ₩1,000,000 does <em>not</em> qualify. Otherwise you pay full price, keep the refund slip, and collect it either at a <b>city refund desk before you fly</b> (up to ₩6,000,000 a slip, with your credit card held as a guarantee) or at <b>Incheon Airport</b> after security — kiosks run 24 hours, staffed counters close at <b>22:00 at T1 and 21:30 at T2</b>.</p>
+    <p>Where the refund on one slip is <b>₩75,000 or more</b>, customs has to see the goods — still unopened, in your hand luggage or tagged as checked baggage — <b>before</b> you go through security. Two 2026 facts to know before you shop: the <b>VAT refund for cosmetic and plastic-surgery treatments ended on 31 December 2025</b>, so a 2026 treatment gets nothing back; and <b>cruise passengers can use instant and city refunds too</b>, since 6 April 2026.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-title">
+    <div class="calc-head">
+      <h2 id="calc-title">Calculator: refund on your receipt</h2>
+      <p>One receipt at a time, because every limit and every band is counted per receipt. The refund amounts come from the operator's published 80-band table; the caps and the customs threshold come from the regulation.</p>
+    </div>
+    <div class="calc-body">
+      <form class="controls" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="amount">Receipt total, tax included <span class="rangebig" id="amountOut">₩100,000</span></label>
+          <input type="number" id="amount" min="0" max="20000000" step="1000" value="100000" inputmode="numeric">
+          <div class="presets">Try:
+            <button type="button" data-amt="12000">₩12,000</button>
+            <button type="button" data-amt="30000">₩30,000</button>
+            <button type="button" data-amt="50000">₩50,000</button>
+            <button type="button" data-amt="100000">₩100,000</button>
+            <button type="button" data-amt="300000">₩300,000</button>
+            <button type="button" data-amt="1200000">₩1.2M</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="count">Receipts like this <span class="rangebig" id="countOut">1</span></label>
+          <input type="range" id="count" min="1" max="10" step="1" value="1">
+          <div class="rangeval"><span>1</span><span>10</span></div>
+          <span class="hint">Each receipt is counted separately for the ₩15,000 minimum and the bands — but the ₩5,000,000 instant-refund cap counts them all together.</span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Where you are shopping</span>
+          <div class="radios stack" role="radiogroup" aria-label="Where you are shopping">
+            <label><input type="radio" name="store" value="beauty" checked> <span>Olive Young, cosmetics, beauty and fashion road shops</span></label>
+            <label><input type="radio" name="store" value="dept"> <span>Department store, outlet or hypermarket</span></label>
+            <label><input type="radio" name="store" value="daiso"> <span>Daiso, convenience store or a small local shop</span></label>
+            <label><input type="radio" name="store" value="dutyfree"> <span>Duty-free shop (airport or city)</span></label>
+          </div>
+          <span class="hint">Whether the tax comes off at the till is decided branch by branch, not by brand. 456 of the 468 Olive Young tax-refund branches do it on the spot; almost every Daiso branch only issues a refund form.</span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">How you want the money</span>
+          <div class="radios stack" role="radiogroup" aria-label="How you want the money">
+            <label><input type="radio" name="claim" value="instant" checked> <span>At the till — instant refund, tax taken off the bill</span></label>
+            <label><input type="radio" name="claim" value="city"> <span>City refund desk before I fly</span></label>
+            <label><input type="radio" name="claim" value="airport"> <span>Incheon Airport kiosk or counter, on the way out</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="prior">Instant refunds already taken this trip <span class="rangebig" id="priorOut">₩0</span></label>
+          <input type="number" id="prior" min="0" max="20000000" step="10000" value="0" inputmode="numeric">
+          <span class="hint">Counted from the day you entered Korea, and only instant refunds — airport and city-counter claims do not use up the ₩5,000,000.</span>
+        </div>
+
+        <div class="field" style="margin-bottom:10px">
+          <div class="checks">
+            <label><input type="checkbox" id="bags"> <span>The goods will be in my checked luggage</span></label>
+            <label><input type="checkbox" id="eligible" checked> <span>I am staying under 6 months and not working in Korea</span></label>
+          </div>
+        </div>
+      </form>
+
+      <div class="results" aria-live="polite">
+        <div class="verdict" id="verdict">Refund on this receipt</div>
+        <p class="win" id="refundLine">₩7,000<small>7.0% of ₩100,000</small></p>
+        <p class="savings" id="refundSub"></p>
+        <p class="combo" id="verdictText"></p>
+        <div id="statusRows"></div>
+        <p class="note" id="bandNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bands">
+    <h2 id="bands">What each receipt pays back</h2>
+    <p>The table below is Global Tax Free's published refund rate table, the one its member shops price against. It is stepped, not a percentage: 1 won over a band line can pay ₩2,000 more, and a receipt just under a line is the worst deal in the shop.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Refund per receipt, December 2026. Receipt totals include VAT; the share column is the refund divided by the receipt.</caption>
+        <thead>
+          <tr><th scope="col">Receipt</th><th scope="col" class="num">Refund</th><th scope="col" class="num">Share</th><th scope="col">What it means</th></tr>
+        </thead>
+        <tbody id="bandTable">
+          <tr><td>Under ₩15,000</td><td class="num">₩0</td><td class="num">0%</td><td>Below the minimum — nothing to claim</td></tr>
+          <tr class="low"><td>₩15,000 – ₩29,999</td><td class="num">₩1,000</td><td class="num">3.4–6.7%</td><td>The minimum that qualifies, and the weakest band</td></tr>
+          <tr class="edge"><td>₩30,000 – ₩49,999</td><td class="num">₩2,000</td><td class="num">4.0–6.7%</td><td>₩30,000 doubles it — one more item often pays</td></tr>
+          <tr class="low"><td>₩50,000 – ₩74,999</td><td class="num">₩3,000</td><td class="num">4.0–6.0%</td><td>₩74,000 pays less than ₩75,000 by ₩2,000</td></tr>
+          <tr class="edge"><td>₩75,000 – ₩99,999</td><td class="num">₩5,000</td><td class="num">5.0–6.7%</td><td>First strong band</td></tr>
+          <tr><td>₩100,000 – ₩124,999</td><td class="num">₩7,000</td><td class="num">5.6–7.0%</td><td>A typical Olive Young or cosmetics haul</td></tr>
+          <tr><td>₩150,000 – ₩174,999</td><td class="num">₩9,000</td><td class="num">5.1–6.0%</td><td></td></tr>
+          <tr><td>₩200,000 – ₩224,999</td><td class="num">₩12,000</td><td class="num">5.3–6.0%</td><td>The rate dips back below the ₩100,000 band</td></tr>
+          <tr><td>₩300,000 – ₩324,999</td><td class="num">₩19,000</td><td class="num">5.8–6.3%</td><td></td></tr>
+          <tr><td>₩500,000 – ₩549,999</td><td class="num">₩35,000</td><td class="num">6.4–7.0%</td><td></td></tr>
+          <tr><td>₩750,000 – ₩799,999</td><td class="num">₩53,000</td><td class="num">6.6–7.1%</td><td></td></tr>
+          <tr class="edge"><td>₩1,000,000 – ₩1,099,999</td><td class="num">₩75,000</td><td class="num">6.8–7.5%</td><td>Last band inside the instant-refund cap; at this refund customs must see the goods</td></tr>
+          <tr><td>₩1,200,000 – ₩1,299,999</td><td class="num">₩90,000</td><td class="num">6.9–7.5%</td><td></td></tr>
+          <tr><td>₩2,000,000 – ₩2,099,999</td><td class="num">₩150,000</td><td class="num">7.1–7.5%</td><td></td></tr>
+          <tr><td>₩3,000,000 – ₩3,099,999</td><td class="num">₩225,000</td><td class="num">7.3–7.5%</td><td></td></tr>
+          <tr><td>₩5,000,000 – ₩5,099,999</td><td class="num">₩390,000</td><td class="num">7.6–7.8%</td><td>Near the top of the table</td></tr>
+          <tr><td>₩6,000,000 and over</td><td class="num">90% of the VAT</td><td class="num">≈8.2%</td><td>No band above this: 90% of the tax inside the price, rounded down to ₩100</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Other operators — Global Blue, Easy Tax Refund, NICE, CubeRefund — publish their own tables and can differ by a few thousand won on the same receipt. Your slip shows which operator handles it. The government sets the limits; the operator sets the table.</p>
+
+    <details>
+      <summary>The full 80-band table</summary>
+      <div class="body">
+        <p>Every band, from the ₩15,000 minimum to ₩6,000,000. Refunds are the operator's figure for one receipt, VAT included.</p>
+        <div class="tablewrap">
+          <table id="fullBandTable">
+            <caption>Global Tax Free refund rate table, as published for its member shops (version of 24 August 2026).</caption>
+          </table>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <section aria-labelledby="ways">
+    <h2 id="ways">Three ways to get it back — and what each one costs you</h2>
+    <p>The amount is the same table in all three. What changes is when the money arrives, what you have to do before departure, and what can go wrong.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Refund routes in 2026. Limits are per receipt unless stated.</caption>
+        <thead>
+          <tr><th scope="col">Route</th><th scope="col">Money arrives</th><th scope="col">Limits</th><th scope="col">What you need</th><th scope="col">The catch</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Instant refund at the till</strong><br><span class="no">Tax taken off the bill</span></td>
+            <td>Before you pay</td>
+            <td>₩15,000 or more and <b>under ₩1,000,000</b>; <b>₩5,000,000</b> or less of instant refunds since you entered Korea</td>
+            <td>Your physical passport — a photo of it is not enough</td>
+            <td>The branch must offer it; some stores exclude hygiene products, shopping bags or dried fruit from the refundable total. Keep the goods unopened anyway.</td>
+          </tr>
+          <tr>
+            <td><strong>City refund desk</strong><br><span class="no">Downtown, before you fly</span></td>
+            <td>Same day, in cash or to a card</td>
+            <td>₩15,000 to <b>₩6,000,000</b> a slip. No trip total.</td>
+            <td>Passport, refund slip, and an international credit card</td>
+            <td>Only your operator's own desk can pay your slip; a 110% card hold (GTF) and customs must confirm the export within <b>25 days</b> (GTF) or <b>21 days</b> (Global Blue) or the hold is charged</td>
+          </tr>
+          <tr>
+            <td><strong>Incheon Airport kiosk or counter</strong><br><span class="no">After security, on the way out</span></td>
+            <td>At departure</td>
+            <td>No purchase limit</td>
+            <td>Passport, slip, goods</td>
+            <td>Kiosk first, before security; if the refund is ₩75,000 or more, customs must see the goods. Counters close at 22:00 (T1) and 21:30 (T2).</td>
+          </tr>
+          <tr>
+            <td><strong>Mailbox at a port</strong><br><span class="no">No staffed counter</span></td>
+            <td>Weeks later, by card</td>
+            <td>No purchase limit</td>
+            <td>Customs-stamped slip, your card details written on it</td>
+            <td>Slow — one to two months — and a slip posted without the customs stamp is worth nothing</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">A refund claim is not the only way to buy tax-free: a duty-free shop sells at a price that never included the tax, but only to people who are flying out, and those purchases cannot be claimed again.</p>
+  </section>
+
+  <section aria-labelledby="rules">
+    <h2 id="rules">The rules that decide your refund</h2>
+    <ul class="plain">
+      <li><strong>Who.</strong> A non-resident foreign visitor staying under six months and not earning income in Korea. Overseas Koreans who lived abroad two years or more and stay under three months also qualify. Not eligible: anyone staying six months or more, people working in Korea, diplomats, UN and US Forces personnel, purchases in a company's name, and purchases made by an agent on your behalf.</li>
+      <li><strong>Minimum.</strong> ₩15,000 or more per receipt, tax included. Small receipts from three shops do not add up — each one must reach ₩15,000 on its own.</li>
+      <li><strong>Instant refund caps.</strong> Under ₩1,000,000 per receipt (exactly ₩1,000,000 does not qualify) and ₩5,000,000 or less in total instant refunds since you entered Korea.</li>
+      <li><strong>Time.</strong> The goods must leave Korea within three months of purchase. If you buy something, then stay past three months without exporting it, instant refunds stop applying to later purchases.</li>
+      <li><strong>Goods only, and new.</strong> Clothes, cosmetics, bags, electronics, ginseng and the like. Excluded: tobacco, firearms, swords and explosives, designated cultural and natural heritage, addictive medicines, goods banned from import or export, opened or used items, duty-free purchases, and services customs cannot verify — cooked food, massage and the like.</li>
+      <li><strong>The slip, not the receipt.</strong> Ask for the refund document (물품판매확인서) at the till. A tax receipt alone cannot be claimed, and an incomplete slip can be refused.</li>
+      <li><strong>Never split one item.</strong> Asking a shop to divide one item's price across two slips to stay under a cap is grounds for the tax office to revoke that shop's tax-free designation. Splitting separate items into separate payments is a different thing — but it usually costs you money, because the bands are per receipt.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">What changed for 2026</h2>
+    <div class="callout stop"><strong>Cosmetic and plastic-surgery VAT refunds are gone.</strong> The special rule that refunded the 10% VAT on beauty treatments at registered clinics applied only to treatment supplied up to <strong>31 December 2025</strong>. A 2026 treatment gets nothing back, so treat a quoted VAT-inclusive price as the final price. A bill to restore the refund to 2029 was filed in August 2026 but was not part of the tax amendments passed on 2 December 2026; as of December 2026 the refund rate on treatment is zero.</div>
+    <div class="callout"><strong>Cruise passengers can now use instant and city refunds.</strong> From <strong>6 April 2026</strong> the Korea Customs Service connected cruise arrival records and passenger lists to the refund system, so cruise visitors — who enter under a shore-leave permit rather than a normal immigration check — can use the till and the city desks like any other visitor, and can be spared the customs queue.</div>
+    <p>The purchase limits themselves did <strong>not</strong> change. The doubling that took effect on 1 January 2024 — ₩500,000 to ₩1,000,000 per receipt, ₩2,500,000 to ₩5,000,000 per trip, and the minimum from ₩30,000 to ₩15,000 — still stands, and the 2026 tax revision bill left it alone. Guides quoting ₩30,000, ₩500,000 or ₩2,500,000 are running on 2023 information.</p>
+  </section>
+
+  <section aria-labelledby="airport">
+    <h2 id="airport">At Incheon Airport, in order</h2>
+    <ol class="steps">
+      <li><b>Tag your bag before you let it go.</b> If the refund goods are in a checked bag, tell the airline agent at check-in. They tag the bag and hand it back, and you take it to customs before it goes on the belt.</li>
+      <li><b>Kiosk in the departures hall, before security.</b> Scan your passport, then each slip barcode. T1 has kiosks on 3F near check-in counters E and J; T2 on 3F near F and G. The kiosk tells you whether customs wants to see anything.</li>
+      <li><b>Customs, only if flagged or if the refund is ₩75,000 or more.</b> Passport, slip, and the goods unopened. Then the oversized-bag belt next to customs for a tagged bag.</li>
+      <li><b>Security and immigration.</b> Nothing to declare at this point — the check is done.</li>
+      <li><b>Collect after security.</b> T1: gate 28, 07:00–22:00. T2: opposite gate 250 and near gate 253, 07:00–21:30. The kiosks never close.</li>
+      <li><b>Choose the currency.</b> Kiosks pay won cash, or Alipay and WeChat Pay. A staffed counter also pays US dollars, yuan and yen. A refund to your card is possible but carries an extra fee, so cash is worth more.</li>
+    </ol>
+    <p>Missing the customs check on the day is not always the end of it: with the slip still valid, a later trip can present the goods and claim on the way out. What you cannot do is put the goods in the hold and claim afterwards.</p>
+  </section>
+
+  <section aria-labelledby="desks">
+    <h2 id="desks">City refund desks in Seoul</h2>
+    <p>Downtown refunds are paid by the operator named on your slip, so the desk has to match. These are the staffed Global Tax Free desks, with the hours it publishes:</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Global Tax Free staffed desks, Seoul, December 2026. Kiosks in the same areas run longer hours.</caption>
+        <thead><tr><th scope="col">Desk</th><th scope="col">Area</th><th scope="col">Hours</th></tr></thead>
+        <tbody>
+          <tr><td>Lotte Department Store main store, 1F</td><td>Myeongdong</td><td class="mono">10:30 – 20:00</td></tr>
+          <tr><td>Shinsegae Department Store main store, 13F</td><td>Myeongdong</td><td class="mono">10:30 – 20:00</td></tr>
+          <tr><td>Olive Young Myeongdong Town, 2F</td><td>Myeongdong</td><td class="mono">10:00 – 22:00</td></tr>
+          <tr><td>Olive Young Myeongdong Station, 1F</td><td>Myeongdong</td><td class="mono">10:30 – 22:00</td></tr>
+          <tr><td>Doota Mall, 5F</td><td>Dongdaemun</td><td class="mono">13:00 – 22:00</td></tr>
+          <tr><td>Hyundai Department Store Trade Center, 3F</td><td>Samseong</td><td class="mono">10:30 – 20:00</td></tr>
+          <tr><td>Lotte Department Store Jamsil, 1F · Lotte World Mall, B1</td><td>Jamsil</td><td class="mono">10:30 – 20:00</td></tr>
+          <tr><td>Galleria Department Store West, 5F</td><td>Apgujeong</td><td class="mono">10:30 – 20:00</td></tr>
+          <tr><td>Shinsegae Gangnam, 8F · Shinsegae Yeongdeungpo, 1F</td><td>Gangnam · Yeongdeungpo</td><td class="mono">10:30 – 20:00 · 11:30 – 20:00</td></tr>
+          <tr><td>The Hyundai Seoul, 6F</td><td>Yeouido</td><td class="mono">10:30 – 20:00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">NICE, Global Blue and the other operators run their own desks and kiosks, often in the same buildings: a NICE slip cannot be paid at a GTF desk, even if the desk is nearer. Some operator pages still print the pre-2024 downtown limits of ₩30,000 and ₩5,000,000; the regulation is ₩15,000 and ₩6,000,000.</p>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">FAQ</h2>
+
+    <details>
+      <summary>How much tax refund do I get in Korea in 2026?</summary>
+      <div class="body"><p>It depends on the receipt, because the refund is a stepped table rather than a percentage. ₩30,000 pays ₩2,000, ₩50,000 pays ₩3,000, ₩100,000 pays ₩7,000, ₩300,000 pays ₩19,000, ₩500,000 pays ₩35,000 and ₩1,000,000 pays ₩75,000. That works out at roughly 3% to 8% of what you paid, because the 10% VAT is only one eleventh of a tax-inclusive price and the refund operator keeps a fee.</p></div>
+    </details>
+
+    <details>
+      <summary>What is the minimum purchase for a tax refund?</summary>
+      <div class="body"><p>₩15,000 or more on one receipt, tax included. This has been the rule since 1 January 2024, when it was lowered from ₩30,000. Receipts cannot be combined: three ₩10,000 purchases refund nothing, while one ₩30,000 purchase refunds ₩2,000.</p></div>
+    </details>
+
+    <details>
+      <summary>What are the instant refund limits in 2026?</summary>
+      <div class="body"><p>Each purchase must be ₩15,000 or more and under ₩1,000,000, and all your instant refunds since entering Korea must total ₩5,000,000 or less. A receipt of exactly ₩1,000,000 does not qualify, because the rule says under. The limits doubled on 1 January 2024 and have not changed since; the 2026 tax revision bill left them alone.</p></div>
+    </details>
+
+    <details>
+      <summary>Do I have to show the goods to customs?</summary>
+      <div class="body"><p>Yes, where the refund on one slip is ₩75,000 or more — and that is also when the airport kiosk will send you to a customs officer. Show the unopened goods, your passport and the slip at the customs desk before security, whether the goods are in your hand luggage or in a bag the airline has tagged for you. Below that amount the kiosk normally approves it on the passport scan alone, but customs can still pick any purchase for a check.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I get the refund straight away at the shop?</summary>
+      <div class="body"><p>At many shops, yes: you show your physical passport at the till and pay the price with the tax already off. It is decided branch by branch, not by brand. Most Olive Young branches do it (456 of the 468 tax-refund branches), as do department stores at their refund desks, Musinsa Standard's main Seoul stores and about 600 CU convenience stores; almost every Daiso branch only issues a refund form. Ask before you pay.</p></div>
+    </details>
+
+    <details>
+      <summary>Is the VAT refund for cosmetic surgery still available in 2026?</summary>
+      <div class="body"><p>No. The special rule refunded the VAT on beauty treatments at registered clinics for treatment supplied up to 31 December 2025. It was not extended, so a 2026 treatment gets nothing back, and a bill filed in August 2026 to restore it to 2029 was not in the tax amendments passed on 2 December 2026. Treatment received in 2025 could be claimed within three months, a deadline that closed on 31 March 2026.</p></div>
+    </details>
+
+    <details>
+      <summary>Why do I get 7% back when VAT is 10%?</summary>
+      <div class="body"><p>Because the tax is inside the price, not added to it. A ₩110,000 receipt contains ₩10,000 of VAT — one eleventh, about 9.1% of what you paid. The operator then keeps a service fee, which the law allows and the tax office approves, and pays the rest according to its band table. On a ₩100,000 receipt the tax inside is about ₩9,090 and the table pays ₩7,000.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I split a receipt to stay under the ₩1,000,000 cap?</summary>
+      <div class="body"><p>Not for a single item: dividing one item's price across two refund slips is grounds for the tax office to revoke the shop's tax-free designation, and staff will refuse. For several separate items, paying in two transactions is allowed but usually returns less, because each receipt is read against its own band — two ₩50,000 receipts pay ₩3,000 + ₩3,000, while one ₩100,000 receipt pays ₩7,000.</p></div>
+    </details>
+
+    <details>
+      <summary>Where do I claim at Incheon Airport, and when is it open?</summary>
+      <div class="body"><p>Kiosks in the departures hall before security (T1 near check-in E and J, T2 near F and G), then collection after security: T1 gate 28, 07:00–22:00; T2 opposite gate 250 and near gate 253, 07:00–21:30. The refund kiosks inside the duty-free area run 24 hours, so a late flight can still be paid.</p></div>
+    </details>
+
+    <details>
+      <summary>How is the money paid — cash, Alipay, or my card?</summary>
+      <div class="body"><p>Kiosks pay Korean won in cash, or send it to Alipay and WeChat Pay. A staffed counter also pays US dollars, Chinese yuan and Japanese yen. Refunding to your own credit card is possible, but an extra fee makes it worth less than cash, and Global Tax Free asks for a card issued outside Korea.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I use a tax refund and a duty-free shop for the same purchase?</summary>
+      <div class="body"><p>No — they are different systems. A duty-free shop sells at a price that never included the tax, and those goods cannot be refunded again. A tax-refund shop charges the tax-inclusive price and you claim part of it back. Duty-free is cheaper on paper but limited to departing passengers and to what you carry on.</p></div>
+    </details>
+
+    <details>
+      <summary>I forgot the customs check at departure. Is the money gone?</summary>
+      <div class="body"><p>For that departure, yes. Korea Tourism Organization's guidance is that with the slip still valid you can bring the goods and paperwork on a later trip and claim on the way out. Ports without a staffed counter use a mailbox: write your details and refund method on the slip and post it after the customs stamp, and the money arrives in one to two months.</p></div>
+    </details>
+  </section>
+
+  <section class="addons" aria-labelledby="addons">
+    <h2 id="addons">Before you fly back: the train, a card and a data plan</h2>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> booking through these Klook and KKday links may earn a small commission for this site, at no extra cost to you. None of them is a refund service and none of them changes a figure on this page — the refund amounts come only from the operator table and the regulation.</p>
+    <ul class="partner">
+      <li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express Train</a> (Klook) — <span>The day the refund is ₩75,000 or more you need to be at the airport with time for the customs desk before security, and the counters shut at 22:00 (T1) and 21:30 (T2). The non-stop express does Seoul Station to T1 in 43 minutes at ₩13,000, every 20–40 minutes, which is the cheapest way to buy that time.</span></li>
+      <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (pre-order)</a> (Klook) — <span>Not a refund card: refunds come back as won cash at the counter or kiosk. If you would rather not carry a few hundred thousand won around, WOWPASS kiosks take cash top-ups onto a prepaid card that also taps onto buses and the subway. The ₩6,000 card is ₩5,500 pre-ordered.</span></li>
+      <li><a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">Korea eSIM — SKT unlimited data</a> (Klook) — <span>Refund slips, barcodes and the operator apps (Global Tax Free, Global Blue) are all checked on your phone, and a shop that has to look up your passport details is quicker if you can show the operator's page. 2–90 day plans on SK Telecom, installed by QR code before you fly; plans of 3 days or more include a free T-money card. Hotspot sharing is not supported.</span></li>
+      <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">CHECK iN SEOUL card with a data eSIM</a> (KKday) — <span>A prepaid card and data plan in one, collected at the CHECK iN SEOUL kiosk in T1 or T2 with your passport and voucher barcode — which also puts you in the terminal where the refund kiosks are. The card is not a refund product; it is the ₩5,000 prepaid card that takes the won you get back.</span></li>
+    </ul>
+    <p style="margin-top:14px">Official pages, with no commission to anyone:</p>
+    <ul>
+      <li><a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765" rel="noopener nofollow">Korea Tourism Organization — comprehensive tax refund guide</a></li>
+      <li><a href="https://www.airport.kr/ap_ko/898/subview.do" rel="noopener nofollow">Incheon Airport — 내국세환급 (refund procedure, counter hours)</a></li>
+      <li><a href="https://www.customs.go.kr/" rel="noopener nofollow">Korea Customs Service</a></li>
+      <li><a href="https://www.global-taxfree.com/juyosinae?lang=ko" rel="noopener nofollow">Global Tax Free — city refund desks</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="method">
+    <h2 id="method">How these numbers were calculated</h2>
+    <ul class="plain">
+      <li><strong>Refund amount.</strong> Read from Global Tax Free's published rate table for member shops, all 80 bands from ₩15,000 to ₩5,999,999, with the top band at 90% of the VAT inside the price, rounded down to ₩100. Other operators publish their own tables; the difference on the same receipt is normally a few thousand won.</li>
+      <li><strong>The VAT test.</strong> VAT is 10% of the supply price, so the tax inside a tax-inclusive total is that total ÷ 11. That is why ₩100,000 contains about ₩9,090 of VAT and the refund of ₩7,000 is 70% of the tax, not of the price.</li>
+      <li><strong>Limits.</strong> ₩15,000 minimum per receipt, under ₩1,000,000 per receipt for an instant refund, ₩5,000,000 of instant refunds per entry, ₩6,000,000 per slip at a city desk, no ceiling at the airport. Customs sees the goods when the refund on one slip is ₩75,000 or more.</li>
+      <li><strong>USD figures</strong> use ₩1,324.77 per US dollar, the reference rate on 15 December 2026, rounded. Your card or the refund counter will use a worse one.</li>
+      <li><strong>Not modelled:</strong> items that carry individual consumption tax as well as VAT, shop-level exclusions from the refundable total (hygiene products, bags, dried fruit), each operator's own table, card-refund fees and exchange spreads, and any rule change after 15 December 2026.</li>
+    </ul>
+    <h3>Sources</h3>
+    <ul class="src">
+      <li><a href="https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031600355" rel="noopener nofollow">외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정</a> — Article 6(2): instant refund under ₩1,000,000 per purchase, ₩5,000,000 or less in total (in force 2 January 2026)</li>
+      <li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032235343" rel="noopener nofollow">조세특례제한법 제107조의3</a> — cosmetic and plastic-surgery VAT refund, limited to treatment supplied up to 31 December 2025</li>
+      <li><a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765" rel="noopener nofollow">Korea Tourism Organization — Comprehensive Tax Refund Guide</a> (eligibility, ₩15,000 minimum, instant, city and airport limits, procedures)</li>
+      <li><a href="https://www.airport.kr/ap_ko/898/subview.do" rel="noopener nofollow">Incheon International Airport — 내국세환급</a> (kiosk-first order, checked-bag procedure, T1 07:00–22:00 and T2 07:00–21:30 counters)</li>
+      <li><a href="https://merchant.gtfetrs.com/serviceGuide/refund_table" rel="noopener nofollow">Global Tax Free — 환급요율표</a> (the 80-band refund table used here; 90% of VAT from ₩6,000,000)</li>
+      <li><a href="https://www.global-taxfree.com/juyosinae?lang=ko" rel="noopener nofollow">Global Tax Free — 주요 시내환급창구</a> (desk locations and hours; 110% card hold and 25-day customs deadline)</li>
+      <li><a href="https://nicetaxfree.co.kr/service/downtown" rel="noopener nofollow">NICE Tax Free — 도심 환급</a> (₩15,000 to ₩6,000,000 per slip, kiosk locations)</li>
+      <li><a href="https://koreatourismtimes.com/article/2026-12-07/n9" rel="noopener nofollow">Korea Tourism Times, 7 December 2026</a> — summary of the cosmetic-surgery refund's end and the status of the bill to restore it</li>
+    </ul>
+    <p class="note">An independent calculator, not affiliated with the Korea Customs Service, the Korea Tourism Organization, Global Tax Free, Global Blue, NICE or any retailer. Limits and operator tables change; check the official pages above before you rely on a figure.</p>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">Other tools here</h2>
+    <div class="related">
+      <a href="/"><strong>Seoul transit card comparison →</strong><span>All six cards that work on Seoul subways and buses, priced for your trip in won.</span></a>
+      <a href="/incheon-airport-late-night-transport/"><strong>Incheon Airport night transport →</strong><span>The last train, the night buses and the taxi, priced for your landing time.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Korea tax refund calculator — free, no account, no tracking scripts, no ad networks. A few outbound links are affiliate links, labelled where they appear.</p>
+    <p>Page last updated 15 December 2026 · <a href="/">Seoul transit card comparison</a> · <a href="/incheon-airport-late-night-transport/">Incheon Airport night transport</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Tax Refund Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-tax-refund-calculator/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript for the interactive calculator; the refund band table, the limits and the airport procedure are also published as static tables.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "dateModified": "2026-12-15",
+      "description": "Calculates the VAT refund on a Korean tax-free purchase in 2026 from the operator's band table, and checks the ₩15,000 minimum, the ₩1,000,000 per-receipt and ₩5,000,000 per-trip instant-refund caps, whether the goods must be shown to customs, and what to do at the till, at a city refund desk or at Incheon Airport.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "Refund in won and USD for any receipt from ₩15,000 to over ₩6,000,000",
+        "Instant-refund eligibility against the ₩1,000,000 and ₩5,000,000 caps",
+        "Customs check flag at ₩75,000 of refund per slip",
+        "Next-band gap: how much more spending moves the receipt into a better band",
+        "Route advice for the till, a city refund desk and the airport kiosk or counter"
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "Korean tax refund (VAT refund) rules for foreign tourists, 2026",
+        "description": "Minimum ₩15,000 per receipt; instant refund under ₩1,000,000 per purchase and ₩5,000,000 per entry; city refund desk up to ₩6,000,000 per slip; airport refund with no purchase limit; customs check from ₩75,000 of refund; goods exported within 3 months; cosmetic surgery refund ended 31 December 2025."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much tax refund do I get in Korea in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It depends on the receipt, because the refund is a stepped table rather than a percentage. ₩30,000 pays ₩2,000, ₩50,000 pays ₩3,000, ₩100,000 pays ₩7,000, ₩300,000 pays ₩19,000, ₩500,000 pays ₩35,000 and ₩1,000,000 pays ₩75,000. That works out at roughly 3% to 8% of what you paid, because the 10% VAT is only one eleventh of a tax-inclusive price and the refund operator keeps a fee." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum purchase for a tax refund in Korea?",
+          "acceptedAnswer": { "@type": "Answer", "text": "₩15,000 or more on one receipt, tax included. This has been the rule since 1 January 2024, when it was lowered from ₩30,000. Receipts cannot be combined: three ₩10,000 purchases refund nothing, while one ₩30,000 purchase refunds ₩2,000." }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the instant tax refund limits in Korea in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Each purchase must be ₩15,000 or more and under ₩1,000,000, and all your instant refunds since entering Korea must total ₩5,000,000 or less. A receipt of exactly ₩1,000,000 does not qualify, because the rule says under. The limits doubled on 1 January 2024 and have not changed since." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to show the goods to customs to get the refund?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, where the refund on one slip is ₩75,000 or more, and that is also when the airport kiosk will send you to a customs officer. Show the unopened goods, your passport and the slip at the customs desk before security, whether the goods are in your hand luggage or in a bag the airline has tagged for you. Below that amount the kiosk normally approves it on the passport scan alone, but customs can still pick any purchase for a check." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get the tax refund straight away at the shop?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At many shops yes: you show your physical passport at the till and pay the price with the tax already off. It is decided branch by branch, not by brand. Most Olive Young branches do it (456 of the 468 tax-refund branches), as do department stores at their refund desks, Musinsa Standard's main Seoul stores and about 600 CU convenience stores; almost every Daiso branch only issues a refund form." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the VAT refund for cosmetic and plastic surgery still available in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The special rule refunded the VAT on beauty treatments at registered clinics for treatment supplied up to 31 December 2025. It was not extended, so a 2026 treatment gets nothing back, and a bill filed in August 2026 to restore the refund to 2029 was not in the tax amendments passed on 2 December 2026." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do I get about 7% back when VAT is 10%?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Because the tax is inside the price, not added to it. A ₩110,000 receipt contains ₩10,000 of VAT, one eleventh and about 9.1% of what you paid. The operator then keeps a service fee, which the law allows and the tax office approves, and pays the rest according to its band table. On a ₩100,000 receipt the tax inside is about ₩9,090 and the table pays ₩7,000." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I split a receipt to stay under the ₩1,000,000 instant refund cap?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not for a single item: dividing one item's price across two refund slips is grounds for the tax office to revoke the shop's tax-free designation, and staff will refuse. For several separate items, paying in two transactions is allowed but usually returns less, because each receipt is read against its own band: two ₩50,000 receipts pay ₩3,000 + ₩3,000, while one ₩100,000 receipt pays ₩7,000." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I claim the tax refund at Incheon Airport, and when is it open?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Kiosks in the departures hall before security (T1 near check-in counters E and J, T2 near F and G), then collection after security: T1 gate 28, 07:00-22:00; T2 opposite gate 250 and near gate 253, 07:00-21:30. The refund kiosks inside the duty-free area run 24 hours, so a late flight can still be paid." }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a Korean tax refund paid - cash, Alipay, or my card?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Kiosks pay Korean won in cash, or send it to Alipay and WeChat Pay. A staffed counter also pays US dollars, Chinese yuan and Japanese yen. Refunding to your own credit card is possible, but an extra fee makes it worth less than cash, and Global Tax Free asks for a card issued outside Korea." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a duty-free shop purchase also eligible for a tax refund?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No, they are different systems. A duty-free shop sells at a price that never included the tax, and those goods cannot be refunded again. A tax-refund shop charges the tax-inclusive price and you claim part of it back. Duty-free is cheaper on paper but limited to departing passengers and to what you carry on." }
+        },
+        {
+          "@type": "Question",
+          "name": "I forgot the customs check at departure. Is the refund gone?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For that departure, yes. Korea Tourism Organization's guidance is that with the slip still valid you can bring the goods and paperwork on a later trip and claim on the way out. Ports without a staffed counter use a mailbox: write your details and refund method on the slip and post it after the customs stamp, and the money arrives in one to two months." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var MIN = 15000, ONE_CAP = 1000000, TRIP_CAP = 5000000, CITY_CAP = 6000000, CUSTOMS = 75000, RATE = 1324.77;
+
+  // Global Tax Free published refund table: [receipt total from, refund].
+  var BANDS = [
+    [15000,1000],[30000,2000],[50000,3000],[75000,5000],[100000,7000],[125000,8000],
+    [150000,9000],[175000,10000],[200000,12000],[225000,13000],[250000,15000],[275000,17000],
+    [300000,19000],[325000,21000],[350000,23000],[375000,25000],[400000,27000],[425000,28000],
+    [450000,30000],[475000,32000],[500000,35000],[550000,37000],[600000,41000],[650000,45000],
+    [700000,50000],[750000,53000],[800000,57000],[850000,60000],[900000,65000],[950000,68000],
+    [1000000,75000],[1100000,80000],[1200000,90000],[1300000,95000],[1400000,105000],[1500000,110000],
+    [1600000,115000],[1700000,127000],[1800000,135000],[1900000,140000],[2000000,150000],
+    [2100000,155000],[2200000,160000],[2300000,170000],[2400000,177000],[2500000,185000],
+    [2600000,190000],[2700000,200000],[2800000,210000],[2900000,215000],[3000000,225000],
+    [3100000,230000],[3200000,235000],[3300000,240000],[3400000,250000],[3500000,260000],
+    [3600000,270000],[3700000,280000],[3800000,285000],[3900000,290000],[4000000,300000],
+    [4100000,310000],[4200000,315000],[4300000,320000],[4400000,333000],[4500000,340000],
+    [4600000,350000],[4700000,360000],[4800000,370000],[4900000,380000],[5000000,390000],
+    [5100000,400000],[5200000,410000],[5300000,420000],[5400000,430000],[5500000,440000],
+    [5600000,450000],[5700000,460000],[5800000,470000],[5900000,480000]
+  ];
+  var TOP = 6000000;
+
+  function refundFor(a){
+    if(a < MIN) return 0;
+    if(a >= TOP) return Math.floor((a / 11) * 0.9 / 100) * 100;
+    var r = 0;
+    for(var i = 0; i < BANDS.length; i++){
+      if(a >= BANDS[i][0]) r = BANDS[i][1]; else break;
+    }
+    return r;
+  }
+
+  function nextBand(a){
+    for(var i = 0; i < BANDS.length; i++){
+      if(BANDS[i][0] > a) return { from: BANDS[i][0], refund: BANDS[i][1] };
+    }
+    return null;
+  }
+
+  function won(n){
+    var v = Math.round(n);
+    if(v < 0) return "−₩" + Math.abs(v).toLocaleString("en-US");
+    return "₩" + v.toLocaleString("en-US");
+  }
+  function pct(r, a){
+    if(!a) return "0%";
+    return (r / a * 100).toFixed(1) + "%";
+  }
+  function usd(n){
+    return "≈ US$" + Math.round(n / RATE).toLocaleString("en-US");
+  }
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  function radio(name){
+    var list = document.getElementsByName(name), i;
+    for(i = 0; i < list.length; i++){ if(list[i].checked) return list[i].value; }
+    return null;
+  }
+
+  function read(){
+    var a = parseInt($("amount").value, 10);
+    var p = parseInt($("prior").value, 10);
+    if(isNaN(a) || a < 0) a = 0;
+    if(isNaN(p) || p < 0) p = 0;
+    return {
+      amount: a,
+      count: parseInt($("count").value, 10),
+      store: radio("store"),
+      claim: radio("claim"),
+      prior: p,
+      bags: $("bags").checked,
+      eligible: $("eligible").checked
+    };
+  }
+
+  function storeSupportsInstant(s){
+    return s === "beauty" || s === "dept";
+  }
+
+  function render(){
+    var s = read();
+    var a = s.amount, r = refundFor(a), total = r * s.count;
+    $("amountOut").textContent = won(a);
+    $("countOut").textContent = s.count;
+    $("priorOut").textContent = won(s.prior);
+
+    var rows = [], head = "", sub = "", text = "", note = "";
+    var best = false, stop = false;
+
+    if(!s.eligible){
+      head = won(0);
+      sub = "No refund — the scheme is for non-resident visitors staying under six months.";
+      text = "If you hold a visa that lets you work in Korea, stay six months or more, or buy in a company's name, the tax refund does not apply. Ask the shop if in doubt: they check your passport and stay status at the till.";
+      rows.push(row("Eligibility", "Not eligible", "stop"));
+    } else if(s.store === "dutyfree"){
+      head = won(0);
+      sub = "Duty-free shops already sell without the tax.";
+      text = "A duty-free price never included VAT, so there is nothing to refund — and those goods cannot be claimed again. A tax-refund shop is the opposite: full price first, part of the tax back later. Compare the two totals before you buy.";
+      rows.push(row("Duty-free purchase", "No refund applies", "stop"));
+    } else if(a < MIN){
+      var need = MIN - a;
+      head = won(0);
+      sub = "Below the ₩15,000 minimum — " + won(need) + " more on this receipt would qualify.";
+      text = "Each receipt has to reach ₩15,000 on its own, tax included. At ₩15,000 the table pays ₩1,000, and at ₩30,000 it pays ₩2,000, so the first worthwhile step is usually ₩30,000.";
+      rows.push(row("Minimum purchase", "Below ₩15,000", "stop"));
+      note = "Small receipts from several shops cannot be combined into one refund.";
+    } else {
+      var instOKCap = a < ONE_CAP;
+      var tripAfter = s.prior + a;
+      var instOKTrip = tripAfter <= TRIP_CAP;
+      var instStore = storeSupportsInstant(s.store);
+      var instOK = instOKCap && instOKTrip && instStore;
+      var needsCustoms = r >= CUSTOMS;
+
+      head = won(r) + (s.count > 1 ? " × " + s.count : "");
+      sub = pct(r, a) + " of " + won(a) + " each · " + usd(r) + " per receipt" +
+        (s.count > 1 ? " · " + won(total) + " for " + s.count + " receipts" : "");
+
+      rows.push(row("Refund per receipt", won(r) + " (" + pct(r, a) + ")", "best"));
+      rows.push(row("Tax off at the till",
+        s.store === "beauty" ? "Usually yes, at the counter" : s.store === "dept" ? "Usually yes, at the refund desk" : "Rarely — a refund form instead",
+        instStore ? "best" : "stop"));
+      rows.push(row("Instant cap: under ₩1,000,000", instOKCap ? "OK" : "Over the cap — " + won(a), instOKCap ? "best" : "stop"));
+      rows.push(row("Trip cap: ₩5,000,000 total",
+        tripAfter <= TRIP_CAP ? won(tripAfter) + " of ₩5,000,000" : won(tripAfter) + " — over the cap",
+        tripAfter <= TRIP_CAP ? "best" : "stop"));
+      rows.push(row("Customs check", needsCustoms ? "Yes — goods must be seen" : "Not normally needed",
+        needsCustoms ? "stop" : "best"));
+
+      if(s.claim === "instant"){
+        if(instOK){
+          text = "Ask at the till before you pay, with your physical passport in hand: " + won(r) +
+            " comes off the bill and there is nothing to claim at the airport. Keep the goods unopened and the receipt with you until you are past security — customs can still ask to see them.";
+          if(s.store === "dept") text += " In a department store this may be a refund desk on one floor rather than the till itself.";
+        } else if(!instStore){
+          text = "Daiso, convenience stores and small local shops almost always hand you a refund form instead of deducting the tax, so plan on the airport route: keep the slip and the unopened goods, scan the slip at a kiosk before security, and collect after security. If the shop does offer instant refund, it still comes off at the till.";
+        } else if(!instOKCap){
+          text = "A receipt of " + won(a) + " is at or over the ₩1,000,000 instant-refund ceiling, so the tax cannot come off at the till. Pay in full, take the refund slip, and claim it either at a city refund desk before you fly or at the airport. Two separate purchases under ₩1,000,000 would have qualified — but only if they are different items.";
+        } else {
+          text = "You are already at " + won(s.prior) + " of instant refunds this trip, so this receipt takes you past the ₩5,000,000 total. From here the shop cannot deduct the tax; use a city refund desk or the airport instead, which have no trip total at all.";
+        }
+      } else if(s.claim === "city"){
+        if(a <= CITY_CAP){
+          text = "Take the slip, your passport and an international credit card to your operator's own city desk — " + won(r) +
+            " in cash now. The desk holds about 110% of the refund on the card until customs confirms the export, and that confirmation has to happen within 25 days (Global Tax Free) or 21 days (Global Blue), so claim close to your departure rather than at the start of the trip.";
+        } else {
+          text = "A city refund desk takes slips up to ₩6,000,000, so a " + won(a) + " receipt is too large for it. Use the airport: there is no purchase limit there, and at a refund of " + won(r) + " customs will want to see the goods first.";
+        }
+      } else {
+        text = "Pay in full and keep the slip. At Incheon Airport, scan your passport and each slip at a kiosk in the departures hall before security; the kiosk runs 24 hours, while the staffed counters close at 22:00 (T1) and 21:30 (T2). " +
+          (needsCustoms ? "With " + won(r) + " of refund on this slip, customs must see the unopened goods — take them to the desk before security, hand luggage or a tagged checked bag, then collect the money after security." : "Below ₩75,000 of refund the kiosk normally approves it on the passport scan alone, and you collect after security.");
+        if(s.bags) text += " Tell the airline agent at check-in that refund goods are inside, get the bag tagged and keep it until customs has seen it.";
+      }
+
+      if(s.count > 1){
+        var fits = Math.floor((TRIP_CAP - s.prior) / a);
+        if(fits < s.count){
+          text += " Of these " + s.count + " receipts, " + (fits < 0 ? 0 : fits) + " stay inside the ₩5,000,000 instant cap" + (fits < 0 ? "" : " if you take them at the till") + ".";
+        }
+        if(a * s.count < ONE_CAP){
+          var combined = refundFor(a * s.count);
+          if(combined > total){
+            text += " Buying these items in one " + won(a * s.count) + " receipt at the same shop would pay " + won(combined) +
+              " instead of " + won(total) + " — " + won(combined - total) + " more, because the bands are per receipt.";
+          }
+        }
+      }
+
+      var nb = nextBand(a);
+      if(nb){
+        var gain = nb.refund - r;
+        note = "Next band starts at " + won(nb.from) + " and pays " + won(nb.refund) +
+          " (" + (gain > 0 ? "+" + won(gain) : "no gain") + " for " + won(nb.from - a) + " more on this receipt).";
+      } else {
+        note = "Above ₩6,000,000 there is no band: the refund is 90% of the VAT inside the price, rounded down to ₩100.";
+      }
+    }
+
+    $("verdict").textContent = s.eligible && s.store !== "dutyfree" && a >= MIN ? "Refund on this receipt" : "Your refund";
+    $("refundLine").innerHTML = head + "<small>" + (sub ? escapeHtml(sub) : "") + "</small>";
+    $("savings").innerHTML = "";
+    $("verdictText").textContent = text;
+    $("bandNote").textContent = note;
+
+    var host = $("statusRows");
+    host.innerHTML = "";
+    for(var i = 0; i < rows.length; i++){ host.appendChild(rows[i]); }
+  }
+
+  function row(name, val, kind){
+    var div = document.createElement("div");
+    div.className = "optrow" + (kind === "best" ? " best" : kind === "stop" ? " miss" : "");
+    var main = document.createElement("div");
+    main.className = "optmain";
+    var n = document.createElement("span");
+    n.className = "name";
+    n.textContent = name;
+    var v = document.createElement("span");
+    v.className = "val";
+    v.textContent = val;
+    main.appendChild(n); main.appendChild(v);
+    div.appendChild(main);
+    return div;
+  }
+
+  function escapeHtml(t){
+    return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function buildFullTable(){
+    var t = $("fullBandTable");
+    var thead = document.createElement("thead");
+    thead.innerHTML = "<tr><th>Receipt from</th><th>Up to</th><th class=\"num\">Refund</th><th class=\"num\">Share</th></tr>";
+    t.appendChild(thead);
+    var tb = document.createElement("tbody");
+    for(var i = 0; i < BANDS.length; i++){
+      var from = BANDS[i][0], to = (i + 1 < BANDS.length ? BANDS[i + 1][0] - 1 : TOP - 1), r = BANDS[i][1];
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td>" + won(from) + "</td><td>" + won(to) + "</td><td class=\"num\">" + won(r) +
+        "</td><td class=\"num\">" + (r / from * 100).toFixed(1) + "%</td>";
+      tb.appendChild(tr);
+    }
+    var last = document.createElement("tr");
+    last.innerHTML = "<td>₩6,000,000</td><td>and over</td><td class=\"num\">90% of the VAT</td><td class=\"num\">≈8.2%</td>";
+    tb.appendChild(last);
+    t.appendChild(tb);
+  }
+
+  buildFullTable();
+
+  var form = $("calcForm");
+  form.addEventListener("input", render);
+  form.addEventListener("change", render);
+
+  var buttons = document.querySelectorAll(".presets button");
+  for(var b = 0; b < buttons.length; b++){
+    buttons[b].addEventListener("click", function(){
+      $("amount").value = this.getAttribute("data-amt");
+      render();
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
