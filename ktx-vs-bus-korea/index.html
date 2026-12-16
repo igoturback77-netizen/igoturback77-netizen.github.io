@@ -913,7 +913,7 @@
 
     renderPass(st, r);
 
-    $("calcNote").textContent = "Total fares are for " + st.people + " adult" + (st.people > 1 ? "s" : "") + ", " + (st.oneWay ? "one way" : "round trip") + ", basic fares before discounts. KTX times are station to station and bus times terminal to terminal — see the station notes for the last mile." + (st.oneWay ? "" : (st.sameDay ? " Same-day return: the KORAIL PASS counts it as one travel day." : " Return on a different day: the KORAIL PASS counts it as two travel days.")));
+    $("calcNote").textContent = "Total fares are for " + st.people + " adult" + (st.people > 1 ? "s" : "") + ", " + (st.oneWay ? "one way" : "round trip") + ", basic fares before discounts. KTX times are station to station and bus times terminal to terminal — see the station notes for the last mile." + (st.oneWay ? "" : (st.sameDay ? " Same-day return: the KORAIL PASS counts it as one travel day." : " Return on a different day: the KORAIL PASS counts it as two travel days."));
   }
 
   function syncTripUi(){
