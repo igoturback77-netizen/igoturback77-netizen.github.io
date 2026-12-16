@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KTX vs Express Bus in Korea 2026: Fares, Times &amp; Calculator</title>
+<meta name="description" content="Free 2026 KTX vs express bus calculator for Korea: Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju and Seoul–Gangneung fares and travel times for KTX standard and first class against express bus standard, excellent and premium — plus a KORAIL PASS break-even check.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/ktx-vs-bus-korea/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="KTX vs Express Bus Korea Calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KTX vs Express Bus in Korea 2026: Fares, Times &amp; Calculator">
+<meta property="og:description" content="Seoul–Busan: KTX ₩54,400 in 2 h 45 m vs express bus ₩29,100 in 4 h. Compare all four routes and see whether a KORAIL PASS beats tickets.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/ktx-vs-bus-korea/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b5c6b">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0b5c6b; --brand-soft:#e6f2f4; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --tie:#94a3b8; --tie-soft:#f1f5f9;
+    --warn:#8a5a00; --warn-soft:#fdf6e3; --plus:#7c3aed; --plus-soft:#f3e8ff;
+    --stop:#b3261e; --stop-soft:#fdecea;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#5fc9da; --brand-soft:#122a30; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --tie:#7b8798; --tie-soft:#1a222b;
+      --warn:#e8c07a; --warn-soft:#2a2415; --plus:#c4a6ff; --plus-soft:#241a33;
+      --stop:#ff9b90; --stop-soft:#2a1715;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:16px}
+  .field > label, .grouplabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  input[type="range"]{width:100%; accent-color:var(--brand); margin:2px 0 0}
+  .rangeval{display:flex; justify-content:space-between; font-size:.8rem; color:var(--muted); margin-top:-2px}
+  .rangebig{font-variant-numeric:tabular-nums; font-weight:700; color:var(--ink)}
+  .radios{display:flex; gap:8px; flex-wrap:wrap}
+  .radios.stack{display:grid; gap:7px}
+  .radios label{
+    display:flex; align-items:center; gap:7px; font-size:.88rem; border:1px solid var(--line);
+    padding:8px 11px; border-radius:10px; cursor:pointer; background:transparent
+  }
+  .radios.stack label{align-items:flex-start; line-height:1.4}
+  .radios input{accent-color:var(--brand); margin:0}
+  .radios.stack input{margin:2px 0 0}
+  .radios label small{display:block; color:var(--muted); font-size:.76rem; font-weight:400}
+  .checks{display:grid; gap:8px}
+  .checks label{display:flex; gap:9px; align-items:flex-start; font-size:.86rem; line-height:1.4; cursor:pointer}
+  .checks input{margin:3px 0 0; accent-color:var(--brand)}
+  .checks label b{font-variant-numeric:tabular-nums}
+  .results{border-top:1px solid var(--line); background:var(--brand-soft); padding:20px}
+  @media (min-width:701px){ .results{border-top:0; border-left:1px solid var(--line)} }
+  .verdict{font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--brand); margin-bottom:6px}
+  .win{font-size:1.62rem; font-weight:700; letter-spacing:-.02em; margin:0 0 4px; line-height:1.2}
+  .win small{display:block; font-size:.78rem; letter-spacing:0; text-transform:none; color:var(--muted); font-weight:500; margin-top:4px}
+  .savings{font-size:.92rem; margin:0 0 12px}
+  .savings b{font-variant-numeric:tabular-nums}
+  .combo{
+    font-size:.86rem; margin:0 0 14px; padding:10px 12px; border-radius:10px;
+    background:var(--card); border:1px solid var(--line); color:var(--ink)
+  }
+  .combo:empty{display:none}
+  .optrow{padding:9px 0; border-top:1px dashed var(--line)}
+  .optrow:first-of-type{border-top:0}
+  .optmain{display:flex; justify-content:space-between; align-items:baseline; gap:12px}
+  .optrow .name{font-weight:600; font-size:.9rem}
+  .optrow .name small{display:block; font-weight:400; color:var(--muted); font-size:.76rem; line-height:1.4; margin-top:2px}
+  .optrow .val{font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap; font-size:.95rem; text-align:right}
+  .optrow .val small{display:block; font-weight:400; color:var(--muted); font-size:.7rem}
+  .optrow.best .val{color:var(--pass)}
+  .optrow.best .name{color:var(--pass)}
+  .optrow.miss .val{color:var(--stop)}
+  .optrow.miss .name{color:var(--stop)}
+  .tag{font-size:.62rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; padding:2px 6px; border-radius:6px; vertical-align:2px; display:none}
+  .tag.on{display:inline-block}
+  .tag.best{background:var(--pass-soft); color:var(--pass)}
+  .tag.plus{background:var(--plus-soft); color:var(--plus)}
+  .tag.stop{background:var(--stop-soft); color:var(--stop)}
+  .note{font-size:.8rem; color:var(--muted); margin-top:14px}
+  .note:empty{display:none}
+  .passbox{margin-top:14px; padding:14px 14px 10px; background:var(--card); border:1px solid var(--line); border-radius:12px}
+  .passbox h3{margin:0 0 6px; font-size:.92rem; display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+  .pill{font-size:.62rem; letter-spacing:.06em; text-transform:uppercase; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--cash-soft); color:var(--muted)}
+  .passverdict{font-weight:700; font-size:.95rem; margin:0 0 5px}
+  .passexplain{font-size:.84rem; margin:0 0 10px}
+  .passexplain b{font-variant-numeric:tabular-nums}
+  .passrows .optrow{padding:7px 0}
+  .passrows .optrow:first-of-type{border-top:0}
+  .passupsell{font-size:.8rem; margin:10px 0 2px}
+  .passupsell:empty{display:none}
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  table{border-collapse:collapse; width:100%; font-size:.9rem; min-width:540px}
+  caption{text-align:left; padding:14px 16px 0; color:var(--muted); font-size:.82rem}
+  th,td{padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top}
+  thead th{background:var(--cash-soft); font-size:.78rem; letter-spacing:.03em; text-transform:uppercase; color:var(--muted); font-weight:700; white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .mono{font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:600}
+  .yes{color:var(--pass); font-weight:600}
+  .no{color:var(--cash); opacity:.8}
+  .edge{background:var(--pass-soft)}
+  .low{background:var(--warn-soft)}
+  .legend{display:flex; gap:16px; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:10px}
+  details{border:1px solid var(--line); border-radius:12px; background:var(--card); margin:0 0 10px; padding:0 16px}
+  details[open]{box-shadow:var(--shadow)}
+  summary{cursor:pointer; font-weight:600; padding:14px 0; list-style:none; position:relative; padding-right:26px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; position:absolute; right:2px; top:12px; color:var(--muted); font-weight:400; font-size:1.2rem}
+  details[open] summary::after{content:"–"}
+  details .body{padding:0 0 14px; font-size:.94rem}
+  details .body p:last-child{margin-bottom:0}
+  .addons{border:1px dashed var(--line); border-radius:var(--radius); padding:18px 20px; background:var(--card)}
+  .addons h2{font-size:1.05rem; margin-bottom:6px}
+  .addons p{font-size:.9rem; color:var(--muted); margin-bottom:10px}
+  .addons p.disclosure{color:var(--ink); font-size:.86rem; background:var(--brand-soft); border-radius:10px; padding:10px 12px}
+  ul.partner{list-style:none; padding:0; margin:0 0 4px; display:grid; gap:10px}
+  ul.partner li{border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:0}
+  ul.partner a{font-weight:600; font-size:.95rem}
+  ul.partner span{display:block; color:var(--muted); font-size:.82rem; line-height:1.45; margin-top:3px}
+  .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; margin-bottom:12px}
+  .callout strong{color:var(--warn)}
+  ul.src{font-size:.88rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:7px}
+  ul.plain{padding-left:18px; font-size:.94rem}
+  ul.plain li{margin-bottom:8px}
+  .related{display:grid; gap:10px; grid-template-columns:1fr 1fr}
+  @media (max-width:620px){ .related{grid-template-columns:1fr} }
+  .related a{
+    display:block; text-decoration:none; color:inherit; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; padding:14px 16px
+  }
+  .related a strong{display:block; color:var(--brand); font-size:.98rem; margin-bottom:3px}
+  .related a span{display:block; font-size:.84rem; color:var(--muted); line-height:1.45}
+  footer{border-top:1px solid var(--line); margin-top:10px; padding:22px 0 40px; color:var(--muted); font-size:.82rem}
+  footer p{margin:0 0 6px}
+  sup{font-size:.62em; opacity:.7}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topinner">
+    <div class="brandline"><span class="dot"></span>Seoul travel tools · free, no sign-up
+      <span class="topnav">
+        <a class="toplink" href="/">Transit cards →</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">Airport night transport →</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund calculator →</a>
+      </span>
+    </div>
+    <h1>KTX vs express bus in Korea (2026): fares, times and a calculator</h1>
+    <p class="sub">Four routes tourists actually take — Seoul to Busan, Gyeongju, Jeonju and Gangneung. For each one: what the KTX costs in standard or first class, what the express bus costs in standard, excellent or premium, how much time the train really saves, and whether a KORAIL PASS would beat buying tickets.</p>
+    <p class="stamp">Fares checked <strong>16 December 2026</strong> against Korail's KTX fare table in force since 1 September 2026, the Korail KTX timetable of 1 November 2026, KOBUS express-bus timetable queries after the 1 October 2026 9% fare rise, and Korail's KORAIL PASS price page.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="answer" aria-labelledby="short-answer">
+    <h2 id="short-answer">Short answer</h2>
+    <p>On all four routes the <b>KTX is faster</b> and the <b>express bus is cheaper</b>. Seoul–Busan is the clearest case: the KTX takes <b>2 h 45 m</b> and costs <b>₩54,400</b> in standard class, while the express bus takes <b>4 h</b> for <b>₩29,100</b> (standard), ₩43,300 (excellent) or ₩56,200 (premium). The KTX is ₩25,300 more — about <b>₩20,240 for every hour of travel time saved</b> — and the premium bus costs <i>more</i> than the train while taking 1 h 15 m longer. Seoul–Gangneung is nearly a tie: KTX-Eum ₩27,600 in 2 h 03 m against a ₩26,800, 2 h 50 m bus. Gyeongju flips once you leave the station: the KTX station is 20 km from the old town, so the bus terminal lands you in the centre.</p>
+    <p>Two 2026 changes moved the numbers. On <b>1 September 2026</b> the KTX–SRT merger cut KTX fares by about 10% for three years (Seoul–Busan ₩59,800 → ₩54,400), and on <b>1 October 2026</b> express-bus fares rose 9%. The <b>KORAIL PASS</b> (2 days ₩131,000, 3 days ₩186,000, 4 days ₩234,000, 5 days ₩275,000; any 2–5 travel days inside a 10-day window) covers standard class only and pays off only when your tickets on its travel days add up to more than the pass: a Seoul–Busan same-day round trip is ₩108,800, ₩22,200 short of a 2-day pass, while day trips to both Busan and Gyeongju (₩197,800 of tickets) beat the 2-day pass by ₩66,800.</p>
+    <p>Enter your route and trip below to price every option and run the pass check.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-title">
+    <div class="calc-head">
+      <h2 id="calc-title">Calculator: KTX or express bus — and is the KORAIL PASS worth it?</h2>
+      <p>Fares are adult basic fares, one way. Round trips simply double them. Times are scheduled station-to-station (or terminal-to-terminal) times; the last mile into town is covered in the station notes below.</p>
+    </div>
+    <div class="calc-body">
+      <form class="controls" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="route">Route</label>
+          <select id="route">
+            <option value="busan" selected>Seoul ↔ Busan</option>
+            <option value="gyeongju">Seoul ↔ Gyeongju</option>
+            <option value="jeonju">Seoul ↔ Jeonju</option>
+            <option value="gangneung">Seoul ↔ Gangneung</option>
+          </select>
+          <span class="hint" id="routeHint"></span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Trip</span>
+          <div class="radios" role="radiogroup" aria-label="Trip">
+            <label><input type="radio" name="trip" value="oneway" checked> <span>One way</span></label>
+            <label><input type="radio" name="trip" value="return"> <span>Round trip</span></label>
+          </div>
+          <div class="checks" id="samedayWrap" style="margin-top:8px" hidden>
+            <label><input type="checkbox" id="sameday"> <span>Coming back the same day <span class="hint" style="display:inline">(a day trip: one KORAIL PASS travel day)</span></span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="people">Travellers <span class="rangebig" id="peopleOut">1</span></label>
+          <input type="number" id="people" min="1" max="8" step="1" value="1" inputmode="numeric">
+          <span class="hint">Adults 13 and over. Child and senior discounts are not modelled.</span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">What matters most?</span>
+          <div class="radios stack" role="radiogroup" aria-label="Priority">
+            <label><input type="radio" name="priority" value="time" checked> <span>Time — I want to arrive soonest<small>Picks the fastest option; ties go to the cheaper seat.</small></span></label>
+            <label><input type="radio" name="priority" value="budget"> <span>Budget — I want the lowest fare<small>Picks the cheapest option, whatever the hours.</small></span></label>
+            <label><input type="radio" name="priority" value="comfort"> <span>Comfort — I want the best seat<small>Picks the roomiest seat on our 1–5 scale; ties go to the cheaper one.</small></span></label>
+          </div>
+        </div>
+
+        <div class="field" style="margin-bottom:4px">
+          <span class="grouplabel">More train travel in the same trip <span class="hint" style="display:inline">(for the KORAIL PASS check)</span></span>
+          <div class="checks" id="extras"></div>
+          <span class="hint">Each one adds a separate-day round trip: 2 travel days and 2 × the KTX standard fare per person to your ticket value. Leave them all unticked to check the pass on this trip alone.</span>
+        </div>
+      </form>
+
+      <div class="results" aria-live="polite">
+        <div class="verdict" id="verdict">Our pick</div>
+        <p class="win" id="winName">KTX standard (일반실)</p>
+        <p class="win" id="winFare" style="font-size:1.2rem">₩54,400</p>
+        <p class="savings" id="savings"></p>
+
+        <div id="optRows"></div>
+
+        <div class="passbox">
+          <h3>KORAIL PASS check <span class="pill">standard class · foreign visitors</span></h3>
+          <p class="passverdict" id="passVerdict"></p>
+          <p class="passexplain" id="passExplain"></p>
+          <div class="passrows" id="passRows"></div>
+          <p class="passupsell" id="passUpsell"></p>
+        </div>
+
+        <p class="note" id="calcNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="compare">
+    <h2 id="compare">KTX vs express bus: the four routes side by side</h2>
+    <p>Adult one-way fares in won. KTX fares are Korail's basic adult fares under the fare table in force since 1 September 2026 (Seoul Station departures; most Jeonju trains leave from Yongsan, ₩300 less). Bus fares are the KOBUS timetable-query prices after the 1 October 2026 9% increase. Times are the typical scheduled time; the fastest KTX is noted below the table.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>One adult, one way, December 2026. “—” = no bus of that class on the route.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Route</th>
+            <th scope="col" class="num">KTX standard</th>
+            <th scope="col" class="num">KTX first / superior</th>
+            <th scope="col" class="num">KTX time</th>
+            <th scope="col" class="num">Bus standard</th>
+            <th scope="col" class="num">Bus excellent</th>
+            <th scope="col" class="num">Bus premium</th>
+            <th scope="col" class="num">Bus time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Seoul ↔ Busan</strong><br><span class="hint" style="display:inline">Seoul Stn ↔ Busan Stn · Gyeongbu ↔ Nopo</span></td>
+            <td class="num">₩54,400</td><td class="num">₩78,900</td><td class="num">2 h 45 m</td>
+            <td class="num">₩29,100</td><td class="num">₩43,300</td><td class="num">₩56,200</td><td class="num">4 h 00 m</td>
+          </tr>
+          <tr>
+            <td><strong>Seoul ↔ Gyeongju</strong><br><span class="hint" style="display:inline">Seoul Stn ↔ Gyeongju Stn · Gyeongbu ↔ Gyeongju</span></td>
+            <td class="num">₩44,500</td><td class="num">₩64,500</td><td class="num">2 h 14 m</td>
+            <td class="num">₩24,700</td><td class="num">₩36,700</td><td class="num">₩47,700</td><td class="num">3 h 30 m</td>
+          </tr>
+          <tr>
+            <td><strong>Seoul ↔ Jeonju</strong><br><span class="hint" style="display:inline">Yongsan / Seoul Stn ↔ Jeonju Stn · Central City ↔ Jeonju</span></td>
+            <td class="num">₩31,900</td><td class="num">₩46,300</td><td class="num">1 h 45 m</td>
+            <td class="num">₩16,400</td><td class="num">₩23,900</td><td class="num">₩31,000</td><td class="num">2 h 40 m</td>
+          </tr>
+          <tr>
+            <td><strong>Seoul ↔ Gangneung</strong><br><span class="hint" style="display:inline">Seoul Stn (KTX-Eum) ↔ Gangneung Stn · Gyeongbu ↔ Gangneung</span></td>
+            <td class="num">₩27,600</td><td class="num">₩33,100 <span class="hint" style="display:inline">우등실</span></td><td class="num">2 h 03 m</td>
+            <td class="num">—</td><td class="num">₩26,800</td><td class="num">₩34,800</td><td class="num">2 h 50 m</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="plain" style="margin-top:12px">
+      <li><strong>Fastest trains:</strong> Seoul–Busan 2 h 18 m, Seoul–Gyeongju 1 h 58 m, Seoul–Jeonju 1 h 43 m, Seoul–Gangneung 1 h 51 m. The times above are the typical train, including more stops.</li>
+      <li><strong>Gangneung has no standard bus.</strong> Every bus on the route is excellent (28 seats) or premium (21 seats). From Dongseoul terminal the bus takes 2 h 30 m and costs ₩28,500 (excellent) or ₩37,000 (premium); from Cheongnyangni the KTX-Eum takes about 1 h 40 m for ₩26,000.</li>
+      <li><strong>Night buses cost more.</strong> Fares for 22:00–04:00 departures: Seoul–Busan night excellent ₩51,900 / night premium ₩67,400; Seoul–Jeonju ₩28,600 / ₩37,200; Seoul–Gyeongju night premium ₩57,200; Seoul–Gangneung night premium ₩41,700.</li>
+      <li><strong>KTX first class on some trains is called superior class (우등실).</strong> On KTX-Cheongryong and KTX-Eum trains it replaces first class at about 20% above standard: Seoul–Busan ₩65,300, Seoul–Gyeongju ₩53,400, Seoul–Gangneung ₩33,100 (the Gangneung price in the table).</li>
+      <li><strong>Cheaper KTX routes exist.</strong> Seoul–Busan trains via Gupo cost ₩49,300 standard; from Suseo it is ₩52,900 (₩1,500 less than Seoul Station across the board). Those are not used in the calculator.</li>
+      <li><strong>Discounts are not modelled.</strong> Korail's online special fares can take 10–30% off the fare portion on some trains; children 6–12 pay half.</li>
+    </ul>
+
+    <h3>What the KTX premium buys over the cheapest bus</h3>
+    <div class="tablewrap">
+      <table>
+        <caption>Cheapest bus (standard class; excellent on Gangneung) against KTX standard. Cost per hour saved = fare difference ÷ time difference.</caption>
+        <thead>
+          <tr><th scope="col">Route</th><th scope="col" class="num">Cheapest bus</th><th scope="col" class="num">KTX standard</th><th scope="col" class="num">Extra</th><th scope="col" class="num">Time saved</th><th scope="col" class="num">Per hour saved</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Seoul ↔ Busan</td><td class="num">₩29,100</td><td class="num">₩54,400</td><td class="num">₩25,300</td><td class="num">1 h 15 m</td><td class="num">₩20,240</td></tr>
+          <tr><td>Seoul ↔ Gyeongju <sup>†</sup></td><td class="num">₩24,700</td><td class="num">₩44,500</td><td class="num">₩19,800</td><td class="num">1 h 16 m</td><td class="num">₩15,632</td></tr>
+          <tr><td>Seoul ↔ Jeonju</td><td class="num">₩16,400</td><td class="num">₩31,900</td><td class="num">₩15,500</td><td class="num">55 m</td><td class="num">₩16,909</td></tr>
+          <tr class="edge"><td>Seoul ↔ Gangneung</td><td class="num">₩26,800</td><td class="num">₩27,600</td><td class="num">₩800</td><td class="num">47 m</td><td class="num">₩1,021</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><sup>†</sup> Gyeongju: the KTX station is about 20 km from the old town (taxi ≈25 min, ≈₩20,000; city bus 40–50 min), while the express bus terminal is downtown. Count that transfer and the KTX's time advantage falls to about 50 minutes — roughly ₩23,800 per hour saved. The other three cities: Busan Station is downtown but Busan's bus terminal (Nopo) is 30 minutes from Seomyeon by metro; Jeonju and Gangneung terminals are both close to the centre.</p>
+    <p>Notice the pattern: a premium bus seat costs more than KTX standard on Busan (₩56,200 vs ₩54,400), Gyeongju (₩47,700 vs ₩44,500) and Gangneung (₩34,800 vs ₩27,600). Only on Jeonju is a premium bus cheaper than the train (₩31,000 vs ₩31,900).</p>
+  </section>
+
+  <section aria-labelledby="pass">
+    <h2 id="pass">KORAIL PASS in 2026: prices and when it pays</h2>
+    <p>Since 11 December 2025 Korail sells one family of <strong>select passes</strong>: pick a start date and use the pass on any <strong>2, 3, 4 or 5 days within the following 10 days</strong> — the days do not have to be consecutive. Only two age groups remain, adult (13+) and child (6–12); the old consecutive-day, youth (13–27) and saver (2–5 people) passes are gone, so guides still quoting “3-day ₩165,000” or “youth ₩132,000” are out of date.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Korail official KORAIL PASS prices, December 2026. Per travel day is our arithmetic (adult).</caption>
+        <thead>
+          <tr><th scope="col">Pass</th><th scope="col" class="num">Adult (13+)</th><th scope="col" class="num">Child (6–12)</th><th scope="col" class="num">Per travel day</th><th scope="col">Pays off once your tickets pass</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>2-day select</strong></td><td class="num">₩131,000</td><td class="num">₩66,000</td><td class="num">₩65,500</td><td>₩131,000 of standard-class tickets</td></tr>
+          <tr><td><strong>3-day select</strong></td><td class="num">₩186,000</td><td class="num">₩93,000</td><td class="num">₩62,000</td><td>₩186,000</td></tr>
+          <tr><td><strong>4-day select</strong></td><td class="num">₩234,000</td><td class="num">₩117,000</td><td class="num">₩58,500</td><td>₩234,000</td></tr>
+          <tr><td><strong>5-day select</strong></td><td class="num">₩275,000</td><td class="num">₩138,000</td><td class="num">₩55,000</td><td>₩275,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="plain" style="margin-top:12px">
+      <li><strong>What it covers:</strong> Korail KTX (including KTX-Sancheon, KTX-Eum and KTX-Cheongryong), ITX and Mugunghwa trains, standard class only. A first-class seat costs an extra 50% of that route's first-class fare. Not covered: the airport railroad (AREX), the Seoul metro and temporary tourist trains.</li>
+      <li><strong>Seats are not included:</strong> up to two free seat reservations per person per day, opening two months ahead at 07:00; the third train of a day is standing or unreserved. If a train is sold out you can still board standing with the pass and passport.</li>
+      <li><strong>Foreign visitors only</strong> (Korean nationals cannot buy it), one pass per passport for the same period, name and passport number fixed at purchase. Refund only before the start date. Tickets bought before 11 December 2025 keep the old rules.</li>
+      <li><strong>Suseo departures (the former SRT):</strong> Korail's English pass page no longer excludes them after the 1 September 2026 merger, but has not confirmed they are included — ask Korail (+82 1599 7777) before relying on the pass from Suseo.</li>
+      <li><strong>KORAIL PASS Plus</strong> (₩8,000, from 29 December 2025) puts the pass on a NAMANE prepaid transit card; you still buy the pass itself separately.</li>
+    </ul>
+    <h3>Worked examples (per adult, standard-class ticket value)</h3>
+    <div class="tablewrap">
+      <table>
+        <caption>A same-day return counts as one travel day (two trains, two free seat reservations). An overnight trip counts as two.</caption>
+        <thead>
+          <tr><th scope="col">Itinerary</th><th scope="col" class="num">Travel days</th><th scope="col" class="num">Tickets</th><th scope="col">Smallest pass</th><th scope="col">Result</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Seoul–Busan, one way</td><td class="num">1</td><td class="num">₩54,400</td><td>2-day ₩131,000</td><td class="no">Tickets cheaper by ₩76,600</td></tr>
+          <tr><td>Busan day trip (same-day return)</td><td class="num">1</td><td class="num">₩108,800</td><td>2-day ₩131,000</td><td class="no">Tickets cheaper by ₩22,200</td></tr>
+          <tr class="edge"><td>Busan day trip + Gyeongju day trip</td><td class="num">2</td><td class="num">₩197,800</td><td>2-day ₩131,000</td><td class="yes">Pass saves ₩66,800</td></tr>
+          <tr class="edge"><td>Busan overnight + Gyeongju day trip</td><td class="num">3</td><td class="num">₩197,800</td><td>3-day ₩186,000</td><td class="yes">Pass saves ₩11,800</td></tr>
+          <tr><td>Busan overnight + Jeonju day trip</td><td class="num">3</td><td class="num">₩172,600</td><td>3-day ₩186,000</td><td class="no">Tickets cheaper by ₩13,400</td></tr>
+          <tr class="edge"><td>Day trips to Busan, Gyeongju, Jeonju and Gangneung</td><td class="num">4</td><td class="num">₩316,800</td><td>4-day ₩234,000</td><td class="yes">Pass saves ₩82,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The pass is priced per person, so the result is the same for a group: double both sides. Children 6–12 pay ₩66,000–₩138,000 for the pass; one child under 6 travels free per adult.</p>
+  </section>
+
+  <section aria-labelledby="stations">
+    <h2 id="stations">Station to city centre: the part the timetable leaves out</h2>
+    <p>The train and bus do not always arrive in the same place. This is where the Gyeongju comparison changes, and why Busan's bus is slower than its 4-hour running time suggests.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Approximate transfer times and taxi fares, December 2026. Taxi fares vary with traffic.</caption>
+        <thead>
+          <tr><th scope="col">City</th><th scope="col">KTX arrives at</th><th scope="col">Express bus arrives at</th><th scope="col">Last mile to the centre</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Busan</strong></td>
+            <td>Busan Station — downtown, two metro stops from Seomyeon (≈5 min)</td>
+            <td>Busan Central Bus Terminal, Nopo — about 12 km north-east of Seomyeon</td>
+            <td>From Nopo, metro line 1 to Seomyeon ≈30 min (₩1,550). From Busan Station, 2 stops to Seomyeon.</td>
+          </tr>
+          <tr>
+            <td><strong>Gyeongju</strong></td>
+            <td>Gyeongju Station (the former Singyeongju station), Geoncheon-eup — about 20 km from the old town</td>
+            <td>Gyeongju Express Bus Terminal, Noseo-dong — downtown, 10–15 minutes on foot from Cheomseongdae and Hwangridan-gil</td>
+            <td>From Gyeongju station: taxi ≈25 min (≈₩20,000) or city bus 40–50 min (≈₩2,000). The bus terminal is already in the old town.</td>
+          </tr>
+          <tr>
+            <td><strong>Jeonju</strong></td>
+            <td>Jeonju Station — eastern edge of the city</td>
+            <td>Jeonju Express Bus Terminal — south side of the old town</td>
+            <td>From the station: taxi ≈10 min (≈₩7,000–8,000) to the Hanok Village. From the bus terminal: 15–20 minutes on foot or a 5-minute taxi.</td>
+          </tr>
+          <tr>
+            <td><strong>Gangneung</strong></td>
+            <td>Gangneung Station — city centre on Gangneung-daero</td>
+            <td>Gangneung Express Bus Terminal — city centre, about 3 km from the KTX station</td>
+            <td>Both are ≈10 minutes by taxi from Gangmun and Anmok beaches; the KTX station is about 3 km from the bus terminal.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">What changed in 2026 — and what older guides still get wrong</h2>
+    <ul class="plain">
+      <li><strong>1 September 2026 — KTX and SRT merged.</strong> Former SRT trains now run as KTX-Sancheon from Suseo, and KTX fares were aligned to the old SRT level, about 10% lower (Seoul–Busan standard ₩59,800 → ₩54,400; Suseo–Busan ₩52,900), fixed for three years by the merger conditions. All high-speed tickets are now booked through the Korail+ app (launched 3 August 2026) or korail.com.</li>
+      <li><strong>1 October 2026 — express and intercity bus fares rose 9%</strong>, the first rise since July 2023. Tickets bought before 1 October were honoured unless the date or time was changed. Any bus fare written before October is about 9% too low.</li>
+      <li><strong>1 October 2026 — Korail booking window widened</strong> from one month to two months ahead, opening at 07:00 Korea time.</li>
+      <li><strong>11 December 2025 — KORAIL PASS simplified</strong> to four select passes (2/3/4/5 days within 10 days), adult and child only. Consecutive-day, youth and saver passes ended.</li>
+      <li><strong>29 December 2025 — KORAIL PASS Plus</strong> added: a ₩8,000 add-on that loads the pass onto a NAMANE prepaid card.</li>
+      <li><strong>The 2026 arithmetic:</strong> the train got about 10% cheaper and the bus about 9% dearer in the same quarter. On Seoul–Gangneung that leaves the KTX ₩800 above the cheapest bus; on Seoul–Busan the train still costs ₩25,300 more.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">FAQ</h2>
+
+    <details>
+      <summary>Is the KTX faster than the express bus in Korea?</summary>
+      <div class="body"><p>On all four routes here, yes. Seoul–Busan is 2 h 45 m by KTX (fastest 2 h 18 m) against 4 h by express bus; Seoul–Gyeongju 2 h 14 m against 3 h 30 m; Seoul–Jeonju 1 h 45 m against 2 h 40 m; Seoul–Gangneung 2 h 03 m against 2 h 50 m from the Express Bus Terminal (2 h 30 m from Dongseoul). Remember the last mile: Gyeongju's KTX station is 20 km from the old town, which turns its 1 h 16 m advantage into about 50 minutes.</p></div>
+    </details>
+
+    <details>
+      <summary>How much is a KTX ticket from Seoul to Busan in 2026?</summary>
+      <div class="body"><p>₩54,400 in standard class and ₩78,900 in first class (adult, one way) since 1 September 2026, when the KTX–SRT merger cut the fare about 10% from ₩59,800. Trains via Gupo cost ₩49,300 standard, and trains from Suseo ₩52,900. Some KTX-Cheongryong trains sell a superior-class (우등실) seat instead of first class at ₩65,300.</p></div>
+    </details>
+
+    <details>
+      <summary>How much is the express bus from Seoul to Busan?</summary>
+      <div class="body"><p>₩29,100 standard (45 seats), ₩43,300 excellent (28 seats) and ₩56,200 premium (21 seats) after the 1 October 2026 fare rise, from Seoul Express Bus Terminal (Gyeongbu) to Busan Central Bus Terminal at Nopo, about 4 hours. Night buses cost more: ₩51,900 night excellent and ₩67,400 night premium.</p></div>
+    </details>
+
+    <details>
+      <summary>Did KTX fares go down and bus fares go up in 2026?</summary>
+      <div class="body"><p>Both. KTX fares fell about 10% on 1 September 2026 when SRT merged into KTX (Seoul–Busan standard ₩59,800 → ₩54,400), fixed for three years under the merger conditions. Express and intercity bus fares rose 9% on 1 October 2026, the first rise since July 2023. The gap between the train and the bus therefore narrowed at both ends: the train got cheaper, the bus dearer.</p></div>
+    </details>
+
+    <details>
+      <summary>Is the KORAIL PASS worth it in 2026?</summary>
+      <div class="body"><p>Only for several long trips. The 2-day pass is ₩131,000, 3-day ₩186,000, 4-day ₩234,000 and 5-day ₩275,000 (adult), for any 2–5 travel days within 10 days. A Seoul–Busan round trip is now ₩108,800, ₩22,200 less than the 2-day pass, so the classic single-city trip loses money with a pass. A 2-day pass beats a pair of day trips to Busan and Gyeongju (₩197,800 of tickets) by ₩66,800, and a 3-day pass beats a Busan overnight plus a Gyeongju day trip (₩197,800) by ₩11,800.</p></div>
+    </details>
+
+    <details>
+      <summary>What is the cheapest way from Seoul to Busan?</summary>
+      <div class="body"><p>The standard express bus at ₩29,100 (about 4 hours). The KTX standard is ₩54,400 (2 h 45 m), ₩25,300 more — about ₩20,240 for each hour saved. A premium bus at ₩56,200 costs more than the KTX and takes 1 h 15 m longer, and a first-class KTX seat adds ₩24,500 for the same running time.</p></div>
+    </details>
+
+    <details>
+      <summary>Should I take the KTX or the bus to Gyeongju?</summary>
+      <div class="body"><p>The KTX is faster station to station (2 h 14 m against 3 h 30 m) and costs ₩44,500 standard against ₩24,700 by standard bus. But Gyeongju KTX station is in Geoncheon-eup, about 20 km from the old town: a taxi takes about 25 minutes (about ₩20,000) or a city bus 40–50 minutes. The express bus terminal is downtown, 10–15 minutes on foot from Cheomseongdae. Once the transfer is counted the time gap shrinks to about 50 minutes.</p></div>
+    </details>
+
+    <details>
+      <summary>Where do buses to Jeonju leave from?</summary>
+      <div class="body"><p>From Central City terminal (the Honam-line side of the Express Bus Terminal), not Seoul Gyeongbu: ₩16,400 standard, ₩23,900 excellent and ₩31,000 premium, 2 h 40 m. The KTX to Jeonju leaves from Yongsan and Seoul Station in 1 h 45 m for ₩31,900 standard. Dongseoul and Seoul Nambu terminals also have services to Jeonju.</p></div>
+    </details>
+
+    <details>
+      <summary>KTX or bus to Gangneung?</summary>
+      <div class="body"><p>KTX-Eum from Seoul Station takes 2 h 03 m at ₩27,600 standard or ₩33,100 superior class; from Cheongnyangni it is about 1 h 40 m and ₩26,000. The express bus from Seoul Gyeongbu takes 2 h 50 m and costs ₩26,800 excellent or ₩34,800 premium; from Dongseoul 2 h 30 m at ₩28,500 or ₩37,000. The KTX is only ₩800 more than the cheapest bus — the smallest gap of the four routes.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I use the KORAIL PASS on the AREX airport train or the subway?</summary>
+      <div class="body"><p>No. The pass covers Korail's KTX, ITX and Mugunghwa trains in standard class, but not the airport railroad (AREX), Seoul metro or temporary tourist trains. It also does not include a seat: you can reserve up to two seats per person per day free, and a first-class seat costs an extra 50% of that route's first-class fare. For trains departing from Suseo (the former SRT), Korail's English page no longer excludes them but has not confirmed they are included — ask Korail (+82 1599 7777) before relying on it.</p></div>
+    </details>
+
+    <details>
+      <summary>How far ahead can I book KTX tickets?</summary>
+      <div class="body"><p>From 1 October 2026 Korail opens tickets two months ahead at 07:00 Korea time through the Korail+ app and korail.com; the window had been one month. Third-party sellers such as Klook sell live Korail seats, often around 90 days ahead, in other currencies and languages.</p></div>
+    </details>
+
+    <details>
+      <summary>Is there a child discount on KTX, buses and the KORAIL PASS?</summary>
+      <div class="body"><p>KTX child fare (6–12) is half the adult fare; under 6 travels free with an adult. KORAIL PASS child prices are ₩66,000 (2 days), ₩93,000 (3 days), ₩117,000 (4 days) and ₩138,000 (5 days), with one child under 6 free per adult. Express bus child and student fares are lower and shown at booking. This page prices adults only.</p></div>
+    </details>
+  </section>
+
+  <section class="addons" aria-labelledby="addons">
+    <h2 id="addons">Booking the train — and the last mile</h2>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> booking through these Klook and KKday links may earn a small commission for this site, at no extra cost to you. None of them changes a figure on this page: fares, times and the recommendation come only from the official Korail and KOBUS tables.</p>
+    <ul class="partner">
+      <li><a href="https://www.klook.com/activity/2847-korea-rail-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">KORAIL PASS — KTX Train Ticket</a> (Klook) — <span>The pass used in the calculator above: 2, 3, 4 or 5 select days within 10 days, standard class, e-voucher with a 16-digit pass number for seat reservations on the Korail website. Korail sets the price in won (₩131,000–₩275,000); Klook charges in your own currency and language. Korail's English page calls it KORAIL PASS — KTX Train Ticket.</span></li>
+      <li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express Train</a> (Klook) — <span>Landing at Incheon and taking the KTX from Seoul Station? The non-stop express train links Incheon Airport to Seoul Station in 43 minutes at ₩13,000 — the quickest way to reach the KTX platforms at Seoul Station.</span></li>
+      <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (pre-order)</a> (Klook) — <span>KTX and bus tickets do not need a transit card, but the subway and city buses to and from the stations do. WOWPASS is a prepaid T-money card that also pays in shops and exchanges 16 currencies; ₩6,000, or ₩5,500 pre-ordered.</span></li>
+      <li><a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">Korea eSIM — SKT unlimited data</a> (Klook) — <span>Korail+ tickets, Klook vouchers and seat-reservation QR codes all live on your phone. 2–90 day data plans on SK Telecom, installed by QR code before you fly; plans of 3 days or more include a free T-money card. Hotspot sharing is not supported.</span></li>
+      <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">CHECK iN SEOUL card with a data eSIM</a> (KKday) — <span>A prepaid transit card and data plan in one, collected at the CHECK iN SEOUL kiosk in Incheon Airport T1 or T2 with your passport and voucher barcode. The card is the ₩5,000 prepaid card that works on Seoul subways and buses at the normal fare.</span></li>
+    </ul>
+    <p style="margin-top:14px">Official pages, with no commission to anyone:</p>
+    <ul>
+      <li><a href="https://www.korail.com/com/userBoard.do?mode=list&amp;schBcid=ticketTable" rel="noopener nofollow">Korail — KTX fare table and timetable (열차운임/시간표)</a></li>
+      <li><a href="https://www.korail.com/global/eng/passengerGuide/ticketTypes/korailpass" rel="noopener nofollow">Korail (English) — About KORAIL PASS</a></li>
+      <li><a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27403" rel="noopener nofollow">Korail press release, 8 October 2026 — KTX–SRT integration</a></li>
+      <li><a href="https://kobus.co.kr/oprninf/alcninqr/oprnAlcnPage.do" rel="noopener nofollow">KOBUS — express bus timetable and fares (고속버스통합예매)</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="method">
+    <h2 id="method">How these numbers were calculated</h2>
+    <ul class="plain">
+      <li><strong>KTX fares.</strong> Korail's official KTX fare table in force from 1 September 2026 (file updated 21 October 2026), adult basic fare, one way: Seoul–Busan ₩54,400 / first ₩78,900; Seoul–Gyeongju ₩44,500 / ₩64,500; Seoul–Jeonju ₩31,900 / ₩46,300 (route via Gongju; via Seodaejeon ₩31,300 / ₩45,400); Seoul–Gangneung ₩27,600 / superior ₩33,100. Cheaper routes (Gupo, Suseo) and discounts are not modelled.</li>
+      <li><strong>KTX times.</strong> Typical scheduled times computed from Korail's KTX timetable of 1 November 2026 (the median of the day's trains on each route, after dropping zeros and outliers): 2 h 45 m Busan, 2 h 14 m Gyeongju, 1 h 45 m Jeonju (Yongsan or Seoul), 2 h 03 m Gangneung. Fastest trains: 2 h 18 m, 1 h 58 m, 1 h 43 m, 1 h 51 m.</li>
+      <li><strong>Express bus fares.</strong> KOBUS timetable-query prices after the 1 October 2026 9% increase: Seoul–Busan ₩29,100 / ₩43,300 / ₩56,200; Seoul–Gyeongju ₩24,700 / ₩36,700 / ₩47,700; Seoul–Jeonju ₩16,400 / ₩23,900 / ₩31,000; Seoul–Gangneung no standard, ₩26,800 excellent / ₩34,800 premium. Night departures (22:00–04:00) cost more and are not used.</li>
+      <li><strong>Express bus times.</strong> KOBUS scheduled duration for each route: 4 h 00 m, 3 h 30 m, 2 h 40 m, 2 h 50 m (Dongseoul–Gangneung 2 h 30 m).</li>
+      <li><strong>Comfort score (our own rating, not an official measure).</strong> 5: KTX first class (2+1, water and snacks, lounge access). 4: KTX superior class (우등실 — wider 2+2, footrest, seat-back screen) and express bus premium (2+1, 21 seats, footrest, USB, curtain). 3: KTX standard (2+2, generous legroom) and express bus excellent (3-across, 28 seats). 2: express bus standard (4-across, 45 seats). Ties go to the cheaper seat.</li>
+      <li><strong>Value of time.</strong> The fare difference between the recommended option and the cheapest one, divided by the time saved (for the fastest pick), or the fare saved divided by the extra hours (for the cheapest pick).</li>
+      <li><strong>KORAIL PASS model.</strong> Official adult prices; tickets valued at full standard-class fares; a round trip counts as two travel days unless “same day” is ticked (then one); each added round trip adds two travel days and two standard tickets per person; the smallest pass covering the travel days is compared; all travel days are assumed to fall inside one 10-day window; seat reservations (two per person per day) are included. If the itinerary needs more than 5 travel days, one pass cannot cover it.</li>
+      <li><strong>Not modelled:</strong> discounts (online special fares, children, seniors), last-mile transfers, night-bus surcharges, weekday bus discounts, currency conversion and any fare change after 16 December 2026.</li>
+    </ul>
+    <h3>Sources</h3>
+    <ul class="src">
+      <li><a href="https://www.korail.com/com/userBoard.do?mode=list&amp;schBcid=ticketTable" rel="noopener nofollow">Korail — 열차운임/시간표</a>: KTX 운임표 (2026. 9. 1. 기준, updated 21 Oct 2026) and KTX 시간표 (2026. 11. 1. 기준)</li>
+      <li><a href="https://www.korail.com/global/eng/passengerGuide/ticketTypes/korailpass" rel="noopener nofollow">Korail (English) — About KORAIL PASS</a>: prices, select-pass rules, seat reservations, first-class upgrade, exclusions (checked 16 December 2026)</li>
+      <li><a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27403" rel="noopener nofollow">Korail press release, 8 October 2026</a>: KTX–SRT integration, average 10% fare cut, mileage, Korail+</li>
+      <li><a href="https://kobus.co.kr/oprninf/alcninqr/oprnAlcnPage.do" rel="noopener nofollow">KOBUS — 고속버스통합예매 시간표조회</a>: route timetables, durations and fares (after 1 Oct 2026; queried December 2026)</li>
+      <li><a href="https://www.klook.com/activity/2847-korea-rail-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Klook — KORAIL PASS, KTX Train Ticket</a> (activity 2847; affiliate link): pass options, seat-reservation guidance, KTX-SRT merge note</li>
+    </ul>
+    <p class="note">An independent calculator, not affiliated with Korail, KOBUS, the Ministry of Land, Infrastructure and Transport, Klook or KKday. Fares and timetables change; check the official pages above before you rely on a figure.</p>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">Other tools here</h2>
+    <div class="related">
+      <a href="/"><strong>Seoul transit card comparison →</strong><span>All six cards that work on Seoul subways and buses, priced for your trip in won.</span></a>
+      <a href="/incheon-airport-late-night-transport/"><strong>Incheon Airport night transport →</strong><span>The last train, the night buses and the taxi, priced for your landing time.</span></a>
+      <a href="/korea-tax-refund-calculator/"><strong>Korea tax refund calculator →</strong><span>What a tax-free receipt actually pays back, and whether customs has to see the goods.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>KTX vs express bus calculator — free, no account, no tracking scripts, no ad networks. A few outbound links are affiliate links, labelled where they appear.</p>
+    <p>Getting around: <a href="/">Seoul transit card comparison</a> · <a href="/incheon-airport-late-night-transport/">Incheon Airport night transport</a> · <a href="/korea-tax-refund-calculator/">Korea tax refund calculator</a>.</p>
+    <p>Page last updated 16 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "KTX vs Express Bus Korea Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/ktx-vs-bus-korea/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript for the interactive calculator; the fare tables, KORAIL PASS prices and worked examples are also published as static tables.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "dateModified": "2026-12-16",
+      "description": "Compares KTX standard and first-class fares and travel times with express bus standard, excellent and premium fares and times on four South Korean routes (Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju, Seoul–Gangneung) in 2026, prices the KTX premium per hour saved, and checks whether a KORAIL PASS beats separate tickets for the traveller's itinerary.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "KTX vs express bus fares and times for Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju and Seoul–Gangneung",
+        "One-way or round trip, 1–8 travellers, priority on time, budget or comfort",
+        "Cost per hour saved by taking the KTX",
+        "KORAIL PASS break-even check across 2, 3, 4 and 5-day select passes, including extra round trips",
+        "Station-to-city-centre transfer notes for each destination"
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "South Korea KTX and express bus fares, 2026",
+        "description": "KTX fares in force from 1 September 2026 (Seoul–Busan standard ₩54,400, first ₩78,900) after the KTX–SRT merger's 10% cut; express bus fares after the 1 October 2026 9% rise (Seoul–Busan ₩29,100 standard, ₩43,300 excellent, ₩56,200 premium); KORAIL PASS 2/3/4/5-day select passes ₩131,000–₩275,000."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the KTX faster than the express bus in Korea?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On all four routes here, yes. Seoul–Busan is 2 h 45 m by KTX (fastest 2 h 18 m) against 4 h by express bus; Seoul–Gyeongju 2 h 14 m against 3 h 30 m; Seoul–Jeonju 1 h 45 m against 2 h 40 m; Seoul–Gangneung 2 h 03 m against 2 h 50 m from the Express Bus Terminal (2 h 30 m from Dongseoul). Gyeongju's KTX station is 20 km from the old town, which turns its 1 h 16 m advantage into about 50 minutes." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is a KTX ticket from Seoul to Busan in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "₩54,400 in standard class and ₩78,900 in first class (adult, one way) since 1 September 2026, when the KTX–SRT merger cut the fare about 10% from ₩59,800. Trains via Gupo cost ₩49,300 standard, and trains from Suseo ₩52,900. Some KTX-Cheongryong trains sell a superior-class (우등실) seat instead of first class at ₩65,300." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is the express bus from Seoul to Busan?",
+          "acceptedAnswer": { "@type": "Answer", "text": "₩29,100 standard (45 seats), ₩43,300 excellent (28 seats) and ₩56,200 premium (21 seats) after the 1 October 2026 fare rise, from Seoul Express Bus Terminal (Gyeongbu) to Busan Central Bus Terminal at Nopo, about 4 hours. Night buses cost more: ₩51,900 night excellent and ₩67,400 night premium." }
+        },
+        {
+          "@type": "Question",
+          "name": "Did KTX fares go down and bus fares go up in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Both. KTX fares fell about 10% on 1 September 2026 when SRT merged into KTX (Seoul–Busan standard ₩59,800 to ₩54,400), fixed for three years under the merger conditions. Express and intercity bus fares rose 9% on 1 October 2026, the first rise since July 2023." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the KORAIL PASS worth it in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Only for several long trips. The 2-day pass is ₩131,000, 3-day ₩186,000, 4-day ₩234,000 and 5-day ₩275,000 (adult), for any 2–5 travel days within 10 days. A Seoul–Busan round trip is now ₩108,800, ₩22,200 less than the 2-day pass. A 2-day pass beats day trips to both Busan and Gyeongju (₩197,800 of tickets) by ₩66,800, and a 3-day pass beats a Busan overnight plus a Gyeongju day trip (₩197,800) by ₩11,800." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cheapest way from Seoul to Busan?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The standard express bus at ₩29,100 (about 4 hours). The KTX standard is ₩54,400 (2 h 45 m), ₩25,300 more — about ₩20,240 for each hour saved. A premium bus at ₩56,200 costs more than the KTX and takes 1 h 15 m longer." }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I take the KTX or the bus to Gyeongju?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The KTX is faster station to station (2 h 14 m against 3 h 30 m) and costs ₩44,500 standard against ₩24,700 by standard bus. But Gyeongju KTX station is in Geoncheon-eup, about 20 km from the old town: a taxi takes about 25 minutes (about ₩20,000) or a city bus 40–50 minutes. The express bus terminal is downtown. Once the transfer is counted the time gap shrinks to about 50 minutes." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do buses to Jeonju leave from?",
+          "acceptedAnswer": { "@type": "Answer", "text": "From Central City terminal (the Honam-line side of the Express Bus Terminal), not Seoul Gyeongbu: ₩16,400 standard, ₩23,900 excellent and ₩31,000 premium, 2 h 40 m. The KTX to Jeonju leaves from Yongsan and Seoul Station in 1 h 45 m for ₩31,900 standard." }
+        },
+        {
+          "@type": "Question",
+          "name": "KTX or bus to Gangneung?",
+          "acceptedAnswer": { "@type": "Answer", "text": "KTX-Eum from Seoul Station takes 2 h 03 m at ₩27,600 standard or ₩33,100 superior class; from Cheongnyangni about 1 h 40 m and ₩26,000. The express bus from Seoul Gyeongbu takes 2 h 50 m and costs ₩26,800 excellent or ₩34,800 premium; from Dongseoul 2 h 30 m at ₩28,500 or ₩37,000. The KTX is only ₩800 more than the cheapest bus." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the KORAIL PASS on the AREX airport train or the subway?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The pass covers Korail's KTX, ITX and Mugunghwa trains in standard class, but not the airport railroad (AREX), Seoul metro or temporary tourist trains. Seats are not included: up to two free seat reservations per person per day, and a first-class seat costs an extra 50% of that route's first-class fare. For trains departing from Suseo (the former SRT), ask Korail (+82 1599 7777) before relying on the pass." }
+        },
+        {
+          "@type": "Question",
+          "name": "How far ahead can I book KTX tickets?",
+          "acceptedAnswer": { "@type": "Answer", "text": "From 1 October 2026 Korail opens tickets two months ahead at 07:00 Korea time through the Korail+ app and korail.com; the window had been one month. Third-party sellers such as Klook sell live Korail seats, often around 90 days ahead, in other currencies." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a child discount on KTX, buses and the KORAIL PASS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "KTX child fare (6–12) is half the adult fare; under 6 travels free with an adult. KORAIL PASS child prices are ₩66,000 (2 days), ₩93,000 (3 days), ₩117,000 (4 days) and ₩138,000 (5 days), with one child under 6 free per adult. Express bus child and student fares are lower and shown at booking. This page prices adults only." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var ROUTES = {
+    busan: {
+      city: "Busan",
+      hint: "KTX Seoul Station ↔ Busan Station · express bus Seoul Express Bus Terminal (Gyeongbu) ↔ Busan Central Bus Terminal (Nopo)",
+      ktx: { std: 54400, first: 78900, firstLabel: "first class (특실)", firstComfort: 5,
+             firstSeat: "2+1 seats · water and snacks · lounge access", time: 165, fast: 138 },
+      bus: { std: 29100, excel: 43300, prem: 56200, time: 240 }
+    },
+    gyeongju: {
+      city: "Gyeongju",
+      hint: "KTX Seoul Station ↔ Gyeongju Station (20 km from the old town) · express bus Seoul Gyeongbu ↔ Gyeongju Express Bus Terminal (downtown)",
+      ktx: { std: 44500, first: 64500, firstLabel: "first class (특실)", firstComfort: 5,
+             firstSeat: "2+1 seats · water and snacks · lounge access", time: 134, fast: 118 },
+      bus: { std: 24700, excel: 36700, prem: 47700, time: 210 }
+    },
+    jeonju: {
+      city: "Jeonju",
+      hint: "KTX Yongsan / Seoul Station ↔ Jeonju Station · express bus Central City (Honam) ↔ Jeonju Express Bus Terminal",
+      ktx: { std: 31900, first: 46300, firstLabel: "first class (특실)", firstComfort: 5,
+             firstSeat: "2+1 seats · water and snacks · lounge access", time: 105, fast: 103 },
+      bus: { std: 16400, excel: 23900, prem: 31000, time: 160 }
+    },
+    gangneung: {
+      city: "Gangneung",
+      hint: "KTX Seoul Station (KTX-Eum) ↔ Gangneung Station · express bus Seoul Gyeongbu ↔ Gangneung Express Bus Terminal (Dongseoul: 2 h 30 m)",
+      ktx: { std: 27600, first: 33100, firstLabel: "superior class (우등실)", firstComfort: 4,
+             firstSeat: "KTX-Eum 2+2 wider seats · footrest · seat-back screen", time: 123, fast: 111 },
+      bus: { std: null, excel: 26800, prem: 34800, time: 170 }
+    }
+  };
+
+  var PASSES = [
+    { days: 2, price: 131000 },
+    { days: 3, price: 186000 },
+    { days: 4, price: 234000 },
+    { days: 5, price: 275000 }
+  ];
+
+  function $(id){ return document.getElementById(id); }
+  function won(n){ return "₩" + Math.round(n).toLocaleString("en-US"); }
+  function hm(mins){
+    var h = Math.floor(mins / 60), m = Math.round(mins % 60);
+    if (h === 0) return m + " m";
+    return h + " h " + (m < 10 ? "0" : "") + m + " m";
+  }
+
+  function buildOptions(r){
+    var list = [];
+    list.push({ id:"ktx-std", mode:"ktx", name:"KTX standard (일반실)", fare:r.ktx.std, time:r.ktx.time, comfort:3, seat:"2+2 seats · 4 across · power at every seat" });
+    list.push({ id:"ktx-first", mode:"ktx", name:"KTX " + r.ktx.firstLabel, fare:r.ktx.first, time:r.ktx.time, comfort:r.ktx.firstComfort, seat:r.ktx.firstSeat });
+    if (r.bus.std){
+      list.push({ id:"bus-std", mode:"bus", name:"Express bus — standard (고속)", fare:r.bus.std, time:r.bus.time, comfort:2, seat:"45 seats · 4 across" });
+    }
+    list.push({ id:"bus-excel", mode:"bus", name:"Express bus — excellent (우등)", fare:r.bus.excel, time:r.bus.time, comfort:3, seat:"28 seats · 3 across" });
+    list.push({ id:"bus-prem", mode:"bus", name:"Express bus — premium (프리미엄)", fare:r.bus.prem, time:r.bus.time, comfort:4, seat:"21 seats · 2+1 · footrest, USB, curtain" });
+    return list;
+  }
+
+  function minBy(list, key){
+    var best = list[0];
+    for (var i = 1; i < list.length; i++){
+      if (list[i][key] < best[key] || (list[i][key] === best[key] && list[i].fare < best.fare)) best = list[i];
+    }
+    return best;
+  }
+
+  function readState(){
+    var tripEl = document.querySelector('input[name="trip"]:checked');
+    var prioEl = document.querySelector('input[name="priority"]:checked');
+    var extras = [];
+    var boxes = document.querySelectorAll("#extras input.extra:checked");
+    for (var i = 0; i < boxes.length; i++) extras.push(boxes[i].value);
+    var people = parseInt($("people").value, 10);
+    if (isNaN(people) || people < 1) people = 1;
+    if (people > 8) people = 8;
+    return {
+      key: $("route").value,
+      oneWay: tripEl && tripEl.value === "oneway",
+      sameDay: $("sameday").checked,
+      people: people,
+      priority: prioEl ? prioEl.value : "time",
+      extras: extras
+    };
+  }
+
+  function buildExtras(key){
+    var box = $("extras");
+    if (!box) return;
+    var checked = {};
+    var old = box.querySelectorAll("input.extra:checked");
+    for (var i = 0; i < old.length; i++) checked[old[i].value] = true;
+    var html = "";
+    for (var k in ROUTES){
+      if (!ROUTES.hasOwnProperty(k) || k === key) continue;
+      var r = ROUTES[k];
+      html += '<label><input type="checkbox" class="extra" value="' + k + '"' + (checked[k] ? " checked" : "") + '> <span>Seoul ↔ ' + r.city + ' — another round trip on two other days <b>' + won(r.ktx.std * 2) + '</b> of KTX standard tickets per person</span></label>';
+    }
+    box.innerHTML = html;
+  }
+
+  function comparison(pick, opts, st, r, unit){
+    var cheapest = minBy(opts, "fare");
+    var fastest = minBy(opts, "time");
+    var fastestCheapest = opts.slice().sort(function(a,b){ return a.time - b.time || a.fare - b.fare; })[0];
+    var s = "";
+
+    if (st.priority === "time"){
+      var extraTotal = (pick.fare - cheapest.fare) * unit;
+      var minsSaved = cheapest.time - pick.time;
+      s = "Fastest: <b>" + hm(pick.time) + "</b> each way. It costs <b>" + won(extraTotal) + "</b> more than the cheapest option (" + cheapest.name + ", " + won(cheapest.fare * unit) + ", " + hm(cheapest.time) + ")";
+      if (minsSaved > 0){
+        s += " — that is <b>" + won((pick.fare - cheapest.fare) / (minsSaved / 60)) + " per hour of travel time saved</b>.";
+      } else {
+        s += ".";
+      }
+      if (pick.id === "ktx-std" && r.bus.prem >= pick.fare){
+        s += " The premium bus (" + won(r.bus.prem) + ") costs " + won(r.bus.prem - pick.fare) + " more and takes " + hm(r.bus.time - pick.time) + " longer.";
+      }
+    } else if (st.priority === "budget"){
+      var saved = (fastestCheapest.fare - pick.fare) * unit;
+      var extraTime = pick.time - fastestCheapest.time;
+      s = "Cheapest: <b>" + won(pick.fare * unit) + "</b>, " + won(saved) + " less than the fastest option (" + fastestCheapest.name + ", " + won(fastestCheapest.fare * unit) + ", " + hm(fastestCheapest.time) + ").";
+      if (extraTime > 0){
+        s += " You trade " + hm(extraTime) + " of extra travel time — <b>" + won((fastestCheapest.fare - pick.fare) / (extraTime / 60)) + " saved for each extra hour on the road</b>.";
+      }
+    } else {
+      var std = opts[0];
+      var moreThanStd = (pick.fare - std.fare) * unit;
+      var moreThanCheap = (pick.fare - cheapest.fare) * unit;
+      s = "Comfort score <b>" + pick.comfort + "/5</b> — " + pick.seat + ". Total <b>" + won(pick.fare * unit) + "</b>";
+      if (moreThanStd > 0) s += ", " + won(moreThanStd) + " more than KTX standard (same " + hm(std.time) + ")";
+      if (moreThanCheap > 0) s += " and " + won(moreThanCheap) + " more than the cheapest option (" + cheapest.name + ")";
+      s += ".";
+    }
+    return s;
+  }
+
+  function passInfo(st, r){
+    var legsPP = (st.oneWay ? 1 : 2) + st.extras.length * 2;
+    var ticketPP = r.ktx.std * (st.oneWay ? 1 : 2);
+    for (var i = 0; i < st.extras.length; i++) ticketPP += ROUTES[st.extras[i]].ktx.std * 2;
+    var days = st.oneWay ? 1 : (st.sameDay ? 1 : 2);
+    days += st.extras.length * 2;
+
+    var best = null;
+    for (var k = 0; k < PASSES.length; k++){
+      if (PASSES[k].days >= days && (!best || PASSES[k].price < best.price)) best = PASSES[k];
+    }
+    return { legsPP: legsPP, ticketPP: ticketPP, days: days, best: best };
+  }
+
+  function renderPass(st, r){
+    var info = passInfo(st, r);
+    var people = st.people;
+    var days = info.days, ticketPP = info.ticketPP, best = info.best;
+    var html = "";
+
+    if (!best){
+      $("passVerdict").textContent = "More than 5 travel days — one KORAIL PASS cannot cover this itinerary";
+      $("passExplain").innerHTML = "You have <b>" + days + " travel days</b> and <b>" + won(ticketPP) + "</b> of standard KTX tickets per person. A single pass covers at most 5 days in 10; compare two passes (a 5-day ₩275,000 plus a 2-day ₩131,000 = ₩406,000 per person) or separate tickets.";
+      $("passUpsell").innerHTML = "";
+    } else {
+      var totalTickets = ticketPP * people;
+      var totalPass = best.price * people;
+      var diff = ticketPP - best.price;
+      var diffAll = diff * people;
+      if (diff > 0){
+        $("passVerdict").textContent = "KORAIL PASS pays: save " + won(diffAll) + " (" + won(diff) + " per person)";
+        $("passExplain").innerHTML = "Your standard-class KTX tickets would cost <b>" + won(ticketPP) + " per person</b> (" + won(totalTickets) + " for " + people + "). The smallest pass that covers " + days + " travel day" + (days > 1 ? "s" : "") + " is the <b>" + best.days + "-day KORAIL PASS at " + won(best.price) + " per person</b> (" + won(totalPass) + "). That is " + won(diff) + " less per person: " + won(best.price / days) + " per travel day against " + won(ticketPP / days) + " of tickets per travel day.";
+        $("passUpsell").innerHTML = 'Compare the pass: <a href="https://www.klook.com/activity/2847-korea-rail-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">KORAIL PASS — KTX Train Ticket on Klook</a> (affiliate link; price in won is set by Korail).';
+      } else if (diff === 0){
+        $("passVerdict").textContent = "Break-even: the pass and separate tickets cost the same";
+        $("passExplain").innerHTML = "Your standard-class KTX tickets are " + won(ticketPP) + " per person and the " + best.days + "-day KORAIL PASS is " + won(best.price) + " per person (" + won(totalPass) + " for " + people + "). The pass adds free seat changes and standing flexibility.";
+        $("passUpsell").innerHTML = "";
+      } else {
+        $("passVerdict").textContent = "Buy separate tickets — the pass costs " + won(-diffAll) + " more";
+        $("passExplain").innerHTML = "Your standard-class KTX tickets come to <b>" + won(ticketPP) + " per person</b> (" + won(totalTickets) + " for " + people + "). The smallest pass that covers your " + days + " travel day" + (days > 1 ? "s" : "") + " is the <b>" + best.days + "-day KORAIL PASS at " + won(best.price) + " per person</b> — " + won(-diff) + " more per person (" + won(-diffAll) + " for " + people + "). The pass breaks even at " + won(best.price) + " of tickets per person; you need " + won(-diff) + " more ticket value on these same travel days first (a second long leg on a day the pass is active counts).";
+        $("passUpsell").innerHTML = "";
+      }
+    }
+
+    for (var i = 0; i < PASSES.length; i++){
+      var p = PASSES[i];
+      var cls = "optrow", tag = "", status = "";
+      if (p.days < days){
+        cls += " miss";
+        status = "too few days for your " + days + " travel days";
+      } else if (best && p.days === best.days){
+        cls += " best";
+        status = (ticketPP > p.price ? "covers your trip · saves " + won((ticketPP - p.price) * people) : (ticketPP === p.price ? "covers your trip · break-even" : "covers your trip · costs " + won((p.price - ticketPP) * people) + " more"));
+      } else {
+        var coverDiff = (p.price - ticketPP) * people;
+        status = "covers your trip too · " + (coverDiff > 0 ? "costs " + won(coverDiff) + " more" : (coverDiff < 0 ? "saves " + won(-coverDiff) : "break-even"));
+      }
+      html += '<div class="' + cls + '"><div class="optmain"><span class="name">' + p.days + '-day select pass <small>' + won(p.price / p.days) + ' per travel day · ' + status + '</small></span><span class="val">' + won(p.price * people) + '<small>' + (people > 1 ? won(p.price) + ' per person' : 'per person') + '</small></span></div></div>';
+    }
+    $("passRows").innerHTML = html;
+  }
+
+  function render(){
+    var st = readState();
+    var r = ROUTES[st.key];
+    var opts = buildOptions(r);
+    var unit = (st.oneWay ? 1 : 2) * st.people;
+    var legs = st.oneWay ? 1 : 2;
+
+    $("routeHint").textContent = r.hint;
+    $("peopleOut").textContent = st.people;
+
+    var cheapestFare = Math.min.apply(null, opts.map(function(o){ return o.fare; }));
+    var fastestTime = Math.min.apply(null, opts.map(function(o){ return o.time; }));
+    var maxComfort = Math.max.apply(null, opts.map(function(o){ return o.comfort; }));
+
+    var pick = opts.slice().sort(function(a, b){
+      if (st.priority === "time") return a.time - b.time || a.fare - b.fare;
+      if (st.priority === "budget") return a.fare - b.fare || a.time - b.time;
+      return b.comfort - a.comfort || a.fare - b.fare;
+    })[0];
+
+    $("verdict").textContent = "Our pick — " + (st.priority === "time" ? "fastest" : st.priority === "budget" ? "cheapest" : "most comfortable seat");
+    $("winName").textContent = pick.name;
+    $("winFare").innerHTML = won(pick.fare * unit) + "<small>" + won(pick.fare) + " per person each way · " + hm(pick.time) + " · comfort " + pick.comfort + "/5</small>";
+    $("savings").innerHTML = comparison(pick, opts, st, r, unit);
+
+    var rows = "";
+    for (var i = 0; i < opts.length; i++){
+      var o = opts[i];
+      var cls = "optrow" + (o === pick ? " best" : "");
+      var tags = "";
+      if (o === pick) tags += '<span class="tag best on">Our pick</span> ';
+      if (o.time === fastestTime) tags += '<span class="tag on">Fastest</span> ';
+      if (o.fare === cheapestFare) tags += '<span class="tag on">Cheapest</span> ';
+      if (o.comfort === maxComfort) tags += '<span class="tag on">Comfort ' + o.comfort + '/5</span> ';
+      rows += '<div class="' + cls + '"><div class="optmain"><span class="name">' + o.name + ' ' + tags + '<small>' + o.seat + ' · ' + hm(o.time) + ' each way</small></span><span class="val">' + won(o.fare * unit) + '<small>' + won(o.fare) + ' pp ' + (st.oneWay ? 'one way' : 'each way') + '</small></span></div></div>';
+    }
+    $("optRows").innerHTML = rows;
+
+    renderPass(st, r);
+
+    $("calcNote").textContent = "Total fares are for " + st.people + " adult" + (st.people > 1 ? "s" : "") + ", " + (st.oneWay ? "one way" : "round trip") + ", basic fares before discounts. KTX times are station to station and bus times terminal to terminal — see the station notes for the last mile." + (st.oneWay ? "" : (st.sameDay ? " Same-day return: the KORAIL PASS counts it as one travel day." : " Return on a different day: the KORAIL PASS counts it as two travel days.")));
+  }
+
+  function syncTripUi(){
+    var tripEl = document.querySelector('input[name="trip"]:checked');
+    var isReturn = tripEl && tripEl.value === "return";
+    $("samedayWrap").hidden = !isReturn;
+    if (!isReturn) $("sameday").checked = false;
+  }
+
+  buildExtras($("route").value);
+  syncTripUi();
+  render();
+
+  $("calcForm").addEventListener("input", render);
+  $("calcForm").addEventListener("change", render);
+  $("route").addEventListener("change", function(){
+    buildExtras(this.value);
+    render();
+  });
+  var trips = document.querySelectorAll('input[name="trip"]');
+  for (var t = 0; t < trips.length; t++){
+    trips[t].addEventListener("change", function(){
+      syncTripUi();
+      render();
+    });
+  }
+})();
+</script>
+</body>
+</html>

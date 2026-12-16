@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Three static pages, no build step, no third-party requests.
+Four static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -9,6 +9,9 @@ Three static pages, no build step, no third-party requests.
 - `korea-tax-refund-calculator/index.html` — **Korea Tax Refund Calculator** (page 3, at the bottom
   of this file): what a tax-free receipt actually pays back, which cap applies, and whether customs
   must see the goods.
+- `ktx-vs-bus-korea/index.html` — **KTX vs Express Bus Korea Calculator** (page 4, at the bottom of
+  this file): 2026 KTX and express bus fares and times on Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju
+  and Seoul–Gangneung, the cost per hour saved, and a KORAIL PASS break-even check.
 
 ---
 
@@ -25,7 +28,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — three URLs, the root and the two tool pages.
+- `sitemap.xml` — four URLs, the root and the three tool pages.
 
 ## Affiliate links
 
@@ -202,5 +205,64 @@ back" section: Klook activity 1163 (AREX express — time for the customs desk),
 (SKT eSIM) each with `?aid=147870`, and KKday product 121499 (CHECK iN SEOUL card with a data eSIM)
 with `?cid=28807`. None of them is a refund service and none feeds the calculator: every refund
 figure comes from the operator table and the regulation.
+
+Deployed with GitHub Pages from the `main` branch root.
+
+
+---
+
+# Page 4 — KTX vs Express Bus Korea Calculator (2026)
+
+`ktx-vs-bus-korea/index.html`, live at
+https://igoturback77-netizen.github.io/ktx-vs-bus-korea/
+
+One question: **on this Korean route, should I take the KTX or the express bus — and would a
+KORAIL PASS be cheaper?** Inputs are route (Seoul ↔ Busan, Gyeongju, Jeonju, Gangneung), one-way
+or round trip (with a same-day return box), 1–8 travellers, priority (time / budget / comfort), and
+optional extra round trips for the KORAIL PASS check.
+
+Output: the pick for the chosen priority with total fare and the comparison (cost per hour saved),
+every option row (KTX standard, KTX first or superior class, express bus standard / excellent /
+premium), and a KORAIL PASS check that compares the trip's standard-class ticket value with the
+smallest 2–5-day select pass covering its travel days. Pressing any control recalculates at once.
+
+## Data used (verified 16 December 2026)
+
+| Item | Figure | Source |
+| --- | --- | --- |
+| KTX Seoul–Busan | ₩54,400 standard / ₩78,900 first; fastest 2 h 18 m, typical 2 h 45 m | Korail KTX fare table 1 Sep 2026; KTX timetable 1 Nov 2026 |
+| KTX Seoul–Gyeongju | ₩44,500 / ₩64,500; fastest 1 h 58 m, typical 2 h 14 m | same |
+| KTX Seoul–Jeonju | ₩31,900 / ₩46,300 (via Seodaejeon ₩31,300 / ₩45,400); fastest 1 h 43 m, typical 1 h 45 m | same |
+| KTX Seoul–Gangneung | ₩27,600 standard / ₩33,100 superior (우등실); fastest 1 h 51 m, typical 2 h 03 m | same |
+| KTX other classes | Superior class (우등실) on KTX-Cheongryong/Eum: Busan ₩65,300, Gyeongju ₩53,400; via Gupo ₩49,300; from Suseo ₩52,900 | same |
+| Express bus Seoul–Busan | ₩29,100 / ₩43,300 / ₩56,200; 4 h 00 m; night ₩51,900 / ₩67,400 | KOBUS timetable query, after 1 Oct 2026 9% rise |
+| Express bus Seoul–Gyeongju | ₩24,700 / ₩36,700 / ₩47,700; 3 h 30 m; night premium ₩57,200 | same |
+| Express bus Seoul–Jeonju | ₩16,400 / ₩23,900 / ₩31,000 from Central City; 2 h 40 m; night ₩28,600 / ₩37,200 | same |
+| Express bus Seoul–Gangneung | no standard; ₩26,800 excellent / ₩34,800 premium from Seoul Gyeongbu, 2 h 50 m; Dongseoul ₩28,500 / ₩37,000, 2 h 30 m; night premium ₩41,700 | same |
+| KORAIL PASS | 2-day ₩131,000 / 3-day ₩186,000 / 4-day ₩234,000 / 5-day ₩275,000 adult; child ₩66,000 / 93,000 / 117,000 / 138,000; any 2–5 days in 10; standard class; 2 seat reservations/day; first class +50% of first-class fare | Korail English pass page |
+| 2026 changes | 1 Sep 2026 KTX–SRT merger, fares −10% for 3 years; 1 Oct 2026 bus fares +9%, Korail booking window 2 months; 11 Dec 2025 pass simplified to select passes | Korail press release 8 Oct 2026; KOBUS; Korail notice |
+
+## Model
+
+- Options per route: KTX standard, KTX first (특실, or 우등실 on Gangneung), express bus standard
+  (not on Gangneung), excellent and premium; each carries fare, typical time and a comfort score.
+- Comfort score (our own): 5 KTX first; 4 KTX superior, bus premium; 3 KTX standard, bus excellent;
+  2 bus standard. Ties go to the cheaper seat.
+- Priority: time = fastest (ties cheaper); budget = cheapest (ties faster); comfort = highest score
+  (ties cheaper). The comparison line gives the fare difference and the cost per hour saved.
+- KORAIL PASS: travel days = 1 one way, 2 for a round trip on another day (1 if same-day), +2 per
+  added round trip; ticket value = KTX standard fares × legs per person; the smallest pass whose
+  days cover the trip is compared per person and for the party; over 5 travel days no single pass
+  fits. All travel days assumed inside one 10-day window.
+- Not modelled: discounts, children/seniors, last-mile transfers, night-bus surcharges, FX.
+
+## Affiliate links
+
+Five, all labelled `rel="sponsored noopener noreferrer"` with a disclosure in the "Booking the
+train" section: Klook activity 2847 (KORAIL PASS — the new link for this page), 1163 (AREX
+express), 86208 (WOWPASS) and 74292 (SKT eSIM) with `?aid=147870`, and KKday product 121499
+(CHECK iN SEOUL card with a data eSIM) with `?cid=28807`. The KORAIL PASS link was opened with
+`?aid=147870` on 16 December 2026 and redirected with `utm_campaign=147870` attached (product page
+4.8 / 9.6K reviews, 200K+ booked). None feeds the calculator.
 
 Deployed with GitHub Pages from the `main` branch root.
