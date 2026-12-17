@@ -331,7 +331,7 @@
 
     <h3>Two things the seller pages do not shout about</h3>
     <ul class="plain">
-      <li><strong>The cheap “5G” eSIAs are roaming SIMs, not Korean ones.</strong> KKday's 5G eSIM lists its network operator as <em>Singtel Mobile Singapore</em> and says the plan uses a native Singapore IP; the CHECK iN SEOUL bundle lists <em>China Mobile International</em>. Data works exactly as advertised, but Korean websites and apps that check your IP will see Singapore or Hong Kong, not Seoul, and latency to Korean services is a little higher. If a Korean IP matters (some ticketing, some streaming), a carrier SIM or the Klook SKT card is the honest choice.</li>
+      <li><strong>The cheap “5G” eSIMs are roaming SIMs, not Korean ones.</strong> KKday's 5G eSIM lists its network operator as <em>Singtel Mobile Singapore</em> and says the plan uses a native Singapore IP; the CHECK iN SEOUL bundle lists <em>China Mobile International</em>. Data works exactly as advertised, but Korean websites and apps that check your IP will see Singapore or Hong Kong, not Seoul, and latency to Korean services is a little higher. If a Korean IP matters (some ticketing, some streaming), a carrier SIM or the Klook SKT card is the honest choice.</li>
       <li><strong>Klook's 5G eSIM does not print its plan prices.</strong> Activity 109354 (5G eSIM South Korea | SKT, 4.6 from 35,000+ reviews) is live and sells from <b>US$1.29</b> — US$1.25 on Klook's eSIM storefront the same day — with hotspot sharing, 15GB a day at full speed then 1 Mbps, SKT/LG U+ 5G, and a full refund if you cancel before the eSIM connects. Its package prices appear only inside the app-style option picker, so they are not in the table above; the link further down is the way to see them.</li>
     </ul>
   </section>
@@ -420,7 +420,7 @@
           <tr><td>Receive a verification text for a restaurant or taxi app sign-up</td><td class="no">No — no number</td><td class="yes">Yes, voice version</td></tr>
           <tr><td>Call a restaurant, a taxi company, a guesthouse</td><td class="no">No</td><td class="yes">Yes, with voice credit</td></tr>
           <tr><td>Bank or government identity verification (본인인증)</td><td class="no">No</td><td class="no">No — excluded on every tourist SIM</td></tr>
-          <tr><td>Order delivery on Yogiyo / Baemin with a Korean login</td><td class="no">No</td><td class="yes">Yes, on the LG U+ SIM's linked offers</td></tr>
+          <tr><td>Order delivery on Yogiyo / Baemin with a Korean login</td><td class="no">No</td><td class="yes">Yes, with the number on the SIM</td></tr>
         </tbody>
       </table>
     </div>
@@ -705,7 +705,7 @@
       seller: "KKday 140215",
       cur: "USD",
       anchors: [[1,1.66],[3,4.85],[5,7.53],[7,10.72],[10,17.10],[15,18.76],[30,40.71]],
-      per: "person", min: 1, hotspot: true, number: false, transit: false,
+      per: "person", min: 1, hotspot: true, number: false, transit: false, share: true,
       speed: "128 kbps after the daily allowance",
       tags: ["Hotspot", "No refund"]
     },
@@ -725,7 +725,7 @@
       seller: "KKday 121499",
       cur: "USD",
       anchors: [[3,4.80],[5,5.42],[7,5.93],[10,6.81],[15,8.20],[30,12.23]],
-      per: "person", min: 3, hotspot: true, number: false, transit: true,
+      per: "person", min: 3, hotspot: true, number: false, transit: true, share: true,
       speed: "384 kbps after the daily allowance",
       tags: ["Hotspot", "Transit card", "No refund"]
     },
@@ -835,7 +835,7 @@
   function shareTotal(o, st){
     var p = unitPrice(o, st);
     if (p === null) return null;
-    if (!o.hotspot || st.people < 2) return null;
+    if (!o.hotspot || !o.share || st.people < 2) return null;
     return p;                                        // one plan, hotspot to the rest
   }
 
@@ -886,7 +886,7 @@
       $("verdict").textContent = eligible.length ? "Our pick for your trip" : "Closest, but one requirement is unmet";
       $("winName").textContent = pick.o.name.replace(/&amp;/g, "&");
       var perDay = pick.total / Math.max(1, st.days);
-      $("winTotal").innerHTML = usd(pick.total) + "<small>" + (pick.o.per === "device" ? "for one router, " + st.days + " days" : "for " + st.people + (st.people > 1 ? " people" : " person") + ", " + st.days + " days") + " · " + usd(perDay) + " a day</small>";
+      $("winTotal").innerHTML = usd(pick.total) + "<small>" + (pick.o.per === "device" ? "for one router, " + st.days + (st.days > 1 ? " days" : " day") : "for " + st.people + (st.people > 1 ? " people" : " person") + ", " + st.days + (st.days > 1 ? " days" : " day")) + " · " + usd(perDay) + " a day</small>";
 
       var bits = [];
       bits.push(pick.o.seller + " · " + pick.o.speed + ".");
@@ -944,6 +944,7 @@
     var notes = [];
     notes.push("Won prices are converted at ₩1,350 = US$1. One eSIM or SIM per phone; one pocket WiFi serves up to ten devices.");
     if (st.number) notes.push("Only the airport SIMs carry a Korean 010 number, and none of them can pass bank or government identity verification.");
+    if (st.number && st.days < 3) notes.push("KT's numbered plans start at 3 days; for a 1–2 day stay LG U+'s 1-day data SIM (₩6,500) at the counter is the only numbered option, and it can receive texts but not send them.");
     if (st.hotspot) notes.push("The Klook SKT 4G eSIM cannot share its connection, so it drops out when you ask for hotspot.");
     if (st.days > 1) notes.push("Days are counted in 24-hour blocks from activation in Korea.");
     $("calcNote").textContent = notes.join(" ");
