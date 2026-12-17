@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Four static pages, no build step, no third-party requests.
+Five static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -12,6 +12,10 @@ Four static pages, no build step, no third-party requests.
 - `ktx-vs-bus-korea/index.html` — **KTX vs Express Bus Korea Calculator** (page 4, at the bottom of
   this file): 2026 KTX and express bus fares and times on Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju
   and Seoul–Gangneung, the cost per hour saved, and a KORAIL PASS break-even check.
+- `korea-esim-comparison/index.html` — **Korea eSIM, SIM and Pocket WiFi Calculator** (page 5):
+  5G eSIM, SKT 4G eSIM with a free T-money card, eSIM + CHECK iN SEOUL card, KT/LG U+ airport SIM
+  with a Korean 010 number and pocket WiFi, priced for the visitor's days and party size, with the
+  hotspot, SMS and phone-number limits and an eSIM compatibility checklist.
 
 ---
 
@@ -28,7 +32,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — four URLs, the root and the three tool pages.
+- `sitemap.xml` — five URLs, the root and the four tool pages.
 
 ## Affiliate links
 
@@ -266,3 +270,56 @@ express), 86208 (WOWPASS) and 74292 (SKT eSIM) with `?aid=147870`, and KKday pro
 4.8 / 9.6K reviews, 200K+ booked). None feeds the calculator.
 
 Deployed with GitHub Pages from the `main` branch root.
+
+---
+
+# Page 5 — Korea eSIM, SIM and Pocket WiFi Calculator (2026)
+
+A single static page that answers one question in dollars and won: **how should I get online in
+Korea, and what will it cost for my days and my group?**
+
+- `korea-esim-comparison/index.html` — the calculator (1–30 days, 1–8 travellers, and whether the
+  trip needs a hotspot, a Korean 010 number or a transit card), a seven-option comparison, the
+  seller price ladder for each eSIM, the official KT/LG U+/SKT airport-SIM tables, pocket WiFi
+  prices and deposit rules, a Korean-number decision table, an eSIM compatibility and unlock
+  checklist, the 2026 changes, 12 FAQs and Schema.org `WebApplication` + `FAQPage` JSON-LD.
+
+## Checked prices (17 December 2026)
+
+| Days | 5G eSIM<br>KKday 140215 | eSIM + CHECK iN SEOUL<br>KKday 121499 | SKT 4G + T-money<br>Klook 74292 |
+| --- | --- | --- | --- |
+| 1 | US$1.66 | — | — |
+| 2 | — | — | US$8.79 |
+| 3 | US$4.85 | US$4.80 | US$12.85 |
+| 5 | US$7.53 | US$5.42 | US$17.20 |
+| 7 | US$10.72 | US$5.93 | US$23.10 |
+| 10 | US$17.10 | US$6.81 | US$24.15 |
+| 15 | US$18.76 | US$8.20 | US$34.49 |
+| 30 | US$40.71 | US$12.23 | US$44.85 |
+
+- Klook 109354 (5G eSIM | SKT, 4.6 / 35K+ reviews, 1M+ booked) shows only “from US$1.29”; its
+  per-plan prices are behind the app-style option picker and are not priced in the table.
+- KT official (won, VAT incl.): Data 1/3/5/7/10/15/20/30 = 6,500 / 18,000 / 27,500 / 35,000 /
+  38,500 / 55,000 / 60,500 / 71,500; Data & Voice +6,000-ish (7 d ₩40,500); Data & Travel with a
+  free transit card (7 d ₩31,500). LG U+ 1–5 days 6,500 / 12,000 / 18,000 / 23,000 / 27,500.
+  Pocket WiFi ₩4,400 a day (LG U+, KT, SKT; SKT ₩3,300 online). Won at ₩1,350 = US$1.
+- Two facts worth keeping: the cheap KKday eSIMs are **roaming** profiles (Singtel Mobile Singapore,
+  China Mobile International — foreign IP), and **no tourist SIM** can pass bank/government
+  본인인증. LG U+ gives its tourist SIMs a 100GB/day winter allowance from 20 October 2026.
+
+## Model
+
+- Each option is priced per person (eSIM/SIM) or per device (pocket WiFi, one for the group).
+- Day counts between checked prices are interpolated linearly; below an option's shortest plan it is
+  marked unavailable. Over 30 days nothing is offered.
+- A requirement (hotspot / 010 number / transit card) disqualifies an option that lacks it; the pick
+  is the cheapest qualifying option, and when none qualifies the page says which requirement fails.
+- Not modelled: app discount codes, pocket WiFi deposit, voice top-ups, a separately bought T-money
+  card, FX after 17 December 2026.
+
+## Affiliate links
+
+Six, all labelled `rel="sponsored noopener noreferrer"` with a disclosure: Klook with `?aid=147870`
+— 74292 (SKT 4G eSIM + T-money), 109354 (5G eSIM), 86208 (WOWPASS); KKday with `?cid=28807` —
+121499 (eSIM + CHECK iN SEOUL), 140215 (5G eSIM), 20721 (LG U+ SIM with voice). Every price comes
+from the seller's product page or the carrier's official roaming page; none depends on the links.

@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea eSIM vs SIM vs Pocket WiFi 2026: Prices &amp; Data Calculator</title>
+<meta name="description" content="Free 2026 Korea data calculator: eSIM, airport SIM with a Korean 010 number, or pocket WiFi — what each costs for your exact trip, with the checked prices for Klook, KKday, KT, LG U+ and SKT plans, hotspot and SMS limits, and an eSIM compatibility check.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-esim-comparison/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Korea eSIM Comparison &amp; Calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea eSIM vs SIM vs Pocket WiFi 2026: Prices &amp; Data Calculator">
+<meta property="og:description" content="Seven days of unlimited data: US$10.72 as a 5G eSIM, US$23.10 as the SKT 4G eSIM with a free T-money card, ₩35,000 (≈US$26) for a KT SIM with a 010 number, or ₩30,800 (≈US$22.80) for a pocket WiFi.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-esim-comparison/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --tie:#94a3b8; --tie-soft:#f1f5f9;
+    --warn:#8a5a00; --warn-soft:#fdf6e3; --plus:#6d28d9; --plus-soft:#f3e8ff;
+    --stop:#b3261e; --stop-soft:#fdecea;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --tie:#7b8798; --tie-soft:#1a222b;
+      --warn:#e8c07a; --warn-soft:#2a2415; --plus:#c4a6ff; --plus-soft:#241a33;
+      --stop:#ff9b90; --stop-soft:#2a1715;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:16px}
+  .field > label, .grouplabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  input[type="range"]{width:100%; accent-color:var(--brand); margin:2px 0 0}
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .checks{display:grid; gap:8px}
+  .checks label{display:flex; gap:9px; align-items:flex-start; font-size:.86rem; line-height:1.4; cursor:pointer}
+  .checks input{margin:3px 0 0; accent-color:var(--brand)}
+  .checks label small{display:block; color:var(--muted); font-size:.76rem}
+  .results{border-top:1px solid var(--line); background:var(--brand-soft); padding:20px}
+  @media (min-width:701px){ .results{border-top:0; border-left:1px solid var(--line)} }
+  .verdict{font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--brand); margin-bottom:6px}
+  .win{font-size:1.42rem; font-weight:700; letter-spacing:-.02em; margin:0 0 4px; line-height:1.25}
+  .bigtotal{font-size:1.62rem; font-weight:700; margin:0 0 4px; font-variant-numeric:tabular-nums}
+  .win small, .bigtotal small{display:block; font-size:.78rem; letter-spacing:0; text-transform:none; color:var(--muted); font-weight:500; margin-top:4px}
+  .savings{font-size:.9rem; margin:0 0 12px}
+  .savings b{font-variant-numeric:tabular-nums}
+  .optrow{padding:9px 0; border-top:1px dashed var(--line)}
+  .optrow:first-of-type{border-top:0}
+  .optmain{display:flex; justify-content:space-between; align-items:baseline; gap:12px}
+  .optrow .name{font-weight:600; font-size:.9rem}
+  .optrow .name small{display:block; font-weight:400; color:var(--muted); font-size:.76rem; line-height:1.4; margin-top:2px}
+  .optrow .val{font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap; font-size:.95rem; text-align:right}
+  .optrow .val small{display:block; font-weight:400; color:var(--muted); font-size:.7rem}
+  .optrow.best .val{color:var(--pass)}
+  .optrow.best .name{color:var(--pass)}
+  .optrow.miss{opacity:.65}
+  .optrow.miss .val{color:var(--stop)}
+  .tag{font-size:.62rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; padding:2px 6px; border-radius:6px; vertical-align:2px; display:inline-block; margin:2px 3px 0 0}
+  .tag.best{background:var(--pass-soft); color:var(--pass)}
+  .tag.warn{background:var(--warn-soft); color:var(--warn)}
+  .tag.stop{background:var(--stop-soft); color:var(--stop)}
+  .tag.ok{background:var(--cash-soft); color:var(--muted)}
+  .note{font-size:.8rem; color:var(--muted); margin-top:14px}
+  .note:empty{display:none}
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  table{border-collapse:collapse; width:100%; font-size:.9rem; min-width:560px}
+  caption{text-align:left; padding:14px 16px 0; color:var(--muted); font-size:.82rem}
+  th,td{padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top}
+  thead th{background:var(--cash-soft); font-size:.78rem; letter-spacing:.03em; text-transform:uppercase; color:var(--muted); font-weight:700; white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .mono{font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:600}
+  .yes{color:var(--pass); font-weight:600}
+  .no{color:var(--cash); opacity:.8}
+  .edge{background:var(--pass-soft)}
+  .low{background:var(--warn-soft)}
+  .legend{display:flex; gap:16px; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:10px}
+  details{border:1px solid var(--line); border-radius:12px; background:var(--card); margin:0 0 10px; padding:0 16px}
+  details[open]{box-shadow:var(--shadow)}
+  summary{cursor:pointer; font-weight:600; padding:14px 0; list-style:none; position:relative; padding-right:26px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; position:absolute; right:2px; top:12px; color:var(--muted); font-weight:400; font-size:1.2rem}
+  details[open] summary::after{content:"–"}
+  details .body{padding:0 0 14px; font-size:.94rem}
+  details .body p:last-child{margin-bottom:0}
+  .addons{border:1px dashed var(--line); border-radius:var(--radius); padding:18px 20px; background:var(--card)}
+  .addons h2{font-size:1.05rem; margin-bottom:6px}
+  .addons p{font-size:.9rem; color:var(--muted); margin-bottom:10px}
+  .addons p.disclosure{color:var(--ink); font-size:.86rem; background:var(--brand-soft); border-radius:10px; padding:10px 12px}
+  ul.partner{list-style:none; padding:0; margin:0 0 4px; display:grid; gap:10px}
+  ul.partner li{border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:0}
+  ul.partner a{font-weight:600; font-size:.95rem}
+  ul.partner span{display:block; color:var(--muted); font-size:.82rem; line-height:1.45; margin-top:3px}
+  .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; margin-bottom:12px}
+  .callout strong{color:var(--warn)}
+  ul.src{font-size:.88rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:7px}
+  ul.plain{padding-left:18px; font-size:.94rem}
+  ul.plain li{margin-bottom:8px}
+  .steps{padding-left:20px; font-size:.94rem}
+  .steps li{margin-bottom:8px}
+  .related{display:grid; gap:10px; grid-template-columns:1fr 1fr}
+  @media (max-width:620px){ .related{grid-template-columns:1fr} }
+  .related a{
+    display:block; text-decoration:none; color:inherit; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; padding:14px 16px
+  }
+  .related a strong{display:block; color:var(--brand); font-size:.98rem; margin-bottom:3px}
+  .related a span{display:block; font-size:.84rem; color:var(--muted); line-height:1.45}
+  footer{border-top:1px solid var(--line); margin-top:10px; padding:22px 0 40px; color:var(--muted); font-size:.82rem}
+  footer p{margin:0 0 6px}
+  sup{font-size:.62em; opacity:.7}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topinner">
+    <div class="brandline"><span class="dot"></span>Seoul travel tools · free, no sign-up
+      <span class="topnav">
+        <a class="toplink" href="/">Transit cards →</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">Airport night transport →</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund calculator →</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus →</a>
+      </span>
+    </div>
+    <h1>Korea eSIM vs SIM vs pocket WiFi (2026): what your data actually costs</h1>
+    <p class="sub">A phone needs to work the moment you land, and Seoul is not kind to a phone that does not. Here is every way to get online in Korea — a 5G eSIM from an app, an SKT 4G eSIM with a free T-money card, an airport SIM with a Korean 010 number, or one pocket WiFi for the whole family — priced for your days and your people, with the hotspot and SMS limits that decide it.</p>
+    <p class="stamp">Prices checked <strong>17 December 2026</strong> on the sellers' own product pages (Klook activities 74292 and 109354, KKday products 121499, 140215 and 20721) and on the carriers' official roaming pages (KT, LG U+, SKT). USD list prices as shown to a visitor in Korea that day; won at ₩1,350 to US$1.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="answer" aria-labelledby="short-answer">
+    <h2 id="short-answer">Short answer</h2>
+    <p>For <b>one person on a normal 3–10 day trip</b>, a data eSIM bought before you fly is the cheapest and the only option that works the second you land. Checked prices for seven days: <b>US$5.93</b> for the KKday eSIM that comes with a <b>CHECK iN SEOUL</b> transit card, <b>US$10.72</b> for the 5G eSIM sold by KKday, <b>US$17.20</b> for five days or <b>US$23.10</b> for seven on the Klook SKT 4G eSIM that throws in a free <b>T-money card</b> — that one has no hotspot sharing and no refund. All of them are data only: <b>no Korean phone number</b>.</p>
+    <p>If you need a <b>010 number</b> — to sign up to a Korean app, receive a verification text, call a restaurant — the only option is a <b>physical SIM at an airport counter</b>. KT sells 7 days of unlimited data with a 010 number and about 60 minutes of calls for <b>₩40,500 (≈US$30)</b>, or 7 days of data with a <b>free transit card</b> for <b>₩31,500 (≈US$23.30)</b>. Beware the fine print: Korean tourist SIMs can receive texts and sign up to restaurant and taxi apps, but they <b>cannot pass bank or government identity verification (본인인증)</b>, and the data-only products cannot send texts at all.</p>
+    <p>For <b>three or more people</b>, one <b>pocket WiFi</b> usually beats buying a plan each: <b>₩4,400 (≈US$3.26) a day</b> from LG U+, KT or SKT, up to ten devices on the LG U+ one, 4GB a day at full speed. A family of four for seven days pays ₩30,800 (≈US$22.80) instead of US$23.72 for four eSIMs — about the same money, but one device to charge and carry, and it ties you to its battery.</p>
+    <p>Set your days, people and requirements below and it will price all of them side by side.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-title">
+    <div class="calc-head">
+      <h2 id="calc-title">Calculator: how much will data cost for your trip?</h2>
+      <p>Prices are per person for the eSIM and SIM options, and per device for pocket WiFi. Won prices are converted at ₩1,350 = US$1. Everything below comes from the checked prices in the tables further down.</p>
+    </div>
+    <div class="calc-body">
+      <form class="controls" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="days">Days in Korea <span class="hint" style="display:inline">(1–30)</span></label>
+          <input type="number" id="days" min="1" max="30" step="1" value="7" inputmode="numeric">
+          <div class="quick" id="quickDays" aria-label="Quick day choices"></div>
+          <span class="hint">Count the day you land. Plans count 24-hour blocks, so a 7-day plan is enough for a 7-night stay.</span>
+        </div>
+
+        <div class="field">
+          <label for="people">Travellers <span class="hint" style="display:inline">(1–8)</span></label>
+          <input type="number" id="people" min="1" max="8" step="1" value="1" inputmode="numeric">
+          <span class="hint">Each eSIM or SIM serves one phone. One pocket WiFi can serve several — that is the comparison the calculator makes.</span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Do you need any of these?</span>
+          <div class="checks">
+            <label><input type="checkbox" id="needHotspot"> <span>Hotspot / tethering <small>Sharing data with a laptop or a second phone. The Klook SKT 4G eSIM cannot do this.</small></span></label>
+            <label><input type="checkbox" id="needNumber"> <span>A Korean phone number (010) or texts <small>For app sign-ups, verification texts and local calls. Data eSIMs cannot receive an SMS at all.</small></span></label>
+            <label><input type="checkbox" id="needTransit"> <span>A transit card (T-money / CHECK iN SEOUL) <small>Two options below hand you one with the data plan.</small></span></label>
+          </div>
+        </div>
+      </form>
+
+      <div class="results" aria-live="polite">
+        <div class="verdict" id="verdict">Our pick</div>
+        <p class="win" id="winName">—</p>
+        <p class="bigtotal" id="winTotal">—</p>
+        <p class="savings" id="savings"></p>
+        <div id="optRows"></div>
+        <p class="note" id="calcNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="options">
+    <h2 id="options">The five things on sale, and what each one really does</h2>
+    <p>Every option below gives you unlimited data on a Korean network. What differs is the phone number, the hotspot, the speed after the daily allowance, and what happens when you want your money back.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Checked 17 December 2026. “—” means the seller does not offer it.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Option</th>
+            <th scope="col">Where you get it</th>
+            <th scope="col">Korean number</th>
+            <th scope="col">Hotspot</th>
+            <th scope="col">After the daily allowance</th>
+            <th scope="col">Refund</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="edge">
+            <td><strong>5G eSIM</strong><br><span class="hint" style="display:inline">SKT / LG U+</span></td>
+            <td>KKday, QR to your phone before you fly</td>
+            <td class="no">No</td>
+            <td class="yes">Yes</td>
+            <td>128 kbps</td>
+            <td class="no">None after booking</td>
+          </tr>
+          <tr>
+            <td><strong>4G eSIM + free T-money card</strong><br><span class="hint" style="display:inline">SKT, up to 100 Mbps</span></td>
+            <td>Klook, QR by email; the card at the SKT counter in Incheon T1/T2 (3+ days)</td>
+            <td class="no">No</td>
+            <td class="no">No</td>
+            <td>Unlimited at the same speed</td>
+            <td class="no">None</td>
+          </tr>
+          <tr>
+            <td><strong>eSIM + CHECK iN SEOUL card</strong></td>
+            <td>KKday, QR now; the card at an Incheon T1/T2 kiosk with your passport</td>
+            <td class="no">No</td>
+            <td class="yes">Yes</td>
+            <td>384 kbps</td>
+            <td class="no">None once the QR is sent</td>
+          </tr>
+          <tr>
+            <td><strong>Airport SIM with a 010 number</strong><br><span class="hint" style="display:inline">KT Data &amp; Voice, or LG U+ Data + Voice</span></td>
+            <td>Book online, collect at the KT / LG U+ counter in Incheon T1/T2, 24 h</td>
+            <td class="yes">010</td>
+            <td class="yes">Yes <sup>†</sup></td>
+            <td>5 Mbps after 11GB a day (KT)</td>
+            <td class="no">Not after pickup</td>
+          </tr>
+          <tr>
+            <td><strong>Pocket WiFi</strong><br><span class="hint" style="display:inline">LG U+ / KT / SKT</span></td>
+            <td>Airport counter at Incheon T1/T2, Gimpo or Gimhae; return before you fly</td>
+            <td class="no">No</td>
+            <td class="yes">Yes — it is the hotspot</td>
+            <td>5 Mbps after 4GB a day (LG U+); 20 Mbps flat (KT, SKT)</td>
+            <td class="yes">Pay on return; no fee until the device is back</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><sup>†</sup> KT does not state hotspot limits on its English roaming page for the tourist SIM; tethering is not blocked in practice but is not promised. The <a href="https://www.kkday.com/en/product/20721-4g-lte-sim-card-with-t-money-card-calls-pick-up-south-korea-airports-south-korea?cid=28807" rel="sponsored noopener noreferrer">LG U+ physical SIM pre-sold by KKday</a> (KKday) lists hotspot sharing as available.</p>
+  </section>
+
+  <section aria-labelledby="esimprices">
+    <h2 id="esimprices">eSIM prices, plan by plan</h2>
+    <p>These are the prices on the sellers' own pages on 17 December 2026, in US dollars, before any app-only code. The two KKday products are running a “50% OFF” promotion and Klook's SKT card a smaller discount — the struck-through “was” price is not what you pay today, and the promotion can end without notice.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Unlimited-data plans, one person, one eSIM, in US$.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Plan length</th>
+            <th scope="col" class="num">5G eSIM<br><span class="hint" style="display:inline">KKday 140215</span></th>
+            <th scope="col" class="num">eSIM + CHECK iN SEOUL<br><span class="hint" style="display:inline">KKday 121499</span></th>
+            <th scope="col" class="num">SKT 4G eSIM + T-money<br><span class="hint" style="display:inline">Klook 74292</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1 day</td><td class="num">1.66</td><td class="num no">—</td><td class="num no">—</td></tr>
+          <tr><td>2 days</td><td class="num no">— <sup>*</sup></td><td class="num no">—</td><td class="num">8.79</td></tr>
+          <tr><td>3 days</td><td class="num">4.85</td><td class="num">4.80</td><td class="num">12.85</td></tr>
+          <tr><td>5 days</td><td class="num">7.53</td><td class="num">5.42</td><td class="num">17.20</td></tr>
+          <tr class="edge"><td>7 days</td><td class="num">10.72</td><td class="num">5.93</td><td class="num">23.10</td></tr>
+          <tr><td>10 days</td><td class="num">17.10</td><td class="num">6.81</td><td class="num">24.15</td></tr>
+          <tr><td>15 days</td><td class="num">18.76</td><td class="num">8.20</td><td class="num">34.49</td></tr>
+          <tr><td>30 days</td><td class="num">40.71</td><td class="num">12.23</td><td class="num">44.85</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><sup>*</sup> A 2-day unlimited plan exists on KKday's list; the price was not read during this check, so it is left blank rather than guessed. Between the rows above the calculator interpolates linearly — a 4-day stay is priced between the 3- and 5-day price.</p>
+    <p>Why the same seven days costs almost four times as much on one card as another: the <strong>CHECK iN SEOUL bundle is a slow, cheap roaming eSIM</strong> (4G, 384 kbps once the daily allowance goes, hotspot allowed) that is being sold at half price with a transit card attached, while the <strong>Klook SKT card</strong> is a full-speed SK Telecom plan with a free T-money card and no hotspot — and Klook's price has barely moved all year. Neither is wrong; they are different products.</p>
+
+    <h3>Two things the seller pages do not shout about</h3>
+    <ul class="plain">
+      <li><strong>The cheap “5G” eSIAs are roaming SIMs, not Korean ones.</strong> KKday's 5G eSIM lists its network operator as <em>Singtel Mobile Singapore</em> and says the plan uses a native Singapore IP; the CHECK iN SEOUL bundle lists <em>China Mobile International</em>. Data works exactly as advertised, but Korean websites and apps that check your IP will see Singapore or Hong Kong, not Seoul, and latency to Korean services is a little higher. If a Korean IP matters (some ticketing, some streaming), a carrier SIM or the Klook SKT card is the honest choice.</li>
+      <li><strong>Klook's 5G eSIM does not print its plan prices.</strong> Activity 109354 (5G eSIM South Korea | SKT, 4.6 from 35,000+ reviews) is live and sells from <b>US$1.29</b> — US$1.25 on Klook's eSIM storefront the same day — with hotspot sharing, 15GB a day at full speed then 1 Mbps, SKT/LG U+ 5G, and a full refund if you cancel before the eSIM connects. Its package prices appear only inside the app-style option picker, so they are not in the table above; the link further down is the way to see them.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="sim">
+    <h2 id="sim">Airport SIMs with a Korean number: the official prices</h2>
+    <p>Only a physical SIM sold at an airport roaming counter comes with a Korean <strong>010 number</strong>. The carriers publish these prices themselves, in won and including VAT; you can also buy the same LG U+ SIM through KKday in dollars before you fly.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>KT official tourist SIM prices (roaming.kt.com), checked 17 December 2026. VAT included. Data is unlimited with 11GB a day at full speed, then 5 Mbps.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Days</th>
+            <th scope="col" class="num">Data only<br><span class="hint" style="display:inline">010 number, no outgoing calls</span></th>
+            <th scope="col" class="num">Data &amp; Voice<br><span class="hint" style="display:inline">≈60 min of calls</span></th>
+            <th scope="col" class="num">Data &amp; Travel<br><span class="hint" style="display:inline">free transit card, top up for calls</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1 day</td><td class="num">₩6,500</td><td class="num no">—</td><td class="num no">—</td></tr>
+          <tr><td>3 days</td><td class="num">₩18,000</td><td class="num">₩23,500</td><td class="num">₩16,200</td></tr>
+          <tr><td>5 days</td><td class="num">₩27,500</td><td class="num">₩33,000</td><td class="num">₩24,700</td></tr>
+          <tr class="edge"><td>7 days</td><td class="num">₩35,000</td><td class="num">₩40,500</td><td class="num">₩31,500</td></tr>
+          <tr><td>10 days</td><td class="num">₩38,500</td><td class="num">₩44,000</td><td class="num">₩34,600</td></tr>
+          <tr><td>15 days</td><td class="num">₩55,000</td><td class="num">₩60,500</td><td class="num">₩49,500</td></tr>
+          <tr><td>20 days</td><td class="num">₩60,500</td><td class="num">₩66,000</td><td class="num">₩54,400</td></tr>
+          <tr><td>30 days</td><td class="num">₩71,500</td><td class="num">₩77,000</td><td class="num">₩64,300</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="plain" style="margin-top:12px">
+      <li><strong>LG U+</strong> publishes its own tourist SIM at ₩6,500 (1 day), ₩12,000 (2), ₩18,000 (3), ₩23,000 (4) and ₩27,500 (5 days), 10% off online. Its data-only product still carries a 010 number with free incoming calls and texts; outgoing calls and texts need the data+voice version (₩5,500 buys about 20 minutes at the counter).</li>
+      <li><strong>SKT</strong> sells the same shape of product; ₩35,000 for 7 days and ₩38,500 for 10 days is the price that appears in SKT's published tourist table, with LTE up to 100 Mbps. SKT's counters are in Incheon T1 (1F near exit 13, 24 h) and T2 (1F near exit 7, 24 h).</li>
+      <li><strong>KT's “Data &amp; Travel”</strong> is the best-value number-plus-transport combination: a free T-money card and a 010 number for ₩31,500 (7 days). Voice credit is bought at the counter or on LG U+'s roaming site, and KT's SIM is “receive first, top up to call”.</li>
+      <li><strong>KKday's LG U+ SIM (product 20721)</strong> is the same SIM pre-sold in dollars: 4G, unlimited, hotspot, T-money or CHECK iN SEOUL card on 3+ days, voice available after an on-site top-up. Checked prices: 3 days US$11.29, 5 days US$17.24, 7 days US$21.95, 10 days US$24.14, free cancellation up to two days before. A winter promotion running from 20 October 2026 gives 100GB a day at full speed (normally 11GB) on SIMs activated now; LG U+ says it may end early.</li>
+      <li><strong>Buy online, collect at the counter.</strong> All three carriers take pre-orders and ask you to show a passport; the counter activates the SIM, so the queue is the cost. Incheon T1 and T2 both have a 24-hour counter for each carrier in the arrivals hall.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="pocket">
+    <h2 id="pocket">Pocket WiFi: the group answer</h2>
+    <p>One battery-powered router, one rental, several phones and a laptop connected. It is the only option that gets a family online without buying anything per person, and the only one that has to be handed back.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Rental prices per day, checked December 2026. LG U+ from LG U+'s own booking page; KT and SKT figures from their published router prices as summarised in a September 2026 comparison.</caption>
+        <thead>
+          <tr><th scope="col">Carrier</th><th scope="col" class="num">Per day</th><th scope="col">Data</th><th scope="col">Devices</th><th scope="col">Deposit</th></tr>
+        </thead>
+        <tbody>
+          <tr class="edge"><td><strong>LG U+</strong></td><td class="num">₩4,400</td><td>4GB a day at full speed, then 5 Mbps; resets at midnight</td><td>Up to 10</td><td>Credit card ₩1,111 authorisation, or ₩70,000 on a debit card, refunded on return</td></tr>
+          <tr><td><strong>KT</strong></td><td class="num">₩4,400<br><span class="hint" style="display:inline">₩55,000 for 30 days</span></td><td>Unlimited at 20 Mbps</td><td>No limit listed</td><td>Credit card in your name, 3+ months validity; no debit cards</td></tr>
+          <tr><td><strong>SKT</strong></td><td class="num">₩4,400<br><span class="hint" style="display:inline">₩3,300 if booked online</span></td><td>Unlimited at 20 Mbps</td><td>3 recommended</td><td>Credit card in your name</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="plain" style="margin-top:12px">
+      <li><strong>Pay on return, not up front.</strong> The meter runs until the device is physically back, and a flight home does not stop it — LG U+ keeps charging ₩4,400 a day. Return it at Incheon, Gimpo or Gimhae, at any counter, whichever airport you rented from.</li>
+      <li><strong>Bring the right card.</strong> A passport plus a credit card in the same name. LG U+ accepts a debit card against a ₩70,000 deposit; KT does not accept debit at all.</li>
+      <li><strong>Battery is the real cost.</strong> 9.5 to 30 hours depending on the model, and you get whichever is in the drawer. LG U+ lends a power bank free; carry it.</li>
+      <li><strong>The break-even is around two people.</strong> Two eSIMs for a week cost about US$12–46 depending on which one; one pocket WiFi is ₩30,800 (≈US$22.80). At three or four people the router wins on price and loses on convenience.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="roaming">
+    <h2 id="roaming">Staying on your home carrier instead</h2>
+    <p>Roaming needs no SIM, no counter and no eSIM, and it keeps your own number working. It is also the most expensive way to buy data for more than a couple of days, and it is throttled sooner.</p>
+    <ul class="plain">
+      <li><strong>US — Verizon TravelPass:</strong> <b>US$12 a day</b> in Korea (and Japan), unlimited calls and texts, 5GB of high-speed data then 3G speeds, charged only on days you use the phone. Seven days: <b>US$84</b>.</li>
+      <li><strong>US — T-Mobile International Pass:</strong> <b>US$10</b> for 2GB over 24 hours, <b>US$50</b> for 15GB over 10 days, <b>US$75</b> for 30GB over 30 days. On its higher plans (Go5G Next, Experience Beyond and similar) 5–15GB of high-speed roaming is already included. Seven days on the 10-day pass: <b>US$50</b>.</li>
+      <li><strong>Elsewhere</strong> the pattern is the same: a day pass in the US$8–15 range, or a trip pass that costs more than a local eSIM. Worth it only if you must keep your home number answering, or you are in Korea for two days.</li>
+      <li><strong>The catch that costs money:</strong> roaming starts a 24-hour session the moment background data touches the network — a weather app refreshing at the gate is enough. Turn data roaming off until you want it.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="number">
+    <h2 id="number">Do you actually need a Korean number? What a 010 gets you</h2>
+    <p>This is the decision that moves the price most, because a data eSIM cannot receive a single text message. Nothing can be sent to it: no verification code, no restaurant confirmation, no delivery call.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>What each kind of plan can do, as stated on the KT, LG U+ and seller pages checked on 17 December 2026.</caption>
+        <thead>
+          <tr><th scope="col">Task</th><th scope="col">Data eSIM</th><th scope="col">Airport SIM with 010</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Maps, search, KakaoTalk, Instagram, translation, AI apps</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td>Receive a verification text for a restaurant or taxi app sign-up</td><td class="no">No — no number</td><td class="yes">Yes, voice version</td></tr>
+          <tr><td>Call a restaurant, a taxi company, a guesthouse</td><td class="no">No</td><td class="yes">Yes, with voice credit</td></tr>
+          <tr><td>Bank or government identity verification (본인인증)</td><td class="no">No</td><td class="no">No — excluded on every tourist SIM</td></tr>
+          <tr><td>Order delivery on Yogiyo / Baemin with a Korean login</td><td class="no">No</td><td class="yes">Yes, on the LG U+ SIM's linked offers</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="plain" style="margin-top:12px">
+      <li><strong>Restaurant queues rarely need your own number.</strong> Most Seoul tables are held by walking in or by a kiosk, and the popular queue apps take a name and a Korean number that the restaurant calls — a data eSIM cannot take that call. If you are relying on remote waiting, add a 010 SIM.</li>
+      <li><strong>Two phones is a legitimate answer.</strong> Keep your own SIM in the phone for calls and use the eSIM for data — that is what dual SIM is for, and it costs nothing extra. What it does not give you is a Korean number for Korean apps.</li>
+      <li><strong>“Receive-only” is not enough for most sign-ups.</strong> LG U+'s data-only SIM has a 010 number and free incoming calls and texts, but you cannot send the code back, and KT states plainly that its SIM cannot be used for personal identity verification.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="transit">
+    <h2 id="transit">The transit card that comes in the box</h2>
+    <p>Two of the eSIM products hand you a transit card, which is worth knowing because a card costs ₩3,000–₩6,000 on its own and the airport machines only take cash.</p>
+    <ul class="plain">
+      <li><strong>Klook SKT 4G eSIM + free T-money (3+ days):</strong> a standard T-money card, collected with your passport at the SKT roaming counter in Incheon T1 or T2, both of which are open 24 hours. It starts empty — top it up at a convenience store.</li>
+      <li><strong>KKday eSIM + CHECK iN SEOUL:</strong> the card is collected at a CHECK iN SEOUL kiosk in Incheon T1 or T2 with your passport and the 16-digit code on your voucher, and is valid for 90 days after pickup. It carries transit (eZL), prepaid shopping and partner discounts in one card, and needs topping up before use.</li>
+      <li><strong>KT Data &amp; Travel SIM:</strong> a free transit card with a 010 number; the cheapest way to get both, at ₩31,500 for seven days.</li>
+      <li><strong>Which card suits your trip</strong> is a separate question — the <a href="/">Seoul transit card comparison</a> prices all six cards, including the Climate Card short-term pass, which is usually the cheapest way to ride the subway.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="setup">
+    <h2 id="setup">Before you buy: will your phone take an eSIM?</h2>
+    <ol class="steps">
+      <li><strong>Look for an EID.</strong> On an iPhone: Settings → General → About, scroll to “EID”. On Android: dial <span class="mono">*#06#</span> and look for an EID line. No EID means no eSIM — buy a physical SIM or a pocket WiFi.</li>
+      <li><strong>Check the region.</strong> iPhones bought in mainland China, Hong Kong and Macau have no eSIM hardware; some Samsung models sold in the US and China are eSIM-less or locked. The KKday product page says outright that SIM-locked, carrier-customised phones, tablets and pocket WiFi units cannot use its eSIM.</li>
+      <li><strong>Get the phone unlocked.</strong> A carrier lock defeats every eSIM and every airport SIM. Ask your carrier to unlock it before you fly — this is the single most common reason a cheap plan fails at Incheon.</li>
+      <li><strong>Install on Wi-Fi before you fly, activate on landing.</strong> The QR code needs an internet connection to install. Download the profile at home, leave the line switched off, then turn it on when you land. Deleting an installed eSIM cannot be undone without buying a new one.</li>
+      <li><strong>Turn on data roaming for the eSIM line only.</strong> Every one of these products is a roaming profile; without “Data Roaming” on that line it will show bars and no internet.</li>
+      <li><strong>Watch how the days are counted.</strong> These plans run on 24-hour blocks: a 3-day plan activated at 10:00 on the 1st ends at 09:59 on the 4th. Install early does not start the clock; connecting in Korea does. — A 7-day plan therefore covers a 7-night stay that starts the day you land.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">What changed in 2026 — and what older guides still get wrong</h2>
+    <ul class="plain">
+      <li><strong>20 October 2026 — LG U+ raised the tourist SIM's daily cap to 100GB.</strong> SIMs activated from that date get 100GB a day at full speed instead of 11GB, then 5 Mbps; LG U+ calls it a year-end winter special and says it may end early. Guides quoting “11GB a day” for LG U+ are describing the normal terms.</li>
+      <li><strong>eSIM bundles with a transit card became normal.</strong> KKday's eSIM + CHECK iN SEOUL and Klook's SKT eSIM + T-money are both sold as one product now, which is why the cheapest seven-day option in the table includes a card.</li>
+      <li><strong>The cheap eSIMs are promotional.</strong> “50% OFF” and “15% OFF” are running on both platforms, and the struck-through list price is roughly double. Assume the price you see can change; the checked date is on this page for that reason.</li>
+      <li><strong>The won is at ₩1,350 to the dollar</strong> (17 December 2026, the highest in 38 days), so dollar-priced eSIMs have become relatively more expensive against won-priced carrier SIMs than they were a month ago.</li>
+      <li><strong>Klook and KKday both list a “5G eSIM”.</strong> Only Klook's runs on SKT's or LG U+'s own 5G network; KKday's 5G product is a roaming profile whose operator is Singtel Mobile Singapore, and its “5G” depends on the local partner's signal, not on a Korean subscription.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">FAQ</h2>
+
+    <details>
+      <summary>Is an eSIM cheaper than a SIM card in Korea in 2026?</summary>
+      <div class="body"><p>Yes, for data. On 17 December 2026 seven days of unlimited data cost US$5.93 (KKday eSIM + CHECK iN SEOUL card), US$10.72 (KKday 5G eSIM) or US$23.10 (Klook SKT 4G eSIM with a free T-money card), against ₩31,500–₩40,500 (≈US$23–30) for a KT airport SIM with a 010 number. The gap is not about the data: it is the Korean phone number and the counter visit you are paying for.</p></div>
+    </details>
+
+    <details>
+      <summary>Does a Korea eSIM come with a Korean phone number?</summary>
+      <div class="body"><p>No. Every eSIM in this comparison is data-only: no 010 number, no calls, no SMS — not even receiving. If you need a verification text or a local call, buy a physical SIM at an airport counter (KT, LG U+, SKT) or pre-order KKday's LG U+ SIM. Note that even those cannot be used for bank or government 본인인증.</p></div>
+    </details>
+
+    <details>
+      <summary>Which is the cheapest option for a family of four for a week?</summary>
+      <div class="body"><p>Almost a tie. One LG U+ pocket WiFi for seven days is ₩30,800 (≈US$22.80) and serves up to ten devices. Four of the KKday eSIM + CHECK iN SEOUL bundles are US$23.72 — 92 cents more — and give everyone their own data and their own transit card, but four cards to collect and four QR codes. Four Klook SKT eSIMs (US$92.40) or four 5G eSIMs (US$42.88) cost much more. If one person is happy to carry and charge a router, the router wins; otherwise the bundle wins.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I share an eSIM with my travel companion through hotspot?</summary>
+      <div class="body"><p>With the KKday 5G eSIM and the CHECK iN SEOUL bundle, yes — hotspot sharing is supported on both. With the Klook SKT 4G eSIM, no: the product page says hotspot sharing is not supported, which is one reason it is not the cheap option it looks like for two people. Pocket WiFi is a hotspot by design.</p></div>
+    </details>
+
+    <details>
+      <summary>My phone says it has no eSIM. What are my options?</summary>
+      <div class="body"><p>A physical SIM from an airport counter (KT, LG U+, SKT, or KKday's LG U+ SIM collected at Incheon, Gimpo or Gimhae), or a pocket WiFi. Check for an EID first — Settings → About on an iPhone, <span class="mono">*#06#</span> on Android — and remember that iPhones bought in mainland China, Hong Kong and Macau cannot use eSIM at all.</p></div>
+    </details>
+
+    <details>
+      <summary>What happens when I use up the daily data?</summary>
+      <div class="body"><p>You keep data, at a slower speed, until midnight or until 24 hours after activation depending on the product. KKday's 5G eSIM drops to 128 kbps, the CHECK iN SEOUL bundle to 384 kbps, Klook's 5G eSIM to 1 Mbps after 15GB a day, LG U+'s airport SIM to 5 Mbps after 100GB (normally 11GB), and LG U+'s pocket WiFi to 5 Mbps after 4GB. At 128–384 kbps maps and messages still load; video does not.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I get a refund if the eSIM does not work?</summary>
+      <div class="body"><p>It depends on the seller, and the answer is usually written as “no cancellation”. Klook's 5G eSIM is the friendliest: cancel before the eSIM connects for a full refund, plus a quality guarantee. Klook's SKT 4G eSIM and both KKday eSIMs cannot be cancelled once the QR code is issued. KKday's LG U+ physical SIM can be cancelled free up to two days before pickup, and not at all after you collect it. Test the eSIM while you are still at the airport on Wi-Fi.</p></div>
+    </details>
+
+    <details>
+      <summary>Do I need a T-money card on top of the data plan?</summary>
+      <div class="body"><p>You need some transit card: Seoul's subway and bus gates do not take a foreign Visa or Mastercard. Two of the options here include one — the Klook SKT 4G eSIM (T-money, 3+ days) and the CHECK iN SEOUL bundle — and KT's Data &amp; Travel SIM gives one free. Otherwise a T-money card costs ₩3,000 and is sold at convenience stores.</p></div>
+    </details>
+
+    <details>
+      <summary>Is 5G actually available on these plans?</summary>
+      <div class="body"><p>On Klook's 5G eSIM, yes — it runs on SKT's or LG U+'s 5G network, 15GB a day at full speed. On KKday's “5G eSIM” the network operator listed is Singtel Mobile Singapore, so the radio may be 5G but the traffic is routed abroad and some Korean services will see a foreign IP. On the airport SIMs, 5G is available on LG U+'s 5G product; KT's tourist SIM is LTE with 11GB a day at full speed.</p></div>
+    </details>
+
+    <details>
+      <summary>How late can I collect a SIM at Incheon Airport?</summary>
+      <div class="body"><p>KT, SKT and LG U+ all keep a 24-hour counter in the arrivals hall of both terminals — T1 near exit F, T2 near exit 4 or 7 depending on the carrier — plus daytime counters at exit A. LG U+'s pocket WiFi desk is at T1 gates F (24 h) and A (06:00–22:00) and T2 gates 3 (24 h) and 8 (06:00–22:00). Pre-order and the counter activates it on the spot.</p></div>
+    </details>
+
+    <details>
+      <summary>Can I use the eSIM in Japan too, or only Korea?</summary>
+      <div class="body"><p>Only Korea. KKday's 5G eSIM states “multi-country support: no”, and the others are single-country Korea plans. If you are continuing to Japan, buy a separate Japan plan or check whether your home carrier's Asia pass covers both.</p></div>
+    </details>
+
+    <details>
+      <summary>Will hotel and café Wi-Fi be enough without any of this?</summary>
+      <div class="body"><p>No. Seoul's public Wi-Fi is fast where it exists, but maps, KakaoTalk, taxi hailing and restaurant queues all assume a connection on the move, and the subway loses Wi-Fi between stations. A data plan is the one thing on this page you should not skip.</p></div>
+    </details>
+  </section>
+
+  <section class="addons" aria-labelledby="addons">
+    <h2 id="addons">Getting connected — the plans checked on this page</h2>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> buying through these Klook and KKday links may earn this site a small commission at no extra cost to you. No figure on this page changes because of them: every price and limit comes from the seller's own product page or the carrier's official page, checked on 17 December 2026.</p>
+    <ul class="partner">
+      <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">South Korea eSIM + CHECK iN SEOUL card</a> (KKday) — <span>The cheapest seven days on this page: US$5.93, unlimited 4G, hotspot allowed, 384 kbps after the daily allowance, and a transit-payment card collected with your passport at an Incheon kiosk. No refund once the QR is sent.</span></li>
+      <li><a href="https://www.kkday.com/en/product/140215-skt-telecom-1-3-5-7-8-14-15-30-gb-plan-esim-south-korea?cid=28807" rel="sponsored noopener noreferrer">South Korea 5G eSIM — unlimited, 1–30 days</a> (KKday) — <span>US$10.72 for seven days, 5G/4G on SKT or LG U+, hotspot, one-tap install from the KKday app on iOS 17.4+, 128 kbps after the daily allowance. A roaming profile operated by Singtel Mobile Singapore, so the IP is not Korean.</span></li>
+      <li><a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">South Korea SKT Unlimited Data eSIM with Free T-Money Card</a> (Klook) — <span>Full-speed SK Telecom 4G (up to 100 Mbps) with no data cap, 2–90 days, from US$8.79 for two days and US$23.10 for seven. The free T-money card is collected at the SKT counter in Incheon T1 or T2 on plans of 3 days or more. Hotspot not supported; no cancellation.</span></li>
+      <li><a href="https://www.klook.com/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/?aid=147870" rel="sponsored noopener noreferrer">5G eSIM South Korea | SKT</a> (Klook) — <span>1–30 days on SKT or LG U+ 5G, 15GB a day at full speed then 1 Mbps, hotspot supported, rated 4.6 from 35,000+ reviews, from US$1.29. The only plan here with a real refund window: cancel before the eSIM connects. Per-plan prices appear in the option picker rather than on the page.</span></li>
+      <li><a href="https://www.kkday.com/en/product/20721-4g-lte-sim-card-with-t-money-card-calls-pick-up-south-korea-airports-south-korea?cid=28807" rel="sponsored noopener noreferrer">South Korea LG U+ 4G/5G SIM + T-money or CHECK iN SEOUL + voice</a> (KKday) — <span>The physical-SIM answer, pre-ordered in dollars: unlimited data, hotspot, a Korean 010 number once you top up voice at the counter (₩5,500 for about 20 minutes), a transit card on 3+ days, pickup at Incheon, Gimpo or Gimhae. 7 days US$21.95, free cancellation up to two days before.</span></li>
+      <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (pre-order)</a> (Klook) — <span>If you would rather keep the transit card separate from your data: a prepaid card that pays in shops and rides the subway, with 16-currency exchange at its kiosks. ₩6,000, or ₩5,500 pre-ordered.</span></li>
+    </ul>
+    <p style="margin-top:14px">Official pages, with no commission to anyone:</p>
+    <ul>
+      <li><a href="https://roaming.kt.com/kor/sim" rel="noopener nofollow">KT roaming — tourist SIM prices and terms (Korean)</a></li>
+      <li><a href="https://www.lguplus.com/korea-sim/kor/pc/product/simcard?tab=data-voice" rel="noopener nofollow">LG U+ Korea SIM — data and data+voice prices</a></li>
+      <li><a href="https://www.lguplus.com/korea-sim/kor/pc/product/pocket-wifi?tab=pocket-wifi" rel="noopener nofollow">LG U+ pocket WiFi — ₩4,400 a day, pickup points</a></li>
+      <li><a href="https://www.airport.kr/ap/en/1564/subview.do" rel="noopener nofollow">Incheon Airport — roaming centre locations and hours</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="method">
+    <h2 id="method">How these numbers were worked out</h2>
+    <ul class="plain">
+      <li><strong>Seller prices</strong> are the unit prices shown in each product's option picker on 17 December 2026, in USD, for the unlimited-data plan of each length: KKday 140215 (1 day 1.66 / 3 4.85 / 5 7.53 / 7 10.72 / 10 17.10 / 15 18.76 / 30 40.71); KKday 121499 eSIM + CHECK iN SEOUL (3 4.80 / 5 5.42 / 7 5.93 / 10 6.81 / 15 8.20 / 30 12.23); Klook 74292 SKT 4G + T-money (2 8.79 / 3 12.85 / 5 17.20 / 7 23.10 / 10 24.15 / 15 34.49 / 30 44.85). Klook 109354 shows only “from US$1.29” to a visitor, so it is not priced in the table.</li>
+      <li><strong>Interpolation.</strong> For a day count between two checked prices the calculator draws a straight line between them; below the shortest plan on sale, or above 30 days, the option is not offered. This is an estimate of a plan length the seller does sell, not a quote — the checkout shows the exact price.</li>
+      <li><strong>Carrier prices</strong> are official, in won including VAT: KT's tourist SIM table (data / data+voice / data+travel), LG U+'s 1–5 day table, SKT's 7- and 10-day figures as published. Won are converted at ₩1,350 = US$1 (Hana Bank's 11:41 quote on 17 December 2026 was ₩1,347.80; the market mid-rate was ₩1,352.81).</li>
+      <li><strong>Pocket WiFi</strong> is modelled at LG U+'s published ₩4,400 a day, one device for the whole group (it takes up to ten). KT's 30-day price of ₩55,000 and SKT's online price of ₩3,300 a day are noted but not modelled, because they change the device limits.</li>
+      <li><strong>Not modelled:</strong> app-only discount codes (KKday's APP5OFF, Klook's app prices, which run a few percent lower), the deposit on pocket WiFi, voice top-ups (₩5,500 per 20 minutes on LG U+, from ₩5,500 on KT), a T-money card bought separately (₩3,000) or its balance, taxes and card fees, and any price change after 17 December 2026.</li>
+    </ul>
+    <h3>Sources</h3>
+    <ul class="src">
+      <li><a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">Klook — South Korea SKT Unlimited Data eSIM with Free T-Money Card</a> (activity 74292): plan prices, 100 Mbps, no hotspot, no cancellation, free T-money on 3+ days (checked 17 Dec 2026)</li>
+      <li><a href="https://www.klook.com/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/?aid=147870" rel="sponsored noopener noreferrer">Klook — 5G eSIM South Korea | SKT</a> (activity 109354): 1–30 days, 15GB/day then 1 Mbps, hotspot, SKT/LG U+ 5G, from US$1.29, refund before connection (checked 17 Dec 2026)</li>
+      <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">KKday — South Korea eSIM | SK / LG U+ with optional CHECK iN SEOUL card</a> (product 121499): plan prices, 4G, hotspot, no voice/text, kiosk pickup, no cancellation (checked 17 Dec 2026)</li>
+      <li><a href="https://www.kkday.com/en/product/140215-skt-telecom-1-3-5-7-8-14-15-30-gb-plan-esim-south-korea?cid=28807" rel="sponsored noopener noreferrer">KKday — South Korea 5G eSIM, unlimited 1–30 days</a> (product 140215): plan prices, 128 kbps after the daily allowance, hotspot, Singtel Mobile Singapore as the network operator (checked 17 Dec 2026)</li>
+      <li><a href="https://www.kkday.com/en/product/20721-4g-lte-sim-card-with-t-money-card-calls-pick-up-south-korea-airports-south-korea?cid=28807" rel="sponsored noopener noreferrer">KKday — LG U+ 4G/5G SIM with T-money or CHECK iN SEOUL + voice</a> (product 20721): plan prices, 100GB/day winter promotion from 20 Oct 2026, voice top-up at the counter, pickup points, cancellation terms (checked 17 Dec 2026)</li>
+      <li><a href="https://roaming.kt.com/kor/sim" rel="noopener nofollow">KT roaming — tourist SIM</a>: 1, 3, 5, 7, 10, 15, 20 and 30-day prices in the three variants, 11GB/day then 5 Mbps, 010 number, no personal identity verification (checked 17 Dec 2026)</li>
+      <li><a href="https://www.lguplus.com/korea-sim/kor/pc/product/simcard?tab=data-voice" rel="noopener nofollow">LG U+ Korea SIM</a>: 1–5 day prices, 010 number, voice charging, SMS-verification limits (checked 17 Dec 2026)</li>
+      <li><a href="https://www.lguplus.com/korea-sim/kor/pc/product/pocket-wifi?tab=pocket-wifi" rel="noopener nofollow">LG U+ pocket WiFi</a>: ₩4,400 a day, 4GB/day then 5 Mbps, up to 10 devices, deposit rules, extension ₩4,400 a day (checked 17 Dec 2026)</li>
+      <li><a href="https://www.verizon.com/plans/international/international-travel/travel-pass/" rel="noopener nofollow">Verizon — TravelPass</a>: US$12 a day, 5GB then 3G, Japan included (checked Dec 2026)</li>
+      <li><a href="https://www.t-mobile.com/cell-phone-plans/international-roaming-plans." rel="noopener nofollow">T-Mobile — International Pass</a>: US$10/1 day 2GB, US$50/10 days 15GB, US$75/30 days 30GB</li>
+    </ul>
+    <p class="note">An independent calculator, not affiliated with Klook, KKday, KT, LG U+, SKT, Verizon or T-Mobile. Prices and promotions change; check the seller's page before you buy.</p>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">Other tools here</h2>
+    <div class="related">
+      <a href="/"><strong>Seoul transit card comparison →</strong><span>All six cards that work on Seoul subways and buses, priced for your trip in won.</span></a>
+      <a href="/incheon-airport-late-night-transport/"><strong>Incheon Airport night transport →</strong><span>The last train, the night buses and the taxi, priced for your landing time.</span></a>
+      <a href="/korea-tax-refund-calculator/"><strong>Korea tax refund calculator →</strong><span>What a tax-free receipt actually pays back, and whether customs has to see the goods.</span></a>
+      <a href="/ktx-vs-bus-korea/"><strong>KTX vs express bus →</strong><span>Fares and times on four routes, and whether a KORAIL PASS beats tickets.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Korea eSIM comparison and data calculator — free, no account, no tracking scripts, no ad networks. A few outbound links are affiliate links, labelled where they appear.</p>
+    <p>Getting around: <a href="/">Seoul transit card comparison</a> · <a href="/incheon-airport-late-night-transport/">Incheon Airport night transport</a> · <a href="/korea-tax-refund-calculator/">Korea tax refund calculator</a> · <a href="/ktx-vs-bus-korea/">KTX vs express bus</a>.</p>
+    <p>Page last updated 17 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea eSIM vs SIM vs Pocket WiFi Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-esim-comparison/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript for the interactive calculator; the price tables, carrier terms and FAQ are also published as static content.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "dateModified": "2026-12-17",
+      "description": "Prices and compares every way to get online in South Korea in 2026 — 5G eSIM, SKT 4G eSIM with a free T-money card, eSIM with a CHECK iN SEOUL transit card, airport SIM with a Korean 010 number, and pocket WiFi — for the traveller's days and party size, with hotspot, SMS and phone-number limits.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "eSIM, airport SIM and pocket WiFi totals for 1–30 days and 1–8 travellers",
+        "Hotspot, Korean 010 number and transit card requirements modelled",
+        "Checked 2026 plan prices for Klook, KKday, KT, LG U+ and SKT",
+        "eSIM compatibility and carrier-unlock checklist",
+        "Korean number decision table: what needs a 010 and what a data eSIM cannot do"
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "South Korea tourist data plans and eSIM prices, 2026",
+        "description": "Seven days of unlimited data on 17 December 2026: US$5.93 (KKday eSIM + CHECK iN SEOUL card), US$10.72 (KKday 5G eSIM), US$23.10 (Klook SKT 4G eSIM with free T-money card), ₩31,500–₩40,500 (KT airport SIM with a 010 number, US$23–30), or ₩30,800 (LG U+ pocket WiFi, US$22.80)."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is an eSIM cheaper than a SIM card in Korea in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, for data. On 17 December 2026 seven days of unlimited data cost US$5.93 (KKday eSIM + CHECK iN SEOUL card), US$10.72 (KKday 5G eSIM) or US$23.10 (Klook SKT 4G eSIM with a free T-money card), against ₩31,500–₩40,500 (about US$23–30) for a KT airport SIM with a Korean 010 number. The gap is the phone number and the counter visit." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a Korea eSIM come with a Korean phone number?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Every eSIM in this comparison is data-only: no 010 number, no calls and no SMS, not even receiving. For a verification text or a local call you need a physical SIM from an airport counter (KT, LG U+ or SKT) or KKday's LG U+ SIM pre-order. Even those cannot be used for bank or government identity verification (본인인증)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which is the cheapest option for a family of four for a week?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nearly a tie. One LG U+ pocket WiFi for seven days is ₩30,800 (about US$22.80) and serves up to ten devices. Four KKday eSIM + CHECK iN SEOUL bundles are US$23.72, 92 cents more, with a data plan and transit card each. Four Klook SKT eSIMs cost US$92.40 and four 5G eSIMs US$42.88." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I share an eSIM with my travel companion through hotspot?",
+          "acceptedAnswer": { "@type": "Answer", "text": "With the KKday 5G eSIM and the CHECK iN SEOUL bundle, yes — hotspot sharing is supported. The Klook SKT 4G eSIM does not support hotspot sharing, so it is not the cheap option it looks like for two people. Pocket WiFi is a hotspot by design." }
+        },
+        {
+          "@type": "Question",
+          "name": "My phone says it has no eSIM. What are my options?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A physical SIM from an airport counter (KT, LG U+, SKT, or KKday's LG U+ SIM collected at Incheon, Gimpo or Gimhae), or a pocket WiFi. Check for an EID first: Settings → About on an iPhone, dial *#06# on Android. iPhones bought in mainland China, Hong Kong and Macau cannot use eSIM at all." }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when I use up the daily data on a Korea eSIM?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You keep data at a slower speed. KKday's 5G eSIM drops to 128 kbps, the CHECK iN SEOUL bundle to 384 kbps, Klook's 5G eSIM to 1 Mbps after 15GB a day, LG U+'s airport SIM to 5 Mbps after 100GB (normally 11GB), and LG U+'s pocket WiFi to 5 Mbps after 4GB. At 128–384 kbps maps and messages still load; video does not." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a refund if the Korea eSIM does not work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Klook's 5G eSIM can be cancelled for a full refund before the eSIM connects and has a quality guarantee. Klook's SKT 4G eSIM and both KKday eSIMs cannot be cancelled once the QR code is issued. KKday's LG U+ physical SIM can be cancelled free up to two days before pickup and not at all after collection. Test the eSIM at the airport while still on Wi-Fi." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a T-money card on top of the data plan?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You need some transit card, because Seoul's subway and bus gates do not take a foreign Visa or Mastercard. The Klook SKT 4G eSIM includes a T-money card on plans of 3 days or more, the KKday eSIM + CHECK iN SEOUL bundle includes a CHECK iN SEOUL card, and KT's Data & Travel SIM gives one free. Otherwise a T-money card costs ₩3,000 at a convenience store." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is 5G actually available on Korean eSIMs?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On Klook's 5G eSIM, yes: SKT or LG U+ 5G, 15GB a day at full speed. KKday's 5G eSIM lists its network operator as Singtel Mobile Singapore and routes traffic abroad, so some Korean services see a foreign IP. On airport SIMs, LG U+'s 5G product is 5G; KT's tourist SIM is LTE with 11GB a day at full speed." }
+        },
+        {
+          "@type": "Question",
+          "name": "How late can I collect a SIM at Incheon Airport?",
+          "acceptedAnswer": { "@type": "Answer", "text": "KT, SKT and LG U+ each keep a 24-hour counter in the arrivals hall of both terminals — T1 near exit F, T2 near exit 4 or 7 depending on the carrier — plus daytime counters near exit A. LG U+'s pocket WiFi desks are at T1 gates F (24 h) and A (06:00–22:00) and T2 gates 3 (24 h) and 8 (06:00–22:00)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the Korea eSIM in Japan as well?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. These are single-country Korea plans; KKday's 5G eSIM states that multi-country support is not available. Buy a separate Japan plan for the onward leg." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is hotel and café Wi-Fi in Seoul enough without a data plan?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Seoul's public Wi-Fi is fast where it exists, but maps, KakaoTalk, taxi hailing and restaurant queues all assume a connection on the move, and the subway loses Wi-Fi between stations. A data plan is the one thing worth buying before you land." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var RATE = 1350; // KRW per US$, 17 December 2026
+
+  // Anchors: [days, price]. Prices checked on the seller's page on 2026-12-17.
+  var OPTIONS = [
+    {
+      id: "esim5g",
+      name: "5G eSIM — SKT / LG U+",
+      seller: "KKday 140215",
+      cur: "USD",
+      anchors: [[1,1.66],[3,4.85],[5,7.53],[7,10.72],[10,17.10],[15,18.76],[30,40.71]],
+      per: "person", min: 1, hotspot: true, number: false, transit: false,
+      speed: "128 kbps after the daily allowance",
+      tags: ["Hotspot", "No refund"]
+    },
+    {
+      id: "klook4g",
+      name: "SKT 4G eSIM + free T-money card",
+      seller: "Klook 74292",
+      cur: "USD",
+      anchors: [[2,8.79],[3,12.85],[5,17.20],[7,23.10],[10,24.15],[15,34.49],[30,44.85]],
+      per: "person", min: 2, hotspot: false, number: false, transit: true,
+      speed: "Unlimited at full speed, up to 100 Mbps",
+      tags: ["T-money 3+ days", "No hotspot"]
+    },
+    {
+      id: "kkdaycis",
+      name: "eSIM + CHECK iN SEOUL card",
+      seller: "KKday 121499",
+      cur: "USD",
+      anchors: [[3,4.80],[5,5.42],[7,5.93],[10,6.81],[15,8.20],[30,12.23]],
+      per: "person", min: 3, hotspot: true, number: false, transit: true,
+      speed: "384 kbps after the daily allowance",
+      tags: ["Hotspot", "Transit card", "No refund"]
+    },
+    {
+      id: "ktvoice",
+      name: "Airport SIM — KT Data &amp; Voice (010 number)",
+      seller: "KT counter",
+      cur: "KRW",
+      anchors: [[3,23500],[5,33000],[7,40500],[10,44000],[15,60500],[20,66000],[30,77000]],
+      per: "person", min: 3, hotspot: true, number: true, transit: false,
+      speed: "5 Mbps after 11GB a day; ≈60 min of calls included",
+      tags: ["Korean 010", "Calls"]
+    },
+    {
+      id: "kttravel",
+      name: "Airport SIM — KT Data &amp; Travel (010 + free transit card)",
+      seller: "KT counter",
+      cur: "KRW",
+      anchors: [[3,16200],[5,24700],[7,31500],[10,34600],[15,49500],[20,54400],[30,64300]],
+      per: "person", min: 3, hotspot: true, number: true, transit: true,
+      speed: "5 Mbps after 11GB a day; top up to call",
+      tags: ["Korean 010", "Transit card", "Cheapest with a number"]
+    },
+    {
+      id: "lgusim",
+      name: "Airport SIM — LG U+ 4G, pre-ordered",
+      seller: "KKday 20721",
+      cur: "USD",
+      anchors: [[3,11.29],[5,17.24],[7,21.95],[10,24.14]],
+      per: "person", min: 3, hotspot: true, number: true, transit: true,
+      speed: "5 Mbps after the daily allowance; voice top-up at the counter",
+      tags: ["Korean 010", "T-money 3+ days", "Free cancellation"]
+    },
+    {
+      id: "pocket",
+      name: "Pocket WiFi — LG U+",
+      seller: "LG U+ counter",
+      cur: "KRW",
+      anchors: [[1,4400],[7,30800],[14,61600],[30,132000]],
+      per: "device", min: 1, hotspot: true, number: false, transit: false,
+      speed: "4GB a day at full speed, then 5 Mbps; up to 10 devices",
+      tags: ["One device for the group", "Must be returned"]
+    }
+  ];
+
+  var QUICK_DAYS = [3, 5, 7, 10, 15];
+
+  function $(id){ return document.getElementById(id); }
+
+  function usd(n){
+    if (n < 100) return "US$" + n.toFixed(2);
+    return "US$" + Math.round(n).toLocaleString("en-US");
+  }
+  function wonToUsd(n){ return n / RATE; }
+  function krw(n){ return "₩" + Math.round(n).toLocaleString("en-US"); }
+
+  function priceAt(o, days){
+    var a = o.anchors;
+    if (days < a[0][0]) return null;
+    var last = a[a.length - 1];
+    if (days >= last[0]) return last[1];
+    for (var i = 0; i < a.length; i++){
+      if (days === a[i][0]) return a[i][1];
+      if (i < a.length - 1 && days > a[i][0] && days < a[i+1][0]){
+        var t = (days - a[i][0]) / (a[i+1][0] - a[i][0]);
+        return a[i][1] + t * (a[i+1][1] - a[i][1]);
+      }
+    }
+    return null;
+  }
+
+  function optionPrice(o, days){
+    var p = priceAt(o, days);
+    if (p === null) return null;
+    return o.cur === "KRW" ? wonToUsd(p) : p;
+  }
+
+  function readState(){
+    var days = parseInt($("days").value, 10);
+    if (isNaN(days) || days < 1) days = 1;
+    if (days > 30) days = 30;
+    var people = parseInt($("people").value, 10);
+    if (isNaN(people) || people < 1) people = 1;
+    if (people > 8) people = 8;
+    return {
+      days: days,
+      people: people,
+      hotspot: $("needHotspot").checked,
+      number: $("needNumber").checked,
+      transit: $("needTransit").checked
+    };
+  }
+
+  function unitPrice(o, st){
+    var p = optionPrice(o, st.days);
+    if (p === null) return null;
+    return p;
+  }
+
+  function groupTotal(o, st){
+    var p = unitPrice(o, st);
+    if (p === null) return null;
+    if (o.per === "device") return p;               // one router for the group
+    return p * st.people;                            // one eSIM each
+  }
+
+  function shareTotal(o, st){
+    var p = unitPrice(o, st);
+    if (p === null) return null;
+    if (!o.hotspot || st.people < 2) return null;
+    return p;                                        // one plan, hotspot to the rest
+  }
+
+  function missReason(o, st, total){
+    if (total === null) return "sold only from " + o.min + " days";
+    if (st.number && !o.number) return "has no Korean number";
+    if (st.hotspot && !o.hotspot) return "cannot share a hotspot";
+    if (st.transit && !o.transit) return "comes with no transit card";
+    return null;
+  }
+
+  function renderQuick(st){
+    var box = $("quickDays");
+    var html = "";
+    for (var i = 0; i < QUICK_DAYS.length; i++){
+      var d = QUICK_DAYS[i];
+      html += '<button type="button" data-days="' + d + '" aria-pressed="' + (st.days === d ? "true" : "false") + '">' + d + " days</button>";
+    }
+    box.innerHTML = html;
+  }
+
+  function render(){
+    var st = readState();
+    var rows = [];
+    for (var i = 0; i < OPTIONS.length; i++){
+      var o = OPTIONS[i];
+      var total = groupTotal(o, st);
+      var share = shareTotal(o, st);
+      var miss = missReason(o, st, total);
+      rows.push({ o: o, total: total, share: share, miss: miss, unit: unitPrice(o, st) });
+    }
+
+    var eligible = rows.filter(function(r){ return !r.miss; });
+    var pick = null;
+    if (eligible.length){
+      pick = eligible.slice().sort(function(a,b){ return a.total - b.total; })[0];
+    } else {
+      pick = rows.slice().sort(function(a,b){
+        var at = a.total === null ? Infinity : a.total;
+        var bt = b.total === null ? Infinity : b.total;
+        return at - bt;
+      })[0];
+    }
+
+    renderQuick(st);
+
+    if (pick && pick.total !== null){
+      $("verdict").textContent = eligible.length ? "Our pick for your trip" : "Closest, but one requirement is unmet";
+      $("winName").textContent = pick.o.name.replace(/&amp;/g, "&");
+      var perDay = pick.total / Math.max(1, st.days);
+      $("winTotal").innerHTML = usd(pick.total) + "<small>" + (pick.o.per === "device" ? "for one router, " + st.days + " days" : "for " + st.people + (st.people > 1 ? " people" : " person") + ", " + st.days + " days") + " · " + usd(perDay) + " a day</small>";
+
+      var bits = [];
+      bits.push(pick.o.seller + " · " + pick.o.speed + ".");
+      if (pick.share !== null && pick.share < pick.total){
+        bits.push("Or buy one plan and share it by hotspot: " + usd(pick.share) + ".");
+      }
+      if (pick.miss) bits.push("This is the closest option, but it " + pick.miss + ".");
+      var cheapest = rows.filter(function(r){ return r.total !== null; }).slice().sort(function(a,b){ return a.total - b.total; })[0];
+      if (cheapest && cheapest !== pick && pick.total > cheapest.total){
+        bits.push("Cheapest overall is " + cheapest.o.name.replace(/&amp;/g, "&") + " at " + usd(cheapest.total) + ", but it " + (cheapest.miss || "is a different product") + ".");
+      }
+      $("savings").innerHTML = bits.join(" ");
+    } else {
+      $("verdict").textContent = "No option fits";
+      $("winName").textContent = "—";
+      $("winTotal").textContent = "—";
+      $("savings").textContent = "None of the checked plans covers this stay. Try fewer days or fewer travellers.";
+    }
+
+    var html = "";
+    rows.sort(function(a,b){
+      var at = a.total === null ? Infinity : a.total;
+      var bt = b.total === null ? Infinity : b.total;
+      if (a.miss && !b.miss) return 1;
+      if (!a.miss && b.miss) return -1;
+      return at - bt;
+    });
+    for (var j = 0; j < rows.length; j++){
+      var r = rows[j];
+      var cls = "optrow" + (r === pick && !r.miss ? " best" : "") + (r.miss ? " miss" : "");
+      var tagHtml = "";
+      if (r === pick && !r.miss) tagHtml += '<span class="tag best">Our pick</span>';
+      if (!r.miss && r.o.tags) {
+        for (var t = 0; t < Math.min(2, r.o.tags.length); t++){
+          tagHtml += '<span class="tag ok">' + r.o.tags[t] + '</span>';
+        }
+      }
+      if (r.miss) tagHtml += '<span class="tag stop">' + r.miss + '</span>';
+
+      var valMain = r.total === null ? "—" : usd(r.total);
+      var valSub = "";
+      if (r.total !== null){
+        valSub = r.o.per === "device" ? "one router" : usd(r.unit) + " pp";
+        if (r.share !== null && r.share < r.total) valSub += " · share " + usd(r.share);
+      } else {
+        valSub = "from " + r.o.min + " days";
+      }
+
+      html += '<div class="' + cls + '"><div class="optmain"><span class="name">' + r.o.name + " " + tagHtml +
+              '<small>' + r.o.seller + " · " + r.o.speed + '</small></span>' +
+              '<span class="val">' + valMain + '<small>' + valSub + '</small></span></div></div>';
+    }
+    $("optRows").innerHTML = html;
+
+    var notes = [];
+    notes.push("Won prices are converted at ₩1,350 = US$1. One eSIM or SIM per phone; one pocket WiFi serves up to ten devices.");
+    if (st.number) notes.push("Only the airport SIMs carry a Korean 010 number, and none of them can pass bank or government identity verification.");
+    if (st.hotspot) notes.push("The Klook SKT 4G eSIM cannot share its connection, so it drops out when you ask for hotspot.");
+    if (st.days > 1) notes.push("Days are counted in 24-hour blocks from activation in Korea.");
+    $("calcNote").textContent = notes.join(" ");
+  }
+
+  $("quickDays").addEventListener("click", function(e){
+    var b = e.target.closest("button[data-days]");
+    if (!b) return;
+    $("days").value = b.getAttribute("data-days");
+    render();
+  });
+  $("calcForm").addEventListener("input", render);
+  $("calcForm").addEventListener("change", render);
+
+  render();
+})();
+</script>
+</body>
+</html>
