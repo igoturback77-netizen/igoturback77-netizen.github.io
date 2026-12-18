@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Five static pages, no build step, no third-party requests.
+Six static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -16,6 +16,10 @@ Five static pages, no build step, no third-party requests.
   5G eSIM, SKT 4G eSIM with a free T-money card, eSIM + CHECK iN SEOUL card, KT/LG U+ airport SIM
   with a Korean 010 number and pocket WiFi, priced for the visitor's days and party size, with the
   hotspot, SMS and phone-number limits and an eSIM compatibility checklist.
+- `seoul-attraction-pass-calculator/index.html` — **Discover Seoul Pass and Seoul Attraction Pass
+  Calculator** (page 6): individual tickets against the 72h, 120h, Pick 3 Basic and Pick 3 Theme
+  Park passes for the visitor's attraction list, party size and price basis, with AREX and 5-day
+  eSIM toggles and attractions that are not covered flagged.
 
 ---
 
@@ -32,7 +36,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — five URLs, the root and the four tool pages.
+- `sitemap.xml` — six URLs, the root and the five tool pages.
 
 ## Affiliate links
 
@@ -323,3 +327,33 @@ Six, all labelled `rel="sponsored noopener noreferrer"` with a disclosure: Klook
 — 74292 (SKT 4G eSIM + T-money), 109354 (5G eSIM), 86208 (WOWPASS); KKday with `?cid=28807` —
 121499 (eSIM + CHECK iN SEOUL), 140215 (5G eSIM), 20721 (LG U+ SIM with voice). Every price comes
 from the seller's product page or the carrier's official roaming page; none depends on the links.
+
+---
+
+# Page 6 — Discover Seoul Pass and Seoul Attraction Pass Calculator (2026)
+
+`seoul-attraction-pass-calculator/index.html` — **is the Discover Seoul Pass worth it for my list?**
+
+- Inputs: length of stay (1–7+ days), travellers 1–8, eight covered attractions (Lotte World
+  Adventure, N Seoul Tower Observatory, SEA LIFE COEX, E Cruise, Hanboknam Gyeongbokgung,
+  Gyeongbokgung, Changdeokgung, Deoksugung), the AREX express one-way and 5-day eSIM the pass
+  includes, two not-covered extras (Namsan Cable Car, Seoul Sky) and a price basis toggle (official
+  gate prices or cheapest online prices).
+- Outputs: the winning option for the whole party (per person and total), savings against buying
+  separately, a sorted list of every option (individual tickets, 72h ₩90,000, 120h ₩130,000, Pick 3
+  Basic ₩49,000, Pick 3 Theme Park ₩70,000 and the Klook legacy 24h US$33 / 48h US$57.75 cards), an
+  affiliate box that shows the Discover Seoul Pass Klook link only when a pass wins and individual
+  attraction / AREX links when buying separately wins, plus a note on what the other price basis
+  would say.
+- Pick 3 logic: Basic covers the 3 dearest selected ordinary attractions (AREX counts as an item);
+  Theme Park covers Lotte World first and then the 2 dearest remaining items. Uncovered items are
+  added at their individual ticket price.
+- Data checked 18 December 2026 on discoverseoulpass.com (four official passes, FAQ, notices 192
+  and 208), royal.khs.go.kr, nseoultower.co.kr, adventure.lotteworld.com, visitsealife.com,
+  elandcruise.com, namsancablecar.com, Visit Seoul (Seoul Sky, Namsan Cable Car) and airportrailroad.com;
+  Klook activities 3819, 1163, 412 and 251 were opened in the browser that day. USD at ₩1,350.
+- Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 3819 (Discover
+  Seoul Pass), 1163 (AREX), 412 (N Seoul Tower Observatory), 251 (Lotte World), 86208 (WOWPASS), 74292
+  (SKT eSIM + T-money); KKday `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL). 412 and 251 were newly
+  verified on 18 December 2026: both opened with `?aid=147870` and redirected to URLs carrying
+  `utm_campaign=147870`.

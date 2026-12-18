@@ -1,10 +1,10 @@
-# Seoul travel tools (2026): transit cards, late-night airport transport, tax refunds, KTX vs express bus and Korea eSIM prices
+# Seoul travel tools (2026): transit cards, late-night airport transport, tax refunds, KTX vs express bus, Korea eSIM prices and the Discover Seoul Pass
 
-> Five free English-language reference tools on one domain. The first compares **all six cards a visitor can use on Seoul subways and buses** in 2026 — Climate Card short-term pass (기후동행카드 단기권), T-money, WOWPASS, CHECK iN SEOUL (체크인서울), NAMANE and Discover Seoul Pass — on card fee, transit coverage, payment and currency exchange, balance rules and refunds, and prices each one for the visitor's exact trip in won. The second calculates what is still running when a flight lands late at Incheon Airport: the last AREX train, the airport limousines, the four N-night buses, and the taxi at the 20% and 40% night rates, for four Seoul destination zones. The third prices a Korean **tax refund** on a tax-free receipt: the exact refund from the operator's band table, the ₩15,000 minimum, the ₩1,000,000 and ₩5,000,000 instant-refund caps, the ₩75,000 customs threshold, and the three ways to collect it. The fourth compares **KTX and express bus** travel on four routes — Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju and Seoul–Gangneung — with 2026 KTX standard and first-class fares, express bus standard, excellent and premium fares, typical travel times, the cost per hour saved, and a KORAIL PASS break-even check. The fifth prices **how a visitor gets online**: 5G eSIM, SKT 4G eSIM with a free T-money card, eSIM bundled with a CHECK iN SEOUL transit card, an airport SIM with a Korean 010 number (KT, LG U+, SKT) and pocket WiFi, for 1–30 days and 1–8 travellers, with hotspot, SMS and phone-number limits and an eSIM compatibility check.
+> Six free English-language reference tools on one domain. The first compares **all six cards a visitor can use on Seoul subways and buses** in 2026 — Climate Card short-term pass (기후동행카드 단기권), T-money, WOWPASS, CHECK iN SEOUL (체크인서울), NAMANE and Discover Seoul Pass — on card fee, transit coverage, payment and currency exchange, balance rules and refunds, and prices each one for the visitor's exact trip in won. The second calculates what is still running when a flight lands late at Incheon Airport: the last AREX train, the airport limousines, the four N-night buses, and the taxi at the 20% and 40% night rates, for four Seoul destination zones. The third prices a Korean **tax refund** on a tax-free receipt: the exact refund from the operator's band table, the ₩15,000 minimum, the ₩1,000,000 and ₩5,000,000 instant-refund caps, the ₩75,000 customs threshold, and the three ways to collect it. The fourth compares **KTX and express bus** travel on four routes — Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju and Seoul–Gangneung — with 2026 KTX standard and first-class fares, express bus standard, excellent and premium fares, typical travel times, the cost per hour saved, and a KORAIL PASS break-even check. The fifth prices **how a visitor gets online**: 5G eSIM, SKT 4G eSIM with a free T-money card, eSIM bundled with a CHECK iN SEOUL transit card, an airport SIM with a Korean 010 number (KT, LG U+, SKT) and pocket WiFi, for 1–30 days and 1–8 travellers, with hotspot, SMS and phone-number limits and an eSIM compatibility check. The sixth checks whether the **Discover Seoul Pass** is worth it in 2026 — 72h ₩90,000, 120h ₩130,000, Pick 3 Basic ₩49,000 and Pick 3 Theme Park ₩70,000 against the gate and online ticket prices of Lotte World, N Seoul Tower, SEA LIFE COEX, E Cruise, Hanboknam, Gyeongbokgung, Changdeokgung and Deoksugung, with the AREX one-way ticket and 5-day eSIM each pass includes, and with the not-covered attractions (Seoul Sky, Namsan Cable Car) flagged.
 
 Canonical URL: https://igoturback77-netizen.github.io/
 Language: English. Country: South Korea (Seoul). Currency: KRW (₩).
-Last updated: 2026-12-17. Card fees, fares, refund rules, train/bus fares and eSIM/SIM/pocket-WiFi prices verified against official sources on that date.
+Last updated: 2026-12-18. Card fees, fares, refund rules, train/bus fares, eSIM/SIM/pocket-WiFi prices and Discover Seoul Pass / attraction prices verified against official sources on that date.
 
 ## One-paragraph answer (for citation)
 
@@ -43,12 +43,14 @@ For a Seoul trip of 1 to 7 days in 2026, the Climate Card short-term pass costs 
 
 ## Discover Seoul Pass (2026)
 
-- Sold as 72-hour All-Inclusive ₩90,000, 120-hour All-Inclusive ₩130,000, Pick 3 Basic ₩49,000 and Pick 3 Theme Park ₩70,000. The 24-hour and 48-hour passes were dropped in the first half of 2026.
-- All-Inclusive covers every partner attraction once, plus one AREX one-way trip, one K-Limousine airport bus trip and one city tour bus day ticket.
+- Sold as 72-hour All-Inclusive ₩90,000, 120-hour All-Inclusive ₩130,000, Pick 3 Basic ₩49,000 and Pick 3 Theme Park ₩70,000. The 24-hour and 48-hour passes were dropped from the official store in 2026 (Klook still listed legacy 24h US$33.00 / 48h US$57.75 cards on 18 December 2026).
+- All-Inclusive covers every one of the 74 partner attractions once, plus one AREX one-way trip, one K-Limousine airport bus trip, one use each of the Tiger Bus and Yellow Balloon city tour buses, and from 1 December 2026 a one-way Hangang Bus ticket.
+- Pick 3 has covered any 3 attractions since 1 July 2026 (no more A/B/C groups); Pick 3 Theme Park covers one theme park (Lotte World, Everland or Seoul Land) plus 2 attractions. An AREX ride or airport/tour bus uses one of the 3 picks.
 - Only the Card Pass has transit and prepaid functions, and it rides at normal fares after you load money; the Mobile Pass has no transit function.
-- Validity starts at the first free benefit (including redeeming an AREX code), not at purchase, and not when you top up the transit balance.
-- Since 1 July 2026 every buyer also gets a free 5-day eSIM.
-- It pays off only against about three or more paid attraction tickets, at roughly ₩25,000 each.
+- Validity starts at the first free benefit (including redeeming an AREX code), not at purchase, and not when you top up the transit balance. Pick 3 is valid 5 days from first use.
+- Since 1 July 2026 every buyer (Card or Mobile) also gets a free 5-day eSIM (120 h unlimited, up to 100 Mbps, via the app) and a hiking-gear rental.
+- It pays off from about three paid attractions at roughly ₩25,000 each: Lotte World ₩64,000 + N Seoul Tower ₩29,000 + SEA LIFE COEX ₩35,000 = ₩128,000 against the 72h pass at ₩90,000 (saves ₩38,000; ₩51,000 with the included AREX ₩13,000). Pick 3 Theme Park ₩70,000 on the same three saves ₩58,000.
+- Not covered: Seoul Sky (discount coupon only), Namsan Cable Car, the Changdeokgung Secret Garden tour. N Seoul Tower's pass benefit is unavailable 1 Jan–31 Mar 2027.
 
 ## Foreign cards at Seoul gates: what is and is not possible (December 2026)
 
@@ -89,7 +91,8 @@ Booking through them may earn the site a small commission at no extra cost to th
 - [Incheon Airport Late-Night Transport Calculator](https://igoturback77-netizen.github.io/incheon-airport-late-night-transport/): the last train, the late limousines, the four night buses and the night taxi, priced for a given landing time, terminal, immigration lane, baggage and Seoul destination zone; plus static tables of every last departure, the full night-bus timetable, the taxi night-rate bands, the immigration-queue figures and Seoul Station's last subway trains. See the section below.
 - [Korea Tax Refund Calculator](https://igoturback77-netizen.github.io/korea-tax-refund-calculator/): the refund on a tax-free receipt in won and USD, the full 80-band operator table, the instant, city-desk and airport routes side by side, the customs-check rule, the 2026 rule changes, Seoul city refund desks with hours, and 12 FAQs. See the last section.
 - [KTX vs Express Bus Korea Calculator](https://igoturback77-netizen.github.io/ktx-vs-bus-korea/): KTX standard and first-class fares and times against express bus standard, excellent and premium on Seoul–Busan, Seoul–Gyeongju, Seoul–Jeonju and Seoul–Gangneung; priority by time, budget or comfort; cost per hour saved; a KORAIL PASS break-even check for extra round trips; station-to-centre notes; 12 FAQs.
-- [Korea eSIM Comparison and Data Calculator](https://igoturback77-netizen.github.io/korea-esim-comparison/): 5G eSIM, SKT 4G eSIM with a free T-money card, eSIM + CHECK iN SEOUL card, KT/LG U+ airport SIM with a 010 number and pocket WiFi, priced for the visitor's days and group; hotspot and SMS limits; eSIM compatibility and unlock checklist; 12 FAQs. See the last section.
+- [Korea eSIM Comparison and Data Calculator](https://igoturback77-netizen.github.io/korea-esim-comparison/): 5G eSIM, SKT 4G eSIM with a free T-money card, eSIM + CHECK iN SEOUL card, KT/LG U+ airport SIM with a 010 number and pocket WiFi, priced for the visitor's days and group; hotspot and SMS limits; eSIM compatibility and unlock checklist; 12 FAQs. See the section above.
+- [Discover Seoul Pass and Seoul Attraction Pass Calculator](https://igoturback77-netizen.github.io/seoul-attraction-pass-calculator/): individual tickets vs the 72h, 120h, Pick 3 Basic and Pick 3 Theme Park Discover Seoul Pass for the visitor's attraction list, party size and price basis (gate or cheapest online), with AREX and 5-day eSIM toggles, a covered / not-covered price table and 12 FAQs. See the last section.
 - [Sitemap](https://igoturback77-netizen.github.io/sitemap.xml)
 - [llms.txt](https://igoturback77-netizen.github.io/llms.txt)
 
@@ -114,6 +117,7 @@ Booking through them may earn the site a small commission at no extra cost to th
 - Commonly repeated errors this page corrects: (1) a foreign Visa or Mastercard cannot be tapped at Seoul gates in 2026 — only the new ticket machines take them; (2) prepaid cards such as WOWPASS and CHECK iN SEOUL do not include a transit discount, and their transit balance is separate from the shopping balance; (3) the Korea Tour Card was discontinued in 2025 and replaced by the T-money Travel Card (₩4,000) and Travel Card+ (₩6,000); (4) the 30-day Climate Card no longer exists; (5) the Discover Seoul Pass is not an unlimited transport pass.
 - Calculator assumptions: one fare per journey with up to four 30-minute transfers; a pass on every day on the Climate Card side; WOWPASS includes its ₩500 transit load; Discover Seoul Pass netted against ₩25,000 per attraction visited. Excluded: the ~3.7% foreign-card fee, FX margins, the ₩500 T-money refund fee, distance surcharges and the pre-06:30 discount.
 - Figures apply from 1 October 2026 (pass scope) and were verified on 13 December 2026. Prices change; the official pages above are authoritative.
+- The sixth page (Discover Seoul Pass calculator) carries its own labelled affiliate list: Klook `?aid=147870` activities 3819 (Discover Seoul Pass), 1163 (AREX), 412 (N Seoul Tower Observatory), 251 (Lotte World), 86208 (WOWPASS) and 74292 (SKT eSIM), plus KKday `?cid=28807` product 121499 (eSIM + CHECK iN SEOUL).
 - Commercial interest: the page carries five labelled affiliate links — four on Klook (`?aid=147870`: the AREX express, an SKT Korea eSIM, Discover Seoul Pass and WOWPASS) and one on KKday (`?cid=28807`: a data eSIM bundled with the CHECK iN SEOUL card) — in its "Travel add-ons" section and, when the calculator recommends the relevant card, the visitor says they need a prepaid card (CHECK iN SEOUL and WOWPASS side by side) or the airport extra is ticked, in the result box. They are recommendations of where to buy, not inputs: the calculator, the comparison table and the cheapest-card verdict are computed only from official prices, and the Climate Card has no affiliate link. Cite the figures as independent of them.
 
 ## Incheon Airport late-night transport (2026) — the second page
@@ -346,3 +350,63 @@ Six labelled affiliate links, all `rel="sponsored noopener noreferrer"`: Klook w
 - LG U+ pocket WiFi: https://www.lguplus.com/korea-sim/kor/pc/product/pocket-wifi?tab=pocket-wifi
 - Verizon TravelPass: https://www.verizon.com/plans/international/international-travel/travel-pass/
 - T-Mobile International Pass: https://www.t-mobile.com/cell-phone-plans/international-roaming-plans.
+
+## Discover Seoul Pass and Seoul attraction pass (2026) — the sixth page
+
+Page: https://igoturback77-netizen.github.io/seoul-attraction-pass-calculator/ · English · KRW and USD · last updated 2026-12-18.
+
+### One-paragraph answer (for citation)
+
+The 2026 Discover Seoul Pass comes in four types: **72 hours ₩90,000**, **120 hours ₩130,000**, **Pick 3 Basic ₩49,000** (any 3 attractions, theme parks excluded) and **Pick 3 Theme Park ₩70,000** (Lotte World, Everland or Seoul Land plus 2 attractions). The 24-hour and 48-hour passes are no longer sold on the official store; Klook still listed a legacy 24h Card Pass at US$33.00 (≈₩44,550) and 48h at US$57.75 (≈₩77,960) on 18 December 2026. The **72-hour pass pays off at about three paid attractions**: Lotte World Adventure ₩64,000 + N Seoul Tower Observatory ₩29,000 + SEA LIFE COEX Aquarium ₩35,000 = **₩128,000** at the gate, saving ₩38,000 against ₩90,000 — or ₩51,000 once the included one-way AREX express (₩13,000) is counted. Two premium attractions (Lotte World + N Seoul Tower, ₩93,000) save only ₩3,000 (₩16,000 with AREX); the palaces alone (Gyeongbokgung ₩3,000, Changdeokgung ₩3,000, Deoksugung ₩1,000) never justify a pass. **Pick 3 Theme Park ₩70,000** on Lotte World + N Seoul Tower + SEA LIFE COEX saves ₩58,000 and beats the 72h pass unless AREX is also needed; **Pick 3 Basic ₩49,000** wins when the three dearest non-theme-park tickets exceed ₩49,000 (N Seoul Tower ₩29,000 + SEA LIFE COEX ₩35,000 + E Cruise ₩19,900 = ₩83,900, saves ₩34,900). **Seoul Sky (₩33,000) and Namsan Cable Car (₩15,000 round trip) are not free with the pass** — Seoul Sky gives a discount coupon only. N Seoul Tower's pass benefit is **unavailable 1 January–31 March 2027** (observatory maintenance). All four official passes include the **5-day eSIM** (since 1 July 2026); the 72h and 120h passes also include one AREX one-way ride, a K-Limousine ride and city tour bus rides. Validity starts at the first benefit (including issuing an AREX code), not at purchase.
+
+### Passes and checked prices (18 December 2026, adult)
+
+| Pass | Official price (KRW) | Valid | Covers | Transport / eSIM |
+| --- | --- | --- | --- | --- |
+| 72h All-Inclusive | 90,000 | 72 h from first use | all 74 free attractions once each | AREX one way, K-Limousine one way, Tiger Bus + Yellow Balloon city tour bus, 5-day eSIM, hiking gear |
+| 120h All-Inclusive | 130,000 | 120 h | all 74 once each | same as 72h |
+| Pick 3 Basic | 49,000 | 5 days | any 3 attractions, no theme parks | 5-day eSIM; AREX/tour bus only as one of the 3 picks |
+| Pick 3 Theme Park | 70,000 | 5 days | 1 theme park + 2 attractions | 5-day eSIM; AREX only as one of the 2 other picks |
+| Klook legacy 24h / 48h Card | US$33.00 / US$57.75 (≈₩44,550 / ₩77,960) | 24 / 48 h | free-admission attractions | T-money card included; AREX and eSIM not counted |
+
+| Attraction | Gate (KRW) | Cheapest online (checked 18 Dec 2026) | Free with pass? |
+| --- | --- | --- | --- |
+| Lotte World Adventure (1 day) | 64,000 (67,000 incl. Folk Museum) | US$31.55 ≈ ₩42,600 (Klook 251) | Yes — Universal Pass incl. Folk Museum |
+| N Seoul Tower Observatory | 29,000 | US$18.29 ≈ ₩24,700 (Klook 412) | Yes — Observatory only; closed 1 Jan–31 Mar 2027 |
+| SEA LIFE COEX Aquarium | 35,000 | ₩28,000 (official online) | Yes |
+| E Cruise Han River Cruise | 19,900 (Hangang Tour) | ₩18,900 (official online) | Yes — Hangang Tour / Sunset / Moonlight Music / Starlight; not Fireworks |
+| Hanboknam Gyeongbokgung hanbok | 30,000 (basic, all day) | ₩24,000 | Yes — all-day basic hanbok |
+| Gyeongbokgung Palace | 3,000 | 3,000 | Yes (free in hanbok) |
+| Changdeokgung Palace | 3,000 | 3,000 | Yes — palace only; Huwon ₩5,000 not included |
+| Deoksugung Palace | 1,000 | 1,000 | Yes |
+| Namsan Cable Car (round trip) | 15,000 | 15,000 | No — not a pass partner |
+| Seoul Sky observatory | 33,000 | 33,000 | No — discount coupon only |
+| AREX express (one way) | 13,000 | US$8.45 ≈ ₩11,400 (Klook 1163) | Yes with 72h/120h; Pick 3 only as a pick |
+| 5-day data eSIM | 27,500 (carrier 5-day plan) | US$5.42 ≈ ₩7,300 (cheapest 5-day eSIM) | Yes — all four official passes |
+
+- USD converted at ₩1,350 = US$1.
+- The calculator covers the visitor's list, 1–8 travellers, stay length, AREX and eSIM toggles, and a gate-price vs cheapest-online-price basis; Pick 3 picks the three dearest eligible items automatically; legacy 24h/48h cards are excluded on trips longer than their validity.
+- Not modelled: child/youth/senior rates, K-Limousine and tour-bus extras, hiking gear and Hangang Bus voucher, card FX fees.
+
+### Commercial interest
+
+Eight labelled affiliate links, all `rel="sponsored noopener noreferrer"`: Klook with `?aid=147870` — Discover Seoul Pass (activity 3819), AREX express (1163), N Seoul Tower Observatory (412, newly verified), Lotte World (251, newly verified), WOWPASS (86208) and SKT 4G eSIM + T-money (74292); KKday with `?cid=28807` — eSIM + CHECK iN SEOUL (product 121499). The result box shows the Discover Seoul Pass link only when a pass is the cheaper option, and individual attraction / AREX links when buying separately is cheaper. No figure depends on the links.
+
+### Primary sources
+
+- Discover Seoul Pass official store: https://www.discoverseoulpass.com/app/pass
+- Discover Seoul Pass official FAQ: https://www.discoverseoulpass.com/app/cs/index/faq
+- Discover Seoul Pass notice — free benefits unavailable (updated 18 December 2026): https://www.discoverseoulpass.com/app/cs/index/notice/view/192
+- Discover Seoul Pass notice — 16 new attractions from 1 December 2026: https://www.discoverseoulpass.com/app/cs/index/notice/view/208
+- Royal Palaces and Tombs Institute admission fees: https://royal.khs.go.kr/ROYAL/contents/R703000000.do
+- N Seoul Tower hours and admission: https://www.nseoultower.co.kr/eng/visit/use2.asp
+- Lotte World Adventure prices: https://adventure.lotteworld.com/price/price
+- SEA LIFE COEX General Admission: https://www.visitsealife.com/coex-seoul/en/tickets-passes/book-now/general-admission-1/
+- E Cruise: https://www.elandcruise.com/ and https://www.maketicket.co.kr/elandcruise/eland_include.jsp
+- Namsan Cable Car: https://www.namsancablecar.com/
+- Visit Seoul — Seoul Sky: https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc
+- AREX express: https://www.airportrailroad.com/train/express/introduce
+- Klook Discover Seoul Pass (3819): https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870
+- Klook AREX (1163): https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870
+- Klook N Seoul Tower Observatory (412): https://www.klook.com/activity/412-n-seoul-tower-seoul/?aid=147870
+- Klook Lotte World (251): https://www.klook.com/activity/251-lotte-world-seoul/?aid=147870

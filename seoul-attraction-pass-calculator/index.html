@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover Seoul Pass vs Individual Tickets (2026): Attraction Pass Calculator</title>
+<meta name="description" content="Free 2026 Seoul attraction pass calculator: compare Discover Seoul Pass (72h ₩90,000, 120h ₩130,000, Pick 3 ₩49,000 / ₩70,000) with buying Lotte World, N Seoul Tower, SEA LIFE COEX, E Cruise, palaces and hanbok tickets separately — with checked adult gate and online prices, AREX and 5-day eSIM included.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/seoul-attraction-pass-calculator/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Attraction Pass Calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Discover Seoul Pass vs Individual Tickets (2026): Attraction Pass Calculator">
+<meta property="og:description" content="Lotte World ₩64,000 + N Seoul Tower ₩29,000 + SEA LIFE COEX ₩35,000 = ₩128,000: the 72-hour Discover Seoul Pass is ₩90,000, and Pick 3 Theme Park is ₩70,000. Check your own list in won.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/seoul-attraction-pass-calculator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --tie:#94a3b8; --tie-soft:#f1f5f9;
+    --warn:#8a5a00; --warn-soft:#fdf6e3; --plus:#6d28d9; --plus-soft:#f3e8ff;
+    --stop:#b3261e; --stop-soft:#fdecea;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --tie:#7b8798; --tie-soft:#1a222b;
+      --warn:#e8c07a; --warn-soft:#2a2415; --plus:#c4a6ff; --plus-soft:#241a33;
+      --stop:#ff9b90; --stop-soft:#2a1715;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:16px}
+  .field > label, .grouplabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .checks{display:grid; gap:8px}
+  .checks label{display:flex; gap:9px; align-items:flex-start; font-size:.86rem; line-height:1.4; cursor:pointer}
+  .checks input{margin:3px 0 0; accent-color:var(--brand)}
+  .checks label small{display:block; color:var(--muted); font-size:.76rem}
+  .checks .price{font-variant-numeric:tabular-nums; font-weight:600; color:var(--ink)}
+  .basis{display:flex; gap:14px; flex-wrap:wrap; font-size:.86rem}
+  .basis label{display:flex; gap:6px; align-items:center; cursor:pointer}
+  .basis input{accent-color:var(--brand)}
+  .results{border-top:1px solid var(--line); background:var(--brand-soft); padding:20px}
+  @media (min-width:701px){ .results{border-top:0; border-left:1px solid var(--line)} }
+  .verdict{font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:var(--brand); margin-bottom:6px}
+  .win{font-size:1.42rem; font-weight:700; letter-spacing:-.02em; margin:0 0 4px; line-height:1.25}
+  .bigtotal{font-size:1.62rem; font-weight:700; margin:0 0 4px; font-variant-numeric:tabular-nums}
+  .win small, .bigtotal small{display:block; font-size:.78rem; letter-spacing:0; text-transform:none; color:var(--muted); font-weight:500; margin-top:4px}
+  .savings{font-size:.9rem; margin:0 0 12px}
+  .savings b{font-variant-numeric:tabular-nums}
+  .optrow{padding:9px 0; border-top:1px dashed var(--line)}
+  .optrow:first-of-type{border-top:0}
+  .optmain{display:flex; justify-content:space-between; align-items:baseline; gap:12px}
+  .optrow .name{font-weight:600; font-size:.9rem}
+  .optrow .name small{display:block; font-weight:400; color:var(--muted); font-size:.76rem; line-height:1.4; margin-top:2px}
+  .optrow .val{font-variant-numeric:tabular-nums; font-weight:700; white-space:nowrap; font-size:.95rem; text-align:right}
+  .optrow .val small{display:block; font-weight:400; color:var(--muted); font-size:.7rem}
+  .optrow.best .val{color:var(--pass)}
+  .optrow.best .name{color:var(--pass)}
+  .optrow.miss{opacity:.65}
+  .optrow.miss .val{color:var(--stop)}
+  .tag{font-size:.62rem; text-transform:uppercase; letter-spacing:.06em; font-weight:700; padding:2px 6px; border-radius:6px; vertical-align:2px; display:inline-block; margin:2px 3px 0 0}
+  .tag.best{background:var(--pass-soft); color:var(--pass)}
+  .tag.warn{background:var(--warn-soft); color:var(--warn)}
+  .tag.stop{background:var(--stop-soft); color:var(--stop)}
+  .tag.ok{background:var(--cash-soft); color:var(--muted)}
+  .dealbox{margin-top:14px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:13px 15px; font-size:.88rem}
+  .dealbox h3{margin:0 0 6px; font-size:.95rem}
+  .dealbox ul{margin:6px 0 0; padding-left:18px}
+  .dealbox li{margin-bottom:5px}
+  .dealbox p{margin:6px 0 0; font-size:.8rem; color:var(--muted)}
+  .note{font-size:.8rem; color:var(--muted); margin-top:14px}
+  .note:empty{display:none}
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card)}
+  table{border-collapse:collapse; width:100%; font-size:.9rem; min-width:560px}
+  caption{text-align:left; padding:14px 16px 0; color:var(--muted); font-size:.82rem}
+  th,td{padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top}
+  thead th{background:var(--cash-soft); font-size:.78rem; letter-spacing:.03em; text-transform:uppercase; color:var(--muted); font-weight:700; white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .mono{font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:600}
+  .yes{color:var(--pass); font-weight:600}
+  .no{color:var(--cash); opacity:.8}
+  .edge{background:var(--pass-soft)}
+  .low{background:var(--warn-soft)}
+  .legend{display:flex; gap:16px; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:10px}
+  details{border:1px solid var(--line); border-radius:12px; background:var(--card); margin:0 0 10px; padding:0 16px}
+  details[open]{box-shadow:var(--shadow)}
+  summary{cursor:pointer; font-weight:600; padding:14px 0; list-style:none; position:relative; padding-right:26px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; position:absolute; right:2px; top:12px; color:var(--muted); font-weight:400; font-size:1.2rem}
+  details[open] summary::after{content:"–"}
+  details .body{padding:0 0 14px; font-size:.94rem}
+  details .body p:last-child{margin-bottom:0}
+  .addons{border:1px dashed var(--line); border-radius:var(--radius); padding:18px 20px; background:var(--card)}
+  .addons h2{font-size:1.05rem; margin-bottom:6px}
+  .addons p{font-size:.9rem; color:var(--muted); margin-bottom:10px}
+  .addons p.disclosure{color:var(--ink); font-size:.86rem; background:var(--brand-soft); border-radius:10px; padding:10px 12px}
+  ul.partner{list-style:none; padding:0; margin:0 0 4px; display:grid; gap:10px}
+  ul.partner li{border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:0}
+  ul.partner a{font-weight:600; font-size:.95rem}
+  ul.partner span{display:block; color:var(--muted); font-size:.82rem; line-height:1.45; margin-top:3px}
+  .callout{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:.9rem; margin-bottom:12px}
+  .callout strong{color:var(--warn)}
+  ul.src{font-size:.88rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:7px}
+  ul.plain{padding-left:18px; font-size:.94rem}
+  ul.plain li{margin-bottom:8px}
+  .steps{padding-left:20px; font-size:.94rem}
+  .steps li{margin-bottom:8px}
+  .related{display:grid; gap:10px; grid-template-columns:1fr 1fr}
+  @media (max-width:620px){ .related{grid-template-columns:1fr} }
+  .related a{
+    display:block; text-decoration:none; color:inherit; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; padding:14px 16px
+  }
+  .related a strong{display:block; color:var(--brand); font-size:.98rem; margin-bottom:3px}
+  .related a span{display:block; font-size:.84rem; color:var(--muted); line-height:1.45}
+  footer{border-top:1px solid var(--line); margin-top:10px; padding:22px 0 40px; color:var(--muted); font-size:.82rem}
+  footer p{margin:0 0 6px}
+  sup{font-size:.62em; opacity:.7}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topinner">
+    <div class="brandline"><span class="dot"></span>Seoul travel tools · free, no sign-up
+      <span class="topnav">
+        <a class="toplink" href="/">Transit cards →</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">Airport night transport →</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund calculator →</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus →</a>
+        <a class="toplink" href="/korea-esim-comparison/">eSIM &amp; data →</a>
+      </span>
+    </div>
+    <h1>Discover Seoul Pass vs individual tickets (2026): is the Seoul attraction pass worth it?</h1>
+    <p class="sub">The pass is only a good deal if the attractions you would actually pay for add up to more than its price. Tick the places you plan to visit below and this page prices your list in won against every 2026 Discover Seoul Pass — 72-hour, 120-hour, Pick 3 Basic and Pick 3 Theme Park — including one-way AREX and the 5-day eSIM that come with them.</p>
+    <p class="stamp">Prices checked <strong>18 December 2026</strong> on the official Discover Seoul Pass site and app pages (Seoul Tourism Organization), the Royal Palaces &amp; Tombs Institute, N Seoul Tower, Lotte World Adventure, SEA LIFE COEX, E Cruise, Namsan Cable Car and Visit Seoul, and on Klook activities 3819, 1163, 412 and 251. USD at ₩1,350 to US$1.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="answer" aria-labelledby="short-answer">
+    <h2 id="short-answer">Short answer</h2>
+    <p>In 2026 the official Discover Seoul Pass comes in <b>four types</b>: <b>72 hours ₩90,000</b>, <b>120 hours ₩130,000</b>, <b>Pick 3 Basic ₩49,000</b> (any 3 attractions, theme parks excluded) and <b>Pick 3 Theme Park ₩70,000</b> (Lotte World, Everland or Seoul Land plus 2 attractions). The 24-hour and 48-hour passes are no longer sold on the official store; Klook still lists a legacy 24h Card Pass at US$33.00 (≈₩44,550) and 48h at US$57.75 (≈₩77,960).</p>
+    <p>The <b>72-hour pass pays off at roughly three paid attractions</b>. Lotte World Adventure (₩64,000) + N Seoul Tower Observatory (₩29,000) + SEA LIFE COEX Aquarium (₩35,000) is ₩128,000 at the gate — ₩38,000 more than the pass. Add the AREX express ticket the pass includes (₩13,000) and you are ₩51,000 ahead. With only <b>two</b> premium attractions — Lotte World + N Seoul Tower, ₩93,000 — the 72h pass saves just ₩3,000, or ₩16,000 if you also use its AREX ride. With <b>palaces alone</b> (Gyeongbokgung ₩3,000, Changdeokgung ₩3,000, Deoksugung ₩1,000) the pass loses badly: buy palace tickets at the gate.</p>
+    <p><b>Pick 3 Theme Park (₩70,000)</b> is often the cheapest pass for a Lotte World visit: Lotte World + N Seoul Tower + SEA LIFE COEX (₩128,000) saves ₩58,000, beating the 72h pass unless you also need its AREX ticket. <b>Pick 3 Basic (₩49,000)</b> wins when three non-theme-park tickets exceed ₩49,000 — for example N Seoul Tower ₩29,000 + SEA LIFE COEX ₩35,000 + E Cruise ₩19,900 = ₩83,900 (saves ₩34,900).</p>
+    <p>Two traps: <b>Seoul Sky</b> (₩33,000) and the <b>Namsan Cable Car</b> (₩15,000 round trip) are <b>not free</b> with the pass — Seoul Sky gives a discount coupon only. And <b>N Seoul Tower's pass benefit is unavailable from 1 January to 31 March 2027</b> while the observatory closes for maintenance; it works until 31 December 2026.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-title">
+    <div class="calc-head">
+      <h2 id="calc-title">Calculator: Discover Seoul Pass vs individual tickets</h2>
+      <p>All figures are per adult and in won; the total multiplies by your party size. Gate prices are the official 2026 walk-up (regular) prices; the online basis uses the cheapest pre-bookable price checked on 18 December 2026. Pass prices are the official Korea prices.</p>
+    </div>
+    <div class="calc-body">
+      <form class="controls" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="tripDays">Length of stay</label>
+          <select id="tripDays">
+            <option value="1">1 day</option>
+            <option value="2">2 days</option>
+            <option value="3" selected>3 days</option>
+            <option value="4">4 days</option>
+            <option value="5">5 days</option>
+            <option value="6">6–7 days</option>
+          </select>
+          <div class="quick" id="quickTrip" aria-label="Quick trip length choices"></div>
+          <span class="hint">Passes run on a clock from first use — 72 h, 120 h, or 5 days for Pick 3 — not on whole calendar days.</span>
+        </div>
+
+        <div class="field">
+          <label for="travellers">Travellers <span class="hint" style="display:inline">(1–8)</span></label>
+          <input type="number" id="travellers" min="1" max="8" step="1" value="1" inputmode="numeric">
+          <span class="hint">Every pass is per person; the pass is for non-Korean passport holders only.</span>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Attractions you plan to visit (free with the pass)</span>
+          <div class="checks" id="attList">
+            <label><input type="checkbox" class="att" value="lotte" checked> <span>Lotte World Adventure, 1 day <span class="price">₩64,000</span> <small>Theme park — Pick 3 Theme Park only. Pass gives the Universal Pass incl. Folk Museum (₩67,000 gate).</small></span></label>
+            <label><input type="checkbox" class="att" value="ntower" checked> <span>N Seoul Tower Observatory <span class="price">₩29,000</span> <small>Observatory only; cable car is extra. Closed 1 Jan–31 Mar 2027.</small></span></label>
+            <label><input type="checkbox" class="att" value="coex" checked> <span>SEA LIFE COEX Aquarium <span class="price">₩35,000</span> <small>COEX Mall, Gangnam.</small></span></label>
+            <label><input type="checkbox" class="att" value="ecruise"> <span>E Cruise Han River Cruise (daytime) <span class="price">₩19,900</span> <small>Hangang Tour; Sunset, Moonlight Music and Starlight cruises are also covered.</small></span></label>
+            <label><input type="checkbox" class="att" value="hanbok"> <span>Hanboknam Gyeongbokgung — all-day hanbok <span class="price">₩30,000</span> <small>Basic hanbok, full day. Theme ₩50,000 and premium ₩100,000 are not what the pass covers.</small></span></label>
+            <label><input type="checkbox" class="att" value="gyeongbok"> <span>Gyeongbokgung Palace <span class="price">₩3,000</span> <small>Free anyway if you wear a hanbok. Closed Tuesdays.</small></span></label>
+            <label><input type="checkbox" class="att" value="changdeok"> <span>Changdeokgung Palace <span class="price">₩3,000</span> <small>Palace only — the Secret Garden (Huwon) tour is ₩5,000 extra and not covered.</small></span></label>
+            <label><input type="checkbox" class="att" value="deoksu"> <span>Deoksugung Palace <span class="price">₩1,000</span> <small>Closed Mondays.</small></span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Included with the pass — tick if you would otherwise buy</span>
+          <div class="checks">
+            <label><input type="checkbox" id="arex" checked> <span>AREX express train, one way <span class="price">₩13,000</span> <small>Included in 72h / 120h. On Pick 3 it uses one of your three picks. Issuing the AREX code starts the pass clock.</small></span></label>
+            <label><input type="checkbox" id="esim"> <span>5-day data eSIM <span class="price">₩7,300</span> <small>Included with all four official passes since 1 July 2026 (120 h unlimited, via app). Valued at the cheapest 5-day eSIM checked on 17 Dec 2026.</small></span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="grouplabel">Also visiting — NOT free with the pass (paid either way)</span>
+          <div class="checks">
+            <label><input type="checkbox" id="cable" class="sep" value="cable"> <span>Namsan Cable Car, round trip <span class="price">₩15,000</span> <small>Not a Discover Seoul Pass partner.</small></span></label>
+            <label><input type="checkbox" id="seoulsky" class="sep" value="seoulsky"> <span>Seoul Sky observatory <span class="price">₩33,000</span> <small>Pass gives a discount coupon only, not admission.</small></span></label>
+          </div>
+        </div>
+
+        <div class="field" style="margin-bottom:0">
+          <span class="grouplabel">Compare against</span>
+          <div class="basis">
+            <label><input type="radio" name="basis" id="basisGate" value="gate" checked> Official gate prices</label>
+            <label><input type="radio" name="basis" id="basisOnline" value="online"> Cheapest online prices</label>
+          </div>
+        </div>
+      </form>
+
+      <div class="results" aria-live="polite">
+        <div class="verdict" id="verdict">Our pick</div>
+        <p class="win" id="winName">—</p>
+        <p class="bigtotal" id="winTotal">—</p>
+        <p class="savings" id="savings"></p>
+        <div id="optRows"></div>
+        <div class="dealbox" id="dealBox"></div>
+        <p class="note" id="calcNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="passes">
+    <h2 id="passes">The four Discover Seoul Pass options in 2026</h2>
+    <p>The official store and app (Seoul Tourism Organization) sell four passes. All four give free entry to the same 74 partner attractions once each, 155 discount coupons, and the free 5-day eSIM.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Official prices checked 18 December 2026 at discoverseoulpass.com. “—” means not included.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Pass</th>
+            <th scope="col" class="num">Adult price</th>
+            <th scope="col">Valid</th>
+            <th scope="col">Free entry</th>
+            <th scope="col">Transport &amp; extras included</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="edge">
+            <td><strong>72h All-Inclusive</strong><br><span class="hint" style="display:inline">Card or Mobile</span></td>
+            <td class="num"><strong>₩90,000</strong></td>
+            <td>72 hours from first use</td>
+            <td>All 74 attractions, once each</td>
+            <td>AREX express one way; K-Limousine airport bus one way; Tiger Bus and Yellow Balloon city tour bus (one use each); 5-day eSIM; hiking gear rental</td>
+          </tr>
+          <tr>
+            <td><strong>120h All-Inclusive</strong><br><span class="hint" style="display:inline">Card or Mobile</span></td>
+            <td class="num"><strong>₩130,000</strong></td>
+            <td>120 hours from first use</td>
+            <td>All 74 attractions, once each</td>
+            <td>Same as 72h: AREX one way, K-Limousine, city tour buses, 5-day eSIM, hiking gear rental</td>
+          </tr>
+          <tr>
+            <td><strong>Pick 3 Basic</strong><br><span class="hint" style="display:inline">Mobile or Card</span></td>
+            <td class="num"><strong>₩49,000</strong></td>
+            <td>5 days from first use</td>
+            <td>Choose any 3 attractions (theme parks excluded)</td>
+            <td>5-day eSIM; hiking gear rental. AREX, K-Limousine or a tour bus only if you spend one of your 3 picks on it</td>
+          </tr>
+          <tr>
+            <td><strong>Pick 3 Theme Park</strong><br><span class="hint" style="display:inline">Mobile or Card</span></td>
+            <td class="num"><strong>₩70,000</strong></td>
+            <td>5 days from first use</td>
+            <td>1 theme park (Lotte World, Everland or Seoul Land) + 2 attractions</td>
+            <td>5-day eSIM; hiking gear rental. AREX only as one of the 2 non-theme-park picks</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Since 1 July 2026 the Pick 3 pass dropped its A/B/C groups — any 3 attractions — and the 5-day eSIM is given to physical Card Pass holders too. The Card Pass is a T-money prepaid card (top it up separately; rides cost the normal fare), while the Mobile Pass has no transit-card function. <strong>24h / 48h:</strong> no longer listed by the official store; Klook (activity 3819) still listed a Card Pass 24h at US$33.00 and 48h at US$57.75 on 18 December 2026, and also sells the official passes in USD (72h card US$73.49, 120h card US$104.99, Pick 3 card US$40.10, mobile 72h US$71.95, mobile 120h US$106.45, card + Climate Card bundles US$40.45–US$107.25).</p>
+  </section>
+
+  <section aria-labelledby="prices">
+    <h2 id="prices">Attraction prices checked for 2026 (adult)</h2>
+    <p>Gate prices are official regular prices; online prices are the cheapest pre-booked ticket found on 18 December 2026. Some attractions are <strong>not</strong> free with the pass at all — they are listed at the bottom so you can budget for them separately.</p>
+    <div class="tablewrap">
+      <table>
+        <caption>Prices checked 18 December 2026. USD at ₩1,350 = US$1.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Attraction</th>
+            <th scope="col" class="num">Gate price</th>
+            <th scope="col" class="num">Cheapest online</th>
+            <th scope="col">Free with Discover Seoul Pass?</th>
+            <th scope="col">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="edge">
+            <td><strong>Lotte World Adventure</strong> (1 day)</td>
+            <td class="num">₩64,000<br><span class="hint" style="display:inline">₩67,000 incl. Folk Museum</span></td>
+            <td class="num">US$31.55 ≈ ₩42,600<br><span class="hint" style="display:inline">Klook 251, Day Pass &amp; Folk Museum</span></td>
+            <td class="yes">Yes — Universal Pass</td>
+            <td>Includes Magic Island and Folk Museum (₩67,000 gate value); the calculator counts ₩64,000 to stay conservative. Once per pass. Not in Pick 3 Basic. No refund on the Klook ticket.</td>
+          </tr>
+          <tr class="edge">
+            <td><strong>N Seoul Tower</strong> Observatory</td>
+            <td class="num">₩29,000</td>
+            <td class="num">US$18.29 ≈ ₩24,700<br><span class="hint" style="display:inline">Klook 412</span></td>
+            <td class="yes">Yes — Observatory only</td>
+            <td>Once per pass. Namsan Cable Car is not included. Pass benefit unavailable 1 Jan–31 Mar 2027 (observatory maintenance). Klook voucher is non-refundable.</td>
+          </tr>
+          <tr class="edge">
+            <td><strong>SEA LIFE COEX Aquarium</strong></td>
+            <td class="num">₩35,000</td>
+            <td class="num">₩28,000<br><span class="hint" style="display:inline">official online</span></td>
+            <td class="yes">Yes</td>
+            <td>Once per pass. Online price is the aquarium's own pre-booking discount of up to 20%.</td>
+          </tr>
+          <tr class="edge">
+            <td><strong>E Cruise (Eland Hangang River Cruise)</strong></td>
+            <td class="num">₩19,900</td>
+            <td class="num">₩18,900<br><span class="hint" style="display:inline">official online</span></td>
+            <td class="yes">Yes — boarding</td>
+            <td>Hangang Tour (daytime) gate ₩19,900. Sunset ₩25,900, Starlight ₩25,900 and Moonlight Music ₩32,900 are also covered; the Fireworks cruise is excluded. Yeouido pier only (Jamsil runs Apr–Oct).</td>
+          </tr>
+          <tr class="edge">
+            <td><strong>Hanboknam Gyeongbokgung</strong> — hanbok rental</td>
+            <td class="num">₩30,000<br><span class="hint" style="display:inline">basic, all day</span></td>
+            <td class="num">₩24,000<br><span class="hint" style="display:inline">reseller pre-booking</span></td>
+            <td class="yes">Yes — all-day hanbok</td>
+            <td>Basic hanbok, 1 day. Theme (₩50,000) and premium (₩100,000) lines cost more. Accessories (daenggi, bag, shoes) and locker extra.</td>
+          </tr>
+          <tr>
+            <td><strong>Gyeongbokgung Palace</strong></td>
+            <td class="num">₩3,000</td>
+            <td class="num">₩3,000</td>
+            <td class="yes">Yes</td>
+            <td>Free for adults 65+ and under 19; free for anyone wearing a hanbok. Closed Tuesdays. No online discount.</td>
+          </tr>
+          <tr>
+            <td><strong>Changdeokgung Palace</strong></td>
+            <td class="num">₩3,000</td>
+            <td class="num">₩3,000</td>
+            <td class="yes">Yes — palace only</td>
+            <td>The Secret Garden (Huwon) tour is a separate ₩5,000 timed ticket, not covered by the pass. Closed Mondays.</td>
+          </tr>
+          <tr>
+            <td><strong>Deoksugung Palace</strong></td>
+            <td class="num">₩1,000</td>
+            <td class="num">₩1,000</td>
+            <td class="yes">Yes</td>
+            <td>Closed Mondays. A combined palace ticket (4 palaces + Jongmyo, ₩6,000–10,000) exists but the pass makes it unnecessary.</td>
+          </tr>
+          <tr class="low">
+            <td><strong>Namsan Cable Car</strong> (round trip)</td>
+            <td class="num">₩15,000<br><span class="hint" style="display:inline">₩12,000 one way</span></td>
+            <td class="num">₩15,000</td>
+            <td class="no">No — not covered</td>
+            <td>Not a pass partner. Child round trip ₩11,500. Combos with the observatory exist on Klook (US$28.30).</td>
+          </tr>
+          <tr class="low">
+            <td><strong>Seoul Sky</strong> observatory</td>
+            <td class="num">₩33,000</td>
+            <td class="num">₩33,000</td>
+            <td class="no">No — coupon only</td>
+            <td>Rose from ₩31,000 on 1 April 2026. The pass gives a discount coupon, not free entry.</td>
+          </tr>
+          <tr class="low">
+            <td><strong>AREX express train</strong> (one way)</td>
+            <td class="num">₩13,000</td>
+            <td class="num">US$8.45 ≈ ₩11,400<br><span class="hint" style="display:inline">Klook 1163</span></td>
+            <td class="yes">Yes — 72h / 120h</td>
+            <td>Seoul Station ↔ Incheon T1/T2, 43–51 min. Included once with 72h/120h; on Pick 3 only if chosen as one of the 3 picks. Issuing the AREX code starts the pass clock.</td>
+          </tr>
+          <tr class="low">
+            <td><strong>5-day data eSIM</strong></td>
+            <td class="num">₩27,500<br><span class="hint" style="display:inline">carrier 5-day plan</span></td>
+            <td class="num">US$5.42 ≈ ₩7,300<br><span class="hint" style="display:inline">cheapest 5-day eSIM</span></td>
+            <td class="yes">Yes — all 4 passes</td>
+            <td>120 hours unlimited data, up to 100 Mbps, redeemed in the Discover Seoul Pass app. Does not start the pass clock; device must support eSIM. The calculator uses the cheap ₩7,300 online value, not ₩27,500.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="legend">
+      <span><span class="yes">Yes</span> = free entry with the pass</span>
+      <span><span class="no">No</span> = not included, pay separately</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="rules">
+    <h2 id="rules">How the pass works — the rules that catch people</h2>
+    <ul class="plain">
+      <li><strong>Foreign passport holders only.</strong> The pass is sold to non-Korean passport holders; bring your passport for Card Pass pickup and for some attractions.</li>
+      <li><strong>The clock starts at the first benefit, not at purchase.</strong> Using an attraction or issuing the AREX code starts your 72 or 120 hours. Topping up the transit balance does not. Pick 3 runs for 5 days from first use.</li>
+      <li><strong>One visit per attraction.</strong> Each free attraction can be used once per pass, so it is one ticket per person.</li>
+      <li><strong>Pick 3 is any three attractions</strong> since 1 July 2026 (no more A/B/C groups). Pick 3 Basic excludes theme parks; Pick 3 Theme Park covers one theme park plus two ordinary attractions. AREX, an airport bus or a tour bus counts as one of the picks.</li>
+      <li><strong>All-Inclusive extras you may not count:</strong> one K-Limousine airport bus ride, one ride each on the Tiger Bus and Yellow Balloon city tour buses, a free hiking-gear rental at Seoul Hiking Tourism Centers, and from 1 December 2026 a one-way Hangang Bus ticket (Mangwon → Yeouido) with a ramyeon voucher. The calculator ignores these to stay conservative.</li>
+      <li><strong>5-day eSIM:</strong> included with every pass bought after 1 July 2026, card or mobile. It is redeemed in the app and is separate from the pass clock — but using it ends your refund window.</li>
+      <li><strong>Transit:</strong> the Card Pass doubles as a T-money card after you top it up (normal fares, no discount); the Mobile Pass has no transit function. For rides, compare the Climate Card and T-money on the transit-card page instead.</li>
+      <li><strong>Not covered:</strong> Seoul Sky (discount only), Namsan Cable Car, the Changdeokgung Secret Garden tour, Lotte World paid add-ons such as Magic Pass, and any meal or shopping.</li>
+      <li><strong>Before you buy, check the notice board:</strong> the official site posts partner facilities whose free benefits are suspended (updated 18 December 2026 — N Seoul Tower from 1 January 2027; Bongeunsa Temple Stay on 21 February 2027; Korea House hanbok experience on 1 January 2027).</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">FAQ</h2>
+
+    <details>
+      <summary>How much is the Discover Seoul Pass in 2026?</summary>
+      <div class="body"><p>The official 2026 lineup is <b>72 hours ₩90,000</b>, <b>120 hours ₩130,000</b>, <b>Pick 3 Basic ₩49,000</b> and <b>Pick 3 Theme Park ₩70,000</b> (adult, won, Card or Mobile). The 24-hour and 48-hour passes were dropped from the official store in 2026; Klook still listed a legacy Card Pass 24h at US$33.00 (≈₩44,550) and 48h at US$57.75 (≈₩77,960) on 18 December 2026.</p></div>
+    </details>
+
+    <details>
+      <summary>Is the Discover Seoul Pass worth it for 1 or 2 days?</summary>
+      <div class="body"><p>On a 1–2 day trip you need the pass to cover your tickets in a single day or two. The 72h pass costs ₩90,000 per person and pays off once your paid tickets exceed that — two premium attractions (Lotte World ₩64,000 + N Seoul Tower ₩29,000 = ₩93,000) barely break even, while three (add SEA LIFE COEX ₩35,000 = ₩128,000) save ₩38,000, or ₩51,000 with the included AREX ride. For a single day at Lotte World plus one or two sights, compare <b>Pick 3 Theme Park ₩70,000</b> (Lotte World + 2 attractions): it saves ₩58,000 on that same ₩128,000 list. Klook's legacy 24h card (US$33) is cheaper still if you can fit your visits into 24 hours.</p></div>
+    </details>
+
+    <details>
+      <summary>Is Lotte World free with the Discover Seoul Pass?</summary>
+      <div class="body"><p>Yes — once per pass, on the 72h and 120h All-Inclusive passes and on Pick 3 Theme Park. The pass gives the <b>Universal Pass</b> covering Lotte World Adventure, Magic Island and the Folk Museum, which costs ₩67,000 at the gate (₩64,000 for the park without the museum). It is not available on Pick 3 Basic. On a Card Pass you redeem at the Wild Gate ticket booth. Klook sells a separate direct-entry day pass for about US$31.55 (≈₩42,600) — at that online price the pass's edge over buying separately is smaller.</p></div>
+    </details>
+
+    <details>
+      <summary>Is N Seoul Tower free with the Discover Seoul Pass?</summary>
+      <div class="body"><p>The <b>Observatory</b> is free once per pass (gate ₩29,000). The <b>Namsan Cable Car</b> (₩15,000 round trip, ₩12,000 one way) is not included and is not a pass partner. Important for 2027 trips: the observatory's pass benefit is unavailable from <b>1 January to 31 March 2027</b> while N Seoul Tower is closed for maintenance.</p></div>
+    </details>
+
+    <details>
+      <summary>Are Seoul Sky or the Namsan Cable Car included in the pass?</summary>
+      <div class="body"><p>No. <b>Seoul Sky</b> (₩33,000 adult, raised from ₩31,000 on 1 April 2026) appears on the pass as a <b>discount coupon only</b>, not free admission. The <b>Namsan Cable Car</b> is not on the pass at all. Budget for both separately, and check whether a Seoul Sky + Aquarium combo (₩62,000) beats your pass plan.</p></div>
+    </details>
+
+    <details>
+      <summary>Are Gyeongbokgung, Changdeokgung and Deoksugung free with the pass?</summary>
+      <div class="body"><p>Yes — all three palaces give free admission with the pass, but their tickets are only ₩3,000, ₩3,000 and ₩1,000, so they never justify a pass by themselves. Gyeongbokgung is free anyway if you wear a hanbok, and the pass makes the <b>Hanboknam Gyeongbokgung</b> all-day hanbok rental free (₩30,000 value). Changdeokgung's Secret Garden (Huwon) tour is a separate ₩5,000 timed ticket and is not covered.</p></div>
+    </details>
+
+    <details>
+      <summary>What is the difference between Pick 3 Basic and Pick 3 Theme Park?</summary>
+      <div class="body"><p><b>Pick 3 Basic (₩49,000)</b> lets you choose any 3 ordinary attractions, theme parks excluded. <b>Pick 3 Theme Park (₩70,000)</b> covers one theme park — Lotte World, Everland or Seoul Land — plus 2 ordinary attractions. Both are valid for 5 days from first use, both include the 5-day eSIM and hiking gear rental, and on both an AREX airport train ride or airport/tour bus counts as one of your 3 choices. If you are not visiting a theme park, Pick 3 Basic is always the better pick.</p></div>
+    </details>
+
+    <details>
+      <summary>Is the AREX airport train included in the Discover Seoul Pass?</summary>
+      <div class="body"><p>Yes, one one-way AREX <b>express</b> ticket is included with the <b>72h and 120h All-Inclusive</b> passes (gate ₩13,000; Seoul Station to Incheon T1 in 43 minutes, T2 in 51 minutes). On the <b>Pick 3</b> passes it is not automatically included — you must spend one of your three picks on it. Issuing the AREX code starts the pass validity clock, so take the ride at the start of your pass window. Klook sells the same ticket for about US$8.45 (≈₩11,400).</p></div>
+    </details>
+
+    <details>
+      <summary>Does the Discover Seoul Pass include a SIM card or eSIM?</summary>
+      <div class="body"><p>Yes — since 1 July 2026 every Discover Seoul Pass buyer, Card or Mobile, gets a free <b>5-day eSIM</b>: 120 hours of unlimited data at up to 100 Mbps, redeemed by QR code in the Discover Seoul Pass app. It does not start the pass clock, but once you activate it the pass becomes non-refundable. Your phone must support eSIM. If you need more days or a Korean 010 phone number, see the Korea eSIM and data calculator.</p></div>
+    </details>
+
+    <details>
+      <summary>What is E Cruise and which Han River cruise does the pass cover?</summary>
+      <div class="body"><p>The pass gives free boarding on <b>E Cruise</b> (Eland Hangang River Cruise) at Yeouido: the daytime Hangang Tour (gate ₩19,900), Sunset (₩25,900), Starlight (₩25,900) and Moonlight Music (₩32,900) cruises. The Fireworks cruise is excluded, and the Jamsil pier only operates April–October. The separate <b>Seoul Cruise</b> company (Hi! Seoul Cruise, ₩25,000) became a pass partner on 1 July 2026 as well.</p></div>
+    </details>
+
+    <details>
+      <summary>When does the pass validity start, and how long is it really?</summary>
+      <div class="body"><p>It starts at your <b>first benefit</b> — the first attraction you enter, or the moment you issue the AREX ticket code — not when you buy it and not when you top up the transit balance. The 72h pass runs for 72 hours from that moment, the 120h pass for 120 hours, and Pick 3 for 5 calendar days including the first day of use. Attractions can each be visited once. If you buy a Card Pass, collect the physical card before use; vouchers are usually valid for 30 days from purchase.</p></div>
+    </details>
+
+    <details>
+      <summary>Who can buy the Discover Seoul Pass, and where?</summary>
+      <div class="body"><p>It is sold to <b>non-Korean passport holders</b>. Buy it on the official Discover Seoul Pass site or app (Card Pass or Mobile Pass; prices above are the official won prices), or through OTA resellers such as Klook (USD prices, physical card picked up at Incheon Airport). Card Passes are collected at designated pickup points, including Incheon Airport; Mobile Passes are activated in the app with no pickup. The pass is not a transit pass — use it for attractions, and a Climate Card or T-money for everyday rides.</p></div>
+    </details>
+  </section>
+
+  <section class="addons" aria-labelledby="addons">
+    <h2 id="addons">Pass and tickets — the links checked for this page</h2>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> buying through the Klook and KKday links below may earn this site a small commission at no extra cost to you. No figure in the calculator changes because of them: pass prices come from the official Discover Seoul Pass site, and attraction prices from each attraction's own price list, checked on 18 December 2026.</p>
+    <ul class="partner">
+      <li><a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass</a> (Klook) — <span>The official 72h, 120h, Pick 3 Basic and Pick 3 Theme Park passes, priced in USD (72h card US$73.49, mobile US$71.95; 120h card US$104.99, mobile US$106.45; Pick 3 card US$40.10), plus the legacy 24h Card Pass US$33.00 and 48h US$57.75 and bundles with the Seoul Climate Card. Card Passes are collected at Incheon Airport; Mobile Passes are activated in the app. The official won prices (₩90,000 / ₩130,000 / ₩49,000 / ₩70,000) are usually cheaper than the USD list.</span></li>
+      <li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express Voucher</a> (Klook) — <span>Non-stop Seoul Station ↔ Incheon T1/T2 in 43–51 minutes. US$8.45 against the ₩13,000 gate fare; 4.8 from 81.9K reviews, 2M+ booked, rated 4.8 by Klook users. Buy this separately if you do not get a pass that includes it.</span></li>
+      <li><a href="https://www.klook.com/activity/412-n-seoul-tower-seoul/?aid=147870" rel="sponsored noopener noreferrer">N Seoul Tower Observatory Ticket</a> (Klook) — <span>US$18.29 against the US$21.55 (≈₩29,000) gate price; 4.6 from 34.8K reviews. Non-refundable open ticket. The listing itself warns the observatory is unavailable 1 January–31 March 2027.</span></li>
+      <li><a href="https://www.klook.com/activity/251-lotte-world-seoul/?aid=147870" rel="sponsored noopener noreferrer">Lotte World Ticket in Seoul</a> (Klook) — <span>Direct-entry Lotte World Day Pass &amp; Folk Museum at US$31.55 (retail US$49.79) against the ₩64,000–₩67,000 gate price; 4.6 from 33.8K reviews, 1M+ booked. Non-refundable; foreigners' ticket (not for Korean passport holders). Magic Pass combos cost more.</span></li>
+      <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (pre-order)</a> (Klook) — <span>A prepaid card that pays in shops and rides the subway with 16-currency exchange at its kiosks; ₩5,500 pre-ordered against ₩6,000 at a kiosk. Handy if your pass is the Mobile type with no transit card.</span></li>
+      <li><a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">South Korea SKT Unlimited Data eSIM + free T-money Card</a> (Klook) — <span>If you need more than the pass's 5-day eSIM: full-speed SKT 4G, 2–90 days, US$17.20 for 5 days and US$23.10 for 7 days, free T-money card on 3+ days. No hotspot, no refund.</span></li>
+      <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">South Korea eSIM + CHECK iN SEOUL card</a> (KKday) — <span>The cheapest extra data plan checked: US$5.42 for 5 days and US$5.93 for 7, unlimited 4G, hotspot allowed, with a transit card collected at an Incheon kiosk. No refund once the QR is sent.</span></li>
+    </ul>
+    <p style="margin-top:14px">Official pages, with no commission to anyone:</p>
+    <ul>
+      <li><a href="https://www.discoverseoulpass.com/app/pass" rel="noopener nofollow">Discover Seoul Pass — official pass store and prices</a></li>
+      <li><a href="https://www.discoverseoulpass.com/app/cs/index/faq" rel="noopener nofollow">Discover Seoul Pass — official FAQ</a></li>
+      <li><a href="https://royal.khs.go.kr/ROYAL/contents/R703000000.do" rel="noopener nofollow">Royal Palaces and Tombs Institute — palace admission fees</a></li>
+      <li><a href="https://www.nseoultower.co.kr/eng/visit/use2.asp" rel="noopener nofollow">N Seoul Tower — hours and admission</a></li>
+      <li><a href="https://adventure.lotteworld.com/price/price" rel="noopener nofollow">Lotte World Adventure — official ticket prices</a></li>
+      <li><a href="https://www.visitsealife.com/coex-seoul/en/tickets-passes/book-now/general-admission-1/" rel="noopener nofollow">SEA LIFE COEX — general admission</a></li>
+      <li><a href="https://www.elandcruise.com/" rel="noopener nofollow">E Cruise (Eland Hangang River Cruise) — cruises and prices</a></li>
+      <li><a href="https://www.namsancablecar.com/" rel="noopener nofollow">Namsan Cable Car — official site</a></li>
+      <li><a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener nofollow">AREX — express train fare and times</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="method">
+    <h2 id="method">How these numbers were worked out</h2>
+    <ul class="plain">
+      <li><strong>Pass prices</strong> are the official won prices on discoverseoulpass.com on 18 December 2026: 72h ₩90,000 (Card or Mobile), 120h ₩130,000, Pick 3 Basic ₩49,000, Pick 3 Theme Park ₩70,000. The legacy 24h/48h cards are priced from Klook activity 3819 in USD (US$33.00 / US$57.75), converted at ₩1,350 = US$1 — Klook's own USD prices for the official passes are higher than the official won prices, so the calculator uses the official won prices for those four.</li>
+      <li><strong>Gate prices</strong> are the official adult regular prices: Lotte World park admission ₩64,000 (Universal Pass incl. Folk Museum ₩67,000), N Seoul Tower Observatory ₩29,000, SEA LIFE COEX ₩35,000, E Cruise Hangang Tour ₩19,900, Hanboknam basic hanbok all day ₩30,000, Gyeongbokgung ₩3,000, Changdeokgung ₩3,000 (Huwon ₩5,000 not included), Deoksugung ₩1,000, Namsan Cable Car ₩15,000 round trip, Seoul Sky ₩33,000, AREX express ₩13,000.</li>
+      <li><strong>Online prices</strong> are the cheapest pre-bookable adult prices checked on 18 December 2026: Klook Lotte World US$31.55 (≈₩42,593), Klook N Seoul Tower US$18.29 (≈₩24,692), SEA LIFE COEX official online ₩28,000, E Cruise official online ₩18,900, Hanboknam pre-booking ₩24,000, Klook AREX US$8.45 (≈₩11,408). Palaces and the cable car have no online discount. The 5-day eSIM is valued at US$5.42 (≈₩7,317), the cheapest 5-day data eSIM checked on 17 December 2026 — well below the ₩27,500 carrier 5-day plan, to keep the pass's advantage conservative.</li>
+      <li><strong>Pick 3 logic.</strong> Pick 3 Basic covers the 3 most expensive selected ordinary attractions (AREX counts as an item worth its ticket price); Pick 3 Theme Park covers Lotte World first, then the 2 most expensive remaining items. Anything left over is added at its individual ticket price. Pick 3 includes the 5-day eSIM; the legacy 24h/48h cards are modelled without AREX and without the eSIM, because the Klook listing for them mentions free-admission attractions and the T-money card only.</li>
+      <li><strong>Assumption:</strong> all selected attractions can be scheduled inside the pass validity window (72 hours, 120 hours or 5 days). A 72h pass on a 5-day trip covers the attractions you visit during its 72 hours. The 120h pass costs ₩40,000 more than the 72h and is only worth it if you need the extra two days.</li>
+      <li><strong>Not modelled:</strong> child, youth and senior discounts, group rates, Korea-passport-holder rules, the K-Limousine and city tour bus bonus rides, the Hangang Bus voucher and hiking gear rental, credit-card FX fees, and price changes after 18 December 2026.</li>
+    </ul>
+    <h3>Sources (checked 18 December 2026)</h3>
+    <ul class="src">
+      <li><a href="https://www.discoverseoulpass.com/app/pass" rel="noopener nofollow">Discover Seoul Pass official store</a> — four pass types and prices (72h ₩90,000, 120h ₩130,000, Pick 3 Basic ₩49,000, Pick 3 Theme Park ₩70,000)</li>
+      <li><a href="https://www.discoverseoulpass.com/app/cs/index/faq" rel="noopener nofollow">Discover Seoul Pass official FAQ</a> — AREX, K-Limousine and city tour bus benefits (All-Inclusive only), Pick 3 transport rule, 5-day eSIM since 1 July 2026, validity start rules</li>
+      <li><a href="https://www.discoverseoulpass.com/app/cs/index/notice/view/192" rel="noopener nofollow">Discover Seoul Pass notice — free benefits unavailable (updated 18 December 2026)</a>: N Seoul Tower 1 Jan–31 Mar 2027, Bongeunsa Temple Stay 21 Feb 2027, Korea House 1 Jan 2027</li>
+      <li><a href="https://www.discoverseoulpass.com/app/cs/index/notice/view/208" rel="noopener nofollow">Discover Seoul Pass notice — 16 new attractions from 1 December 2026</a>: Hangang Bus one-way + ramyeon voucher, Solhyangjae tea ceremony</li>
+      <li><a href="https://www.discoverseoulpass.com/app/spot/index/list?subFilter=free" rel="noopener nofollow">Discover Seoul Pass — free attraction list</a>: Lotte World Adventure (Universal Pass), N Seoul Tower (Observatory), SEA LIFE COEX, E Cruise, Hanboknam, Gyeongbokgung, Changdeokgung, Deoksugung; Seoul Sky appears only under discount coupons</li>
+      <li><a href="https://royal.khs.go.kr/ROYAL/contents/R703000000.do" rel="noopener nofollow">Royal Palaces and Tombs Institute — admission fees</a>: Gyeongbokgung ₩3,000, Changdeokgung ₩3,000 + Huwon ₩5,000, Deoksugung ₩1,000; free for hanbok wearers and foreigners under 19 / 65+</li>
+      <li><a href="https://www.nseoultower.co.kr/eng/visit/use2.asp" rel="noopener nofollow">N Seoul Tower — hours and admission</a>: Observatory adult ₩29,000, child ₩23,000</li>
+      <li><a href="https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88026" rel="noopener nofollow">VisitKorea — N Seoul Tower</a> and <a href="https://korean.visitseoul.net/attractions/%EB%82%A8%EC%82%B0%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4/KOP035015" rel="noopener nofollow">Visit Seoul — Namsan Cable Car</a>: cable car ₩15,000 round trip / ₩12,000 one way; observatory closed Jan–Mar 2027</li>
+      <li><a href="https://adventure.lotteworld.com/price/price" rel="noopener nofollow">Lotte World Adventure — price page</a>: Park Admission 1-day ₩64,000; Full-day pass incl. Folk Museum ₩67,000 (also reported by Expat Cove, checked 17 Nov 2026)</li>
+      <li><a href="https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc" rel="noopener nofollow">Visit Seoul — Seoul Sky</a>: adult ₩33,000, child ₩29,000, Fast Pass ₩62,000 (updated Oct 2026)</li>
+      <li><a href="https://www.visitsealife.com/coex-seoul/en/tickets-passes/book-now/general-admission-1/" rel="noopener nofollow">SEA LIFE COEX — General Admission</a>: regular ₩35,000, online from ₩28,000</li>
+      <li><a href="https://www.elandcruise.com/" rel="noopener nofollow">E Cruise</a> and <a href="https://www.maketicket.co.kr/elandcruise/eland_include.jsp" rel="noopener nofollow">E Cruise booking page</a>: Hangang Tour ₩19,900 (online ₩18,900), Sunset / Starlight ₩25,900, Moonlight Music ₩29,900–₩32,900</li>
+      <li><a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener nofollow">AREX — express train</a>: adult ₩13,000, 43 min to T1 / 51 min to T2</li>
+      <li><a href="https://www.seoultravelpass.com/index.php/en/products/18-seoul-hanboknam-gyeongbokgung-store-hanbok-rental" rel="noopener nofollow">Hanboknam Gyeongbokgung rental price list</a> (official partner page): basic 1.5h ₩10,000, 2.5h ₩15,000, 4h ₩20,000, all day ₩30,000; theme and premium lines higher</li>
+      <li><a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Klook — Discover Seoul Pass (activity 3819)</a>: USD package prices, legacy 24h/48h cards, Pick 3 and Climate Card bundles</li>
+      <li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">Klook — AREX Incheon Airport Express Voucher (activity 1163)</a>: US$8.45</li>
+      <li><a href="https://www.klook.com/activity/412-n-seoul-tower-seoul/?aid=147870" rel="sponsored noopener noreferrer">Klook — N Seoul Tower Observatory Ticket (activity 412)</a>: US$18.29, retail US$21.55</li>
+      <li><a href="https://www.klook.com/activity/251-lotte-world-seoul/?aid=147870" rel="sponsored noopener noreferrer">Klook — Lotte World Ticket in Seoul (activity 251)</a>: Day Pass &amp; Folk Museum US$31.55, retail US$49.79</li>
+    </ul>
+    <p class="note">An independent calculator, not affiliated with the Seoul Tourism Organization, Discover Seoul Pass, Klook, KKday, Lotte World, N Seoul Tower, SEA LIFE COEX, E Cruise or the Royal Palaces and Tombs Institute. Prices and benefits change; check the official pages before you buy.</p>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">Other tools here</h2>
+    <div class="related">
+      <a href="/"><strong>Seoul transit card comparison →</strong><span>All six cards that work on Seoul subways and buses, priced for your trip in won.</span></a>
+      <a href="/incheon-airport-late-night-transport/"><strong>Incheon Airport night transport →</strong><span>The last train, the night buses and the taxi, priced for your landing time.</span></a>
+      <a href="/korea-tax-refund-calculator/"><strong>Korea tax refund calculator →</strong><span>What a tax-free receipt actually pays back, and whether customs has to see the goods.</span></a>
+      <a href="/ktx-vs-bus-korea/"><strong>KTX vs express bus →</strong><span>Fares and times on four routes, and whether a KORAIL PASS beats tickets.</span></a>
+      <a href="/korea-esim-comparison/"><strong>Korea eSIM and data calculator →</strong><span>5G eSIM, airport SIM with a Korean 010 number, or pocket WiFi — priced for your days.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Discover Seoul Pass and Seoul attraction pass calculator — free, no account, no tracking scripts, no ad networks. A few outbound links are affiliate links, labelled where they appear.</p>
+    <p>Getting around: <a href="/">Seoul transit card comparison</a> · <a href="/incheon-airport-late-night-transport/">Incheon Airport night transport</a> · <a href="/korea-tax-refund-calculator/">Korea tax refund calculator</a> · <a href="/ktx-vs-bus-korea/">KTX vs express bus</a> · <a href="/korea-esim-comparison/">Korea eSIM &amp; data calculator</a>.</p>
+    <p>Page last updated 18 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Discover Seoul Pass vs Individual Tickets Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/seoul-attraction-pass-calculator/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript for the interactive calculator; the pass and attraction price tables and FAQ are also published as static content.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "dateModified": "2026-12-18",
+      "description": "Compares the 2026 Discover Seoul Pass (72h ₩90,000, 120h ₩130,000, Pick 3 Basic ₩49,000, Pick 3 Theme Park ₩70,000) with buying Seoul attraction tickets separately — Lotte World, N Seoul Tower, SEA LIFE COEX, E Cruise, Hanboknam, the palaces, AREX and the 5-day eSIM — for the traveller's list, party size and price basis.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "Individual ticket total vs every 2026 Discover Seoul Pass option, per person and per party",
+        "Gate prices and cheapest online ticket prices compared separately",
+        "Pick 3 Basic and Pick 3 Theme Park optimised over the chosen attractions",
+        "AREX express one-way and 5-day eSIM included with the pass",
+        "Attractions not covered by the pass flagged (Seoul Sky, Namsan Cable Car)"
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "Discover Seoul Pass and Seoul attraction ticket prices, 2026",
+        "description": "2026 Discover Seoul Pass: 72 hours ₩90,000; 120 hours ₩130,000; Pick 3 Basic ₩49,000; Pick 3 Theme Park ₩70,000. Gate prices: Lotte World ₩64,000, N Seoul Tower Observatory ₩29,000, SEA LIFE COEX ₩35,000, E Cruise ₩19,900, Hanboknam all-day hanbok ₩30,000, Gyeongbokgung ₩3,000, Changdeokgung ₩3,000, Deoksugung ₩1,000, AREX express ₩13,000."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much is the Discover Seoul Pass in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The official 2026 lineup is 72 hours ₩90,000, 120 hours ₩130,000, Pick 3 Basic ₩49,000 and Pick 3 Theme Park ₩70,000 (adult, won, Card or Mobile). The 24-hour and 48-hour passes were dropped from the official store in 2026; Klook still listed a legacy Card Pass 24h at US$33.00 (about ₩44,550) and 48h at US$57.75 (about ₩77,960) on 18 December 2026." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the Discover Seoul Pass worth it for 1 or 2 days?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The 72h pass costs ₩90,000 per person and pays off once your paid tickets exceed that. Lotte World ₩64,000 plus N Seoul Tower ₩29,000 is ₩93,000 (saves ₩3,000, or ₩16,000 with the included AREX ride); adding SEA LIFE COEX ₩35,000 makes ₩128,000 and saves ₩38,000 (₩51,000 with AREX). For one day at Lotte World plus two sights, Pick 3 Theme Park ₩70,000 saves ₩58,000. Klook's legacy 24h card at US$33 is cheaper if everything fits in 24 hours." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Lotte World free with the Discover Seoul Pass?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, once per pass on the 72h and 120h All-Inclusive passes and on Pick 3 Theme Park (not Pick 3 Basic). The pass gives the Universal Pass covering Lotte World Adventure, Magic Island and the Folk Museum, ₩67,000 at the gate (₩64,000 park-only). Klook sells a separate direct-entry day pass for about US$31.55 (about ₩42,600), which narrows the pass's advantage." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is N Seoul Tower free with the Discover Seoul Pass?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The Observatory is free once per pass (gate ₩29,000). The Namsan Cable Car (₩15,000 round trip, ₩12,000 one way) is not included. The N Seoul Tower pass benefit is unavailable from 1 January to 31 March 2027 while the observatory closes for maintenance." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are Seoul Sky or the Namsan Cable Car included in the pass?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Seoul Sky (₩33,000 adult, raised from ₩31,000 on 1 April 2026) is on the pass only as a discount coupon, not free admission. The Namsan Cable Car is not a pass partner at all." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are Gyeongbokgung, Changdeokgung and Deoksugung free with the pass?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, all three palaces give free admission with the pass, but their tickets are only ₩3,000, ₩3,000 and ₩1,000. Gyeongbokgung is free anyway for anyone wearing a hanbok, and the pass makes the Hanboknam Gyeongbokgung all-day hanbok rental free (₩30,000). Changdeokgung's Secret Garden (Huwon) tour is a separate ₩5,000 timed ticket and is not covered." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Pick 3 Basic and Pick 3 Theme Park?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pick 3 Basic (₩49,000) covers any 3 ordinary attractions, theme parks excluded. Pick 3 Theme Park (₩70,000) covers one theme park (Lotte World, Everland or Seoul Land) plus 2 ordinary attractions. Both are valid 5 days from first use, include the 5-day eSIM and hiking gear rental, and count an AREX ride or airport/tour bus as one of the three picks." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the AREX airport train included in the Discover Seoul Pass?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, one one-way AREX express ticket is included with the 72h and 120h All-Inclusive passes (gate ₩13,000; Seoul Station to Incheon T1 in 43 minutes, T2 in 51 minutes). On Pick 3 passes it must be chosen as one of your three picks. Issuing the AREX code starts the pass validity clock. Klook sells the ticket separately for about US$8.45." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Discover Seoul Pass include a SIM card or eSIM?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Since 1 July 2026 every Discover Seoul Pass buyer, Card or Mobile, gets a free 5-day eSIM: 120 hours of unlimited data at up to 100 Mbps, redeemed in the Discover Seoul Pass app. It does not start the pass clock, but activating it makes the pass non-refundable. The phone must support eSIM." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is E Cruise and which Han River cruise does the pass cover?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The pass gives free boarding on E Cruise (Eland Hangang River Cruise) at Yeouido: the daytime Hangang Tour (gate ₩19,900), Sunset (₩25,900), Starlight (₩25,900) and Moonlight Music (₩32,900) cruises. The Fireworks cruise is excluded and the Jamsil pier runs April–October only. Seoul Cruise (Hi! Seoul Cruise, ₩25,000) is also a pass partner from 1 July 2026." }
+        },
+        {
+          "@type": "Question",
+          "name": "When does the Discover Seoul Pass validity start?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At your first benefit — the first attraction you enter or the moment you issue the AREX ticket code — not at purchase and not when you top up the transit balance. The 72h pass runs 72 hours from then, the 120h pass 120 hours, and Pick 3 for 5 days including the first day of use. Each attraction can be visited once." }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can buy the Discover Seoul Pass, and where?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It is sold to non-Korean passport holders on the official Discover Seoul Pass site or app (Card or Mobile Pass) and through resellers such as Klook, where the Card Pass is collected at Incheon Airport and the Mobile Pass is activated in the app. It is an attraction pass, not a transit pass; use a Climate Card or T-money for everyday rides." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var RATE = 1350; // KRW per US$, 17-18 December 2026
+
+  // Adult prices in KRW. gate = official regular price; online = cheapest pre-booked price checked 2026-12-18.
+  var ATTRACTIONS = {
+    lotte:     { name: "Lotte World Adventure (1 day)", gate: 64000, online: 42593, theme: true,  url: "https://adventure.lotteworld.com/price/price" },
+    ntower:    { name: "N Seoul Tower Observatory",      gate: 29000, online: 24692, theme: false, url: "https://www.nseoultower.co.kr/eng/visit/use2.asp" },
+    coex:      { name: "SEA LIFE COEX Aquarium",         gate: 35000, online: 28000, theme: false, url: "https://www.visitsealife.com/coex-seoul/en/tickets-passes/book-now/general-admission-1/" },
+    ecruise:   { name: "E Cruise Han River Cruise",      gate: 19900, online: 18900, theme: false, url: "https://www.elandcruise.com/" },
+    hanbok:    { name: "Hanboknam Gyeongbokgung (all-day hanbok)", gate: 30000, online: 24000, theme: false, url: "https://www.seoultravelpass.com/index.php/en/products/18-seoul-hanboknam-gyeongbokgung-store-hanbok-rental" },
+    gyeongbok: { name: "Gyeongbokgung Palace",           gate:  3000, online:  3000, theme: false, url: "https://royal.khs.go.kr/ROYAL/contents/R703000000.do?schGroupCode=gbg" },
+    changdeok: { name: "Changdeokgung Palace",           gate:  3000, online:  3000, theme: false, url: "https://royal.khs.go.kr/ROYAL/contents/R703000000.do?schGroupCode=cdg" },
+    deoksu:    { name: "Deoksugung Palace",              gate:  1000, online:  1000, theme: false, url: "https://royal.khs.go.kr/ROYAL/contents/R703000000.do?schGroupCode=dsg" }
+  };
+  var ATTRACT_ORDER = ["lotte","ntower","coex","ecruise","hanbok","gyeongbok","changdeok","deoksu"];
+
+  var SEPARATE = {
+    cable:     { name: "Namsan Cable Car (round trip)", gate: 15000, online: 15000, url: "https://www.namsancablecar.com/" },
+    seoulsky:  { name: "Seoul Sky observatory",         gate: 33000, online: 33000, url: "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc" }
+  };
+
+  var AREX = { gate: 13000, online: 11408 };
+  var ESIM = { gate: 7320,  online: 7320 };
+
+  // Pass definitions (KRW per person). klookOnly cards: legacy 24h/48h, priced in USD at RATE; no AREX/eSIM counted.
+  var PASSES = [
+    { id: "all72",   name: "Discover Seoul Pass — 72 hours (All-Inclusive)",   short: "72h All-Inclusive", price: 90000,  kind: "all",   days: 3, coversArex: true,  coversEsim: true,  pickTheme: 0, picks: 0, tags: ["Official", "Best value"] },
+    { id: "all120",  name: "Discover Seoul Pass — 120 hours (All-Inclusive)",  short: "120h All-Inclusive", price: 130000, kind: "all",   days: 5, coversArex: true,  coversEsim: true,  pickTheme: 0, picks: 0, tags: ["Official", "5-day trips"] },
+    { id: "p3basic", name: "Discover Seoul Pass — Pick 3 Basic",               short: "Pick 3 Basic", price: 49000, kind: "pick3", days: 5, coversArex: false, coversEsim: true,  pickTheme: 0, picks: 3, tags: ["Official", "No theme parks"] },
+    { id: "p3theme", name: "Discover Seoul Pass — Pick 3 Theme Park",          short: "Pick 3 Theme Park", price: 70000, kind: "pick3", days: 5, coversArex: false, coversEsim: true, pickTheme: 1, picks: 3, tags: ["Official", "Lotte World + 2"] },
+    { id: "k24",     name: "Klook Card Pass — 24 hours (legacy)",              short: "24h Card Pass (Klook legacy)", price: Math.round(33.00 * RATE), kind: "all", days: 1, coversArex: false, coversEsim: false, pickTheme: 0, picks: 0, klookOnly: true, tags: ["Klook only", "Legacy"] },
+    { id: "k48",     name: "Klook Card Pass — 48 hours (legacy)",              short: "48h Card Pass (Klook legacy)", price: Math.round(57.75 * RATE), kind: "all", days: 2, coversArex: false, coversEsim: false, pickTheme: 0, picks: 0, klookOnly: true, tags: ["Klook only", "Legacy"] }
+  ];
+
+  var QUICK = [1, 2, 3, 5];
+
+  function $(id){ return document.getElementById(id); }
+  function krw(n){ return "₩" + Math.round(n).toLocaleString("en-US"); }
+
+  function readState(){
+    var days = parseInt($("tripDays").value, 10);
+    if (isNaN(days) || days < 1) days = 1;
+    if (days > 6) days = 6;
+    var travellers = parseInt($("travellers").value, 10);
+    if (isNaN(travellers) || travellers < 1) travellers = 1;
+    if (travellers > 8) travellers = 8;
+    var atts = [];
+    var boxes = document.querySelectorAll("input.att");
+    for (var i = 0; i < boxes.length; i++){
+      if (boxes[i].checked) atts.push(boxes[i].value);
+    }
+    atts.sort(function(a, b){ return ATTRACT_ORDER.indexOf(a) - ATTRACT_ORDER.indexOf(b); });
+    var seps = [];
+    if ($("cable").checked) seps.push("cable");
+    if ($("seoulsky").checked) seps.push("seoulsky");
+    var basis = $("basisOnline").checked ? "online" : "gate";
+    return {
+      days: days,
+      travellers: travellers,
+      attractions: atts,
+      separate: seps,
+      arex: $("arex").checked,
+      esim: $("esim").checked,
+      basis: basis
+    };
+  }
+
+  function pricesFor(basis){
+    var p = {};
+    for (var k in ATTRACTIONS){
+      p[k] = basis === "online" ? ATTRACTIONS[k].online : ATTRACTIONS[k].gate;
+    }
+    p.arex = basis === "online" ? AREX.online : AREX.gate;
+    p.esim = basis === "online" ? ESIM.online : ESIM.gate;
+    return p;
+  }
+
+  function separateSum(st, basis){
+    var sum = 0;
+    for (var i = 0; i < st.separate.length; i++){
+      var s = SEPARATE[st.separate[i]];
+      sum += basis === "online" ? s.online : s.gate;
+    }
+    return sum;
+  }
+
+  function computePass(p, st, prices, sepSum){
+    var items = [];
+    for (var i = 0; i < st.attractions.length; i++){
+      var id = st.attractions[i];
+      var a = ATTRACTIONS[id];
+      items.push({ id: id, name: a.name, price: prices[id], theme: !!a.theme, isArex: false });
+    }
+    if (st.arex) items.push({ id: "arex", name: "AREX express one-way", price: prices.arex, theme: false, isArex: true });
+
+    var cov = {};
+    var coveredSum = 0;
+
+    if (p.kind === "all"){
+      for (var j = 0; j < items.length; j++){
+        var it = items[j];
+        if (it.isArex && !p.coversArex) continue;
+        cov[it.id] = true;
+        coveredSum += it.price;
+      }
+    } else {
+      var remaining = items.slice();
+      if (p.pickTheme === 1){
+        for (var t = 0; t < remaining.length; t++){
+          if (remaining[t].theme){
+            cov[remaining[t].id] = true;
+            coveredSum += remaining[t].price;
+            break;
+          }
+        }
+      }
+      remaining = remaining.filter(function(x){ return !cov[x.id]; });
+      remaining.sort(function(a, b){ return b.price - a.price; });
+      var used = 0;
+      for (var c in cov){ if (Object.prototype.hasOwnProperty.call(cov, c)) used++; }
+      var slots = p.picks - used;
+      for (var q = 0; q < remaining.length && q < slots; q++){
+        cov[remaining[q].id] = true;
+        coveredSum += remaining[q].price;
+      }
+    }
+
+    var uncoveredSum = 0;
+    var coveredNames = [];
+    var uncoveredNames = [];
+    for (var m = 0; m < items.length; m++){
+      if (cov[items[m].id]) coveredNames.push(items[m].name);
+      else { uncoveredNames.push(items[m].name); uncoveredSum += items[m].price; }
+    }
+
+    var esimCost = (st.esim && !p.coversEsim) ? prices.esim : 0;
+    var totalPer = p.price + uncoveredSum + esimCost + sepSum;
+
+    return {
+      pass: p,
+      totalPer: totalPer,
+      coveredNames: coveredNames,
+      uncoveredNames: uncoveredNames,
+      uncoveredSum: uncoveredSum,
+      esimCost: esimCost
+    };
+  }
+
+  function computeAll(st, basis){
+    var prices = pricesFor(basis);
+    var sepSum = separateSum(st, basis);
+    var indivPer = 0;
+    for (var i = 0; i < st.attractions.length; i++) indivPer += prices[st.attractions[i]];
+    if (st.arex) indivPer += prices.arex;
+    if (st.esim) indivPer += prices.esim;
+    indivPer += sepSum;
+
+    var rows = [];
+    for (var j = 0; j < PASSES.length; j++){
+      var p = PASSES[j];
+      var res = computePass(p, st, prices, sepSum);
+      var miss = null;
+      if (p.klookOnly && st.days > p.days){
+        miss = "covers " + p.days + (p.days === 1 ? " day" : " days") + " only";
+      }
+      res.miss = miss;
+      res.total = res.totalPer * st.travellers;
+      rows.push(res);
+    }
+
+    var eligible = rows.filter(function(r){ return !r.miss; });
+    var bestRow = null;
+    if (eligible.length){
+      bestRow = eligible.slice().sort(function(a, b){ return a.totalPer - b.totalPer; })[0];
+    }
+    var indivTotal = indivPer * st.travellers;
+    var bestType = "indiv";
+    var best = { type: "indiv", totalPer: indivPer, total: indivTotal };
+    if (bestRow && bestRow.totalPer < indivPer){
+      best = { type: "pass", row: bestRow, totalPer: bestRow.totalPer, total: bestRow.total };
+    }
+    return {
+      prices: prices,
+      sepSum: sepSum,
+      indivPer: indivPer,
+      indivTotal: indivTotal,
+      rows: rows,
+      best: best
+    };
+  }
+
+  function renderQuick(st){
+    var box = $("quickTrip");
+    var html = "";
+    for (var i = 0; i < QUICK.length; i++){
+      var d = QUICK[i];
+      html += '<button type="button" data-days="' + d + '" aria-pressed="' + (st.days === d ? "true" : "false") + '">' + d + (d === 1 ? " day" : " days") + "</button>";
+    }
+    box.innerHTML = html;
+  }
+
+  function esc(s){
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function renderDeal(best, st){
+    var box = $("dealBox");
+    if (best.type === "pass"){
+      var p = best.row.pass;
+      var html = "<h3>Buy the pass — " + esc(p.short) + "</h3>";
+      html += "<ul>";
+      html += '<li><a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass</a> (Klook)';
+      if (p.klookOnly) html += " — this legacy " + p.days + "-day card is listed on Klook only (US$" + (p.id === "k24" ? "33.00" : "57.75") + ").";
+      else html += " — official price " + krw(p.price) + " per person; Klook sells it in USD (card/mobile listed at US$71.95–US$106.45).";
+      html += "</li>";
+      if (!p.klookOnly){
+        html += '<li><a href="https://www.discoverseoulpass.com/app/pass" rel="noopener nofollow">Official Discover Seoul Pass store</a> — Card or Mobile Pass at the won price.</li>';
+      }
+      if (best.row.coveredNames.length){
+        html += "<li>Covers: " + esc(best.row.coveredNames.join(", ")) + ".</li>";
+      }
+      if (best.row.uncoveredNames.length){
+        html += "<li>Pay separately: " + esc(best.row.uncoveredNames.join(", ")) + " (" + krw(best.row.uncoveredSum * st.travellers) + " for " + st.travellers + (st.travellers > 1 ? " people" : " person") + ").</li>";
+      }
+      html += "</ul>";
+      html += "<p>Affiliate link (Klook). The commission does not change the price you pay or any figure above.</p>";
+      box.innerHTML = html;
+      return;
+    }
+
+    // individual tickets win
+    var html = "<h3>Buy your tickets separately</h3><ul>";
+    if (st.arex){
+      html += '<li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express Voucher</a> (Klook) — US$8.45 (≈₩11,400) against the ₩13,000 gate fare.</li>';
+    }
+    for (var i = 0; i < st.attractions.length; i++){
+      var id = st.attractions[i];
+      var a = ATTRACTIONS[id];
+      html += '<li><a href="' + a.url + '" rel="noopener nofollow">' + esc(a.name) + "</a> — gate " + krw(a.gate) + (a.online < a.gate ? ", online " + krw(a.online) : "") + ".</li>";
+    }
+    for (var s = 0; s < st.separate.length; s++){
+      var sid = st.separate[s];
+      var so = SEPARATE[sid];
+      html += '<li><a href="' + so.url + '" rel="noopener nofollow">' + esc(so.name) + "</a> — " + krw(so.gate) + " (not covered by any pass).</li>";
+    }
+    html += "</ul><p>No pass is cheaper for this list. If you add another paid attraction, rerun the calculator — one more big ticket can flip the answer.";
+    if (st.arex) html += " Affiliate link (Klook) for AREX.";
+    html += "</p>";
+    box.innerHTML = html;
+  }
+
+  function render(){
+    var st = readState();
+    renderQuick(st);
+
+    var res = computeAll(st, st.basis);
+    var otherBasis = st.basis === "gate" ? "online" : "gate";
+    var other = computeAll(st, otherBasis);
+
+    var rows = res.rows;
+    var best = res.best;
+
+    var people = st.travellers;
+    var peopleTxt = people + (people > 1 ? " travellers" : " traveller");
+
+    if (best.type === "pass"){
+      var bp = best.row.pass;
+      $("verdict").textContent = "The pass is cheaper for your list";
+      $("winName").textContent = bp.name;
+      var sub = krw(best.totalPer) + " per person · " + peopleTxt;
+      $("winTotal").innerHTML = krw(best.total) + "<small>" + sub + "</small>";
+      var savePer = res.indivPer - best.totalPer;
+      var saveTot = res.indivTotal - best.total;
+      var bits = [];
+      bits.push("Saves <b>" + krw(saveTot) + "</b> (" + krw(savePer) + " per person) against buying everything separately at " + (st.basis === "online" ? "cheapest online prices" : "gate prices") + " (" + krw(res.indivTotal) + " for " + peopleTxt + ").");
+      $("savings").innerHTML = bits.join(" ");
+    } else {
+      $("verdict").textContent = "Individual tickets are cheaper for your list";
+      $("winName").textContent = "No pass — buy tickets separately";
+      $("winTotal").innerHTML = krw(res.indivTotal) + "<small>" + krw(res.indivPer) + " per person · " + peopleTxt + " at " + (st.basis === "online" ? "cheapest online prices" : "gate prices") + "</small>";
+      var elig = rows.filter(function(r){ return !r.miss; }).sort(function(a, b){ return a.totalPer - b.totalPer; })[0];
+      if (elig){
+        var diff = elig.totalPer - res.indivPer;
+        $("savings").innerHTML = "The cheapest pass, <b>" + esc(elig.pass.short) + "</b>, costs <b>" + krw(diff) + "</b> more per person (" + krw(diff * people) + " more for " + peopleTxt + ").";
+      } else {
+        $("savings").textContent = "No pass fits this trip.";
+      }
+    }
+
+    // rows: individual first, then passes sorted by total
+    var html = "";
+    html += '<div class="optrow' + (best.type === "indiv" ? " best" : "") + '"><div class="optmain"><span class="name">Individual tickets — no pass' +
+            (best.type === "indiv" ? ' <span class="tag best">Our pick</span>' : "") +
+            '<small>' + (st.attractions.length + (st.arex ? 1 : 0) + (st.esim ? 1 : 0) + st.separate.length) + ' paid item(s) · ' + (st.basis === "online" ? "cheapest online prices" : "official gate prices") + '</small></span>' +
+            '<span class="val">' + krw(res.indivTotal) + '<small>' + krw(res.indivPer) + ' per person</small></span></div></div>';
+
+    var sorted = rows.slice().sort(function(a, b){
+      if (a.miss && !b.miss) return 1;
+      if (!a.miss && b.miss) return -1;
+      return a.totalPer - b.totalPer;
+    });
+
+    for (var i = 0; i < sorted.length; i++){
+      var r = sorted[i];
+      var p = r.pass;
+      var isBest = best.type === "pass" && r === best.row;
+      var cls = "optrow" + (isBest ? " best" : "") + (r.miss ? " miss" : "");
+      var tagHtml = "";
+      if (isBest) tagHtml += '<span class="tag best">Our pick</span>';
+      if (r.miss) tagHtml += '<span class="tag stop">' + esc(r.miss) + '</span>';
+      else if (p.tags){
+        for (var t = 0; t < p.tags.length; t++) tagHtml += '<span class="tag ' + (p.klookOnly ? "warn" : "ok") + '">' + esc(p.tags[t]) + '</span>';
+      }
+      var noteBits = [];
+      if (p.klookOnly) noteBits.push("Klook-only legacy card · USD price at ₩1,350");
+      if (r.coveredNames.length) noteBits.push("covers " + r.coveredNames.length + " of your item(s)");
+      else noteBits.push("covers none of your picks");
+      if (r.uncoveredNames.length) noteBits.push("+ " + krw(r.uncoveredSum) + " tickets left to buy");
+      if (r.esimCost > 0) noteBits.push("+ eSIM " + krw(r.esimCost));
+      var diff = best.type === "pass" ? (r.totalPer - best.totalPer) : (r.totalPer - res.indivPer);
+      var valSub = krw(r.totalPer) + " per person";
+      if (!r.miss && best.type === "pass" && r !== best.row) valSub = "+" + krw(diff) + " per person";
+      if (!r.miss && best.type === "indiv") valSub = "+" + krw(diff) + " per person";
+      if (r.miss) valSub = "not for a " + st.days + "-day trip";
+      html += '<div class="' + cls + '"><div class="optmain"><span class="name">' + esc(p.name) + " " + tagHtml +
+              "<small>" + esc(noteBits.join(" · ")) + "</small></span>" +
+              '<span class="val">' + krw(r.total) + "<small>" + valSub + "</small></span></div></div>";
+    }
+    $("optRows").innerHTML = html;
+
+    // deal box
+    renderDeal(best, st);
+
+    // notes
+    var notes = [];
+    notes.push("We assume your selected attractions fit inside the pass validity window (72 h, 120 h, or 5 days for Pick 3).");
+    if (st.basis === "gate"){
+      var oBest = other.best;
+      if (oBest.type === "pass"){
+        notes.push("At the cheapest online prices, the best option would be " + oBest.row.pass.short + " (" + krw(oBest.totalPer) + " per person vs " + krw(other.indivPer) + " in individual tickets).");
+      } else {
+        notes.push("At the cheapest online prices, individual tickets would total " + krw(other.indivPer) + " per person and beat every pass.");
+      }
+    } else {
+      notes.push("Gate-price reference: individual tickets total " + krw(other.indivPer) + " per person; with gate prices the best pass is " + (other.best.type === "pass" ? other.best.row.pass.short + " at " + krw(other.best.totalPer) + " per person." : "still not cheaper than the tickets."));
+    }
+    if (st.days <= 2){
+      notes.push("For a " + st.days + "-day stay the 72h pass is the shortest official All-Inclusive pass; the 120h pass adds days you will not use. Klook's legacy 24h/48h cards exist only for trips that fit in 24/48 hours.");
+    } else if (st.days === 3){
+      notes.push("The 72h pass covers a 3-day stay in full; the 120h pass costs ₩40,000 more for no extra day.");
+    } else if (st.days === 4){
+      notes.push("A 72h pass covers 3 of your 4 days; the 120h pass covers all 4 days.");
+    } else {
+      notes.push("The 120h pass covers 5 days; Pick 3 is valid 5 days from first use. A 72h pass covers the attractions you visit in its first 72 hours.");
+    }
+    if (st.attractions.indexOf("ntower") >= 0){
+      notes.push("N Seoul Tower's pass benefit is unavailable 1 Jan–31 Mar 2027.");
+    }
+    if (st.attractions.indexOf("lotte") >= 0 && !st.arex){
+      notes.push("Selecting AREX too would add ₩13,000 of value the 72h/120h pass already includes.");
+    }
+    $("calcNote").textContent = notes.join(" ");
+  }
+
+  $("quickTrip").addEventListener("click", function(e){
+    var b = e.target.closest("button[data-days]");
+    if (!b) return;
+    $("tripDays").value = b.getAttribute("data-days");
+    render();
+  });
+  $("calcForm").addEventListener("input", render);
+  $("calcForm").addEventListener("change", render);
+
+  render();
+})();
+</script>
+</body>
+</html>
