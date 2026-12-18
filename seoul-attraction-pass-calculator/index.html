@@ -818,7 +818,7 @@
           }
         }
       }
-      remaining = remaining.filter(function(x){ return !cov[x.id]; });
+      remaining = remaining.filter(function(x){ return !cov[x.id] && !x.theme; });
       remaining.sort(function(a, b){ return b.price - a.price; });
       var used = 0;
       for (var c in cov){ if (Object.prototype.hasOwnProperty.call(cov, c)) used++; }
