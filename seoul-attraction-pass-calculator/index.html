@@ -728,10 +728,10 @@
 
   // Pass definitions (KRW per person). klookOnly cards: legacy 24h/48h, priced in USD at RATE; no AREX/eSIM counted.
   var PASSES = [
-    { id: "all72",   name: "Discover Seoul Pass — 72 hours (All-Inclusive)",   short: "72h All-Inclusive", price: 90000,  kind: "all",   days: 3, coversArex: true,  coversEsim: true,  pickTheme: 0, picks: 0, tags: ["Official", "Best value"] },
-    { id: "all120",  name: "Discover Seoul Pass — 120 hours (All-Inclusive)",  short: "120h All-Inclusive", price: 130000, kind: "all",   days: 5, coversArex: true,  coversEsim: true,  pickTheme: 0, picks: 0, tags: ["Official", "5-day trips"] },
-    { id: "p3basic", name: "Discover Seoul Pass — Pick 3 Basic",               short: "Pick 3 Basic", price: 49000, kind: "pick3", days: 5, coversArex: false, coversEsim: true,  pickTheme: 0, picks: 3, tags: ["Official", "No theme parks"] },
-    { id: "p3theme", name: "Discover Seoul Pass — Pick 3 Theme Park",          short: "Pick 3 Theme Park", price: 70000, kind: "pick3", days: 5, coversArex: false, coversEsim: true, pickTheme: 1, picks: 3, tags: ["Official", "Lotte World + 2"] },
+    { id: "all72",   name: "Discover Seoul Pass — 72 hours (All-Inclusive)",   short: "72h All-Inclusive", price: 90000,  kind: "all",   days: 3, coversArex: true,  coversEsim: true,  pickTheme: 0, picks: 0, tags: ["Official", "Best value"], klookNote: "Klook lists the Card Pass at US$73.49 and the Mobile Pass at US$71.95" },
+    { id: "all120",  name: "Discover Seoul Pass — 120 hours (All-Inclusive)",  short: "120h All-Inclusive", price: 130000, kind: "all",   days: 5, coversArex: true,  coversEsim: true,  pickTheme: 0, picks: 0, tags: ["Official", "5-day trips"], klookNote: "Klook lists the Card Pass at US$104.99 and the Mobile Pass at US$106.45" },
+    { id: "p3basic", name: "Discover Seoul Pass — Pick 3 Basic",               short: "Pick 3 Basic", price: 49000, kind: "pick3", days: 5, coversArex: false, coversEsim: true,  pickTheme: 0, picks: 3, tags: ["Official", "No theme parks"], klookNote: "Klook lists the Card Pass at US$40.10 (Basic or Theme Park)" },
+    { id: "p3theme", name: "Discover Seoul Pass — Pick 3 Theme Park",          short: "Pick 3 Theme Park", price: 70000, kind: "pick3", days: 5, coversArex: false, coversEsim: true, pickTheme: 1, picks: 3, tags: ["Official", "Lotte World + 2"], klookNote: "Klook lists the Card Pass at US$40.10 (Basic or Theme Park)" },
     { id: "k24",     name: "Klook Card Pass — 24 hours (legacy)",              short: "24h Card Pass (Klook legacy)", price: Math.round(33.00 * RATE), kind: "all", days: 1, coversArex: false, coversEsim: false, pickTheme: 0, picks: 0, klookOnly: true, tags: ["Klook only", "Legacy"] },
     { id: "k48",     name: "Klook Card Pass — 48 hours (legacy)",              short: "48h Card Pass (Klook legacy)", price: Math.round(57.75 * RATE), kind: "all", days: 2, coversArex: false, coversEsim: false, pickTheme: 0, picks: 0, klookOnly: true, tags: ["Klook only", "Legacy"] }
   ];
@@ -915,7 +915,7 @@
       html += "<ul>";
       html += '<li><a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass</a> (Klook)';
       if (p.klookOnly) html += " — this legacy " + p.days + "-day card is listed on Klook only (US$" + (p.id === "k24" ? "33.00" : "57.75") + ").";
-      else html += " — official price " + krw(p.price) + " per person; Klook sells it in USD (card/mobile listed at US$71.95–US$106.45).";
+      else html += " — official price " + krw(p.price) + " per person; " + (p.klookNote || "Klook sells the pass in USD") + ".";
       html += "</li>";
       if (!p.klookOnly){
         html += '<li><a href="https://www.discoverseoulpass.com/app/pass" rel="noopener nofollow">Official Discover Seoul Pass store</a> — Card or Mobile Pass at the won price.</li>';
