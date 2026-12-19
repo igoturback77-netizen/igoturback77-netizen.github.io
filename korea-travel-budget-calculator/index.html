@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Travel Budget Calculator (2026): Daily Cost for Seoul &amp; Side Trips</title>
+<meta name="description" content="Free 2026 Korea travel budget calculator: estimate your total and daily cost in Seoul (and Busan or Gyeongju) in won and US dollars using 2026 hotel averages, Korea Consumer Agency meal prices, Climate Card / T-money transit, AREX airport transfer, KTX fares and eSIM rates.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-travel-budget-calculator/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Korea Travel Budget Calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Travel Budget Calculator (2026): Daily Cost for Seoul &amp; Side Trips">
+<meta property="og:description" content="Price a 2026 Seoul trip in won and US dollars: 3-star hotel ₩164,000/night, sit-down food ₩51,000/day, transit ₩5,000–₩12,000/day, AREX, KTX and eSIM.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-travel-budget-calculator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:15px}
+  .field > label{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .check{display:flex; gap:10px; align-items:flex-start; cursor:pointer; font-size:.92rem; line-height:1.45; margin-top:6px}
+  .check input{margin-top:3px; width:17px; height:17px; accent-color:var(--brand); flex:0 0 auto}
+  .result{
+    padding:18px 20px 20px; border-left:1px solid var(--line);
+    background:linear-gradient(180deg,var(--brand-soft),transparent 210px);
+    display:flex; flex-direction:column; gap:14px
+  }
+  @media (max-width:700px){ .result{border-left:0; border-top:1px solid var(--line)} }
+  .verdict{border-radius:12px; padding:14px 16px; border:1px solid var(--line); background:var(--card)}
+  .vlabel{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--pass)}
+  .vtitle{font-size:1.35rem; font-weight:750; line-height:1.22; margin:4px 0 4px; font-variant-numeric:tabular-nums}
+  .vsub{font-size:.9rem; color:var(--muted); margin:0}
+  .metrics{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+  .metric .mlabel{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  .metric .mval{font-size:1.08rem; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px}
+  .metric .msub{font-size:.78rem; color:var(--muted)}
+  .bars{display:grid; gap:9px; margin-top:2px}
+  .bar-row{display:grid; gap:4px}
+  .bar-top{display:flex; justify-content:space-between; font-size:.87rem; gap:8px}
+  .bar-top span:last-child{font-variant-numeric:tabular-nums; font-weight:650; white-space:nowrap}
+  .track{height:8px; background:var(--line); border-radius:999px; overflow:hidden}
+  .fill{height:100%; background:var(--brand); border-radius:999px}
+  .note{background:var(--warn-soft); color:var(--warn); border-radius:10px; padding:10px 12px; font-size:.86rem; line-height:1.48}
+  .affbox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:.88rem}
+  .affbox strong{display:block; margin-bottom:4px; font-size:.9rem}
+  .affbox ul{margin:6px 0 0; padding-left:18px}
+  .affbox li{margin-bottom:4px}
+  .tablewrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  table{width:100%; border-collapse:collapse; font-size:.92rem; min-width:540px}
+  th, td{padding:11px 13px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr} }
+  .fcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px}
+  .fcard h3{margin:0 0 6px; font-size:1rem}
+  .fcard p{margin:0; font-size:.92rem; color:var(--muted)}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:10px}
+  summary{font-weight:650; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; font-size:1.2rem; color:var(--muted); flex:0 0 auto}
+  details[open] summary::after{content:"−"}
+  details p{margin:10px 0 0; font-size:.94rem; color:var(--muted)}
+  .related{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px}
+  .related a{
+    display:block; text-decoration:none; background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:12px 14px; color:var(--ink)
+  }
+  .related a strong{display:block; color:var(--brand); font-size:.95rem; margin-bottom:3px}
+  .related a span{display:block; font-size:.84rem; color:var(--muted); line-height:1.4}
+  footer{border-top:1px solid var(--line); margin-top:34px; padding:20px 0 40px; font-size:.84rem; color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Korea Travel Reference · 2026</span>
+      <span class="topnav">
+        <a class="toplink" href="/">Transit cards →</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">Airport night transport →</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund →</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus →</a>
+        <a class="toplink" href="/korea-esim-comparison/">eSIM &amp; data →</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Attraction pass →</a>
+      </span>
+    </div>
+    <h1>Korea Travel Budget Calculator (2026): how much does a trip to Seoul cost?</h1>
+    <p class="sub">Once flights are booked, accommodation makes up roughly half to two-thirds of a Seoul travel budget. Pick your hotel tier, food style, transit, airport transfer and side trips below to price your exact trip in Korean won and US dollars.</p>
+    <p class="stamp">Benchmarks verified <strong>19 December 2026</strong> from Yanolja Research Q3 2026 and ONDA H1 2026 Seoul hotel averages, Korea Consumer Agency (Oct 2026) Seoul restaurant prices, Seoul Metro / Climate Card 2026 fares, Korail 2026-09-01 KTX tariffs, and KOBUS express bus fares. USD converted at ₩1,350 to US$1.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="answer" aria-labelledby="short-answer">
+    <h2 id="short-answer">Short answer</h2>
+    <p>For a <b>solo traveller</b> in Seoul in 2026 (excluding flights), a <b>budget day</b> with a motel or budget room (₩74,000), casual meals (₩25,000), subway (₩5,000) and a palace costs about <b>₩110,000–₩120,000 (US$81–$89)</b>; in a hostel dorm (₩28,000) it drops to about <b>₩64,000 (US$47)</b>. A <b>mid-range day</b> with an average 3-star Seoul hotel (₩164,000), sit-down meals and a cafe stop (₩51,000), transit plus an occasional taxi (₩12,000) and paid sights costs about <b>₩240,000 (US$178) per day solo</b>, or about <b>₩158,000 (US$117) per person</b> when two people split the room.</p>
+    <p>A <b>5-day (4-night) Seoul trip for two</b> in a 3-star hotel with AREX Express airport transfers, sit-down dining, moderate sightseeing and eSIMs totals roughly <b>₩1,440,000 (US$1,067)</b> for both travellers — about <b>₩720,000 (US$533) per person</b>. Adding a <b>Seoul–Busan KTX round trip</b> adds ₩108,800 (US$81) per person.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-title">
+    <div class="calc-head">
+      <h2 id="calc-title">Calculator: 2026 Korea trip &amp; daily budget</h2>
+      <p>Hotel nights are calculated as (days − 1) nights, with 1 double room per 2 travellers (or 1 bed per person for hostel dorms). All figures are in Korean won with US$ equivalents at ₩1,350/US$1.</p>
+    </div>
+    <div class="calc-body">
+      <form class="controls" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="tripDays">Trip length (days in Korea)</label>
+          <input type="number" id="tripDays" min="1" max="14" value="5">
+          <div class="quick" role="group" aria-label="Quick trip lengths">
+            <button type="button" data-days="3">3 days</button>
+            <button type="button" data-days="5" aria-pressed="true">5 days</button>
+            <button type="button" data-days="7">7 days</button>
+            <button type="button" data-days="10">10 days</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="travelers">Travellers</label>
+          <select id="travelers">
+            <option value="1">1 traveller (solo)</option>
+            <option value="2" selected>2 travellers (sharing 1 room)</option>
+            <option value="3">3 travellers (2 rooms)</option>
+            <option value="4">4 travellers (2 rooms)</option>
+            <option value="5">5 travellers (3 rooms)</option>
+            <option value="6">6 travellers (3 rooms)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="hotelTier">Accommodation tier (Seoul 2026 avg)</label>
+          <select id="hotelTier">
+            <option value="dorm">Hostel dorm — ₩28,000 / bed / night</option>
+            <option value="budget">Budget hotel / Motel — ₩74,000 / room / night</option>
+            <option value="three" selected>3-Star / Business hotel — ₩164,000 / room / night</option>
+            <option value="four">4-Star / Boutique hotel — ₩220,000 / room / night</option>
+            <option value="five">5-Star / Luxury hotel — ₩380,000 / room / night</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="foodStyle">Food &amp; coffee (per person / day)</label>
+          <select id="foodStyle">
+            <option value="budget">Casual / Market / Gimbap — ₩25,000 / day</option>
+            <option value="mid" selected>Sit-down meals + 1 BBQ + cafe — ₩51,000 / day</option>
+            <option value="comfort">BBQ dinners + specialty cafes — ₩75,000 / day</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="transitStyle">Local Seoul transport (per person / day)</label>
+          <select id="transitStyle">
+            <option value="subway">Subway &amp; bus only (Climate Card / T-money) — ₩5,000 / day</option>
+            <option value="mixed" selected>Transit + occasional short taxi — ₩12,000 / day</option>
+            <option value="taxi">Frequent taxis — ₩28,000 / day</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="airportTransfer">Incheon Airport ↔ Seoul (round trip)</label>
+          <select id="airportTransfer">
+            <option value="allstop">AREX All-Stop Train — ₩9,500 / person</option>
+            <option value="express" selected>AREX Express Train — ₩26,000 / person</option>
+            <option value="limo">Airport Limousine Bus — ₩34,000 / person</option>
+            <option value="taxi">Standard Taxi — ₩130,000 / car (split)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sideTrip">Intercity side trip (round trip)</label>
+          <select id="sideTrip">
+            <option value="none" selected>Seoul only (₩0)</option>
+            <option value="busan_ktx">Seoul ↔ Busan by KTX — ₩108,800 / person</option>
+            <option value="busan_bus">Seoul ↔ Busan by Express Bus — ₩86,600 / person</option>
+            <option value="gyeongju_ktx">Seoul ↔ Gyeongju by KTX — ₩89,000 / person</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sights">Attractions &amp; activities (per person, whole trip)</label>
+          <select id="sights">
+            <option value="light">Palaces &amp; free sights — ₩10,000</option>
+            <option value="moderate" selected>Palaces + N Seoul Tower + aquarium/cruise — ₩65,000</option>
+            <option value="full">Discover Seoul Pass 72h / Lotte World + Tower — ₩90,000</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="shopping">Shopping &amp; extras buffer (per person / day)</label>
+          <select id="shopping">
+            <option value="0" selected>₩0 (trip essentials only)</option>
+            <option value="15000">₩15,000 / day (snacks, souvenirs)</option>
+            <option value="30000">₩30,000 / day (Olive Young / shopping)</option>
+          </select>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="includeEsim" checked>
+          <span>Include Korea data eSIM per person (from ₩6,480–₩10,700 depending on days)</span>
+        </label>
+      </form>
+
+      <div class="result" id="resultPanel" aria-live="polite">
+        <div class="verdict">
+          <div class="vlabel" id="vLabel">5 DAYS · 4 NIGHTS · 2 TRAVELLERS</div>
+          <div class="vtitle" id="vTitle">₩1,440,640 (US$1,067)</div>
+          <p class="vsub" id="vSub">₩720,320 per person · ₩144,064 per person per day</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Per person total</div>
+            <div class="mval" id="mPerson">₩720,320</div>
+            <div class="msub" id="mPersonUsd">US$534</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Per person / day</div>
+            <div class="mval" id="mDaily">₩144,064</div>
+            <div class="msub" id="mDailyUsd">US$107 / day</div>
+          </div>
+        </div>
+
+        <div class="bars" id="bars"></div>
+
+        <div class="note" id="noteBox"></div>
+
+        <div class="affbox" id="affBox"></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="hotel-table">
+    <h2 id="hotel-table">2026 Seoul accommodation averages (per night)</h2>
+    <p>Seoul hotel rates rose sharply through 2025–2026 as international visitor numbers grew. These benchmarks come from Yanolja Research's Q3 2026 lodging report (September 2026 actuals) and ONDA / JLL Korea first-half 2026 market data.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tier</th>
+            <th>Typical room / bed</th>
+            <th class="num">Seoul avg / night</th>
+            <th class="num">US$ equiv.</th>
+            <th class="num">Split by 2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Hostel dorm</td>
+            <td>Single bunk (Hongdae / Myeongdong)</td>
+            <td class="num">₩28,000</td>
+            <td class="num">$21</td>
+            <td class="num">₩28,000 ea</td>
+          </tr>
+          <tr>
+            <td>Budget / Motel</td>
+            <td>Standard double room</td>
+            <td class="num">₩74,000</td>
+            <td class="num">$55</td>
+            <td class="num">₩37,000 ea</td>
+          </tr>
+          <tr>
+            <td>3-Star / Business</td>
+            <td>Toyoko Inn, Ibis, midscale chains</td>
+            <td class="num">₩164,000</td>
+            <td class="num">$121</td>
+            <td class="num">₩82,000 ea</td>
+          </tr>
+          <tr>
+            <td>4-Star / Boutique</td>
+            <td>L7, Novotel, Lotte City</td>
+            <td class="num">₩220,000</td>
+            <td class="num">$163</td>
+            <td class="num">₩110,000 ea</td>
+          </tr>
+          <tr>
+            <td>5-Star / Luxury</td>
+            <td>Lotte Hotel, Four Seasons, Marriott</td>
+            <td class="num">₩380,000</td>
+            <td class="num">$281</td>
+            <td class="num">₩190,000 ea</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="food-table">
+    <h2 id="food-table">2026 Seoul food &amp; coffee prices</h2>
+    <p>Restaurant averages below are from the Korea Consumer Agency's October 2026 Seoul price survey. Korean meals include free side dishes (banchan) and water, and tipping is not expected anywhere in Korea.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Notes</th>
+            <th class="num">Seoul avg</th>
+            <th class="num">US$ equiv.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Gimbap (1 roll)</td><td>Quick breakfast or snack</td><td class="num">₩3,923</td><td class="num">$2.91</td></tr>
+          <tr><td>Jajangmyeon</td><td>Black bean noodles</td><td class="num">₩7,808</td><td class="num">$5.78</td></tr>
+          <tr><td>Kimchi jjigae</td><td>Stew with rice &amp; banchan</td><td class="num">₩8,846</td><td class="num">$6.55</td></tr>
+          <tr><td>Kalguksu</td><td>Hand-cut noodle soup</td><td class="num">₩10,038</td><td class="num">$7.44</td></tr>
+          <tr><td>Bibimbap</td><td>Mixed rice bowl</td><td class="num">₩12,077</td><td class="num">$8.95</td></tr>
+          <tr><td>Naengmyeon</td><td>Cold buckwheat noodles</td><td class="num">₩12,692</td><td class="num">$9.40</td></tr>
+          <tr><td>Samgyetang</td><td>Ginseng chicken soup</td><td class="num">₩18,192</td><td class="num">$13.48</td></tr>
+          <tr><td>Samgyeopsal (200g)</td><td>Pork belly BBQ (many grills require 2 orders)</td><td class="num">₩21,406</td><td class="num">$15.86</td></tr>
+          <tr><td>Coffee (Americano)</td><td>Budget chain ₩1,500–₩2,000 · Starbucks ₩4,700</td><td class="num">₩2,000–₩4,700</td><td class="num">$1.48–$3.48</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="tips">
+    <h2 id="tips">Four ways to cut your Korea travel budget</h2>
+    <div class="facts">
+      <div class="fcard">
+        <h3>1. Split a hotel room or travel off-peak</h3>
+        <p>Accommodation is 45–65% of a Seoul trip. Two travellers sharing a ₩164,000 3-star room pay ₩82,000 each — and January/February rates average 18–22% below spring and autumn peaks.</p>
+      </div>
+      <div class="fcard">
+        <h3>2. Use the Climate Card or T-money</h3>
+        <p>Subway rides start at ₩1,550. If you ride 3+ times a day on a 3–7 day trip, the Climate Card short-term pass (₩10,000 for 3 days, ₩20,000 for 7 days) caps your Seoul transit spend. <a href="/">Compare all 6 transit cards →</a></p>
+      </div>
+      <div class="fcard">
+        <h3>3. Claim 7–8% VAT tax refunds</h3>
+        <p>On tax-free shopping receipts of ₩15,000 or more at Olive Young, department stores and malls, tourists get roughly 5–8% back at the register or airport. <a href="/korea-tax-refund-calculator/">Calculate your tax refund →</a></p>
+      </div>
+      <div class="fcard">
+        <h3>4. Check Discover Seoul Pass break-even</h3>
+        <p>If your list includes Lotte World (₩64,000), N Seoul Tower (₩29,000) and COEX Aquarium (₩35,000), Pick 3 Theme Park (₩70,000) or 72h (₩90,000) saves ₩38,000–₩58,000 plus a 5-day eSIM. <a href="/seoul-attraction-pass-calculator/">Check your attraction list →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">Frequently asked questions</h2>
+    <details>
+      <summary>How much money do I need per day in Seoul in 2026?</summary>
+      <p>Excluding flights, expect ₩65,000–₩120,000 (US$48–$89) per day on a budget (hostel dorm or motel, casual meals, subway), ₩150,000–₩240,000 (US$111–$178) mid-range (3-star hotel, sit-down meals, transit + occasional taxi), and ₩300,000+ (US$222+) for 4–5 star hotels and frequent taxis or BBQ dinners. Sharing a room cuts the accommodation share in half.</p>
+    </details>
+    <details>
+      <summary>How much is a 5-day trip to South Korea?</summary>
+      <p>For two people sharing a 3-star Seoul hotel for 4 nights (5 days), with sit-down dining, AREX Express airport transfers, moderate sightseeing and eSIMs, the total ground cost is roughly ₩1,440,000 (US$1,067) combined, or ₩720,000 (US$533) per person, before international flights.</p>
+    </details>
+    <details>
+      <summary>Is tipping expected in South Korea?</summary>
+      <p>No. Tipping is not customary in Korean restaurants, cafes, taxis or hotels. Service charges and 10% VAT are already included in menu and room prices.</p>
+    </details>
+    <details>
+      <summary>Are hotels or food more expensive in Seoul in 2026?</summary>
+      <p>Hotels are the main driver. Seoul 3-star rooms averaged ₩163,642 in September 2026 (up significantly from pre-2023 levels), whereas everyday food remains reasonable: kimchi jjigae averages ₩8,846 and subway rides start at ₩1,550.</p>
+    </details>
+    <details>
+      <summary>How much cash should I carry in Korea?</summary>
+      <p>Credit and debit cards (or WOWPASS / CHECK iN SEOUL prepaid cards) work almost everywhere. You mainly need Korean won cash (₩20,000–₩50,000 per person) for T-money transit top-ups at convenience stores, traditional market stalls and street food.</p>
+    </details>
+    <details>
+      <summary>Does Busan cost less than Seoul?</summary>
+      <p>Hotels and casual meals in Busan are often 15–25% cheaper than central Seoul outside peak summer beach weekends, though adding a round-trip KTX ticket from Seoul costs ₩108,800 (US$81) per adult.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="more-tools">
+    <h2 id="more-tools">Related Korea travel calculators</h2>
+    <div class="related">
+      <a href="/"><strong>Seoul transit card comparison →</strong><span>Climate Card, T-money, WOWPASS, CHECK iN SEOUL &amp; NAMANE priced for your trip.</span></a>
+      <a href="/incheon-airport-late-night-transport/"><strong>Incheon Airport night transport →</strong><span>Last AREX trains, airport limousines, night buses &amp; taxi rates by arrival time.</span></a>
+      <a href="/korea-tax-refund-calculator/"><strong>Korea tax refund calculator →</strong><span>Exact VAT refund on shopping receipts, ₩1M/₩5M caps &amp; customs rules.</span></a>
+      <a href="/ktx-vs-bus-korea/"><strong>KTX vs express bus calculator →</strong><span>Seoul–Busan, Gyeongju, Jeonju &amp; Gangneung fares, times &amp; KORAIL PASS check.</span></a>
+      <a href="/korea-esim-comparison/"><strong>Korea eSIM &amp; data comparison →</strong><span>5G eSIM, SKT T-money eSIM, airport SIMs &amp; pocket WiFi for 1–30 days.</span></a>
+      <a href="/seoul-attraction-pass-calculator/"><strong>Discover Seoul Pass calculator →</strong><span>72h, 120h or Pick 3 pass vs individual tickets for Seoul's top sights.</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Page last updated 19 December 2026 · <a href="/">Seoul transit card comparison</a> · <a href="/incheon-airport-late-night-transport/">Incheon Airport night transport</a> · <a href="/korea-tax-refund-calculator/">Korea tax refund calculator</a> · <a href="/ktx-vs-bus-korea/">KTX vs express bus</a> · <a href="/korea-esim-comparison/">Korea eSIM comparison</a> · <a href="/seoul-attraction-pass-calculator/">Discover Seoul Pass calculator</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+    <p>Affiliate disclosure: Klook (<code>aid=147870</code>) and KKday (<code>cid=28807</code>) links are clearly labelled and marked <code>rel="sponsored noopener noreferrer"</code>. Budget figures come from published 2026 Korean benchmarks and never depend on affiliate commissions.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Travel Budget Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-travel-budget-calculator/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "2026 Korea and Seoul travel budget calculator using Yanolja/ONDA hotel averages, Korea Consumer Agency meal prices, Climate Card transit, AREX airport transfer, KTX fares and eSIM rates."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much money do I need per day in Seoul in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Excluding flights, expect ₩65,000–₩120,000 (US$48–$89) per day on a budget, ₩150,000–₩240,000 (US$111–$178) mid-range with a 3-star hotel, and ₩300,000+ (US$222+) for 4–5 star hotels and frequent taxis. Sharing a room cuts the accommodation share in half." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is a 5-day trip to South Korea?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For two people sharing a 3-star Seoul hotel for 4 nights (5 days) with sit-down dining, AREX Express transfers, moderate sightseeing and eSIMs, the total ground cost is roughly ₩1,440,000 (US$1,067) combined, or ₩720,000 (US$533) per person." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is tipping expected in South Korea?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Tipping is not customary in Korean restaurants, cafes, taxis or hotels." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much cash should I carry in Korea?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Credit, debit or prepaid travel cards work almost everywhere. Carry roughly ₩20,000–₩50,000 per person in cash mainly for T-money transit top-ups and street food stalls." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  const FX = 1350;
+  const HOTEL = {
+    dorm:   { label: "Hostel dorm",   rate: 28000,  perPerson: true },
+    budget: { label: "Budget hotel",  rate: 74000,  perPerson: false },
+    three:  { label: "3-Star hotel",  rate: 164000, perPerson: false },
+    four:   { label: "4-Star hotel",  rate: 220000, perPerson: false },
+    five:   { label: "5-Star hotel",  rate: 380000, perPerson: false }
+  };
+  const FOOD = { budget: 25000, mid: 51000, comfort: 75000 };
+  const TRANSIT = { subway: 5000, mixed: 12000, taxi: 28000 };
+  const AIRPORT = {
+    allstop: { rate: 9500,   perGroup: false, label: "AREX All-Stop" },
+    express: { rate: 26000,  perGroup: false, label: "AREX Express" },
+    limo:    { rate: 34000,  perGroup: false, label: "Airport Limousine" },
+    taxi:    { rate: 130000, perGroup: true,  label: "Airport Taxi" }
+  };
+  const SIDE = {
+    none:         { rate: 0,      label: "None" },
+    busan_ktx:    { rate: 108800, label: "Busan (KTX)" },
+    busan_bus:    { rate: 86600,  label: "Busan (Express Bus)" },
+    gyeongju_ktx: { rate: 89000,  label: "Gyeongju (KTX)" }
+  };
+  const SIGHTS = { light: 10000, moderate: 65000, full: 90000 };
+
+  function esimPerPerson(days){
+    if(days <= 1) return 2240;
+    if(days <= 3) return 6480;
+    if(days <= 5) return 7320;
+    if(days <= 7) return 8010;
+    if(days <= 10) return 9190;
+    return 10700;
+  }
+
+  const $ = id => document.getElementById(id);
+  const won = n => "₩" + Math.round(n).toLocaleString("en-US");
+  const usd = n => "US$" + Math.round(n / FX).toLocaleString("en-US");
+
+  document.querySelectorAll(".quick button[data-days]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      $("tripDays").value = btn.dataset.days;
+      update();
+    });
+  });
+
+  ["tripDays","travelers","hotelTier","foodStyle","transitStyle","airportTransfer","sideTrip","sights","shopping","includeEsim"]
+    .forEach(id => $(id).addEventListener("input", update));
+
+  function update(){
+    let days = parseInt($("tripDays").value, 10);
+    if(isNaN(days) || days < 1) days = 1;
+    if(days > 14) days = 14;
+    const nights = Math.max(0, days - 1);
+    const pax = parseInt($("travelers").value, 10) || 1;
+
+    document.querySelectorAll(".quick button[data-days]").forEach(b => {
+      b.setAttribute("aria-pressed", String(parseInt(b.dataset.days,10) === days));
+    });
+
+    const h = HOTEL[$("hotelTier").value];
+    const rooms = h.perPerson ? pax : Math.ceil(pax / 2);
+    const accTotal = h.rate * nights * rooms;
+
+    const foodTotal = FOOD[$("foodStyle").value] * days * pax;
+    const transitTotal = TRANSIT[$("transitStyle").value] * days * pax;
+
+    const ap = AIRPORT[$("airportTransfer").value];
+    const airportTotal = ap.perGroup ? ap.rate : ap.rate * pax;
+
+    const sideKey = $("sideTrip").value;
+    const sideTotal = SIDE[sideKey].rate * pax;
+
+    const sightsKey = $("sights").value;
+    const sightsTotal = SIGHTS[sightsKey] * pax;
+
+    const esimTotal = $("includeEsim").checked ? esimPerPerson(days) * pax : 0;
+    const shopTotal = (parseInt($("shopping").value, 10) || 0) * days * pax;
+
+    const grand = accTotal + foodTotal + transitTotal + airportTotal + sideTotal + sightsTotal + esimTotal + shopTotal;
+    const perPerson = grand / pax;
+    const perDay = perPerson / days;
+
+    $("vLabel").textContent = `${days} DAY${days>1?"S":""} · ${nights} NIGHT${nights!==1?"S":""} · ${pax} TRAVELLER${pax>1?"S":""}`;
+    $("vTitle").textContent = `${won(grand)} (${usd(grand)})`;
+    $("vSub").textContent = `${won(perPerson)} per person · ${won(perDay)} per person per day`;
+
+    $("mPerson").textContent = won(perPerson);
+    $("mPersonUsd").textContent = usd(perPerson);
+    $("mDaily").textContent = won(perDay);
+    $("mDailyUsd").textContent = `${usd(perDay)} / day`;
+
+    const items = [
+      { name: `Accommodation (${nights}n × ${rooms} ${h.perPerson?"bed":"room"}${rooms>1?"s":""})`, val: accTotal },
+      { name: "Food & coffee", val: foodTotal },
+      { name: "Local Seoul transit", val: transitTotal },
+      { name: `Airport (${ap.label})`, val: airportTotal },
+      { name: `Side trip (${SIDE[sideKey].label})`, val: sideTotal },
+      { name: "Attractions & sights", val: sightsTotal },
+      { name: "Korea eSIM / data", val: esimTotal },
+      { name: "Shopping & extras", val: shopTotal }
+    ].filter(x => x.val > 0);
+
+    $("bars").innerHTML = items.map(it => {
+      const pct = grand > 0 ? Math.round((it.val / grand) * 100) : 0;
+      return `<div class="bar-row">
+        <div class="bar-top"><span>${it.name} (${pct}%)</span><span>${won(it.val)}</span></div>
+        <div class="track"><div class="fill" style="width:${pct}%"></div></div>
+      </div>`;
+    }).join("");
+
+    const accPct = grand > 0 ? Math.round((accTotal / grand) * 100) : 0;
+    let note = `Accommodation makes up <b>${accPct}%</b> of your total.`;
+    if(pax >= 2 && !h.perPerson){
+      note += ` Sharing ${rooms} room${rooms>1?"s":""} saves ${won((h.rate * nights * pax - accTotal))} compared with solo rooms.`;
+    }
+    if(shopTotal > 0){
+      note += ` Receipts of ₩15,000+ at tax-free stores qualify for 5–8% VAT refunds (<a href="/korea-tax-refund-calculator/">Tax refund calculator →</a>).`;
+    }
+    $("noteBox").innerHTML = note;
+
+    const links = [];
+    if($("airportTransfer").value === "express"){
+      links.push(`<li><a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">AREX Express Train tickets (Klook)</a></li>`);
+    } else if($("airportTransfer").value === "limo"){
+      links.push(`<li><a href="https://www.klook.com/activity/121308-incheon-airport-limousine-bus-ticket-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Incheon Airport Limousine Bus tickets (Klook)</a></li>`);
+    }
+    if($("includeEsim").checked){
+      links.push(`<li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL transit card (KKday)</a> · <a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">SKT eSIM + T-money (Klook)</a></li>`);
+    }
+    if(sightsKey === "full"){
+      links.push(`<li><a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Discover Seoul Pass 72h / 120h (Klook)</a> · <a href="/seoul-attraction-pass-calculator/">Check break-even →</a></li>`);
+    } else if(sightsKey === "moderate"){
+      links.push(`<li><a href="https://www.klook.com/activity/412-n-seoul-tower-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">N Seoul Tower tickets (Klook)</a> · <a href="https://www.klook.com/activity/251-lotte-world-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Lotte World tickets (Klook)</a></li>`);
+    }
+    if(sideKey === "busan_ktx" || sideKey === "gyeongju_ktx"){
+      links.push(`<li><a href="https://www.klook.com/activity/2847-korea-rail-pass-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">KORAIL PASS for multiple KTX trips (Klook)</a> · <a href="/ktx-vs-bus-korea/">Compare KTX vs bus →</a></li>`);
+    }
+    if(links.length === 0){
+      links.push(`<li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">WOWPASS prepaid &amp; T-money card (Klook)</a></li>`);
+    }
+    $("affBox").innerHTML = `<strong>Useful bookings for this setup</strong><ul>${links.join("")}</ul>`;
+  }
+
+  update();
+})();
+</script>
+</body>
+</html>
