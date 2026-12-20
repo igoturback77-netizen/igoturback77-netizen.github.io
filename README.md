@@ -20,6 +20,12 @@ Six static pages, no build step, no third-party requests.
   Calculator** (page 6): individual tickets against the 72h, 120h, Pick 3 Basic and Pick 3 Theme
   Park passes for the visitor's attraction list, party size and price basis, with AREX and 5-day
   eSIM toggles and attractions that are not covered flagged.
+- `korea-travel-budget-calculator/index.html` — **Korea Travel Budget Calculator** (page 7): daily
+  and total trip cost estimator for Seoul (and Busan or Gyeongju) in KRW and USD.
+- `seoul-luggage-storage-delivery/index.html` — **Seoul Luggage Storage & Airport Delivery
+  Calculator** (page 8): compares Seoul Metro T-Locker, staffed T-Luggage, Bounce, Incheon Airport
+  T1 ZIMCARRY / T2 Hanjin storage and winter coat check, and same-day airport-hotel delivery fees
+  and cut-off times.
 
 ---
 

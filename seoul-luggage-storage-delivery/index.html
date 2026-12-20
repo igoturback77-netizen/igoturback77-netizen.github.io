@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seoul Luggage Storage &amp; Airport Delivery Calculator (2026): T-Locker, T-Luggage, ICN &amp; Bounce</title>
+<meta name="description" content="Free 2026 Seoul luggage storage and Incheon Airport same-day delivery calculator: compare Seoul Metro T-Locker (₩2,200+), T-Luggage staffed counters (₩3,000+), Bounce (₩5,200/day), ICN T1 ZIMCARRY / T2 HANJIN storage, and hotel-to-airport delivery cut-off times.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/seoul-luggage-storage-delivery/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Travel Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seoul Luggage Storage &amp; Airport Delivery Calculator (2026)">
+<meta property="og:description" content="Compare 2026 Seoul subway T-Locker, T-Luggage, Bounce, Incheon Airport T1/T2 storage, and same-day luggage delivery fees and cut-off times.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/seoul-luggage-storage-delivery/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:15px}
+  .field > label{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .check{display:flex; gap:10px; align-items:flex-start; cursor:pointer; font-size:.92rem; line-height:1.45; margin-top:6px}
+  .check input{margin-top:3px; width:17px; height:17px; accent-color:var(--brand); flex:0 0 auto}
+  .result{
+    padding:18px 20px 20px; border-left:1px solid var(--line);
+    background:linear-gradient(180deg,var(--brand-soft),transparent 210px);
+    display:flex; flex-direction:column; gap:14px
+  }
+  @media (max-width:700px){ .result{border-left:0; border-top:1px solid var(--line)} }
+  .verdict{border-radius:12px; padding:14px 16px; border:1px solid var(--line); background:var(--card)}
+  .vlabel{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--pass)}
+  .vtitle{font-size:1.3rem; font-weight:750; line-height:1.22; margin:4px 0 4px; font-variant-numeric:tabular-nums}
+  .vsub{font-size:.9rem; color:var(--muted); margin:0}
+  .metrics{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+  .metric .mlabel{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  .metric .mval{font-size:1.06rem; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px}
+  .metric .msub{font-size:.78rem; color:var(--muted)}
+  .bars{display:grid; gap:9px; margin-top:2px}
+  .bar-row{display:grid; gap:4px}
+  .bar-top{display:flex; justify-content:space-between; font-size:.87rem; gap:8px}
+  .bar-top span:last-child{font-variant-numeric:tabular-nums; font-weight:650; white-space:nowrap}
+  .track{height:8px; background:var(--line); border-radius:999px; overflow:hidden}
+  .fill{height:100%; background:var(--brand); border-radius:999px}
+  .note{background:var(--warn-soft); color:var(--warn); border-radius:10px; padding:10px 12px; font-size:.86rem; line-height:1.48}
+  .affbox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:.88rem}
+  .affbox strong{display:block; margin-bottom:4px; font-size:.9rem}
+  .affbox ul{margin:6px 0 0; padding-left:18px}
+  .affbox li{margin-bottom:4px}
+  .tablewrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  table{width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px}
+  th, td{padding:11px 13px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr} }
+  .fcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px; box-shadow:var(--shadow)}
+  .fcard h3{margin:0 0 8px; font-size:1rem}
+  .fcard ul{margin:0; padding-left:18px; font-size:.92rem}
+  .fcard li{margin-bottom:5px}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:10px}
+  summary{cursor:pointer; font-weight:650; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  details p{margin:8px 0 0; font-size:.93rem; color:var(--muted)}
+  footer{border-top:1px solid var(--line); padding:20px 0 36px; font-size:.84rem; color:var(--muted)}
+  footer p{margin:0 0 6px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Seoul Luggage Storage & Airport Delivery Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/seoul-luggage-storage-delivery/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "description": "Compare 2026 Seoul luggage storage fees (Seoul Metro T-Locker, T-Luggage staffed counters, Bounce) and Incheon Airport T1/T2 storage and same-day hotel delivery costs and cut-off times."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much do Seoul subway luggage lockers (T-Locker) cost in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seoul Metro T-Locker unmanned lockers cost ₩2,200 (small), ₩3,300 (medium), and ₩4,400 (large) on weekdays for the first 4 hours, or ₩3,100 / ₩4,600 / ₩6,100 on weekends and holidays. Extra hours add ₩500 / ₩800 / ₩1,000 per hour. Lockers are accessible during subway operating hours (roughly 05:00–24:00)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between T-Locker and T-Luggage in Seoul?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "T-Locker is an unmanned self-service locker network across 273+ Seoul Metro stations (open 05:00–24:00, max 5 days, Korean-language app for new locks). T-Luggage is Seoul Metro's staffed luggage counter at major tourist hubs (Seoul Station, Hongik Univ., Myeongdong, Gangnam, Jamsil, Gimpo Airport), open 09:00–21:00, accepting oversized 27-inch+ bags and offering same-day delivery to Incheon Airport."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does same-day luggage delivery from Incheon Airport to a Seoul hotel cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In 2026, ZIMCARRY at Incheon Airport Terminal 1 charges from ₩25,000 (small ≤55cm), ₩30,000 (medium 56–70cm), and ₩35,000 (large 71cm+) per bag for same-day delivery to registered Seoul hotels. T-Delivery (T1/T2) starts at ₩30,000 on weekdays and ₩39,000 on weekends. T-Luggage airport delivery between major Seoul subway stations and Incheon Airport costs ₩18,000–₩28,000 (online base) or ₩20,000–₩31,000 weekday counter rates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cut-off time for same-day luggage delivery to or from Incheon Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For hotel-to-airport same-day delivery, leave bags at your Seoul hotel front desk by 10:00 (T-Delivery) or 11:00 (ZIMCARRY) for airport pickup after 15:00–16:00. For airport-to-hotel delivery, drop off at the airport counter by 14:00 at T1 ZIMCARRY (16:00 at T1 B1 AREX counter) or 15:00 at T2 Hanjin for hotel arrival between 17:00 and 21:00."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I store luggage or winter coats at Incheon Airport overnight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. At Terminal 1, ZIMCARRY's 3F West counter (near Gate 13) is open 24 hours and charges ₩5,000–₩10,000 per 24 hours for suitcases and ₩3,000 per winter coat (₩10,000 for 4 coats). At Terminal 2, Hanjin's 3F West counter (near Gate 1) is open 24 hours and charges ₩5,000–₩12,000 per 24 hours depending on weight and dimensions, or ₩2,500 per day for coats."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Seoul Travel Tools · 2026</span>
+      <nav class="topnav" aria-label="Related calculators">
+        <a class="toplink" href="/">Transit cards</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">ICN late night</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus</a>
+        <a class="toplink" href="/korea-esim-comparison/">Korea eSIM</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Seoul Pass</a>
+        <a class="toplink" href="/korea-travel-budget-calculator/">Trip budget</a>
+      </nav>
+    </div>
+    <h1>Seoul Luggage Storage &amp; Airport Delivery Calculator (2026)</h1>
+    <p class="sub">Compare Seoul Metro T-Locker, staffed T-Luggage counters, Bounce, Incheon Airport T1/T2 storage, and same-day hotel-to-airport delivery fees and cut-off times.</p>
+    <p class="stamp">Data verified: <strong>20 December 2026</strong> · Sources: T-Luggage, Seoul Metro, ZIMCARRY (ICN T1), Hanjin (ICN T2), Bounce</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="answer" aria-labelledby="ans-h">
+    <h2 id="ans-h">One-paragraph answer</h2>
+    <p>For short daytime storage in Seoul (up to 4 hours), <b>Seoul Metro T-Locker</b> unmanned lockers are cheapest at <b>₩2,200–₩4,400</b> on weekdays (₩3,100–₩6,100 weekends), while staffed <b>T-Luggage</b> counters at Seoul Station, Hongdae, Myeongdong, Gangnam and Jamsil cost <b>₩3,000–₩8,000</b> and accept oversized 27-inch+ bags. For full-day (8–24h) or multi-day storage, <b>Bounce</b> (from ₩5,200–₩6,200/day, English app) often beats hourly locker add-ons. For <b>same-day airport luggage delivery</b>, <b>T-Luggage</b> station-to-Incheon Airport costs <b>₩18,000–₩28,000</b> per bag, whereas door-to-door <b>ZIMCARRY</b> (T1) or <b>T-Delivery</b> (T1/T2) between Seoul hotels and Incheon Airport costs <b>₩25,000–₩39,000+</b> with strict 10:00–11:00 hotel and 14:00–15:00 airport drop-off cut-offs.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-h">
+    <div class="calc-head">
+      <h2 id="calc-h">Luggage Cost &amp; Cut-Off Calculator</h2>
+      <p>Select your scenario, bag size and count to compare every 2026 option side by side.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="need">What do you need?</label>
+          <select id="need">
+            <option value="storage_seoul">Store bags in Seoul (few hours or 1–2 days)</option>
+            <option value="storage_airport">Store bags or winter coats at Incheon Airport</option>
+            <option value="delivery_airport_hotel">Same-day delivery: Incheon Airport ↔ Seoul hotel</option>
+            <option value="delivery_airport_station">Same-day delivery: Incheon Airport ↔ Seoul subway station</option>
+            <option value="delivery_station_station">Same-day delivery: Seoul station ↔ Seoul station</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="size">Largest bag size</label>
+          <select id="size">
+            <option value="s">Small / Carry-on (up to 20" / ≤55 cm)</option>
+            <option value="m" selected>Medium suitcase (20–23" / 56–65 cm)</option>
+            <option value="l">Large checked bag (24–27" / 66–70 cm)</option>
+            <option value="xl">Extra-large / Oversized (28"+ / ≥71 cm)</option>
+          </select>
+          <span class="hint">T2 Hanjin prices by weight &amp; L+W+H; T1 ZIMCARRY &amp; T-Luggage price by longest side / inches.</span>
+        </div>
+
+        <div class="field">
+          <label for="bags">Number of bags</label>
+          <input id="bags" type="number" min="1" max="8" value="2">
+          <div class="quick" id="bags-q">
+            <button type="button" data-val="1">1 bag</button>
+            <button type="button" data-val="2" aria-pressed="true">2 bags</button>
+            <button type="button" data-val="3">3 bags</button>
+            <button type="button" data-val="4">4 bags</button>
+          </div>
+        </div>
+
+        <div class="field" id="f-hours">
+          <label for="hours">Storage duration</label>
+          <select id="hours">
+            <option value="4">Up to 4 hours (base window)</option>
+            <option value="8" selected>8 hours (full sightseeing day)</option>
+            <option value="12">12 hours (morning to night)</option>
+            <option value="24">24 hours (1 full day / overnight)</option>
+            <option value="48">48 hours (2 days)</option>
+          </select>
+        </div>
+
+        <div class="field" id="f-day">
+          <label for="daytype">Day of week</label>
+          <select id="daytype">
+            <option value="weekday" selected>Weekday (Mon–Fri)</option>
+            <option value="weekend">Weekend or Korean public holiday</option>
+          </select>
+          <span class="hint">T-Locker and some T-Luggage routes charge higher rates on weekends.</span>
+        </div>
+
+        <div class="field" id="f-term" hidden>
+          <label for="terminal">Incheon Airport terminal</label>
+          <select id="terminal">
+            <option value="t1" selected>Terminal 1 (ZIMCARRY — Gate 13 West 24h / Gate 2 East)</option>
+            <option value="t2">Terminal 2 (Hanjin — 3F Gate 1 West 24h)</option>
+          </select>
+        </div>
+
+        <div class="field" id="f-coats" hidden>
+          <label for="coats">Winter coats to store (optional)</label>
+          <select id="coats">
+            <option value="0" selected>0 coats</option>
+            <option value="1">1 coat</option>
+            <option value="2">2 coats</option>
+            <option value="4">4 coats (family bundle)</option>
+          </select>
+          <span class="hint">T1 ZIMCARRY: ₩3,000/coat/24h (₩10,000 for 4). T2 Hanjin: ₩2,500/coat/day.</span>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="verdict">
+          <div class="vlabel" id="v-label">Cheapest fit</div>
+          <div class="vtitle" id="v-title">—</div>
+          <p class="vsub" id="v-sub">—</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Total cost</div>
+            <div class="mval" id="m-total">—</div>
+            <div class="msub" id="m-usd">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Key timing / rule</div>
+            <div class="mval" id="m-rule">—</div>
+            <div class="msub" id="m-rulesub">—</div>
+          </div>
+        </div>
+
+        <div class="bars" id="bars"></div>
+
+        <div class="note" id="note"></div>
+
+        <div class="affbox" id="affbox">
+          <strong>Useful airport &amp; transit add-ons (affiliate links)</strong>
+          <ul id="aff-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t1-h">
+    <h2 id="t1-h">1. Seoul City Storage: T-Locker vs T-Luggage vs Bounce (2026)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Base Rate (≤4h)</th>
+            <th>Extra / Full-Day Rate</th>
+            <th>Hours &amp; Locations</th>
+            <th>Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>T-Locker (또타라커)</strong><br>Unmanned subway lockers</td>
+            <td>Weekday: S ₩2,200 · M ₩3,300 · L ₩4,400<br>Weekend: S ₩3,100 · M ₩4,600 · L ₩6,100</td>
+            <td>+₩500 (S) / +₩800 (M) / +₩1,000 (L) per hour after 4h</td>
+            <td>05:00–24:00 (subway hours), 273+ stations, max 5 days</td>
+            <td>Short 1–6h stops anywhere on the subway (≤27" bags)</td>
+          </tr>
+          <tr>
+            <td><strong>T-Luggage (또타러기지)</strong><br>Staffed Metro counters</td>
+            <td>S (~20") ₩3,000 · M (20–23") ₩4,000 · L (23–27") ₩6,000 · XL (27"+) ₩8,000</td>
+            <td>4–8h: ₩5,000–₩10,000<br>24h: ₩6,000–₩15,000 (+day ₩4,000–₩9,000)</td>
+            <td>09:00–21:00 at Seoul Stn, Hongdae, Myeongdong, Gangnam, Jamsil, Gimpo</td>
+            <td>Oversized 28"+ bags, full-day storage, or airport drop-off</td>
+          </tr>
+          <tr>
+            <td><strong>Bounce</strong><br>Partner cafes &amp; shops</td>
+            <td>Flat 24h rate: from ₩5,200/day (small/regular) to ~₩6,200/day (suitcase)</td>
+            <td>Same flat daily rate for 1h or 24h; $10,000 bag protection included</td>
+            <td>260+ Seoul spots; hours vary by shop (many 09:00–22:00, select 24h)</td>
+            <td>8–24h+ storage, English app booking, when station lockers are full</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="t2-h">
+    <h2 id="t2-h">2. Incheon Airport Storage (2026): T1 ZIMCARRY vs T2 Hanjin</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Terminal &amp; Operator</th>
+            <th>24-Hour Suitcase Rate</th>
+            <th>Short-Term / Coat Rate</th>
+            <th>24-Hour Counter Location</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Terminal 1 — ZIMCARRY</strong></td>
+            <td>S (≤55 cm): ₩5,000<br>M (56–70 cm): ₩8,000<br>L (≥71 cm): ₩10,000</td>
+            <td>Winter coat: ₩3,000 / 24h (4 coats ₩10,000)<br>Bags: ₩3,000–₩8,000</td>
+            <td>3F Departures West (inside Gate 13) — <strong>24 hours</strong>.<br>East (Gate 2) &amp; B1 AREX open 07:00–22:00.</td>
+          </tr>
+          <tr>
+            <td><strong>Terminal 2 — Hanjin</strong></td>
+            <td>S (≤1kg/90cm): ₩5,000 · M (≤10kg/120cm): ₩6,000<br>L (≤20kg/140cm): ₩7,000 · XL (≤30kg/160cm): ₩10,000 · XXL (≤180cm): ₩12,000</td>
+            <td>≤4h (≤180cm): ₩5,000<br>Winter coat: ₩2,500 / day (Korean Air 5 days free in winter)</td>
+            <td>3F Departures West (near Gate 1) — <strong>24 hours</strong>.<br>1F Arrivals West open 07:00–21:00.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="t3-h">
+    <h2 id="t3-h">3. Same-Day Luggage Delivery to/from Incheon Airport (2026)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Route</th>
+            <th>Price per Bag</th>
+            <th>Drop-Off Cut-Off</th>
+            <th>Pickup / Arrival Window</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>T-Luggage</strong></td>
+            <td>Seoul Station / Hongdae / Gangnam / Myeongdong / Jamsil ↔ ICN T1/T2 Hanjin</td>
+            <td>S/M ₩18,000 · L ₩23,000 · XL ₩28,000 (online base; weekend counter rates higher)</td>
+            <td>Check branch cutoff (usually morning–early afternoon)</td>
+            <td>Same-day pickup at destination counter before 21:00</td>
+          </tr>
+          <tr>
+            <td><strong>ZIMCARRY</strong></td>
+            <td>Incheon Airport T1 ↔ Registered Seoul Hotels (with front desk)</td>
+            <td>S (≤55 cm) ₩25,000+ · M (56–70 cm) ₩30,000+ · L (71 cm+) ₩35,000+</td>
+            <td>Airport → Hotel: 14:00 (16:00 B1 AREX)<br>Hotel → Airport: 11:00</td>
+            <td>Hotel arrival 17:00–21:00;<br>Airport pickup from 15:00–24:00</td>
+          </tr>
+          <tr>
+            <td><strong>T-Delivery</strong></td>
+            <td>Incheon Airport T1/T2 ↔ Registered Seoul Hotels (≤25 kg, ≤180 cm)</td>
+            <td>Weekday from ₩30,000 · Weekend/holiday from ₩39,000</td>
+            <td>Airport: 14:00 (T1) / 15:00 (T2)<br>Hotel: 10:00 (register 1 day prior)</td>
+            <td>Hotel arrival after 20:00;<br>Airport pickup at reserved counter</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Practical warnings">
+    <div class="fcard">
+      <h3>When to skip delivery and just ride</h3>
+      <ul>
+        <li>If you have <strong>2+ large bags</strong>, ZIMCARRY or T-Delivery costs ₩60,000–₩78,000 total. An <strong>Airport Limousine Bus</strong> (₩17,000–₩18,000/person) or taxi/AREX straight to your hotel is often cheaper if you are heading there anyway.</li>
+        <li>Airbnb and unmanned guesthouses without a staffed front desk are <strong>not eligible</strong> for ZIMCARRY or T-Delivery; use T-Luggage at Hongik Univ. or Seoul Station instead.</li>
+      </ul>
+    </div>
+    <div class="fcard">
+      <h3>Lockers &amp; airport traps to avoid</h3>
+      <ul>
+        <li><strong>Subway lockers lock at midnight:</strong> T-Locker is inside station gates or concourses that close around 24:00. Never leave a passport or flight-day bag there overnight if you need an early taxi.</li>
+        <li><strong>T1 and T2 are separate:</strong> ZIMCARRY operates T1 and Hanjin operates T2. Bags stored at T1 cannot be picked up at T2.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <details open>
+      <summary>Can a 28-inch checked suitcase fit in a Seoul subway T-Locker?</summary>
+      <p>Standard T-Locker Large compartments measure roughly 50 × 90 × 60 cm. Most 27–28 inch suitcases fit if the depth is under 50 cm, but hard-shell 29–30 inch trunks or wide duffels often will not close. If your bag is 28 inches or larger, use a staffed T-Luggage counter (XL up to 36") or a Bounce partner shop.</p>
+    </details>
+    <details>
+      <summary>Do I need a Korean phone number or app for T-Locker?</summary>
+      <p>Older T-Locker kiosks accept credit cards and T-money directly on the screen, but newer digital locks use the T-Locker (또타라커) mobile app, which is primarily in Korean. Staffed T-Luggage counters and Bounce (English app) are much easier for foreign visitors.</p>
+    </details>
+    <details>
+      <summary>Can I deliver luggage from Incheon Airport to an Airbnb?</summary>
+      <p>ZIMCARRY and T-Delivery only serve registered Seoul hotels with a staffed front desk that agrees to hold bags. For Airbnbs or unmanned hostels, ship your bags to the nearest T-Luggage station counter (Seoul Station, Hongik Univ., Myeongdong, Gangnam, Jamsil) and pick them up by 21:00.</p>
+    </details>
+    <details>
+      <summary>How much does it cost to store a winter coat at Incheon Airport?</summary>
+      <p>At Terminal 1, ZIMCARRY charges ₩3,000 per coat per 24 hours, or ₩10,000 for 4 coats. At Terminal 2, Hanjin charges ₩2,500 per coat per day, and Korean Air passengers flying out of T2 can use the Korean Air coatroom free for up to 5 days in winter.</p>
+    </details>
+    <details>
+      <summary>What if my flight lands after 15:00 — can I still get same-day hotel delivery?</summary>
+      <p>Only barely at Terminal 1 B1 AREX ZIMCARRY (16:00 cut-off). If you clear customs after 16:00, same-day hotel delivery is closed; store your bags at the airport or take the AREX Express or Airport Limousine directly into Seoul.</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Affiliate disclosure:</strong> Links marked <code>(Klook)</code> or <code>(KKday)</code> carry our partner ID (<code>aid=147870</code> / <code>cid=28807</code>) and may earn a small commission at no extra cost to you. All luggage storage and delivery calculations use official 2026 operator rates independently of any affiliate link.</p>
+    <p>More 2026 Seoul tools: <a href="/">Transit cards</a> · <a href="/incheon-airport-late-night-transport/">ICN late night</a> · <a href="/korea-tax-refund-calculator/">Tax refund</a> · <a href="/ktx-vs-bus-korea/">KTX vs bus</a> · <a href="/korea-esim-comparison/">Korea eSIM</a> · <a href="/seoul-attraction-pass-calculator/">Seoul Pass</a> · <a href="/korea-travel-budget-calculator/">Trip budget</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const USD_RATE = 1350;
+  const $ = id => document.getElementById(id);
+
+  // Official 2026 rates (KRW per bag)
+  const TLOCKER = {
+    s: { wk: 2200, we: 3100, hr: 500, fits: true },
+    m: { wk: 3300, we: 4600, hr: 800, fits: true },
+    l: { wk: 4400, we: 6100, hr: 1000, fits: true },
+    xl: { wk: 4400, we: 6100, hr: 1000, fits: false }
+  };
+
+  // T-Luggage official online rates (tluggage.co.kr)
+  const TLUGGAGE_STORE = {
+    s:  { h4: 3000, h8: 5000, d1: 6000, dPlus: 4000 },
+    m:  { h4: 4000, h8: 6000, d1: 9000, dPlus: 6000 },
+    l:  { h4: 6000, h8: 8000, d1: 12000, dPlus: 7000 },
+    xl: { h4: 8000, h8: 10000, d1: 15000, dPlus: 9000 }
+  };
+
+  const TLUGGAGE_DELIV = {
+    station: { s: 14000, m: 14000, l: 19000, xl: 24000 },
+    airport: { s: 18000, m: 18000, l: 23000, xl: 28000 }
+  };
+
+  // Bounce Seoul (per bag per 24h)
+  const BOUNCE = { s: 5200, m: 6200, l: 6200, xl: 6200 };
+
+  // Airport Storage (24h per bag)
+  const ICN_T1_ZIM = { s: 5000, m: 8000, l: 10000, xl: 10000 };
+  const ICN_T2_HAN = { s: 5000, m: 6000, l: 7000, xl: 10000 };
+
+  // Hotel <-> Airport Delivery (per bag)
+  const ZIM_DELIV = { s: 25000, m: 30000, l: 35000, xl: 35000 };
+  const TDELIV_BASE = { wk: 30000, we: 39000 };
+
+  function fmt(n){ return "₩" + Math.round(n).toLocaleString("en-US"); }
+  function fmtUsd(n){ return "≈ US$" + (n / USD_RATE).toFixed(2); }
+
+  function calcTLocker(size, hrs, daytype){
+    const r = TLOCKER[size];
+    const base = daytype === "weekend" ? r.we : r.wk;
+    const extraHrs = Math.max(0, hrs - 4);
+    return base + extraHrs * r.hr;
+  }
+
+  function calcTLuggageStore(size, hrs){
+    const r = TLUGGAGE_STORE[size];
+    if (hrs <= 4) return r.h4;
+    if (hrs <= 8) return r.h8;
+    if (hrs <= 24) return r.d1;
+    const extraDays = Math.ceil((hrs - 24) / 24);
+    return r.d1 + extraDays * r.dPlus;
+  }
+
+  function updateVisibility(){
+    const need = $("need").value;
+    const isStoreSeoul = need === "storage_seoul";
+    const isStoreIcn = need === "storage_airport";
+    const isDelivHotel = need === "delivery_airport_hotel";
+
+    $("f-hours").hidden = !(isStoreSeoul || isStoreIcn);
+    $("f-day").hidden = !(isStoreSeoul || isDelivHotel);
+    $("f-term").hidden = !(isStoreIcn || isDelivHotel);
+    $("f-coats").hidden = !isStoreIcn;
+  }
+
+  function render(){
+    updateVisibility();
+    const need = $("need").value;
+    const size = $("size").value;
+    const bags = Math.max(1, Math.min(8, parseInt($("bags").value || "1", 10)));
+    const hrs = parseInt($("hours").value, 10);
+    const daytype = $("daytype").value;
+    const term = $("terminal").value;
+    const coats = parseInt($("coats").value, 10);
+
+    let options = [];
+    let rule = "";
+    let rulesub = "";
+    let noteText = "";
+    let affItems = [];
+
+    if (need === "storage_seoul") {
+      const days = Math.max(1, Math.ceil(hrs / 24));
+      const tlockerUnit = calcTLocker(size, hrs, daytype);
+      const tluggageUnit = calcTLuggageStore(size, hrs);
+      const bounceUnit = BOUNCE[size] * days;
+
+      if (TLOCKER[size].fits) {
+        options.push({ name: "T-Locker (Subway unmanned)", cost: tlockerUnit * bags, sub: "05:00–24:00 · 273+ stations" });
+      }
+      options.push({ name: "T-Luggage (Staffed Metro counter)", cost: tluggageUnit * bags, sub: "09:00–21:00 · 6 hub stations" });
+      options.push({ name: "Bounce (Partner shops & cafes)", cost: bounceUnit * bags, sub: "Flat 24h rate · English app" });
+
+      rule = hrs <= 8 ? "05:00–24:00 (T-Locker)" : "09:00–21:00 (Staffed)";
+      rulesub = hrs >= 24 ? "Avoid T-Locker if you need early-morning access" : "T-Luggage closes at 21:00";
+
+      if (size === "xl") {
+        noteText = "28\"+ oversized bags often do not fit standard T-Locker compartments (50 cm depth limit). Use staffed T-Luggage or Bounce.";
+      } else if (hrs >= 12) {
+        noteText = "For 12+ hours, Bounce's flat 24h daily rate often beats hourly subway locker fees, and you get English app support.";
+      } else {
+        noteText = "T-Locker is cheapest for short daytime stops, but newer locks require the Korean T-Locker app. T-Luggage takes cards directly at the counter.";
+      }
+
+      affItems = [
+        '<a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Express Train to Seoul Station (Klook)</a> — fastest link to Seoul Station T-Luggage.',
+        '<a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Prepaid &amp; T-money Card (Klook)</a> — tap at subway gates &amp; pay at counters.'
+      ];
+    } else if (need === "storage_airport") {
+      const days = Math.max(1, Math.ceil(hrs / 24));
+      if (term === "t1") {
+        const bagCost = ICN_T1_ZIM[size] * bags * days;
+        const coatCost = coats === 4 ? 10000 * days : coats * 3000 * days;
+        options.push({ name: "ICN T1 ZIMCARRY (3F Gate 13 West, 24h)", cost: bagCost + coatCost, sub: "₩5k–₩10k/bag · ₩3k/coat (4 for ₩10k)" });
+        if (hrs <= 12) {
+          options.push({ name: "Alternative: T-Luggage at Hongdae/Seoul Stn", cost: calcTLuggageStore(size, hrs) * bags, sub: "Requires carrying bags on AREX first" });
+        }
+        rule = "Open 24 Hours";
+        rulesub = "3F West Gate 13 (East & B1 close 22:00)";
+        noteText = "T1 ZIMCARRY prices by longest side (≤55 / 56–70 / 71+ cm). Bags stored at T1 cannot be picked up at T2.";
+      } else {
+        const bagUnit = (hrs <= 4 && size !== "xl") ? 5000 : ICN_T2_HAN[size] * days;
+        const bagCost = bagUnit * bags;
+        const coatCost = coats * 2500 * days;
+        options.push({ name: "ICN T2 Hanjin (3F Gate 1 West, 24h)", cost: bagCost + coatCost, sub: "₩5k–₩10k/bag · ₩2.5k/coat/day" });
+        rule = "Open 24 Hours";
+        rulesub = "Korean Air flyers: 5 days free coatroom";
+        noteText = "T2 Hanjin prices by both weight (1/10/20/30 kg) and L+W+H sum (90/120/140/160/180 cm); whichever tier is higher applies.";
+      }
+      affItems = [
+        '<a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express (Klook)</a> — 43 min non-stop from T1 / 51 min from T2.',
+        '<a href="https://www.klook.com/activity/121308-incheon-airport-limousine-bus-ticket-seoul/?aid=147870" rel="sponsored noopener noreferrer">Incheon Airport Limousine Bus (Klook)</a> — direct to Seoul hotels with under-bus luggage.'
+      ];
+    } else if (need === "delivery_airport_hotel") {
+      const zimCost = ZIM_DELIV[size] * bags;
+      const tdelivUnit = daytype === "weekend" ? TDELIV_BASE.we : TDELIV_BASE.wk;
+      const tdelivCost = tdelivUnit * bags;
+      const tLugCost = TLUGGAGE_DELIV.airport[size] * bags;
+
+      if (term === "t1") {
+        options.push({ name: "ZIMCARRY (T1 ↔ Registered Seoul Hotel)", cost: zimCost, sub: "Door-to-front-desk · ₩25k–₩35k+/bag" });
+      }
+      options.push({ name: "T-Delivery (T1/T2 ↔ Registered Seoul Hotel)", cost: tdelivCost, sub: "Register 1 day ahead · ≤25 kg, ≤180 cm" });
+      options.push({ name: "T-Luggage (ICN ↔ Major Subway Station)", cost: tLugCost, sub: "Station pickup (saves ₩7k–₩15k/bag)" });
+
+      rule = term === "t1" ? "Hotel 11:00 / ICN 14:00" : "Hotel 10:00 / ICN 15:00";
+      rulesub = "Same-day drop-off cut-off times";
+      noteText = "Hotel delivery only works with staffed hotels registered on the operator's list (no Airbnbs). With 2+ bags, taking an Airport Limousine Bus directly to your hotel is often cheaper.";
+      affItems = [
+        '<a href="https://www.klook.com/activity/121308-incheon-airport-limousine-bus-ticket-seoul/?aid=147870" rel="sponsored noopener noreferrer">Incheon Airport Limousine Bus (Klook)</a> — often cheaper than 2+ bags delivered.',
+        '<a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL Card (KKday)</a> — data for KakaoTalk/LINE bag photo upload.'
+      ];
+    } else if (need === "delivery_airport_station") {
+      const tLugCost = TLUGGAGE_DELIV.airport[size] * bags;
+      options.push({ name: "T-Luggage (Seoul Hub Station ↔ ICN T1/T2)", cost: tLugCost, sub: "Online base · Seoul Stn, Hongdae, Myeongdong, Gangnam, Jamsil" });
+      options.push({ name: "ZIMCARRY T1 (Airport ↔ Seoul Hotel)", cost: ZIM_DELIV[size] * bags, sub: "Compare if you prefer hotel front-desk drop" });
+
+      rule = "Pickup by 21:00";
+      rulesub = "T-Luggage counters open 09:00–21:00";
+      noteText = "T-Luggage airport delivery is ideal for Airbnb guests who cannot receive bags at a hotel front desk. Weekend walk-in counter rates can be higher than online base rates.";
+      affItems = [
+        '<a href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" rel="sponsored noopener noreferrer">AREX Incheon Airport Express (Klook)</a> — ride hands-free to/from Seoul Station.',
+        '<a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">SKT Unlimited eSIM + Free T-money (Klook)</a> — stay connected for QR pickup.'
+      ];
+    } else {
+      const tLugCost = TLUGGAGE_DELIV.station[size] * bags;
+      options.push({ name: "T-Luggage (Gangnam / Hongdae / Gimpo)", cost: tLugCost, sub: "Same-day station-to-station transfer" });
+      options.push({ name: "Store at 1st station (T-Luggage 8h)", cost: calcTLuggageStore(size, 8) * bags, sub: "Cheaper if you pass back through the same station" });
+
+      rule = "09:00–21:00";
+      rulesub = "Same-day pickup at destination counter";
+      noteText = "Station-to-station delivery only connects staffed T-Luggage hubs (not unmanned T-Locker boxes).";
+      affItems = [
+        '<a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass (Klook)</a> — includes AREX one-way + 5-day eSIM for sightseeing days.'
+      ];
+    }
+
+    options.sort((a, b) => a.cost - b.cost);
+    const best = options[0];
+    const maxCost = Math.max(...options.map(o => o.cost), 1);
+
+    $("v-label").textContent = "Best value";
+    $("v-title").textContent = best.name;
+    $("v-sub").textContent = best.sub;
+    $("m-total").textContent = fmt(best.cost);
+    $("m-usd").textContent = fmtUsd(best.cost) + " (" + bags + (bags === 1 ? " bag)" : " bags)");
+    $("m-rule").textContent = rule;
+    $("m-rulesub").textContent = rulesub;
+
+    $("bars").innerHTML = options.map(o => {
+      const pct = Math.max(8, Math.round((o.cost / maxCost) * 100));
+      return `<div class="bar-row">
+        <div class="bar-top"><span>${o.name}</span><span>${fmt(o.cost)}</span></div>
+        <div class="track"><div class="fill" style="width:${pct}%"></div></div>
+      </div>`;
+    }).join("");
+
+    $("note").textContent = noteText;
+    $("aff-list").innerHTML = affItems.map(li => `<li>${li}</li>`).join("");
+  }
+
+  document.querySelectorAll("#bags-q button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      $("bags").value = btn.dataset.val;
+      document.querySelectorAll("#bags-q button").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      render();
+    });
+  });
+
+  $("bags").addEventListener("input", () => {
+    const v = $("bags").value;
+    document.querySelectorAll("#bags-q button").forEach(b => b.setAttribute("aria-pressed", b.dataset.val === v ? "true" : "false"));
+    render();
+  });
+
+  ["need", "size", "hours", "daytype", "terminal", "coats"].forEach(id => {
+    $(id).addEventListener("change", render);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
