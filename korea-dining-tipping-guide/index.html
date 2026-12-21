@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Dining, Tipping &amp; Restaurant Booking Helper (2026): CatchTable, Baemin, VAT &amp; Bill Split</title>
+<meta name="description" content="Free 2026 Korea dining, tipping, restaurant booking, and food delivery helper: check tipping &amp; 10% VAT rules, book via CatchTable or Naver Map without a Korean number, order Baemin or Shuttle delivery, and split bills in KRW/USD.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-dining-tipping-guide/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Travel Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Dining, Tipping &amp; Restaurant Booking Helper (2026)">
+<meta property="og:description" content="No tipping in Korea, 10% VAT included in menu prices, CatchTable &amp; Naver Map booking without a 010 number, Baemin/Shuttle delivery, and bill splitter.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-dining-tipping-guide/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:15px}
+  .field > label{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .check{display:flex; gap:10px; align-items:flex-start; cursor:pointer; font-size:.92rem; line-height:1.45; margin-top:6px}
+  .check input{margin-top:3px; width:17px; height:17px; accent-color:var(--brand); flex:0 0 auto}
+  .result{
+    padding:18px 20px 20px; border-left:1px solid var(--line);
+    background:linear-gradient(180deg,var(--brand-soft),transparent 210px);
+    display:flex; flex-direction:column; gap:14px
+  }
+  @media (max-width:700px){ .result{border-left:0; border-top:1px solid var(--line)} }
+  .verdict{border-radius:12px; padding:14px 16px; border:1px solid var(--line); background:var(--card)}
+  .vlabel{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--pass)}
+  .vtitle{font-size:1.28rem; font-weight:750; line-height:1.22; margin:4px 0 4px; font-variant-numeric:tabular-nums}
+  .vsub{font-size:.9rem; color:var(--muted); margin:0}
+  .metrics{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+  .metric .mlabel{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  .metric .mval{font-size:1.04rem; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px}
+  .metric .msub{font-size:.78rem; color:var(--muted)}
+  .bars{display:grid; gap:9px; margin-top:2px}
+  .bar-row{display:grid; gap:4px}
+  .bar-top{display:flex; justify-content:space-between; font-size:.87rem; gap:8px}
+  .bar-top span:last-child{font-variant-numeric:tabular-nums; font-weight:650; white-space:nowrap}
+  .track{height:8px; background:var(--line); border-radius:999px; overflow:hidden}
+  .fill{height:100%; background:var(--brand); border-radius:999px}
+  .note{background:var(--warn-soft); color:var(--warn); border-radius:10px; padding:10px 12px; font-size:.86rem; line-height:1.48}
+  .affbox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:.88rem}
+  .affbox strong{display:block; margin-bottom:4px; font-size:.9rem}
+  .affbox ul{margin:6px 0 0; padding-left:18px}
+  .affbox li{margin-bottom:4px}
+  .tablewrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  table{width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px}
+  th, td{padding:11px 13px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr} }
+  .fcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px; box-shadow:var(--shadow)}
+  .fcard h3{margin:0 0 8px; font-size:1rem}
+  .fcard ul{margin:0; padding-left:18px; font-size:.92rem}
+  .fcard li{margin-bottom:5px}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:10px}
+  summary{cursor:pointer; font-weight:650; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  details p{margin:8px 0 0; font-size:.93rem; color:var(--muted)}
+  footer{border-top:1px solid var(--line); padding:20px 0 36px; font-size:.84rem; color:var(--muted)}
+  footer p{margin:0 0 6px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Dining, Tipping & Restaurant Booking Helper (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-dining-tipping-guide/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "description": "Check 2026 South Korea tipping and 10% VAT rules, find the right restaurant booking or food delivery app without a Korean phone number (CatchTable, Naver Map, Baemin, Shuttle), and split restaurant bills in KRW and USD."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you tip in South Korea in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tipping is not customary or expected in South Korea—not at restaurants, cafes, taxis, or hotels. Under Korea's Food Sanitation Act Enforcement Rules, menu prices must be the final price including 10% VAT. The only common exception is major hotels and upscale hotel dining rooms, which may add a 10% service charge (봉사료) directly to the bill; if that appears, you still do not add a tip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can tourists book Korean restaurants without a Korean phone number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the global CATCHTABLE: Book Restaurants app (by WADcorp), which supports 20 languages, email/Google/Apple sign-up with no Korean 010 number, and foreign credit cards for deposits. As a backup, since June 4, 2026, Naver accepts overseas passport verification in Korea so you can book restaurants through Naver Map."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can foreigners order food delivery in Korea without a Korean phone number or card?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In 2026, Baemin (배달의민족) supports English, Chinese, and Japanese interfaces, accepts foreign credit cards, Apple Pay with foreign cards, Alipay+, and WeChat Pay, and allows one-off guest orders via SMS verification to an overseas mobile number. Shuttle Delivery is an English-first alternative (10:00–22:00 daily) in core Seoul, Busan, Daegu, and Pyeongtaek zones using email sign-up and foreign cards or PayPal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do Korean BBQ restaurants require ordering at least 2 portions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most Korean BBQ (samgyeopsal, galbi, hanwoo) restaurants set a 2-serving minimum per table (2인분 이상) because charcoal grills, ventilation, and complimentary side dishes (banchan) are priced around shared tables. Solo diners can either pay for 2 portions or choose 1-person-friendly dishes like jjigae (stew), gukbap (soup with rice), bibimbap, naengmyeon, or kalguksu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you have to pay extra for water or banchan (side dishes) in Korea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tap/filtered water and standard banchan (kimchi, pickled radish, etc.) are complimentary and refills are free at ordinary Korean restaurants. Many casual spots have a self-service station (셀프바) where you refill water and banchan yourself."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Seoul Travel Tools · 2026</span>
+      <nav class="topnav" aria-label="Related calculators">
+        <a class="toplink" href="/">Transit cards</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">ICN late night</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus</a>
+        <a class="toplink" href="/korea-esim-comparison/">Korea eSIM</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Seoul Pass</a>
+        <a class="toplink" href="/korea-travel-budget-calculator/">Trip budget</a>
+        <a class="toplink" href="/seoul-luggage-storage-delivery/">Luggage</a>
+      </nav>
+    </div>
+    <h1>Korea Dining, Tipping &amp; Restaurant Booking Helper (2026)</h1>
+    <p class="sub">Check tipping &amp; 10% VAT rules, pick the right booking or delivery app without a Korean 010 number, and split bills in KRW &amp; USD.</p>
+    <p class="stamp">Rules verified: <strong>21 December 2026</strong> · Sources: Korea Tourism Organization, Visit Seoul, Food Sanitation Act, CatchTable, Baemin &amp; Shuttle (2026)</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="answer" aria-labelledby="ans-h">
+    <h2 id="ans-h">One-paragraph answer</h2>
+    <p><b>Do not tip in South Korea.</b> Under Korea's Food Sanitation Act, restaurant menu prices already include <b>10% VAT</b> and service, and tipping is not expected at restaurants, cafes, taxis, or hotels (only major hotels and upscale hotel dining rooms may add a printed <b>10% service charge</b>). To <b>reserve or join waitlists</b> without a Korean 010 phone number, use <b>CATCHTABLE: Book Restaurants</b> (20 languages, email login, foreign cards) or <b>Naver Map</b> (accepts overseas passport verification since June 2026). For <b>food delivery</b>, <b>Baemin</b> now offers English/Chinese/Japanese screens, foreign cards/Apple Pay, and guest orders via an overseas SMS code, while <b>Shuttle Delivery</b> serves core Seoul/Busan zones in English from 10:00 to 22:00.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="calc-h">
+    <div class="calc-head">
+      <h2 id="calc-h">Dining App &amp; Bill Helper</h2>
+      <p>Choose what you are doing and enter a bill total to see the right app, exact tipping/VAT breakdown, and per-person split.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="scenario">What are you doing?</label>
+          <select id="scenario">
+            <option value="pay_bill" selected>Checking a restaurant bill &amp; splitting with friends</option>
+            <option value="book_fine">Reserving a popular / Michelin / omakase restaurant</option>
+            <option value="waitlist">Joining a waitlist at a busy local spot or cafe</option>
+            <option value="delivery_day">Ordering food delivery (10:00–22:00)</option>
+            <option value="delivery_late">Ordering late-night food delivery (after 22:00)</option>
+            <option value="solo_bbq">Eating Korean BBQ or local meals solo</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="bill">Menu bill total (₩ KRW)</label>
+          <input id="bill" type="number" min="1000" max="5000000" step="1000" value="50000">
+          <div class="quick" id="bill-q" role="group" aria-label="Quick bill amounts">
+            <button type="button" data-val="15000">₩15k</button>
+            <button type="button" data-val="35000">₩35k</button>
+            <button type="button" data-val="50000" aria-pressed="true">₩50k</button>
+            <button type="button" data-val="120000">₩120k</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="party">Party size (people)</label>
+          <input id="party" type="number" min="1" max="12" value="2">
+          <div class="quick" id="party-q" role="group" aria-label="Quick party size">
+            <button type="button" data-val="1">1</button>
+            <button type="button" data-val="2" aria-pressed="true">2</button>
+            <button type="button" data-val="3">3</button>
+            <button type="button" data-val="4">4</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="check">
+            <input type="checkbox" id="hotelsc">
+            <span>Major hotel or upscale dining room with a printed 10% service charge (봉사료)</span>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="has010">
+            <span>I have a Korean 010 phone number</span>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="hassms" checked>
+            <span>My phone can receive SMS on my home / overseas number</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="verdict">
+          <div class="vlabel" id="v-label">No Tipping Required</div>
+          <div class="vtitle" id="v-title">Pay ₩50,000 exact (₩0 tip)</div>
+          <p class="vsub" id="v-sub">10% VAT (₩4,545) is already included inside the menu price.</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Tip to add</div>
+            <div class="mval" id="m-tip">₩0 (0%)</div>
+            <div class="msub" id="m-tipsub">Total due: ₩50,000</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Split per person</div>
+            <div class="mval" id="m-split">₩25,000</div>
+            <div class="msub" id="m-usd">≈ $18.52/person (₩1,350/$1)</div>
+          </div>
+        </div>
+
+        <div class="bars" id="bars"></div>
+
+        <div class="note" id="note"></div>
+
+        <div class="affbox">
+          <strong>Helpful cards &amp; connectivity (affiliate links)</strong>
+          <ul id="aff-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="apps-h">
+    <h2 id="apps-h">2026 Restaurant Booking &amp; Food Delivery Apps for Visitors</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>App</th>
+            <th>Best for</th>
+            <th>No Korean 010?</th>
+            <th>Foreign Cards</th>
+            <th>2026 Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>CATCHTABLE</strong><br>(Global app)</td>
+            <td>Michelin, omakase, trendy dining &amp; remote waitlists</td>
+            <td>Yes (email / Google / Apple)</td>
+            <td>Yes (Visa, MC, etc.)</td>
+            <td>20 languages. Deposits are usually non-refundable; check restaurant terms before paying.</td>
+          </tr>
+          <tr>
+            <td><strong>Naver Map</strong><br>(네이버 지도)</td>
+            <td>Local cafes, BBQ &amp; spots not on CatchTable</td>
+            <td>Yes (overseas passport)</td>
+            <td>Depends on venue</td>
+            <td>Since June 4, 2026, Naver accepts overseas passport verification while you are in Korea.</td>
+          </tr>
+          <tr>
+            <td><strong>Baemin</strong><br>(배달의민족)</td>
+            <td>Biggest selection &amp; late-night delivery (past 22:00)</td>
+            <td>Yes (guest SMS to overseas #)</td>
+            <td>Yes + Apple Pay / Alipay+ / WeChat</td>
+            <td>English/Chinese/Japanese UI since Feb 2026 (follows phone OS language).</td>
+          </tr>
+          <tr>
+            <td><strong>Shuttle Delivery</strong></td>
+            <td>English-first ordering &amp; live chat support</td>
+            <td>Yes (email sign-up)</td>
+            <td>Yes + PayPal</td>
+            <td>10:00–22:00 daily; core Seoul (Itaewon, Hongdae, Gangnam, Jung-gu, Jongno) &amp; Busan.</td>
+          </tr>
+          <tr>
+            <td><strong>Coupang Eats</strong></td>
+            <td>Backup delivery app</td>
+            <td>Unconfirmed</td>
+            <td>Visa / Mastercard</td>
+            <td>English menus available, but Korean-numberless guest flow is less consistent than Baemin.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="rules-h">
+    <h2 id="rules-h">Tipping, VAT &amp; Korean Dining Etiquette (2026)</h2>
+    <div class="facts">
+      <div class="fcard">
+        <h3>Pricing, VAT &amp; Service Charge</h3>
+        <ul>
+          <li><strong>Final-price law:</strong> Korea's Food Sanitation Act requires menu prices to include 10% VAT and all charges (<code>VAT = price ÷ 11</code>).</li>
+          <li><strong>No tip line:</strong> Ordinary restaurants, cafes, bars, and taxis do not add tips or expect cash on the table.</li>
+          <li><strong>Hotel exception:</strong> Major hotels and upscale hotel dining rooms may add a printed 10% service charge (<code>봉사료</code>) on top of 10% VAT.</li>
+          <li><strong>Free water &amp; banchan:</strong> Water and standard side dishes (kimchi, radish, etc.) are free; look for a <code>셀프바</code> (self-serve bar) for refills.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Solo Dining, BBQ &amp; Paying</h3>
+        <ul>
+          <li><strong>K-BBQ 2-portion rule:</strong> Most BBQ joints require ordering at least <code>2인분</code> (2 servings of meat) per table, even if dining alone.</li>
+          <li><strong>Easy solo meals:</strong> Stew (<code>찌개</code>), soup-and-rice (<code>국밥</code>), bibimbap, noodles, and kimbap shops welcome 1-person orders.</li>
+          <li><strong>One bill at the counter:</strong> Restaurants normally take one payment at the counter (or table kiosk) rather than splitting checks at the table.</li>
+          <li><strong>Markets &amp; street food:</strong> Traditional markets (Gwangjang, Mangwon) often prefer KRW cash or bank transfer; carry small bills or a prepaid card.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently Asked Questions</h2>
+    <details>
+      <summary>Do you tip in South Korea in 2026?</summary>
+      <p>No. Tipping is not customary or expected in South Korea at restaurants, cafes, taxis, or hotels. Under the Food Sanitation Act, posted menu prices must already include 10% VAT and service. Only major hotels and upscale hotel dining rooms may add a printed 10% service charge (봉사료).</p>
+    </details>
+    <details>
+      <summary>How can I book a restaurant in Korea without a Korean phone number?</summary>
+      <p>Download <strong>CATCHTABLE: Book Restaurants</strong> (by WADcorp), which supports 20 languages, email/Google/Apple sign-up, and foreign credit cards. If the restaurant only uses Naver Booking, verify your Naver account with your overseas passport (supported since June 4, 2026 while in Korea).</p>
+    </details>
+    <details>
+      <summary>What is the difference between CatchTable Global and the Korean CatchTable app?</summary>
+      <p>The global app (<em>CATCHTABLE: Book Restaurants</em>) works with an email address and foreign credit cards in 20 languages, without a Korean 010 number. Note that deposits paid on the global app are generally non-refundable depending on the restaurant's terms.</p>
+    </details>
+    <details>
+      <summary>Can tourists order food delivery in Korea in 2026?</summary>
+      <p>Yes. Since 2026, <strong>Baemin</strong> supports English/Chinese/Japanese (matching your phone OS language), foreign cards, Apple Pay with foreign cards, Alipay+, WeChat Pay, and one-off guest orders verified via SMS to an overseas phone number. <strong>Shuttle Delivery</strong> is an English-first alternative open 10:00–22:00 daily.</p>
+    </details>
+    <details>
+      <summary>Can I use a data-only eSIM to order Baemin?</summary>
+      <p>If you use Baemin's guest checkout, it sends a one-time SMS code to a phone number. A data-only eSIM cannot receive SMS, so keep your home SIM active for incoming texts (usually free to receive) or get an airport SIM/eSIM with a Korean 010 number.</p>
+    </details>
+    <details>
+      <summary>Why do Korean BBQ places say "2 portions minimum"?</summary>
+      <p>Charcoal grills, table ventilation, and unlimited complimentary banchan (side dishes) are built into the meal price, so most BBQ restaurants require at least 2 servings (2인분) per table. Solo diners can still dine alone if they order 2 portions.</p>
+    </details>
+    <details>
+      <summary>Can restaurants split the bill across 3 or 4 credit cards?</summary>
+      <p>Most Korean restaurants prefer a single payment at the counter or table tablet, though some casual places will split by request. The easiest approach is for one person to pay by card (or WOWPASS) and settle with friends afterward.</p>
+    </details>
+    <details>
+      <summary>Do I pay extra for water, kimchi, or side dishes?</summary>
+      <p>No. Tap/filtered water and standard banchan are included and free to refill. At many casual restaurants, you walk up to the self-service bar (셀프바) to grab extra side dishes or water.</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Other tools on this site:</strong>
+      <a href="/">Transit cards</a> ·
+      <a href="/incheon-airport-late-night-transport/">ICN late night</a> ·
+      <a href="/korea-tax-refund-calculator/">Tax refund</a> ·
+      <a href="/ktx-vs-bus-korea/">KTX vs bus</a> ·
+      <a href="/korea-esim-comparison/">Korea eSIM</a> ·
+      <a href="/seoul-attraction-pass-calculator/">Seoul Pass</a> ·
+      <a href="/korea-travel-budget-calculator/">Trip budget</a> ·
+      <a href="/seoul-luggage-storage-delivery/">Luggage</a>
+    </p>
+    <p><strong>Disclosure:</strong> Links marked (Klook) or (KKday) are affiliate links (`rel="sponsored noopener noreferrer"`). They do not change any rules, rates, or calculator results. Primary sources: Korea Tourism Organization (VISITKOREA), Visit Seoul, Ministry of Government Legislation (Food Sanitation Act Enforcement Rules), CATCHTABLE, Baemin (2026 announcements), and Shuttle Delivery FAQ.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const FX = 1350;
+  const fmt = n => "₩" + Math.round(n).toLocaleString("en-US");
+  const fmtUsd = n => "≈ $" + (n / FX).toFixed(2);
+
+  function render(){
+    const scenario = $("scenario").value;
+    const bill = Math.max(1000, Number($("bill").value) || 50000);
+    const party = Math.max(1, Math.min(12, Number($("party").value) || 2));
+    const hotelsc = $("hotelsc").checked;
+    const has010 = $("has010").checked;
+    const hassms = $("hassms").checked;
+
+    const scAmt = hotelsc ? Math.round(bill * 0.10) : 0;
+    const total = bill + scAmt;
+    const vatInside = Math.round(bill / 11);
+    const perPerson = total / party;
+
+    $("m-tip").textContent = hotelsc ? "+10% Service" : "₩0 (0%)";
+    $("m-tipsub").textContent = hotelsc
+      ? `Service ${fmt(scAmt)} · Total ${fmt(total)} (still ₩0 tip)`
+      : `Total due: ${fmt(total)} (VAT ${fmt(vatInside)} inside)`;
+    $("m-split").textContent = fmt(perPerson);
+    $("m-usd").textContent = `${fmtUsd(perPerson)}/person (₩${FX}/$1)`;
+
+    let vLabel = "No Tipping Required";
+    let vTitle = "";
+    let vSub = "";
+    let bars = [];
+    let noteText = "";
+    let affItems = [];
+
+    if (scenario === "pay_bill") {
+      vTitle = hotelsc ? `Pay ${fmt(total)} (10% hotel service, ₩0 tip)` : `Pay ${fmt(total)} exact (₩0 tip)`;
+      vSub = hotelsc
+        ? `Hotel/upscale 10% service charge (${fmt(scAmt)}) + 10% VAT already in menu.`
+        : `10% VAT (${fmt(vatInside)}) is already inside the menu price by law.`;
+      bars = [
+        { name: "Menu subtotal (incl. 10% VAT)", val: fmt(bill), pct: Math.round((bill / total) * 100) },
+        { name: hotelsc ? "Hotel service charge (10%)" : "Expected tip", val: fmt(scAmt), pct: hotelsc ? 10 : 0 },
+        { name: `Each person (${party}p)`, val: fmt(perPerson), pct: Math.round((perPerson / total) * 100) }
+      ];
+      noteText = "Korea's Food Sanitation Act requires restaurants to display the final VAT-included price. Most restaurants prefer one payment at the counter; split with friends afterward.";
+      affItems = [
+        '<a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a> — handy prepaid card for splitting bills and paying at cafes/shops.',
+        '<a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL Card (KKday)</a> — data + prepaid card bundle.'
+      ];
+    } else if (scenario === "book_fine") {
+      vLabel = "Best Booking App";
+      vTitle = has010 ? "CatchTable (KR) or Naver Map" : "CATCHTABLE: Book Restaurants";
+      vSub = has010
+        ? "Your 010 number unlocks both Korean CatchTable and Naver Booking."
+        : "20 languages, email/Google login, foreign cards accepted (no 010 needed).";
+      bars = [
+        { name: "CATCHTABLE (Global App)", val: "Best · 100%", pct: 100 },
+        { name: "Naver Map (Passport verification)", val: "Backup · 80%", pct: 80 },
+        { name: "Hotel concierge phone call", val: "Fallback · 65%", pct: 65 }
+      ];
+      noteText = "Deposits on the global CatchTable app are generally non-refundable. Under Korea's Dec 2025 dispute guidelines, omakase/fine dining no-show penalties can reach 40% if disclosed.";
+      affItems = [
+        '<a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">SKT Unlimited eSIM + Free T-money (Klook)</a> — stay connected for booking alerts.',
+        '<a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass (Klook)</a> — includes a free 5-day eSIM + attraction entry.'
+      ];
+    } else if (scenario === "waitlist") {
+      vLabel = "Queue & Waitlist";
+      vTitle = "CATCHTABLE Remote Waitlist";
+      vSub = "Join queues from your hotel or cafe; track your number live in English.";
+      bars = [
+        { name: "CATCHTABLE Remote Waitlist", val: "Best · 100%", pct: 100 },
+        { name: "On-site kiosk / tablet at door", val: has010 ? "Easy (010)" : "Ask staff", pct: has010 ? 85 : 55 },
+        { name: "Naver Map Waitlist (Passport)", val: "Backup · 70%", pct: 70 }
+      ];
+      noteText = "Remote waitlists on CatchTable require no deposit. If a venue only has a Korean tablet outside (CatchTable KR / Tabling), ask staff to enter your party manually.";
+      affItems = [
+        '<a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL Card (KKday)</a> — live data to track your queue.',
+        '<a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a> — pay easily once seated.'
+      ];
+    } else if (scenario === "delivery_day") {
+      vLabel = "Daytime Delivery (10:00–22:00)";
+      vTitle = (has010 || hassms) ? "Baemin (Guest or Google Login)" : "Shuttle Delivery (Email Login)";
+      vSub = (has010 || hassms)
+        ? "English/JA/ZH screens, foreign cards & Apple Pay, largest restaurant list."
+        : "No SMS code needed for Shuttle; works with email + foreign card/PayPal.";
+      bars = [
+        { name: "Baemin (배달의민족)", val: (has010 || hassms) ? "Best · 100%" : "Needs SMS", pct: (has010 || hassms) ? 100 : 50 },
+        { name: "Shuttle Delivery (10:00–22:00)", val: "English · 85%", pct: 85 },
+        { name: "Coupang Eats", val: has010 ? "Good · 75%" : "Limited · 40%", pct: has010 ? 75 : 40 }
+      ];
+      noteText = "Baemin's guest checkout sends a one-time SMS to your overseas number—keep your home SIM active for incoming texts if you are on a data-only eSIM.";
+      affItems = [
+        '<a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">SKT Unlimited eSIM + Free T-money (Klook)</a> — reliable data for live delivery tracking.',
+        '<a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL Card (KKday)</a> — data eSIM + transit card.'
+      ];
+    } else if (scenario === "delivery_late") {
+      vLabel = "Late-Night Delivery (After 22:00)";
+      vTitle = (has010 || hassms) ? "Baemin (Only Major Option)" : "Convenience Store (GS25 / CU)";
+      vSub = (has010 || hassms)
+        ? "Shuttle closes at 22:00; Baemin delivers late night with overseas SMS OTP."
+        : "Shuttle closes at 22:00 and Baemin guest orders need an SMS-capable SIM.";
+      bars = [
+        { name: "Baemin (24h restaurants)", val: (has010 || hassms) ? "Best · 100%" : "Needs SMS", pct: (has010 || hassms) ? 100 : 45 },
+        { name: "24/7 GS25 / CU / 7-Eleven", val: "Always open · 80%", pct: 80 },
+        { name: "Shuttle Delivery", val: "Closed >22:00", pct: 15 }
+      ];
+      noteText = "Shuttle Delivery operates 10:00–22:00 daily. After 22:00, use Baemin (with overseas SMS OTP or Google account) or walk to any 24-hour GS25, CU, or 7-Eleven.";
+      affItems = [
+        '<a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a> — tap and pay at 24/7 convenience stores.',
+        '<a href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" rel="sponsored noopener noreferrer">SKT Unlimited eSIM + Free T-money (Klook)</a> — data for late-night delivery.'
+      ];
+    } else {
+      vLabel = "Solo Dining Guide";
+      vTitle = party === 1 ? "Watch for 2-Portion BBQ Minimums" : "Group BBQ Minimums Met";
+      vSub = party === 1
+        ? "Solo diners often must order 2 servings at BBQ spots, or pick 1-person stew/noodle shops."
+        : "With 2+ diners, all Korean BBQ restaurants welcome standard per-person orders.";
+      bars = [
+        { name: "Jjigae / Gukbap / Bibimbap / Noodles", val: "1-person OK · 100%", pct: 100 },
+        { name: "Solo K-BBQ (order 2 portions)", val: "Allowed · 70%", pct: 70 },
+        { name: "1-portion solo BBQ chains", val: "Select areas · 55%", pct: 55 }
+      ];
+      noteText = "If dining alone at a Korean BBQ restaurant, expect to pay for 2 servings (2인분) of meat. No tipping is needed, and banchan + water are free.";
+      affItems = [
+        '<a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a> — easy solo payment at kiosks and counters.',
+        '<a href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" rel="sponsored noopener noreferrer">Discover Seoul Pass (Klook)</a> — great for solo sightseeing + free 5-day eSIM.'
+      ];
+    }
+
+    $("v-label").textContent = vLabel;
+    $("v-title").textContent = vTitle;
+    $("v-sub").textContent = vSub;
+    $("bars").innerHTML = bars.map(b => `<div class="bar-row">
+      <div class="bar-top"><span>${b.name}</span><span>${b.val}</span></div>
+      <div class="track"><div class="fill" style="width:${Math.max(6, b.pct)}%"></div></div>
+    </div>`).join("");
+    $("note").textContent = noteText;
+    $("aff-list").innerHTML = affItems.map(li => `<li>${li}</li>`).join("");
+  }
+
+  document.querySelectorAll("#bill-q button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      $("bill").value = btn.dataset.val;
+      document.querySelectorAll("#bill-q button").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      render();
+    });
+  });
+
+  document.querySelectorAll("#party-q button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      $("party").value = btn.dataset.val;
+      document.querySelectorAll("#party-q button").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      render();
+    });
+  });
+
+  $("bill").addEventListener("input", () => {
+    const v = $("bill").value;
+    document.querySelectorAll("#bill-q button").forEach(b => b.setAttribute("aria-pressed", b.dataset.val === v ? "true" : "false"));
+    render();
+  });
+
+  $("party").addEventListener("input", () => {
+    const v = $("party").value;
+    document.querySelectorAll("#party-q button").forEach(b => b.setAttribute("aria-pressed", b.dataset.val === v ? "true" : "false"));
+    render();
+  });
+
+  ["scenario", "hotelsc", "has010", "hassms"].forEach(id => {
+    $(id).addEventListener("change", render);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

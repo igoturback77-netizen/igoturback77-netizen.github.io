@@ -26,6 +26,9 @@ Six static pages, no build step, no third-party requests.
   Calculator** (page 8): compares Seoul Metro T-Locker, staffed T-Luggage, Bounce, Incheon Airport
   T1 ZIMCARRY / T2 Hanjin storage and winter coat check, and same-day airport-hotel delivery fees
   and cut-off times.
+- `korea-dining-tipping-guide/index.html` — **Korea Dining, Tipping & Restaurant Booking Helper**
+  (page 9): 0% tipping and 10% VAT rules, CatchTable & Naver Map booking without a Korean 010
+  number, Baemin & Shuttle food delivery, K-BBQ solo dining rules, and KRW/USD bill splitting.
 
 ---
 
