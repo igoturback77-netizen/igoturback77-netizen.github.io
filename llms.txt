@@ -413,3 +413,17 @@ Eight labelled affiliate links, all `rel="sponsored noopener noreferrer"`: Klook
 - Klook AREX (1163): https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870
 - Klook N Seoul Tower Observatory (412): https://www.klook.com/activity/412-n-seoul-tower-seoul/?aid=147870
 - Klook Lotte World (251): https://www.klook.com/activity/251-lotte-world-seoul/?aid=147870
+
+## Tool 10 — Seoul Day Trips Comparison & Cost Calculator (2026)
+
+Canonical URL: https://igoturback77-netizen.github.io/seoul-day-trips-comparison/
+Last updated: 2026-12-22. Reference FX: ₩1,350 = US$1.
+
+Compares 2026 DIY public transit vs guided tour/direct shuttle estimates for five major day trips from Seoul:
+- **Suwon Hwaseong Fortress**: ~₩9,000 DIY RT (subway + bus + Haenggung Palace ₩2,000; wall is free; night opening ended Nov 1, 2026).
+- **Nami Island (Gapyeong)**: ~₩36,100 DIY RT (ITX-Cheongchun from Yongsan ₩6,900 OW + bus 10-4 ₩1,650 OW + island/ferry ₩19,000) vs ~₩50,000 shuttle + entry.
+- **DMZ (Paju Peace Tour)**: ~₩17,200 DIY RT with monorail (official shuttle ₩12,200 / walking ₩9,200 + transit; optional Peace Gondola ₩12,000) vs ~₩60,000 guided tour. Panmunjom/JSA remains closed to foreign tourists as of Dec 2026; original passport required; closed Mon & weekday public holidays (incl. Dec 25, Jan 1).
+- **Everland (Yongin)**: gate price raised +₩3,000 on Oct 6, 2026 (Dec–Feb ₩55,000, high ₩65,000, peak ₩71,000) + express bus 5002 RT (~₩7,000). Foreigner-only online passes typically cheaper (~₩44,200 in Dec).
+- **Jeonju Hanok Village**: ~₩67,000 DIY RT by KTX (Yongsan–Jeonju ₩31,900 OW + local bus) or ~₩36,000 RT by express bus (₩16,400 OW); Hanok Village entry is free.
+
+Verified affiliate links (`rel="sponsored noopener noreferrer"`): Klook `?aid=147870` (2847 KORAIL PASS, 3819 Discover Seoul Pass, 74292 SKT eSIM + T-money) and KKday `?cid=28807` (121499 CHECK iN SEOUL + eSIM).

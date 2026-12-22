@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seoul Day Trips Comparison &amp; Cost Calculator (2026): DMZ, Nami Island, Suwon, Everland &amp; Jeonju</title>
+<meta name="description" content="Free 2026 Seoul day trip cost calculator comparing DIY public transit vs guided tours for the DMZ (Paju), Nami Island, Suwon Hwaseong Fortress, Everland, and Jeonju Hanok Village in KRW and USD.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/seoul-day-trips-comparison/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Travel Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seoul Day Trips Comparison &amp; Cost Calculator (2026)">
+<meta property="og:description" content="Compare DIY transit vs tours for DMZ (JSA status), Nami Island, Suwon Hwaseong, Everland (2026 prices), and Jeonju Hanok Village.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/seoul-day-trips-comparison/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1.15fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:14px}
+  .field > label{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  .check{display:flex; gap:8px; align-items:flex-start; font-size:.88rem; margin:8px 0; cursor:pointer}
+  .check input{margin-top:4px}
+  .result{padding:18px 20px 22px; background:var(--brand-soft); border-left:1px solid var(--line)}
+  @media (max-width:700px){ .result{border-left:none; border-top:1px solid var(--line)} }
+  .eyebrow{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--brand)}
+  .pick{font-size:1.35rem; font-weight:750; line-height:1.25; margin:4px 0}
+  .bigprice{font-size:1.65rem; font-weight:800; font-variant-numeric:tabular-nums; margin:2px 0 4px}
+  .meta{font-size:.9rem; color:var(--muted); margin:0 0 12px}
+  .trip-list{display:flex; flex-direction:column; gap:8px; margin-top:10px}
+  .trip-row{
+    background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 13px;
+    display:flex; justify-content:space-between; align-items:center; gap:10px
+  }
+  .trip-row.best{border-color:var(--pass); box-shadow:0 0 0 1px var(--pass)}
+  .trip-name{font-weight:700; font-size:.95rem}
+  .trip-sub{font-size:.8rem; color:var(--muted)}
+  .trip-cost{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .trip-cost strong{display:block; font-size:1rem}
+  .trip-cost span{font-size:.78rem; color:var(--muted)}
+  .badge{display:inline-block; font-size:.7rem; font-weight:700; padding:2px 7px; border-radius:999px; margin-left:6px; vertical-align:middle}
+  .b-pass{background:var(--pass-soft); color:var(--pass)}
+  .b-warn{background:var(--warn-soft); color:var(--warn)}
+  .note{background:var(--warn-soft); border:1px solid var(--line); border-left:4px solid var(--warn); border-radius:10px; padding:12px 14px; font-size:.88rem; margin-top:12px}
+  .table-wrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  table{width:100%; border-collapse:collapse; font-size:.9rem; min-width:620px}
+  th, td{padding:11px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top}
+  th{font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--cash-soft)}
+  tr:last-child td{border-bottom:none}
+  .num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow)}
+  .card h3{margin:0 0 6px; font-size:1.02rem}
+  .card p{font-size:.88rem; color:var(--muted); margin:0 0 10px}
+  .btn{display:inline-block; text-decoration:none; font-size:.84rem; font-weight:650; padding:7px 12px; border-radius:9px; background:var(--brand); color:#fff}
+  .aff-note{font-size:.78rem; color:var(--muted); margin-top:8px}
+  details{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 15px; margin-bottom:8px}
+  summary{font-weight:650; cursor:pointer; font-size:.95rem}
+  details p{margin:8px 0 0; font-size:.9rem; color:var(--muted)}
+  footer{border-top:1px solid var(--line); padding:22px 0 40px; font-size:.84rem; color:var(--muted)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Seoul Day Trips Comparison & Cost Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/seoul-day-trips-comparison/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "description": "Compare 2026 DIY public transit vs guided tour costs for Seoul day trips: DMZ (Paju), Nami Island, Suwon Hwaseong Fortress, Everland, and Jeonju Hanok Village."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the JSA (Panmunjom) open to foreign tourists in December 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Civilian and foreign tourist visits to Panmunjom (JSA) have been suspended since July 18, 2023. As of December 2026, only the Paju DMZ Peace Tour (Imjingak, Third Infiltration Tunnel, Dora Observatory, Unification Village) is open to foreign visitors."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cheapest day trip from Seoul in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Suwon Hwaseong Fortress is the cheapest major day trip from Seoul: about ₩8,600–₩9,000 (~US$6.50) per adult round trip, including Line 1 subway, local bus, and Hwaseong Haenggung Palace admission (₩2,000). The fortress wall itself is free year-round."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much is the Nami Island ticket and ITX train in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Nami Island adult admission including round-trip regular ferry is ₩19,000. The ITX-Cheongchun reserved-seat train to Gapyeong costs ₩6,900 one way from Yongsan (or ₩5,700 from Cheongnyangni), and local bus 10-4 from Gapyeong Station to the wharf costs ₩1,650."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much are Everland tickets in December 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Following Everland's October 6, 2026 price hike (+₩3,000 per tier), adult gate tickets cost ₩55,000 in regular/winter months (Dec–Feb), ₩65,000 in high season (Jun, Sep, Nov), and ₩71,000 in peak season (Apr, May, Oct). Foreigner-only online passes typically sell for ~₩38,000–₩44,200 depending on the month."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot"></span>
+      <span>Seoul Travel Tools</span>
+      <nav class="topnav" aria-label="Tools">
+        <a class="toplink" href="/">Transit Cards</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs Bus</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Seoul Pass</a>
+        <a class="toplink" href="/korea-travel-budget-calculator/">Trip Budget</a>
+        <a class="toplink" href="/korea-dining-tipping-guide/">Dining &amp; Tips</a>
+      </nav>
+    </div>
+    <h1>Seoul Day Trips Comparison &amp; Cost Calculator (2026)</h1>
+    <p class="sub">DMZ (Paju) · Nami Island · Suwon Hwaseong Fortress · Everland · Jeonju Hanok Village — DIY public transit vs direct shuttle/guided tour.</p>
+    <p class="stamp"><strong>Last verified:</strong> December 22, 2026 · Reference FX: ₩1,350 = US$1</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="answer">
+    <h2>Quick Answer</h2>
+    <p><strong>Best budget day trip:</strong> <strong>Suwon Hwaseong Fortress</strong> — roughly <strong>₩9,000 (~US$6.70)</strong> round trip including subway, local bus, and palace entry (₩2,000; wall is free).</p>
+    <p><strong>Best DIY vs Tour value:</strong> <strong>Nami Island</strong> saves ~₩10,000+ per person by taking the ITX-Cheongchun train (₩36,100 DIY vs ~₩50,000 shuttle + entry). By contrast, a <strong>DMZ guided tour</strong> (~₩60,000) often beats the hassle of transferring to Imjingak with a Paju shuttle that sells out early and has no English guide.</p>
+    <p><strong>2026 status alert:</strong> <strong>Panmunjom / JSA remains closed</strong> to foreign tourists (checked Dec 2026), and <strong>Everland raised gate tickets by ₩3,000</strong> on October 6, 2026 (up to ₩71,000 in peak months).</p>
+  </section>
+
+  <section class="calc" aria-label="Day trip cost calculator">
+    <div class="calc-head">
+      <h2>2026 Day Trip Cost Calculator</h2>
+      <p>Pick your group size and preferences to see exact per-person and total costs in KRW and USD.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="trip">Destination</label>
+          <select id="trip">
+            <option value="all">Compare all 5 day trips</option>
+            <option value="suwon">Suwon Hwaseong Fortress (history · easiest)</option>
+            <option value="nami">Nami Island / Gapyeong (nature · K-drama)</option>
+            <option value="dmz">DMZ Paju Peace Tour (history · passport req.)</option>
+            <option value="everland">Everland Theme Park (rides · family)</option>
+            <option value="jeonju">Jeonju Hanok Village (food · KTX day trip)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="people">Number of adults (1–8)</label>
+          <input id="people" type="number" min="1" max="8" value="2">
+        </div>
+
+        <div class="field">
+          <label for="mode">Travel style</label>
+          <select id="mode">
+            <option value="diy">DIY public transit + official ticket</option>
+            <option value="tour">Guided tour / direct shuttle estimate</option>
+          </select>
+          <span class="hint">Guided/shuttle estimates reflect typical Dec 2026 platform prices, not an official tariff.</span>
+        </div>
+
+        <div class="field">
+          <label for="season">Everland visit season (2026 gate tier)</label>
+          <select id="season">
+            <option value="55000">Winter / Regular (Dec–Feb) — ₩55,000 gate</option>
+            <option value="65000">High (Jun, Sep, Nov) — ₩65,000 gate</option>
+            <option value="71000">Peak (Apr, May, Oct) — ₩71,000 gate</option>
+          </select>
+        </div>
+
+        <label class="check"><input id="dmzMono" type="checkbox" checked> DMZ: include 3rd Tunnel monorail (+₩3,000 vs walking)</label>
+        <label class="check"><input id="dmzGondola" type="checkbox"> DMZ: add Imjingak Peace Gondola (+₩12,000)</label>
+        <label class="check"><input id="namiItx" type="checkbox" checked> Nami: take ITX-Cheongchun from Yongsan (off = cheaper subway)</label>
+        <label class="check"><input id="jeonjuKtx" type="checkbox" checked> Jeonju: take KTX round trip (off = Express Bus)</label>
+      </div>
+
+      <div class="result" id="result" aria-live="polite">
+        <div class="eyebrow">Calculated estimate</div>
+        <div class="pick" id="pickTitle">—</div>
+        <div class="bigprice" id="pickPrice">—</div>
+        <p class="meta" id="pickMeta">—</p>
+        <div class="trip-list" id="tripList"></div>
+        <div class="note" id="tripNote" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2026 Comparison Table (per adult, DIY round trip)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Destination</th>
+            <th>One-way time</th>
+            <th class="num">DIY total</th>
+            <th class="num">Tour / Shuttle est.</th>
+            <th>Key 2026 note</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Suwon Hwaseong Fortress</strong></td>
+            <td>55–65 min</td>
+            <td class="num">~₩9,000</td>
+            <td class="num">~₩55,000</td>
+            <td>Fortress wall free all year; Haenggung Palace ₩2,000 (09:00–18:00 winter).</td>
+          </tr>
+          <tr>
+            <td><strong>Nami Island (Gapyeong)</strong></td>
+            <td>60–80 min</td>
+            <td class="num">~₩36,100</td>
+            <td class="num">~₩50,000</td>
+            <td>Ticket ₩19,000 incl. RT ferry. ITX ₩6,900 one way from Yongsan; bus 10-4 ₩1,650.</td>
+          </tr>
+          <tr>
+            <td><strong>DMZ (Paju Peace Tour)</strong></td>
+            <td>70–90 min</td>
+            <td class="num">~₩17,200</td>
+            <td class="num">~₩60,000</td>
+            <td><strong>JSA closed.</strong> Original passport req. Closed Mon &amp; weekday holidays (incl. Dec 25, Jan 1).</td>
+          </tr>
+          <tr>
+            <td><strong>Everland (Yongin)</strong></td>
+            <td>60–80 min</td>
+            <td class="num">~₩62,000*</td>
+            <td class="num">~₩58,000–75,000</td>
+            <td>Gate price raised Oct 6, 2026: ₩55k–₩71k. Foreigner online pass is cheaper (~₩44k in Dec).</td>
+          </tr>
+          <tr>
+            <td><strong>Jeonju Hanok Village</strong></td>
+            <td>1 h 45 m (KTX)</td>
+            <td class="num">~₩67,000</td>
+            <td class="num">~₩100,000+</td>
+            <td>Hanok Village entry is free. KTX Yongsan–Jeonju ₩31,900 OW (bus ₩16,400–23,900 OW).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note">*Everland DIY assumes December 2026 gate ticket (₩55,000) + round-trip express bus 5002 from Gangnam (~₩7,000). Buying a foreigner-only online ticket lowers the cost significantly.</p>
+  </section>
+
+  <section>
+    <h2>2026 Gotchas That Catch Travelers Out</h2>
+    <ul>
+      <li><strong>DMZ / Panmunjom (JSA):</strong> Civilian visits to the blue conference buildings have been suspended since July 18, 2023. Listings saying "JSA Museum" or "JSA Photo Zone" are exhibition stops near Imjingak, not Panmunjom itself.</li>
+      <li><strong>Original passport only:</strong> On the Paju DMZ Peace Tour, phone photos or passport copies are refused at the checkpoint.</li>
+      <li><strong>Nami Island direct shuttle:</strong> Ktourstory's daily shuttle (~₩31,000 round trip from Hongdae/Myeongdong/DDP) does <em>not</em> include the ₩19,000 island admission ticket.</li>
+      <li><strong>Suwon night opening ended:</strong> Hwaseong Haenggung Palace's 2026 night opening ran May 1–November 1, 2026. Since November 2, it closes at 18:00 (the fortress wall stays open after dark).</li>
+      <li><strong>Everland peak months:</strong> Gate prices shifted upward by ₩3,000 on October 6, 2026 — always check whether your visit month is Regular (₩55,000), High (₩65,000), or Peak (₩71,000).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Useful Booking &amp; Prep Links</h2>
+    <p class="aff-note">Disclosure: Some links below are affiliate links (Klook <code>aid=147870</code>, KKday <code>cid=28807</code>). We may earn a commission at no extra cost to you. All calculator numbers come strictly from official fares and schedules.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>KORAIL PASS (KTX)</h3>
+        <p>Best if combining Jeonju with Busan or Gyeongju inside a 10-day trip window.</p>
+        <a class="btn" href="https://www.klook.com/activity/2847-korea-rail-pass-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Check on Klook</a>
+      </div>
+      <div class="card">
+        <h3>Discover Seoul Pass</h3>
+        <p>2026 Pick 3 Theme Park (₩70,000) covers Everland or Lotte World plus 2 Seoul picks.</p>
+        <a class="btn" href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Check on Klook</a>
+      </div>
+      <div class="card">
+        <h3>Korea eSIM (SKT + T-money)</h3>
+        <p>Data for Naver Map &amp; KakaoBus outside Seoul, plus a free T-money transit card.</p>
+        <a class="btn" href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Check on Klook</a>
+      </div>
+      <div class="card">
+        <h3>CHECK iN SEOUL + eSIM</h3>
+        <p>Transit card + data eSIM bundle picked up at Incheon Airport T1/T2 kiosks.</p>
+        <a class="btn" href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">Check on KKday</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+    <details>
+      <summary>Should I book a DMZ tour or go DIY?</summary>
+      <p>If you want English commentary, hotel/station pickup, and guaranteed Peace Tour seats, a half-day guided tour (~₩50,000–₩80,000) is far simpler. Going DIY (~₩17,200 with monorail) requires taking the train/bus to Imjingak, buying tickets on site (09:00–14:30, sells out early on weekends), and riding an unguided Paju City shuttle.</p>
+    </details>
+    <details>
+      <summary>Can I use a Climate Card to visit Suwon, Nami Island, or Everland?</summary>
+      <p>No. The Seoul Climate Card short-term pass only covers Seoul subway stations inside Seoul and Seoul-licensed city buses. You need T-money, eZL/CHECK iN SEOUL, Rail+/NAMANE, or a separate ITX/KTX ticket for trips outside Seoul.</p>
+    </details>
+    <details>
+      <summary>Which day trip is easiest with kids?</summary>
+      <p>Everland for rides and safaris, or Nami Island for flat stroller-friendly walks and ferry rides. Both have predictable indoor/outdoor options. Suwon is great if you only have a half day and want to return to Seoul easily by subway.</p>
+    </details>
+    <details>
+      <summary>Is a Jeonju day trip worth it by KTX?</summary>
+      <p>Yes if you leave early (around 07:30–08:30 from Yongsan). The KTX takes about 1 h 45 m each way, giving you 6–7 hours in the Hanok Village for bibimbap, hanbok photos, and traditional cafes.</p>
+    </details>
+    <details>
+      <summary>Are ITX-Cheongchun tickets covered by T-money?</summary>
+      <p>No. ITX-Cheongchun is a reserved-seat Korail train. Book a ticket via the Korail+ app, letskorail.com, or station counters. Only the slower Gyeongchun Line commuter subway accepts T-money tap-in.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Part of <a href="/">Seoul Travel Tools (2026)</a> — free, static calculators for South Korea travelers. More tools:
+    <a href="/incheon-airport-late-night-transport/">Incheon Night Transport</a> ·
+    <a href="/korea-tax-refund-calculator/">Tax Refund</a> ·
+    <a href="/ktx-vs-bus-korea/">KTX vs Bus</a> ·
+    <a href="/korea-esim-comparison/">eSIM Comparison</a> ·
+    <a href="/seoul-attraction-pass-calculator/">Seoul Pass</a> ·
+    <a href="/korea-travel-budget-calculator/">Trip Budget</a> ·
+    <a href="/seoul-luggage-storage-delivery/">Luggage &amp; Delivery</a> ·
+    <a href="/korea-dining-tipping-guide/">Dining &amp; Tips</a>.
+  </p>
+</footer>
+
+<script>
+(function(){
+  const FX = 1350;
+  const $ = id => document.getElementById(id);
+  const krw = n => "₩" + Math.round(n).toLocaleString("en-US");
+  const usd = n => "$" + (n / FX).toFixed(2);
+
+  function compute(){
+    const people = Math.min(8, Math.max(1, parseInt($("people").value, 10) || 1));
+    const mode = $("mode").value;
+    const target = $("trip").value;
+    const everlandGate = parseInt($("season").value, 10);
+    const dmzMono = $("dmzMono").checked;
+    const dmzGondola = $("dmzGondola").checked;
+    const namiItx = $("namiItx").checked;
+    const jeonjuKtx = $("jeonjuKtx").checked;
+
+    const dmzTicket = (dmzMono ? 12200 : 9200) + (dmzGondola ? 12000 : 0);
+    const namiTransit = namiItx ? (6900 * 2 + 1650 * 2) : (2450 * 2 + 1650 * 2);
+    const jeonjuTransit = jeonjuKtx ? (31900 * 2 + 3200) : (16400 * 2 + 3200);
+
+    const trips = [
+      {
+        id: "suwon",
+        name: "Suwon Hwaseong Fortress",
+        time: "55–65 min OW",
+        diy: 7000 + 2000,
+        tour: 55000,
+        note: "Line 1 subway + local bus (~₩7,000 RT) + Haenggung Palace (₩2,000). Wall is free."
+      },
+      {
+        id: "nami",
+        name: "Nami Island (Gapyeong)",
+        time: namiItx ? "65–80 min OW" : "80–95 min OW",
+        diy: namiTransit + 19000,
+        tour: 31000 + 19000,
+        note: (namiItx ? "ITX Yongsan RT + bus 10-4" : "Gyeongchun subway RT + bus 10-4") + " + entry/ferry (₩19,000). Shuttle est. excludes entry."
+      },
+      {
+        id: "dmz",
+        name: "DMZ Paju Peace Tour",
+        time: "70–90 min OW",
+        diy: 5000 + dmzTicket,
+        tour: 60000 + (dmzGondola ? 12000 : 0),
+        note: "JSA closed. Original passport required. Closed Mon & weekday public holidays."
+      },
+      {
+        id: "everland",
+        name: "Everland Theme Park",
+        time: "60–80 min OW",
+        diy: 7000 + everlandGate,
+        tour: 58000,
+        note: `Express bus 5002 RT (~₩7,000) + ${everlandGate.toLocaleString()} gate tier. Foreigner online pass + shuttle often cheaper.`
+      },
+      {
+        id: "jeonju",
+        name: "Jeonju Hanok Village",
+        time: jeonjuKtx ? "1 h 45 m OW (KTX)" : "2 h 40 m OW (Bus)",
+        diy: jeonjuTransit,
+        tour: 100000,
+        note: (jeonjuKtx ? "KTX Yongsan RT + local bus" : "Express bus Central City RT + local bus") + ". Hanok Village entry is free."
+      }
+    ];
+
+    const shown = target === "all" ? trips : trips.filter(t => t.id === target);
+    const val = t => mode === "diy" ? t.diy : t.tour;
+    const sorted = [...shown].sort((a,b) => val(a) - val(b));
+    const best = sorted[0];
+
+    $("pickTitle").textContent = target === "all"
+      ? `Cheapest: ${best.name}`
+      : best.name;
+    $("pickPrice").textContent = `${krw(val(best) * people)} (${usd(val(best) * people)})`;
+    $("pickMeta").textContent = `${krw(val(best))} / adult · ${people} ${people === 1 ? "adult" : "adults"} · ${mode === "diy" ? "DIY public transit" : "Tour / shuttle est."}`;
+
+    const list = $("tripList");
+    list.innerHTML = "";
+    sorted.forEach((t, idx) => {
+      const p = val(t);
+      const row = document.createElement("div");
+      row.className = "trip-row" + (idx === 0 && target === "all" ? " best" : "");
+      const badge = idx === 0 && target === "all"
+        ? `<span class="badge b-pass">Lowest</span>`
+        : (t.id === "dmz" ? `<span class="badge b-warn">JSA Closed</span>` : "");
+      row.innerHTML = `
+        <div>
+          <div class="trip-name">${t.name}${badge}</div>
+          <div class="trip-sub">${t.time} · ${t.note}</div>
+        </div>
+        <div class="trip-cost">
+          <strong>${krw(p * people)}</strong>
+          <span>${krw(p)}/ea · ${usd(p * people)}</span>
+        </div>`;
+      list.appendChild(row);
+    });
+
+    const noteEl = $("tripNote");
+    if (target === "dmz") {
+      noteEl.hidden = false;
+      noteEl.textContent = "Note: Panmunjom (JSA) remains closed to foreign tourists as of Dec 2026. Bring your original passport; photocopies and phone images are refused.";
+    } else if (target === "everland") {
+      noteEl.hidden = false;
+      noteEl.textContent = "Tip: Foreign visitors can usually save 20–35% vs the gate price by booking a foreigner-only ticket online (e.g. ~₩38,000–₩44,200 in winter).";
+    } else {
+      noteEl.hidden = true;
+    }
+  }
+
+  ["trip","people","mode","season","dmzMono","dmzGondola","namiItx","jeonjuKtx"].forEach(id => {
+    $(id).addEventListener("input", compute);
+    $(id).addEventListener("change", compute);
+  });
+  compute();
+})();
+</script>
+</body>
+</html>

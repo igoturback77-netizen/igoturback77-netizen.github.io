@@ -29,6 +29,10 @@ Six static pages, no build step, no third-party requests.
 - `korea-dining-tipping-guide/index.html` — **Korea Dining, Tipping & Restaurant Booking Helper**
   (page 9): 0% tipping and 10% VAT rules, CatchTable & Naver Map booking without a Korean 010
   number, Baemin & Shuttle food delivery, K-BBQ solo dining rules, and KRW/USD bill splitting.
+- `seoul-day-trips-comparison/index.html` — **Seoul Day Trips Comparison & Cost Calculator**
+  (page 10): 2026 DIY public transit vs guided tour/shuttle cost comparison for DMZ (Paju, JSA
+  status), Nami Island, Suwon Hwaseong Fortress, Everland (Oct 2026 gate pricing), and Jeonju
+  Hanok Village (KTX vs express bus).
 
 ---
 
