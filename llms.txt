@@ -96,6 +96,8 @@ Booking through them may earn the site a small commission at no extra cost to th
 - [Korea Travel Budget Calculator (2026)](https://igoturback77-netizen.github.io/korea-travel-budget-calculator/): daily and total trip cost estimator for Seoul (and Busan / Gyeongju side trips) in KRW and USD, using Yanolja/ONDA 2026 Seoul hotel averages, Korea Consumer Agency Oct 2026 meal prices, Climate Card / T-money transit, AREX airport transfer, KTX fares and eSIM rates.
 - [Seoul Luggage Storage & Airport Delivery Calculator (2026)](https://igoturback77-netizen.github.io/seoul-luggage-storage-delivery/): compares Seoul Metro T-Locker unmanned lockers (₩2,200+), T-Luggage staffed counters (₩3,000+), Bounce (₩5,200–₩6,200/day), Incheon Airport T1 ZIMCARRY / T2 Hanjin storage and winter coat check, and same-day airport-hotel delivery cut-off times and fees.
 - [Korea Dining, Tipping & Restaurant Booking Helper (2026)](https://igoturback77-netizen.github.io/korea-dining-tipping-guide/): explains Korea's no-tipping law and 10% VAT-included menu pricing (plus the 10% hotel service charge exception), how to book or join waitlists without a Korean 010 number (CATCHTABLE Global, Naver Map passport verification), how to order food delivery (Baemin overseas SMS guest checkout & English UI, Shuttle Delivery 10:00–22:00), K-BBQ 2-portion rules, and KRW/USD bill splitting.
+- [Seoul Day Trips Comparison & Cost Calculator (2026)](https://igoturback77-netizen.github.io/seoul-day-trips-comparison/): 2026 DIY public transit vs guided tour/shuttle cost comparison for Suwon Hwaseong Fortress, Nami Island, DMZ (Paju, JSA closed), Everland and Jeonju Hanok Village. See the Tool 10 section at the end.
+- [Korea Weather, Packing & Power Plug Guide by Month (2026)](https://igoturback77-netizen.github.io/korea-weather-packing-plug-guide/): Seoul monthly highs, lows and rain (KMA 1991–2020 normals), monsoon, typhoon, cherry blossom, autumn foliage and yellow/fine dust timing, an interactive month-by-month packing checklist, and a 220V Type C/F plug and voltage converter checker. See the Tool 11 section at the end.
 - [Sitemap](https://igoturback77-netizen.github.io/sitemap.xml)
 - [llms.txt](https://igoturback77-netizen.github.io/llms.txt)
 
@@ -427,3 +429,21 @@ Compares 2026 DIY public transit vs guided tour/direct shuttle estimates for fiv
 - **Jeonju Hanok Village**: ~₩67,000 DIY RT by KTX (Yongsan–Jeonju ₩31,900 OW + local bus) or ~₩36,000 RT by express bus (₩16,400 OW); Hanok Village entry is free.
 
 Verified affiliate links (`rel="sponsored noopener noreferrer"`): Klook `?aid=147870` (2847 KORAIL PASS, 3819 Discover Seoul Pass, 74292 SKT eSIM + T-money) and KKday `?cid=28807` (121499 CHECK iN SEOUL + eSIM).
+
+## Tool 11 — Korea Weather, Packing & Power Plug Guide by Month (2026)
+
+Canonical URL: https://igoturback77-netizen.github.io/korea-weather-packing-plug-guide/
+Last updated: 2026-12-23.
+
+Seoul weather, packing and electricity answers by month (KMA 1991–2020 climate normals, Seoul station 108):
+- **Temperatures (°C / °F high / low):** Jan 2.1 / -5.5 · Feb 5.1 / -3.2 · Mar 11.0 / 1.9 · Apr 17.9 / 8.0 · May 23.6 / 13.5 · Jun 27.6 / 18.7 · Jul 29.0 / 22.3 · Aug 30.0 / 22.9 · Sep 26.2 / 17.7 · Oct 20.2 / 10.6 · Nov 11.9 / 3.5 · Dec 4.2 / -3.4. Annual mean 12.8°C; annual rain 1,417.9 mm (June–August 892.1 mm, ~63%).
+- **Rain & monsoon:** July is wettest (414.4 mm, ~13 days with 1 mm+ rain; humidity 76%). The central-region monsoon (jangma) normally runs about June 25 – July 26 (KMA average, 31.5 days). Typhoons are possible June–October, most severe August–September; about 3 typhoons affect Korea in an average year.
+- **Seasons:** cherry blossom KMA normal first bloom April 8 (recent years: Mar 29 in 2026, Apr 4 in 2025, Apr 1 in 2024; forsythia/azalea normal Mar 28); autumn foliage peaks late Oct–early-to-mid Nov (Bukhansan normal peak Oct 28; Seoul ginkgo normal Nov 3, maple Nov 8); first frost Oct 28, first snow Nov 20 (normals).
+- **Fine dust / yellow dust:** yellow dust falls almost entirely in March–May at Seoul station; Seoul PM2.5 is highest Dec–Mar (March avg 27.0 µg/m³, ~9 "bad" days 36+) and lowest Jul–Oct (September 9.4 µg/m³); seasonal management period December–March.
+- **Electricity:** South Korea is 220V at 60Hz, Type C/F sockets (two round pins; Type F 4.8 mm, 19 mm apart, side grounding clips; Type C 4.0 mm). Dual-voltage chargers (INPUT 100–240V ~ 50/60Hz) need a plug adapter only. Single-voltage 100–120V hair dryers and curling irons (US, Canada, Japan, Taiwan) need a heavy step-down converter — leave them home and use the hotel hair dryer. 230V devices from Europe/UK/Australia/Hong Kong/China match voltage; 50Hz motors run about 20% faster on 60Hz. Adapters: hotel front desks (KTO), Incheon Airport Travelmate (T2, 3F landside, opposite counter F, 06:00–22:00) and 24h CU/GS25 convenience stores (~₩15,000–25,000); no Daiso inside Incheon Airport; city Daiso travel USB multi-adapter ₩5,000. Beware ₩1,000 "dwaejiko" (돼지코) reverse adapters.
+
+Interactive tools: a 12-month packing planner (month, trip length 1–30 days, °C/°F toggle, cold/rain/air-quality sensitivities; checkable packing list saved in localStorage) and a home-country × device plug & voltage compatibility checker. FAQPage JSON-LD has 10 questions.
+
+Verified affiliate links (`rel="sponsored noopener noreferrer"`): Klook `?aid=147870` (74292 SKT eSIM + T-money, 86208 WOWPASS, 1163 AREX Express, 3819 Discover Seoul Pass) and KKday `?cid=28807` (121499 CHECK iN SEOUL + eSIM).
+
+Primary sources: KMA Open MET Data Portal climate normals 1991–2020 (Seoul station 108); KMA Weather Nuri (regional climate, monsoon/typhoon statistics, yellow dust days, autumn foliage normals); VISITKOREA Electricity & Communications and Climate & Seasons; Visit Seoul; Seoul Metropolitan Government air quality statistics (PM2.5 monthly means); Incheon Airport store directory; Daiso Mall.

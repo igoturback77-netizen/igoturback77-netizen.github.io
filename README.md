@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Six static pages, no build step, no third-party requests.
+Eleven static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -33,6 +33,10 @@ Six static pages, no build step, no third-party requests.
   (page 10): 2026 DIY public transit vs guided tour/shuttle cost comparison for DMZ (Paju, JSA
   status), Nami Island, Suwon Hwaseong Fortress, Everland (Oct 2026 gate pricing), and Jeonju
   Hanok Village (KTX vs express bus).
+- `korea-weather-packing-plug-guide/index.html` — **Korea Weather, Packing & Power Plug Guide by
+  Month (2026)** (page 11): Seoul monthly highs, lows, rain and PM2.5 (KMA 1991–2020 normals),
+  monsoon, typhoon, cherry blossom, autumn foliage and yellow/fine-dust timing, an interactive
+  packing planner and checklist, and a 220V Type C/F plug & voltage converter checker.
 
 ---
 
@@ -49,7 +53,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — six URLs, the root and the five tool pages.
+- `sitemap.xml` — eleven URLs, the root and the ten tool pages.
 
 ## Affiliate links
 
@@ -370,3 +374,35 @@ from the seller's product page or the carrier's official roaming page; none depe
   (SKT eSIM + T-money); KKday `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL). 412 and 251 were newly
   verified on 18 December 2026: both opened with `?aid=147870` and redirected to URLs carrying
   `utm_campaign=147870`.
+
+---
+
+# Page 11 — Korea Weather, Packing & Power Plug Guide by Month (2026)
+
+`korea-weather-packing-plug-guide/index.html` — **what is Seoul's weather in my month, what do I
+pack, and do I need a plug adapter or a voltage converter in Korea?** (Deployed 23 December 2026,
+linked from the site index, page 10, `sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Month & Traveler Packing Planner): travel month Jan–Dec, trip length 1–30
+  days, °C/°F toggle, and cold-sensitive / rain-ready / air-quality-sensitive checkboxes.
+- Outputs: average high/low/mean (both units), rain and rainy-day counts, PM2.5 and “bad” days,
+  what's on that month, rain and fine-dust notes, a checkable packing list in five sections
+  (Clothing, Weather Gear, Health/PM2.5, Electronics/Plug Adapter, Essentials) with ticks kept in
+  `localStorage` (`korea-weather-packing-checks-v1`), and a packing counter with reset.
+- Inputs (widget 2 — Power Plug & Voltage Checker): home country/region (US/Canada 120V A/B, UK/SG/HK
+  230V G, EU 230V C/E/F, Japan 100V A/B, Australia/NZ 230V I, China 220V A/I/C, Taiwan 110V A/B,
+  other) and device (phone/laptop charger, hair dryer or curling iron, shaver/toothbrush charger,
+  other appliance), plus a dual-voltage (100–240V) tick box.
+- Outputs: verdict (no adapter / adapter only / leave it home / step-down converter needed), plug
+  type, adapter and converter guidance, and safety/frequency notes.
+- Data: KMA 1991–2020 climate normals, Seoul station 108 (monthly high/low/mean, rain, humidity);
+  KMA Weather Nuri (monsoon normal June 25–July 26, 31.5 days; ~3 typhoons a year; yellow dust days;
+  first frost Oct 28 / first snow Nov 20); KMA/Korea Policy Briefing foliage normals (Bukhansan Oct
+  28; Seoul ginkgo Nov 3, maple Nov 8) and the 29 March 2026 Seoul cherry blossom release; VISITKOREA
+  Electricity & Communications (220V 60Hz, two round holes, where to buy adapters) and Climate &
+  Seasons; Seoul city air-quality monthly PM2.5 (2021–2025 averages, via Seoul Window compilation);
+  Incheon Airport store directory (no Daiso inside; Travelmate T2 3F, 24h CU/GS25); Daiso Mall
+  ₩5,000 travel USB multi-adapter; Electrical Safety First (Type F 4.8 mm pins).
+- Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 74292 (SKT eSIM +
+  T-money), 86208 (WOWPASS), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday `?cid=28807` —
+  121499 (eSIM + CHECK iN SEOUL).
