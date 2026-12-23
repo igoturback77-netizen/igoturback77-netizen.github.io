@@ -937,7 +937,13 @@
     notesHtml += '<div class="notebox"><strong>What is on in ' + m.name + '</strong>' + m.highlight + '</div>';
     notesHtml += '<div class="notebox"><strong>Rain</strong>' + m.rainNote + (rain ? ' <b>Rain-ready tip:</b> add a sturdy windproof umbrella or poncho, a dry bag for electronics, and water-resistant shoes.' : '') + '</div>';
     notesHtml += '<div class="notebox' + ((m.pm >= 20 || air) ? ' warn' : '') + '"><strong>Fine dust &amp; yellow dust</strong>' + m.dustNote + (air ? ' <b>Air-quality tip:</b> pack KF94 masks (one per day), saline nasal spray or eye drops, and check the AirKorea app each morning; keep an indoor plan B for bad-dust days.' : '') + '</div>';
-    if (cold) notesHtml += '<div class="notebox"><strong>Cold-sensitive tip</strong>' + (m.hi <= 12 ? ' Add an extra thermal layer or down vest, insulated gloves and hand warmers — Seoul nights fall near or below freezing in this month.' : ' Even in warm months, air-conditioned buses, cafés and malls can feel chilly — bring a light cardigan or scarf.') + '</div>';
+    if (cold) {
+      var coldTip;
+      if (m.hi < 6) coldTip = ' Add an extra thermal layer or down vest, insulated gloves and hand warmers — Seoul nights fall well below freezing in this month.';
+      else if (m.hi < 22) coldTip = ' Add a fleece mid-layer, warm socks and a light scarf — nights run cool (2–11°C) in this month, and mornings can feel raw.';
+      else coldTip = ' Even in warm months, air-conditioned buses, cafés and malls can feel chilly — bring a light cardigan or scarf.';
+      notesHtml += '<div class="notebox"><strong>Cold-sensitive tip</strong>' + coldTip + '</div>';
+    }
     if (days >= 7) notesHtml += '<div class="notebox"><strong>Trip length (' + days + ' days)</strong> Pack 4–6 days of clothes and plan a laundry stop (hotel laundry or a coin laundromat) rather than a full suitcase — see the Essentials list.</div>';
     $("p-notes").innerHTML = notesHtml;
 
