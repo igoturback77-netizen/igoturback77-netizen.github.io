@@ -1319,7 +1319,7 @@
 
     // drink words & price key
     var korName, romName, enName, priceKey = drink, naturalIced = false;
-    if (drink === 'ade'){ korName = flavor; romName = ROMAN[flavor]; enName = flavor.replace(' 에이드', ' ade'); naturalIced = true; }
+    if (drink === 'ade'){ korName = flavor; romName = ROMAN[flavor]; enName = (flavor === '자몽 에이드' ? 'grapefruit ade' : (flavor === '레몬 에이드' ? 'lemon ade' : 'green grape ade')); naturalIced = true; }
     else if (drink === 'tea'){ korName = tea; romName = ROMAN[tea]; enName = tea === '복숭아 아이스티' ? 'peach iced tea' : (tea === '녹차' ? 'green tea' : (tea === '캐모마일' ? 'chamomile tea' : 'earl grey tea')); priceKey = 'tea|' + tea; naturalIced = (tea === '복숭아 아이스티'); }
     else if (drink === 'decaf'){ korName = '디카페인 아메리카노'; romName = 'di-ka-pe-in a-me-ri-ka-no'; enName = 'decaf Americano'; }
     else if (drink === 'latte'){ korName = '카페라떼'; romName = 'ka-pe-ra-tte'; enName = 'cafe latte'; }
@@ -1375,6 +1375,7 @@
       priceSub = p.label + ' · Dec 2026';
       if (size === 'large'){
         if (chainKey === 'starbucks' && drink === 'americano'){
+          base = p.grande;
           priceTxt = fmt(p.grande);
           priceSub = 'Grande (473 ml) Americano · venti ₩6,100';
         } else {
