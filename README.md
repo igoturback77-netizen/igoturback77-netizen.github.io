@@ -37,6 +37,11 @@ Eleven static pages, no build step, no third-party requests.
   Month (2026)** (page 11): Seoul monthly highs, lows, rain and PM2.5 (KMA 1991–2020 normals),
   monsoon, typhoon, cherry blossom, autumn foliage and yellow/fine-dust timing, an interactive
   packing planner and checklist, and a 220V Type C/F plug & voltage converter checker.
+- `korea-cafe-convenience-store-guide/index.html` — **Korea Convenience Store, Cafe & T-Money
+  Guide (2026)** (page 12): T-money top-up rules (cash only; new Seoul subway machines take
+  foreign cards for Climate Card and single tickets only), CU / GS25 / 7-Eleven / emart24
+  comparison, bag charges, instant tax refunds, the 13 OTC medicines sold at 24-hour stores,
+  2026 cafe americano prices and a payment checker + Korean cafe order card builder.
 
 ---
 
@@ -406,3 +411,47 @@ linked from the site index, page 10, `sitemap.xml`, `llms.txt`.)
 - Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 74292 (SKT eSIM +
   T-money), 86208 (WOWPASS), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday `?cid=28807` —
   121499 (eSIM + CHECK iN SEOUL).
+
+
+---
+
+# Page 12 — Korea Convenience Store, Cafe & T-Money Guide (2026)
+
+`korea-cafe-convenience-store-guide/index.html` — **can I top up T-money with a foreign card, pay
+at CU/GS25 with Visa or Apple Pay, buy painkillers at midnight, and how do I order an Americano
+at a Korean cafe kiosk?** (Deployed 24 December 2026, linked from the site index, page 11,
+`sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Payment & Top-Up Checker): errand (top up T-money, buy snacks at CVS, order at
+  a cafe kiosk, buy OTC medicine late at night, charge phone / get adapter) × payment method
+  (foreign credit card, won cash, WOWPASS, Apple Pay / Google Wallet, existing T-money card).
+- Outputs: Yes / No / depends verdict with colour state, 4 metrics (works?, best way, backup,
+  limit / fee), exact tip, Korean phrase to show and a warning; WOWPASS / CHECK iN SEOUL affiliate
+  box appears for the cash-free T-money cases.
+- Inputs (widget 2 — Korean Cafe Order Card Builder): chain (Mega MGC, Compose, Paik's, Ediya,
+  Starbucks) × drink (Americano, decaf Americano, latte, ade with flavour, tea with kind) ×
+  hot/iced (iced-only items locked) × size × sweetness × ice × extra shot × for here/to go ×
+  quantity 1–4.
+- Outputs: big Korean order card (white-space:pre-line), romanization, English gloss, copy button
+  (`navigator.clipboard` + fallback), 2026 price benchmark (e.g. Mega iced Americano ₩2,000 + shot
+  ₩600 = ₩2,600) and extra-shot price; hidden/shown conditional fields; kiosk and counter notes.
+- Data: Tmoney Foreigner Guide (₩1,000–₩90,000 per load, ₩500,000 max); Seoul Metropolitan
+  Government 17 March 2026 foreign-card ticket machines (440 machines, 273 stations, Lines 1–8,
+  ~3.7% fee; Climate Card short-term only, 1d ₩5,000 / 2d ₩8,000 / 3d ₩10,000 / 5d ₩15,000 / 7d
+  ₩20,000 + ₩3,000 card; single ticket ₩1,650 + ₩500 deposit); WOWPASS FAQ (₩6,000 / ₩5,500,
+  ₩500 transfer, ₩1,000,000 limit, ~470 kiosks); CHECK iN SEOUL FAQ (₩5,000, ~200 kiosks, 2%/3%
+  top-up fee); VISITKOREA convenience-store and contactless-payment pages; Mohw 안전상비의약품
+  13 items + Yonhap 21 June 2026 (Tylenol 160mg, children's 80mg discontinued → 11 in practice);
+  FTC franchise store counts (CU 18,711 · GS25 18,005 · 7-Eleven 11,040 · emart24 5,510 end-2025;
+  53,377 Oct 2026); Seoul Economic Daily instant refund (~800 CU, ~690 GS25, ~500→1,000 7-Eleven);
+  bag ban since 24 Nov 2022 (paper ₩100–250); ATM count 28,783 H1 2026 (−1,952); half-price parcel
+  ₩1,800–2,700; Starbucks no-disposable-cup page (mug standard since 2011, personal cup ₩400);
+  YTN 4 June 2026 and COSMO (₩300 cup deposit only Jeju/Sejong); 2026 menu prices — Mega (Americano
+  ₩1,700/₩2,000, shot ₩600, decaf ₩2,500/₩3,000, ade ₩3,500, iced tea ₩3,000), Compose (₩1,500/
+  ₩1,800, latte ₩2,900, shot ₩500), Paik's (₩1,700/₩2,000, latte ₩3,200, shot ₩600), Ediya
+  (₩3,200, latte ₩4,500, decaf ₩3,700, iced tea ₩3,500), Starbucks (tall ₩4,700, grande ₩5,300,
+  venti ₩6,100, latte ₩5,200, decaf ₩5,000, grapefruit honey black tea ₩5,900), Twosome ₩4,700,
+  Coffee Bean ₩5,000; GS25 Café25 ₩1,000/₩1,800, CU get coffee ₩1,500/₩1,800.
+- Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 86208
+  (WOWPASS), 74292 (SKT eSIM + T-money), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday
+  `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL).

@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Convenience Store, Cafe &amp; T-Money Guide (2026): Foreign Card Payments, OTC Medicine, Kiosk Ordering &amp; Korean Phrase Card</title>
+<meta name="description" content="Free 2026 guide to Korean convenience stores (CU, GS25, 7-Eleven, emart24), cafés and T-money: can a foreign card top up T-money, what you can pay with abroad cards, the 13 OTC medicines sold at 24h stores, 2026 cafe americano prices, a Korean order card builder and a payment checker.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-cafe-convenience-store-guide/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Travel Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Convenience Store, Cafe &amp; T-Money Guide (2026)">
+<meta property="og:description" content="Top up T-money with cash or a foreign card? Pay at CU/GS25 with Visa or Apple Pay? Buy Tylenol at midnight? Order an iced Americano at a kiosk? Check it here, with a Korean order card to show the barista.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-cafe-convenience-store-guide/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --danger:#9b1c1c; --danger-soft:#fdecec;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --danger:#f29b9b; --danger-soft:#2c1717;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1.1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:15px}
+  .field > label, .flabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .seg{display:inline-flex; border:1px solid var(--line); border-radius:10px; overflow:hidden}
+  .seg button{
+    font:inherit; font-size:.9rem; font-weight:650; padding:7px 16px; border:0; background:transparent; color:var(--brand); cursor:pointer
+  }
+  .seg button + button{border-left:1px solid var(--line)}
+  .seg button[aria-pressed="true"]{background:var(--brand); color:#fff}
+  .seg button:disabled{opacity:.4; cursor:not-allowed}
+  .check{display:flex; gap:10px; align-items:flex-start; cursor:pointer; font-size:.9rem; line-height:1.45; margin-top:6px}
+  .check input{margin-top:3px; width:17px; height:17px; accent-color:var(--brand); flex:0 0 auto}
+  .result{
+    padding:18px 20px 20px; border-left:1px solid var(--line);
+    background:linear-gradient(180deg,var(--brand-soft),transparent 210px);
+    display:flex; flex-direction:column; gap:13px
+  }
+  @media (max-width:700px){ .result{border-left:0; border-top:1px solid var(--line)} }
+  .verdict{border-radius:12px; padding:14px 16px; border:1px solid var(--line); background:var(--card)}
+  .vlabel{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--pass)}
+  .vtitle{font-size:1.25rem; font-weight:750; line-height:1.22; margin:4px 0 4px; font-variant-numeric:tabular-nums}
+  .vsub{font-size:.9rem; color:var(--muted); margin:0}
+  .verdict.state-info .vlabel{color:var(--brand)}
+  .verdict.state-warn .vlabel{color:var(--warn)}
+  .verdict.state-danger .vlabel{color:var(--danger)}
+  .metrics{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+  .metric .mlabel{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  .metric .mval{font-size:1.04rem; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px}
+  .metric .msub{font-size:.78rem; color:var(--muted)}
+  .notes{display:grid; gap:8px}
+  .notebox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:.86rem; line-height:1.5}
+  .notebox strong{display:block; font-size:.82rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-bottom:2px}
+  .notebox.warn{background:var(--warn-soft); border-color:var(--line)}
+  .notebox.danger{background:var(--danger-soft)}
+  .kr-phrase{display:block; font-size:1.06rem; font-weight:700; margin-top:2px}
+  .kr-card{
+    background:var(--brand-soft); border:2px dashed var(--brand); border-radius:12px;
+    padding:16px 14px; margin-top:6px; text-align:center; white-space:pre-line;
+    font-size:clamp(1.12rem,3.1vw,1.45rem); font-weight:750; line-height:1.5; word-break:keep-all; color:var(--ink)
+  }
+  .kr-rom{font-size:.86rem; color:var(--muted); text-align:center; margin:8px 0 0; line-height:1.5}
+  .copyrow{margin-top:10px; text-align:center}
+  .copybtn{
+    font:inherit; font-size:.8rem; font-weight:650; padding:6px 14px; border-radius:999px;
+    border:1px solid var(--brand); background:var(--card); color:var(--brand); cursor:pointer
+  }
+  .affbox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:.88rem}
+  .affbox strong{display:block; margin-bottom:4px; font-size:.9rem}
+  .affbox ul{margin:6px 0 0; padding-left:18px}
+  .affbox li{margin-bottom:4px}
+  .aff-note{font-size:.78rem; color:var(--muted); margin:8px 0 0}
+  .tablewrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  table{width:100%; border-collapse:collapse; font-size:.9rem; min-width:760px}
+  th, td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  td.month{font-weight:700; white-space:nowrap}
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr} }
+  .fcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px; box-shadow:var(--shadow)}
+  .fcard h3{margin:0 0 8px; font-size:1rem}
+  .fcard ul{margin:0; padding-left:18px; font-size:.9rem}
+  .fcard li{margin-bottom:6px}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow); display:flex; flex-direction:column}
+  .card h3{margin:0 0 6px; font-size:.98rem}
+  .card p{font-size:.85rem; color:var(--muted); margin:0 0 12px}
+  .card .btn{margin-top:auto; text-align:center}
+  .btn{display:inline-block; text-decoration:none; font-size:.84rem; font-weight:650; padding:8px 12px; border-radius:9px; background:var(--brand); color:#fff}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:10px}
+  summary{cursor:pointer; font-weight:650; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  details p{margin:8px 0 0; font-size:.92rem; color:var(--muted)}
+  ul.src{font-size:.86rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:6px; word-break:break-word}
+  footer{border-top:1px solid var(--line); padding:20px 0 36px; font-size:.84rem; color:var(--muted)}
+  footer p{margin:0 0 6px}
+  .pill{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--brand-soft); color:var(--brand); margin-left:6px; vertical-align:middle}
+  code{font-size:.86em}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Convenience Store, Cafe & T-Money Guide (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-cafe-convenience-store-guide/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "description": "2026 guide to Korean convenience stores (CU, GS25, 7-Eleven, emart24), cafés and T-money: T-money top-up rules with cash vs foreign cards, WOWPASS and CHECK iN SEOUL alternatives, accepted payment methods, bag charges, instant tax refunds, the 13 OTC medicines sold at 24-hour stores, cafe americano prices at Mega, Compose, Paik's, Ediya and Starbucks, a Korean cafe order card builder and a payment and top-up checker."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I top up a T-money card with a foreign credit card in Korea?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. A physical T-money card is topped up with Korean won cash only, at convenience-store counters (CU, GS25, 7-Eleven, emart24) and subway reload machines: ₩1,000 to ₩90,000 per load in ₩1,000 steps, up to ₩500,000 balance. Since 17 March 2026 the new ticket machines at 273 stations on Seoul subway Lines 1–8 (440 machines) accept foreign Visa and Mastercard with an average fee of about 3.7%, but only for a Climate Card short-term pass (1, 2, 3, 5 or 7 days, ₩5,000–₩20,000 plus ₩3,000 card) or a single-journey ticket (₩1,650) — they do not top up T-money. For a cash-free card, use WOWPASS (top up the transit balance in the app by foreign card; the move costs ₩500), CHECK iN SEOUL, or Mobile T-money on iPhone, which takes Mastercard, Amex, UnionPay and JCB but not Visa."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a foreign Visa or Mastercard at Korean convenience stores?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. CU, GS25, 7-Eleven and emart24 registers accept foreign Visa and Mastercard — insert the IC chip. Tapping a card or phone (Apple Pay or Google Wallet) works only where the card reader supports EMV contactless (look for the wave symbol; Toss Place and Naver Pay Connect terminals read phones). If a self-checkout lists only IC카드, insert the chip or pay at the staffed counter. If the terminal offers to bill you in your home currency, choose Korean won (KRW). Alipay, WeChat Pay and UnionPay are widely accepted at GS25 and CU, and GS25 runs a UnionPay discount at about 2,000 stores until 19 March 2027."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do Korean convenience stores charge for bags?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free disposable plastic bags have been banned at convenience stores, bakeries and small shops since 24 November 2022 (stores can be fined up to ₩3 million). A paper bag costs about ₩100–250, a reusable bag ₩500–1,000, and a volume-based waste bag (종량제 봉투, 10–20 L) ₩300–500. Say 봉투 필요 없어요 (no bag, thanks) if you carry your own."}
+        },
+        {
+          "@type": "Question",
+          "name": "Which medicines can I buy at a convenience store late at night in Korea?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Only the 13 designated 안전상비의약품 (safety OTC medicines), sold at registered 24-hour year-round stores: fever and pain — Tylenol 500mg (8 tablets, about ₩3,600–3,900), Tylenol 160mg, children's Tylenol 80mg, children's Tylenol suspension, children's Brufen syrup; cold — 판콜에이 liquid (₩2,600–3,300) and 판피린티 tablets (₩1,800–2,000); digestion — 베아제, 닥터베아제, 훼스탈골드, 훼스탈플러스; patches — 제일쿨파프 and 신신파스아렉스. Tylenol 160mg and children's Tylenol 80mg have been discontinued, so 11 are actually found. A registered store sells one pack per item at a time and does not sell to children under 12. Anything else needs a pharmacy (약국) — call 119 for a night or holiday pharmacy."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much is an Americano in Korea in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "In December 2026 a base-size hot / iced Americano costs ₩1,500 / ₩1,800 at Compose Coffee, ₩1,700 / ₩2,000 at Mega MGC Coffee and Paik's Coffee, ₩3,200 at Ediya Coffee, ₩4,700 for a tall at Starbucks Korea (grande ₩5,300, venti ₩6,100), and ₩5,000 at Coffee Bean. Convenience-store coffee is cheaper: GS25 Café25 hot is ₩1,000 and iced (L) ₩1,800. Budget chains charge ₩200–300 more for iced because the cup is bigger (Mega iced is 24 oz)."}
+        },
+        {
+          "@type": "Question",
+          "name": "How do I order at a cafe kiosk in Korea?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Most budget chains (Mega MGC, Compose, Paik's) are kiosk-first. Tap the ENG or globe button in a corner of the screen, choose 매장 (for here) or 포장 (to go) first, then pick the drink, hot or iced, size and options (샷 추가 extra shot, 덜 달게 less sweet, 얼음 적게 less ice), pay by card and wait for your order number. Foreign Visa and Mastercard usually work; if the kiosk declines twice, order at the counter. Cash is only taken at the counter. Kiosk choices change the cup: 매장 gives a mug or glass, 포장 a disposable cup."}
+        },
+        {
+          "@type": "Question",
+          "name": "What do 아아, 뜨아 and 아샷추 mean in Korean cafes?",
+          "acceptedAnswer": {"@type": "Answer", "text": "아아 (a-a) is short for 아이스 아메리카노 — iced Americano. 뜨아 (tteu-a) is 뜨거운 아메리카노 — hot Americano. 아샷추 (a-syat-chu) is 아이스티에 샷 추가 — iced peach tea with an espresso shot, about ₩3,500 at Compose and ₩4,000 at Mega with a zero-sugar, decaf shot. 샷추 means extra shot; 덜 달게 해 주세요 means less sweet; 연하게 해 주세요 means weaker (more water); 디카페인으로 해 주세요 means decaf."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do Korean cafes charge a cup deposit or require a reusable cup?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The ₩300 disposable-cup deposit applies only in Jeju and Sejong, not Seoul. In June 2026 the government said it would not revive a nationwide deposit and is moving to a reusable-cup discount of ₩300–400 instead. Dine-in (매장) drinks are served in a mug or glass at Starbucks (standard since 2011) and many cafés; takeaway (포장) gets a disposable cup. Straws are provided only when you ask. At Starbucks, a personal cup earns ₩400 off or one Eco star."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a tax refund at a Korean convenience store?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes, at about 2,000 participating branches — CU about 800, GS25 about 690 (end October 2026) and 7-Eleven about 500 and rising to 1,000, concentrated in tourist areas such as Seoul, Jeju and Busan. Buy at least ₩15,000 on one receipt (under ₩1,000,000 per purchase, ₩5,000,000 per stay), bring your physical passport, look for the Tax Refund sticker and ask before paying. Tobacco, alcohol, non-taxable staples such as white milk, fruit and vegetables, and hot prepared food are excluded."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do Korean convenience stores have ATMs that take foreign cards?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Not all of them, and fewer each year: GS25, CU and 7-Eleven stores with an ATM fell by 1,952 in the first half of 2026 to 28,783. Check the machine for a 글로벌 ATM sign and Visa, Mastercard, Plus or Cirrus logos, an English or 해외카드 button, and read the fee on the confirmation screen (about ₩3,500–6,000 per withdrawal, limit ₩300,000). Choose KRW (원화) if the screen offers home-currency conversion."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Seoul Travel Tools · 2026</span>
+      <nav class="topnav" aria-label="Related calculators">
+        <a class="toplink" href="/">Transit cards</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">ICN late night</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus</a>
+        <a class="toplink" href="/korea-esim-comparison/">Korea eSIM</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Seoul Pass</a>
+        <a class="toplink" href="/korea-travel-budget-calculator/">Trip budget</a>
+        <a class="toplink" href="/seoul-luggage-storage-delivery/">Luggage</a>
+        <a class="toplink" href="/korea-dining-tipping-guide/">Dining &amp; tips</a>
+        <a class="toplink" href="/seoul-day-trips-comparison/">Day trips</a>
+        <a class="toplink" href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a>
+      </nav>
+    </div>
+    <h1>Korea Convenience Store, Cafe &amp; T-Money Guide (2026)</h1>
+    <p class="sub">Can your foreign card top up T-money, pay at CU or GS25, buy Tylenol at midnight or order at a cafe kiosk — answered with a payment checker, a Korean order card builder, 2026 price benchmarks and phrase cards.</p>
+    <p class="stamp">T-money rules: <strong>Tmoney official &amp; Seoul Metropolitan Government (17 Mar 2026)</strong> · Stores &amp; medicine: <strong>VISITKOREA, Ministry of Health and Welfare</strong> · Cafe prices: <strong>chain menus, December 2026</strong> · Last verified: <strong>24 December 2026</strong></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="answer" aria-labelledby="ans-h">
+    <h2 id="ans-h">Quick Answer</h2>
+    <p><b>T-money:</b> a physical T-money card is still topped up with <b>Korean won cash only</b> — at CU, GS25, 7-Eleven, emart24 counters and subway reload machines (₩1,000–₩90,000 per load in ₩1,000 steps, ₩500,000 maximum; the card costs ₩3,000 and the fee is never refunded). Since <b>17 March 2026</b>, 440 new ticket machines in 273 Seoul subway stations on Lines 1–8 accept foreign Visa and Mastercard (average fee about 3.7%) — but only for a <b>Climate Card short-term pass</b> (1/2/3/5/7 days, ₩5,000–₩20,000 + ₩3,000 card) or a single-journey ticket (₩1,650). They do not top up T-money. For cash-free, use <b>WOWPASS</b> (top up by foreign card in the app, then move money to the transit balance for ₩500) or <b>CHECK iN SEOUL</b>.</p>
+    <p><b>Convenience stores:</b> CU, GS25, 7-Eleven and emart24 ran 53,377 stores in October 2026. Foreign <b>Visa/Mastercard work at the register</b> — insert the chip; tap only where the reader shows the contactless wave symbol. <b>Bags are paid</b> (paper ₩100–250; no free disposable plastic bags since 24 November 2022). Only registered 24-hour year-round stores sell the <b>13 designated 안전상비의약품</b> (OTC medicines such as Tylenol 500mg 8-tablet packs, 판콜에이 cold liquid, 베아제/훼스탈 digestion tablets and cooling pain patches), one pack per item; 2 of the 13 are discontinued, so 11 are actually found. About 2,000 branches (CU ~800, GS25 ~690, 7-Eleven ~500) give an <b>instant VAT refund</b> from ₩15,000 per receipt with your passport.</p>
+    <p><b>Cafés:</b> a 2026 Americano is <b>₩1,500 hot / ₩1,800 iced</b> at Compose, <b>₩1,700 / ₩2,000</b> at Mega MGC and Paik's, <b>₩3,200</b> at Ediya, and <b>₩4,700 tall</b> at Starbucks (grande ₩5,300, venti ₩6,100). Budget chains are kiosk-first: tap <b>ENG</b>, choose <b>매장 (here)</b> or <b>포장 (to go)</b> first, pay by card and wait for your number. Korean shorthand: <b>아아</b> = iced Americano, <b>뜨아</b> = hot Americano, <b>아샷추</b> = iced peach tea with an espresso shot.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="checker-h">
+    <div class="calc-head">
+      <h2 id="checker-h">1. Payment &amp; Top-Up Checker — can you do it with what you have?</h2>
+      <p>Choose the errand and what you carry. The checker gives a Yes / No / depends verdict, the exact way to do it, and the Korean phrase to show.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="task">What do you want to do?</label>
+          <select id="task">
+            <option value="topup">Top up T-money</option>
+            <option value="snacks">Buy snacks &amp; drinks at CU / GS25 / 7-Eleven / emart24</option>
+            <option value="cafe">Order at a cafe kiosk (Mega / Compose / Starbucks)</option>
+            <option value="meds">Buy basic cold or pain medicine late at night</option>
+            <option value="power">Charge phone / get a plug adapter</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="have">What do you have to pay with?</label>
+          <select id="have">
+            <option value="card">Foreign credit card (Visa / Mastercard)</option>
+            <option value="cash">Korean won cash</option>
+            <option value="wowpass">WOWPASS card</option>
+            <option value="applepay">Apple Pay / Google Wallet (foreign card)</option>
+            <option value="tmoney">T-money card (you already carry one)</option>
+          </select>
+        </div>
+        <div class="field">
+          <span class="flabel">Good to know</span>
+          <span class="hint">Korea is card-friendly but transit-card stored value runs on a domestic rail: T-money top-ups take won cash only. A foreign Visa or Mastercard still cannot be tapped at a subway gate or bus reader in December 2026 — tap-to-ride on Seoul city buses is planned for 2027.</span>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="verdict" id="c-box">
+          <div class="vlabel" id="c-label">Verdict</div>
+          <div class="vtitle" id="c-title">—</div>
+          <p class="vsub" id="c-sub">—</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Works?</div>
+            <div class="mval" id="c-m1">—</div>
+            <div class="msub" id="c-m1s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Best way</div>
+            <div class="mval" id="c-m2">—</div>
+            <div class="msub" id="c-m2s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Backup</div>
+            <div class="mval" id="c-m3">—</div>
+            <div class="msub" id="c-m3s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Limit / fee</div>
+            <div class="mval" id="c-m4">—</div>
+            <div class="msub" id="c-m4s">—</div>
+          </div>
+        </div>
+
+        <div class="notes" id="c-notes"></div>
+
+        <div class="affbox" id="c-aff" hidden>
+          <strong>Cash-free cards for T-money — affiliate links</strong>
+          <ul>
+            <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">WOWPASS card, pre-order (Klook)</a> — prepaid shopping card with a T-money transit balance; top up in the app with a foreign card, then move money to the transit balance (₩500).</li>
+            <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL card (KKday)</a> — data eSIM plus the CHECK iN SEOUL prepaid transit/shopping card, collected at the Incheon Airport kiosks.</li>
+          </ul>
+          <p class="aff-note">Affiliate links (Klook <code>aid=147870</code>, KKday <code>cid=28807</code>). We may earn a small commission at no extra cost to you; they never change the verdict above.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="calc" aria-labelledby="order-h">
+    <div class="calc-head">
+      <h2 id="order-h">2. Korean Cafe Order Card Builder</h2>
+      <p>Pick your chain, drink and options. You get a big Korean line to show at the counter, its romanization, an English gloss and the 2026 KRW price benchmark.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="o-chain">Where are you ordering?</label>
+          <select id="o-chain">
+            <option value="mega">Mega MGC Coffee (메가커피)</option>
+            <option value="compose">Compose Coffee (컴포즈커피)</option>
+            <option value="paiks">Paik's Coffee (빽다방)</option>
+            <option value="ediya">Ediya Coffee (이디야)</option>
+            <option value="starbucks">Starbucks Korea (스타벅스)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="o-drink">Drink</label>
+          <select id="o-drink">
+            <option value="americano">Americano (아메리카노)</option>
+            <option value="decaf">Decaf Americano (디카페인 아메리카노)</option>
+            <option value="latte">Cafe latte (카페라떼)</option>
+            <option value="ade">Ade — fruit soda (에이드)</option>
+            <option value="tea">Tea — iced tea or herb tea (티)</option>
+          </select>
+        </div>
+
+        <div class="field" id="o-flavor-wrap" hidden>
+          <label for="o-flavor">Ade flavour</label>
+          <select id="o-flavor">
+            <option value="자몽 에이드">Grapefruit (자몽 에이드)</option>
+            <option value="레몬 에이드">Lemon (레몬 에이드)</option>
+            <option value="청포도 에이드">Green grape (청포도 에이드)</option>
+          </select>
+        </div>
+
+        <div class="field" id="o-tea-wrap" hidden>
+          <label for="o-tea">Tea</label>
+          <select id="o-tea">
+            <option value="복숭아 아이스티">Peach iced tea (복숭아 아이스티)</option>
+            <option value="녹차">Green tea (녹차)</option>
+            <option value="캐모마일">Chamomile (캐모마일)</option>
+            <option value="얼그레이">Earl grey (얼그레이)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span class="flabel" id="o-temp-label">Hot or iced</span>
+          <div class="seg" role="group" aria-labelledby="o-temp-label">
+            <button type="button" id="o-iced" data-temp="iced" aria-pressed="true">Iced</button>
+            <button type="button" id="o-hot" data-temp="hot" aria-pressed="false">Hot</button>
+          </div>
+          <span class="hint" id="o-temp-hint" hidden>Ade and peach iced tea are iced only — switched to iced.</span>
+        </div>
+
+        <div class="field">
+          <label for="o-size">Size</label>
+          <select id="o-size">
+            <option value="regular">Regular / base size</option>
+            <option value="large">Large</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="o-sweet">Sweetness</label>
+          <select id="o-sweet">
+            <option value="normal">Regular</option>
+            <option value="less">Less sweet (덜 달게)</option>
+            <option value="nosyrup">No syrup (시럽 빼주세요)</option>
+          </select>
+        </div>
+
+        <div class="field" id="o-ice-wrap">
+          <label for="o-ice">Ice</label>
+          <select id="o-ice">
+            <option value="normal">Regular ice</option>
+            <option value="less">Less ice (얼음 적게)</option>
+            <option value="none">No ice (얼음 빼주세요)</option>
+          </select>
+        </div>
+
+        <div class="field" id="o-shot-wrap">
+          <span class="flabel">Extras</span>
+          <label class="check"><input type="checkbox" id="o-shot"><span>Extra shot — 샷 추가 (+₩500–600)</span></label>
+        </div>
+
+        <div class="field">
+          <span class="flabel" id="o-where-label">For here or to go</span>
+          <div class="seg" role="group" aria-labelledby="o-where-label">
+            <button type="button" id="o-to" data-where="to" aria-pressed="true">To go (포장)</button>
+            <button type="button" id="o-here" data-where="here" aria-pressed="false">For here (매장)</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="o-qty">How many?</label>
+          <select id="o-qty">
+            <option value="1">1 — 한 잔</option>
+            <option value="2">2 — 두 잔</option>
+            <option value="3">3 — 세 잔</option>
+            <option value="4">4 — 네 잔</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="verdict state-info">
+          <div class="vlabel">Show or say this at the counter</div>
+          <div class="kr-card" id="o-kr">—</div>
+          <p class="kr-rom" id="o-rom">—</p>
+          <p class="vsub" id="o-en" style="margin-top:6px">—</p>
+          <div class="copyrow"><button type="button" class="copybtn" id="o-copy">Copy Korean text</button></div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">2026 price at <span id="o-chainname">—</span></div>
+            <div class="mval" id="o-price">—</div>
+            <div class="msub" id="o-price-sub">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Extra shot</div>
+            <div class="mval" id="o-shotp">—</div>
+            <div class="msub" id="o-shotp-sub">—</div>
+          </div>
+        </div>
+
+        <div class="notes" id="o-notes"></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="tmoney-h">
+    <h2 id="tmoney-h">T-Money &amp; Transit Card Top-Up Rules in 2026</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Card</th>
+            <th>Card fee</th>
+            <th>How you load it (and whether a foreign card works)</th>
+            <th>Best for</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="month">T-money</td>
+            <td>₩3,000 standard · ₩4,000 Travel Card · ₩6,000 Travel Card+ (adds WOWPASS chip payments)</td>
+            <td><strong>Won cash only</strong> at CU, GS25, 7-Eleven, emart24 and other T-money shops and at subway reload machines: ₩1,000–₩90,000 per load in ₩1,000 steps, up to ₩500,000. Mobile T-money on <strong>iPhone</strong> tops up with Mastercard, Amex, UnionPay, JCB — <strong>not Visa</strong>. The new Seoul subway ticket machines do <em>not</em> top up T-money.</td>
+            <td>Every subway, bus, taxi and airport bus nationwide at ₩1,550 subway / ₩1,500 bus; refund at convenience stores (₩500 fee, card fee not returned).</td>
+          </tr>
+          <tr>
+            <td class="month">WOWPASS</td>
+            <td>₩6,000 at a kiosk; ₩5,500 pre-booked in the app</td>
+            <td>Load the <strong>shopping balance</strong> at a kiosk or in the app with a foreign card (16 currencies, ~470 kiosks in Nov 2026), then move money to the <strong>T-money transit balance</strong> in the app for ₩500 — one-way only. Balance limit ₩1,000,000.</td>
+            <td>Paying in shops that only take Korean cards, changing cash, and cash-free transit. Fares are the normal T-money fares — no discount.</td>
+          </tr>
+          <tr>
+            <td class="month">CHECK iN SEOUL (Lotte Card)</td>
+            <td>₩5,000 (free bundled with an LG U+ SIM)</td>
+            <td>Prepaid shopping balance + eZL transit balance; 16 currencies at ~200 kiosks (Oct 2026). Credit-card top-up fee 2% (VISA) or 3% (Mastercard/JCB). Both transfers free, so leftover ride money can come back.</td>
+            <td>One card for transit and shopping; youth fares 13–18 apply once registered in the app; VISA prepaid version raises the limit to ₩2,000,000.</td>
+          </tr>
+          <tr>
+            <td class="month">Climate Card short-term pass</td>
+            <td>₩3,000 physical card; ₩0 mobile (Android 12+)</td>
+            <td>Buy or charge at the new ticket machines (Lines 1–8, 440 machines in 273 stations) with a <strong>foreign Visa/Mastercard since 17 Mar 2026</strong> — average fee ~3.7%. No advance charging: charging starts the pass.</td>
+            <td>Unlimited Seoul subway rides inside Seoul and Seoul-licensed city and village buses: 1 day ₩5,000 · 2 days ₩8,000 · 3 days ₩10,000 · 5 days ₩15,000 · 7 days ₩20,000. Not Shinbundang, GTX, subway outside Seoul, airport limousines or taxis.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note">Single-journey ticket at the new machines: ₩1,650 for 10 km plus a ₩500 deposit returned at the exit gate; no transfers. A foreign Visa/Mastercard still cannot be tapped directly on a Seoul gate or bus reader (tap-to-ride on Seoul city buses is planned for 2027). The 30-day Climate Card was discontinued on 1 October 2026 — only the 1–7 day passes remain.</p>
+  </section>
+
+  <section aria-labelledby="cvs-h">
+    <h2 id="cvs-h">The Four Convenience Stores Compared (2026)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>CU</th>
+            <th>GS25</th>
+            <th>7-Eleven</th>
+            <th>emart24</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="month">Operator</td>
+            <td>BGF Retail</td>
+            <td>GS Retail</td>
+            <td>Korea Seven (Lotte Group)</td>
+            <td>Emart (Shinsegae Group)</td>
+          </tr>
+          <tr>
+            <td class="month">Stores (end 2025)</td>
+            <td>18,711</td>
+            <td>18,005</td>
+            <td>11,040</td>
+            <td>5,510</td>
+          </tr>
+          <tr>
+            <td class="month">Own coffee</td>
+            <td><strong>get coffee (겟커피)</strong> — L hot ₩1,500 · XL iced ₩1,800; frequent ₩1,000 deals</td>
+            <td><strong>Cafe25 (카페25)</strong> — hot ₩1,000 · iced (L) ₩1,800; cut from ₩1,300 in Mar 2025</td>
+            <td>Seven Cafe</td>
+            <td>emart24 coffee</td>
+          </tr>
+          <tr>
+            <td class="month">Store-to-store parcel</td>
+            <td>CU POST / Half-Price Parcel — ≤500 g ₩1,800 · ≤1 kg ₩2,100 (Lotte, max 3 days since Jan 2026)</td>
+            <td>Half-Price Parcel (반값택배) — ≤500 g ₩1,900 · ≤1 kg ₩2,300 · ≤5 kg ₩2,700 (2–4 days)</td>
+            <td>Regular parcel only (Lotte Global Logistics)</td>
+            <td>Regular parcel only (CJ Logistics)</td>
+          </tr>
+          <tr>
+            <td class="month">Instant VAT refund branches</td>
+            <td>about 800</td>
+            <td>about 690 (end Oct 2026)</td>
+            <td>about 500, planned 1,000</td>
+            <td>not officially confirmed</td>
+          </tr>
+          <tr>
+            <td class="month">Paying</td>
+            <td>Visa/MC chip · contactless where the reader has the wave · T-money · WOWPASS · Alipay/WeChat Pay</td>
+            <td>Visa/MC chip · contactless · T-money · WOWPASS · Alipay/WeChat Pay · UnionPay discount at ~2,000 stores to 19 Mar 2027 · USD/JPY/EUR/CNY notes</td>
+            <td>Visa/MC chip · contactless · T-money · WOWPASS</td>
+            <td>Visa/MC chip · contactless · T-money · WOWPASS</td>
+          </tr>
+          <tr>
+            <td class="month">Known for</td>
+            <td>Cream bread, Dubai chocolate series, ramyeon library</td>
+            <td>Seongsu desserts, K-Station souvenirs</td>
+            <td>Japanese imports</td>
+            <td>No Brand in small packs, cafe seating</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note">Store counts: Fair Trade Commission franchise disclosure filings for 2025 (CU 18,711 · GS25 18,005 · 7-Eleven 11,040 · emart24 5,510 — 53,266 together). The four chains operated 53,377 stores at October 2026 (Ministry of Trade, Industry and Energy), down 0.4% year on year. 24-hour opening is set per branch, not by brand — check the hours in Naver Map or Kakao Map before a late-night trip.</p>
+  </section>
+
+  <section aria-labelledby="cvsfacts-h">
+    <h2 id="cvsfacts-h">Convenience Store Rules That Surprise Visitors</h2>
+    <div class="facts">
+      <div class="fcard">
+        <h3>Paying at the counter</h3>
+        <ul>
+          <li><strong>Foreign Visa / Mastercard:</strong> hand it over or insert the chip — accepted at CU, GS25, 7-Eleven and emart24 registers.</li>
+          <li><strong>Tapping (card, Apple Pay, Google Wallet):</strong> works only where the reader shows the contactless wave (EMV contactless) — Toss Place and Naver Pay Connect terminals read phones. Older chip-only readers and self-checkouts that list only <code>IC카드</code> do not: insert the chip or use the staffed counter.</li>
+          <li><strong>DCC:</strong> if the screen offers your home currency, choose <strong>KRW (원화)</strong>.</li>
+          <li><strong>T-money</strong> is accepted for purchases at registers that show the T-money mark; <strong>WOWPASS</strong> pays by IC chip wherever Korean cards work.</li>
+          <li><strong>Alipay / WeChat Pay / UnionPay:</strong> most reliable at GS25 and CU; GS25 accepts USD, JPY, EUR and CNY notes at some branches.</li>
+          <li><strong>No tipping.</strong> No public toilet in most branches (staff only).</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Bags, hot water &amp; a cheap meal</h3>
+        <ul>
+          <li><strong>No free plastic bags</strong> at convenience stores, bakeries and small shops since 24 November 2022 (store fine up to ₩3 million). Paper bag ₩100–250; reusable bag ₩500–1,000; volume-based waste bag (종량제 봉투, 10–20 L) ₩300–500.</li>
+          <li>Say <strong>봉투 필요 없어요</strong> (no bag, thanks) or <strong>봉투 주세요</strong> (a bag, please).</li>
+          <li><strong>Cup-ramyeon wall:</strong> free hot water (genuinely boiling) and a microwave beside it; big branches have tables.</li>
+          <li>2026 shelf prices (CU, Nov 2026): samgak gimbap ₩1,200–1,400 (big ₩1,700–2,100) · dosirak ₩5,000–6,300 · Shin Ramyun big bowl ₩1,600 · Buldak big cup ₩1,800 · banana milk ₩1,800 · hot-bar snacks ₩1,000–3,300.</li>
+          <li><strong>Store coffee:</strong> GS25 Café25 hot ₩1,000 / iced (L) ₩1,800 · CU get coffee L ₩1,500 hot / XL ₩1,800 iced.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Instant tax refund at the till</h3>
+        <ul>
+          <li>About <strong>2,000 branches</strong>: CU ~800, GS25 ~690, 7-Eleven ~500 rising to ~1,000 — concentrated in Seoul, Jeju and Busan tourist areas. emart24 is not officially confirmed.</li>
+          <li><strong>Minimum ₩15,000 per receipt</strong>; under ₩1,000,000 per transaction; ₩5,000,000 total per stay.</li>
+          <li>Bring your <strong>physical passport</strong>, look for the <em>Tax Refund</em> sticker and ask <strong>before</strong> paying.</li>
+          <li>Excluded: tobacco, alcohol, non-taxable goods (white milk, fruit, vegetables) and hot prepared food.</li>
+          <li>No sticker, no refund — participating stores are set individually, so never assume a branch can do it.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>ATMs &amp; parcels</h3>
+        <ul>
+          <li><strong>ATMs are disappearing:</strong> GS25, CU and 7-Eleven stores with an ATM fell by 1,952 in the first half of 2026 to 28,783.</li>
+          <li>Look for <strong>글로벌 ATM</strong> plus Visa, Mastercard, Plus or Cirrus logos and an English / <code>해외카드</code> button; read the fee before confirming (about ₩3,500–6,000; limit ₩300,000 per withdrawal); choose <strong>KRW</strong>.</li>
+          <li><strong>Half-price parcel</strong> (GS25 / CU): send at one branch, collect at another — ₩1,800–2,700 up to 5 kg, 2–4 days; regular parcel to an address from about ₩3,400.</li>
+          <li>Parcel kiosks are Korean-first and text the recipient by SMS (a Korean number helps). Convenience-store parcels are <strong>domestic only</strong> — international is Korea Post EMS with your passport.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Medicines at 24-hour stores</h3>
+        <ul>
+          <li>Only <strong>registered 24-hour year-round stores</strong> may sell the 13 designated 안전상비의약품 (they have a separate, labelled shelf).</li>
+          <li><strong>One pack per item</strong> per sale; not sold to children under 12; packs are not opened.</li>
+          <li>Anything else — antibiotics, prescription painkillers, larger packs, eye drops — is a <strong>pharmacy (약국)</strong> or hospital job.</li>
+          <li>Night or holiday pharmacy: call <strong>119</strong> or check the 휴일지킴이약국 (holiday pharmacy) site.</li>
+          <li>Same ingredient, smaller pack: convenience-store Tylenol 500mg is 8 tablets for ₩3,600–3,900; a pharmacy sells 10 tablets for about ₩3,000–3,500.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Charging &amp; plug adapters</h3>
+        <ul>
+          <li>Korea is <strong>220V, 60Hz, Type C/F</strong>. A phone or laptop charger labelled INPUT 100–240V needs only a plug adapter — not a voltage converter.</li>
+          <li><strong>Adapters:</strong> hotel front desk; Incheon Airport Travelmate (T2, 3F, opposite check-in counter F, 06:00–22:00); 24h CU/GS25 at the airport (~₩15,000–25,000); city Daiso USB multi-adapter about ₩5,000.</li>
+          <li>Avoid the ₩1,000 <strong>돼지코</strong> plug — it is usually the reverse adapter for taking Korean plugs abroad.</li>
+          <li><strong>Shared power banks</strong> are rented at convenience stores (CU's store finder lets you filter branches that have them) and many cafés — scan the QR on the unit; cables are sold at convenience stores and Daiso.</li>
+          <li>Many cafés and convenience-store seating areas have power outlets.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cafeprice-h">
+    <h2 id="cafeprice-h">Cafe Chains: 2026 Americano Price Benchmarks</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Chain</th>
+            <th>Base cup</th>
+            <th class="num">Hot Americano</th>
+            <th class="num">Iced Americano</th>
+            <th class="num">Cafe latte</th>
+            <th>What else to know</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="month">GS25 Cafe25 <span class="pill">CVS</span></td><td>Regular</td><td class="num">₩1,000</td><td class="num">₩1,800 (L)</td><td class="num">—</td><td>Convenience-store coffee machine; hot cut from ₩1,300 in Mar 2025 and kept.</td></tr>
+          <tr><td class="month">CU get coffee <span class="pill">CVS</span></td><td>L / XL</td><td class="num">₩1,500 (L)</td><td class="num">₩1,800 (XL)</td><td class="num">—</td><td>Frequent ₩1,000 deals.</td></tr>
+          <tr><td class="month">Compose Coffee</td><td>20 oz (591 ml)</td><td class="num">₩1,500</td><td class="num">₩1,800</td><td class="num">₩2,900</td><td>Cheapest of the big four; shot +₩500; decaf switch +₩1,000; iced tea ₩3,000; ade ₩3,500; 아샷추 ₩3,500.</td></tr>
+          <tr><td class="month">Mega MGC Coffee</td><td>20 oz hot / 24 oz iced</td><td class="num">₩1,700</td><td class="num">₩2,000</td><td class="num">₩2,900</td><td>Largest cafe chain by store count; shot +₩600; decaf Americano ₩2,500 hot / ₩3,000 iced; iced tea ₩3,000; ade ₩3,500–3,900; herb tea ₩2,500.</td></tr>
+          <tr><td class="month">Paik's Coffee (빽다방)</td><td>510 ml hot / 660 ml iced</td><td class="num">₩1,700</td><td class="num">₩2,000</td><td class="num">₩3,200</td><td>Hot rose ₩200 on 22 May 2025; shot +₩600; some franchise branches now charge ₩2,000 hot.</td></tr>
+          <tr><td class="month">Ediya Coffee</td><td>18 oz (532 ml)</td><td class="num">₩3,200</td><td class="num">₩3,200</td><td class="num">₩4,500</td><td>Menu resized to 18 oz on 16 Dec 2025; decaf Americano ₩3,700; iced tea ₩3,500; vanilla latte ₩4,800.</td></tr>
+          <tr><td class="month">Starbucks Korea</td><td>Tall 355 ml</td><td class="num">₩4,700</td><td class="num">₩4,700</td><td class="num">₩5,200</td><td>Grande ₩5,300, Venti ₩6,100 (Americano); decaf Americano ₩5,000; iced grapefruit honey black tea ₩5,900; syrup +₩600.</td></tr>
+          <tr><td class="month">Twosome Place</td><td>Regular 355 ml</td><td class="num">₩4,700</td><td class="num">₩4,700</td><td class="num">₩5,200</td><td>Coffee rose ₩200 on 26 Mar 2025.</td></tr>
+          <tr><td class="month">Coffee Bean</td><td>Small 355 ml</td><td class="num">₩5,000</td><td class="num">₩5,000</td><td class="num">₩5,900</td><td>Unchanged since 2022 — the top of the chain market.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note">Recommended menu prices, base size, checked against chain menus and Korean press reports in December 2026. Airport, highway and tourist-area branches can charge more, and delivery apps always do. Budget chains charge ₩200–300 more for iced because the cup is bigger (Mega iced is 24 oz ≈ 710 ml). Starbucks sizes: short 237 ml / tall 355 ml / grande 473 ml / venti 591 ml — the short is not on the board, ask for 숏 사이즈. 2026 rises mostly left the Americano alone (Mammoth iced +₩200 on 11 Aug 2026; Mega, Compose and Paik's held their Americano after 2025 rises).</p>
+  </section>
+
+  <section aria-labelledby="cafefacts-h">
+    <h2 id="cafefacts-h">How to Order at a Korean Cafe (Kiosk, Cups, Etiquette)</h2>
+    <div class="facts">
+      <div class="fcard">
+        <h3>At the kiosk, step by step</h3>
+        <ul>
+          <li><strong>1. Language:</strong> tap <code>ENG</code> (or the globe / flag) in a corner — top right on most machines. Some kiosks are Korean-only: photos and prices still work, or point Papago at the screen.</li>
+          <li><strong>2. 매장 or 포장 first:</strong> 매장 (mae-jang) = for here → mug or glass; 포장 (po-jang) = to go → disposable cup. Choosing wrong changes your cup.</li>
+          <li><strong>3. Drink → hot/iced → size.</strong> Mega and Compose are big by default (20–24 oz).</li>
+          <li><strong>4. Options:</strong> 샷 추가 (extra shot ₩500–600) · 덜 달게 (less sweet) · 시럽 빼주세요 · 얼음 적게 / 얼음 빼주세요 · 디카페인 (+₩500–1,000) · 연하게 (weaker, free) · 오트/아몬드 밀크 (+₩500).</li>
+          <li><strong>5. Pay by card.</strong> Foreign Visa/Mastercard usually work; if the kiosk declines twice, stop and order at the counter. Cash is only taken at the counter.</li>
+          <li><strong>6. Wait for your number</strong> (주문번호) on the screen or receipt — names are not used.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Cups, straws and deposits</h3>
+        <ul>
+          <li><strong>Dine in (매장):</strong> Starbucks has served mugs as standard since 2011; many cafés use glass or a mug for here. Walking out with a dine-in cup is noticed.</li>
+          <li><strong>Straws</strong> are provided only when you ask (policy since the 2026 waste plan).</li>
+          <li><strong>Cup deposit:</strong> the ₩300 disposable-cup deposit applies <strong>only in Jeju and Sejong</strong>, not Seoul. In June 2026 the government said it will not revive a nationwide deposit and is moving to a reusable-cup discount of ₩300–400 instead.</li>
+          <li><strong>Personal cup:</strong> Starbucks gives ₩400 off (or one Eco star) — unchanged since 2022. Budget chains may not discount; ask.</li>
+          <li><strong>One drink per person (1인 1음료)</strong> is common at independent and themed cafés; desserts usually do not count. Not universal at takeout-first budget chains.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Codes, water and trays</h3>
+        <ul>
+          <li>Water, napkins and cutlery are self-service (셀프바); return your tray when you leave.</li>
+          <li><strong>Wi-Fi password and restroom door code</strong> are printed at the bottom of the receipt, or posted at the counter / table. Keep the receipt until you have typed them in.</li>
+          <li>Ask: <strong>와이파이 비밀번호가 뭐예요?</strong> (What is the Wi-Fi password?) · <strong>화장실은 어디예요?</strong> (Where is the restroom?)</li>
+          <li>No table service: order and pay first, then wait for the buzzer or number. No tipping.</li>
+          <li>Studying or working (카공) is common — outlets along walls — but some cafés limit laptops, calls or stay time at busy hours; check the sign at the door.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Korean cafe shorthand</h3>
+        <ul>
+          <li><strong>아아</strong> (a-a) = 아이스 아메리카노 — iced Americano, the national default.</li>
+          <li><strong>뜨아</strong> (tteu-a) = 뜨거운 아메리카노 — hot Americano.</li>
+          <li><strong>아샷추</strong> (a-syat-chu) = 아이스티에 샷 추가 — iced peach tea with an espresso shot: Compose ₩3,500; Mega's zero-sugar decaf version ₩4,000.</li>
+          <li><strong>샷추</strong> = 샷 추가 (extra shot) · <strong>연하게</strong> = weaker, more water · <strong>덜 달게</strong> = less sweet.</li>
+          <li><strong>1-litre sizes:</strong> 메가리카노 (Mega 946 ml ₩3,300) · 왕메가아이스티 (Mega ₩3,900) · 빅포즈 (Compose starting ₩3,000).</li>
+          <li>Milk swaps: 아몬드 밀크 · 오트 밀크 (+₩500 at Mega and Compose); syrup add at Starbucks +₩600.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="otc-h">
+    <h2 id="otc-h">The 13 OTC Medicines Sold at Korean Convenience Stores (안전상비의약품)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Type</th>
+            <th>Product (Korean name)</th>
+            <th>Pack</th>
+            <th class="num">Typical 2026 price</th>
+            <th>What it is for</th>
+            <th>Note</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="month">Fever / pain</td><td><strong>타이레놀정 500mg</strong> (Tylenol 500)</td><td>8 tablets</td><td class="num">₩3,600–3,900</td><td>Headache, toothache, period pain, fever</td><td>The one travellers ask for. Same acetaminophen 500mg as the pharmacy; 8 tablets = the daily maximum; can be taken on an empty stomach. Say “타이레놀정 500mg 주세요”.</td></tr>
+          <tr><td class="month">Fever / pain</td><td>타이레놀정 160mg (Tylenol 160)</td><td>8 tablets</td><td class="num">₩2,800–3,200</td><td>Milder pain, smaller dose</td><td>Production discontinued (2026) — rarely stocked.</td></tr>
+          <tr><td class="month">Fever / pain</td><td>어린이용 타이레놀정 80mg (Children's Tylenol)</td><td>10 tablets</td><td class="num">₩2,600–3,000</td><td>Children's fever and pain</td><td>Production discontinued (2026) — rarely stocked.</td></tr>
+          <tr><td class="month">Fever / pain</td><td>어린이타이레놀현탁액 (Children's Tylenol suspension)</td><td>100 ml</td><td class="num">₩6,500–7,000</td><td>Children's fever and pain</td><td>Liquid syrup.</td></tr>
+          <tr><td class="month">Fever / pain</td><td>어린이부루펜시럽 (Children's Brufen syrup)</td><td>80 ml</td><td class="num">₩7,000–8,000</td><td>Children's fever and pain</td><td>Ibuprofen syrup.</td></tr>
+          <tr><td class="month">Cold</td><td><strong>판콜에이 내복액</strong> (Pan Cold A)</td><td>30 ml × 3 bottles</td><td class="num">₩2,600–3,300</td><td>Runny nose, cough, sore throat, mild fever</td><td>Liquid. May cause drowsiness — no driving. Uses phenylephrine instead of the pharmacy 판콜에스's methylephedrine, so it is milder.</td></tr>
+          <tr><td class="month">Cold</td><td><strong>판피린티정</strong> (Panpyrin-T)</td><td>3 tablets</td><td class="num">₩1,800–2,000</td><td>Early cold: body aches, sore throat, headache</td><td>Tablets; may cause drowsiness.</td></tr>
+          <tr><td class="month">Digestion</td><td><strong>베아제정</strong> (BEA)</td><td>3 tablets</td><td class="num">₩1,800–2,200</td><td>Indigestion, bloating</td><td>Enzyme digestive aid; pharmacy sells 10 tablets for about ₩3,500–4,000.</td></tr>
+          <tr><td class="month">Digestion</td><td>닥터베아제정 (Doctor BEA)</td><td>3 tablets</td><td class="num">₩2,000–2,400</td><td>Indigestion</td><td>Stronger formula than BEA.</td></tr>
+          <tr><td class="month">Digestion</td><td><strong>훼스탈골드정</strong> (Festal Gold)</td><td>6 tablets</td><td class="num">₩2,300–2,700</td><td>Heavy or meat-heavy meals</td><td>Popular after Korean BBQ.</td></tr>
+          <tr><td class="month">Digestion</td><td>훼스탈플러스정 (Festal Plus)</td><td>6 tablets</td><td class="num">₩2,300–2,600</td><td>Overeating, gas</td><td>—</td></tr>
+          <tr><td class="month">Pain patch</td><td><strong>제일쿨파프</strong> (Jeil Cool Pap)</td><td>4 patches</td><td class="num">about ₩3,000</td><td>Sore muscles</td><td>Cooling patch.</td></tr>
+          <tr><td class="month">Pain patch</td><td>신신파스아렉스 (Shinshin Pas Arex)</td><td>4 patches</td><td class="num">₩3,300–3,500</td><td>Sore muscles</td><td>Large patch.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note">Designated by Ministry of Health and Welfare notice (Pharmacist Act Art. 44-2 to 44-4): 13 items as listed. Tylenol 160mg and children's Tylenol 80mg were reported out of production in June 2026, leaving 11 in practice. Rules: only registered 24-hour year-round stores; one pack per item per sale; not sold to children under 12; packs are not opened; the shelf is kept separate from food. Prices are convenience-store averages reported in 2026 (they differ from the larger pharmacy packs by design). For anything outside this list, go to a pharmacy (약국); for a night or holiday pharmacy call 119.</p>
+  </section>
+
+  <section aria-labelledby="phrase-h">
+    <h2 id="phrase-h">Korean Phrase Card: Convenience Store &amp; Cafe</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Korean</th>
+            <th>Romanization</th>
+            <th>English</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>아이스 아메리카노 한 잔 주세요</strong></td><td>a-i-seu a-me-ri-ka-no han jan ju-se-yo</td><td>One iced Americano, please</td></tr>
+          <tr><td><strong>따뜻한 아메리카노 한 잔 주세요</strong></td><td>tta-tteu-tan a-me-ri-ka-no han jan ju-se-yo</td><td>One hot Americano, please</td></tr>
+          <tr><td>아아 한 잔 주세요</td><td>a-a han jan ju-se-yo</td><td>One iced Americano (shorthand “a-a”)</td></tr>
+          <tr><td>뜨아 주세요</td><td>tteu-a ju-se-yo</td><td>Hot Americano, please</td></tr>
+          <tr><td>샷 추가해 주세요</td><td>syat chu-ga-hae ju-se-yo</td><td>Extra shot, please</td></tr>
+          <tr><td>덜 달게 해 주세요</td><td>deol dal-ge hae ju-se-yo</td><td>Less sweet, please</td></tr>
+          <tr><td>시럽 빼주세요</td><td>si-reop bbae-ju-se-yo</td><td>No syrup, please</td></tr>
+          <tr><td>얼음 적게 주세요</td><td>eo-reum jeok-ge ju-se-yo</td><td>Less ice, please</td></tr>
+          <tr><td>얼음 빼주세요</td><td>eo-reum bbae-ju-se-yo</td><td>No ice, please</td></tr>
+          <tr><td>디카페인으로 해 주세요</td><td>di-ka-pe-in-eu-ro hae ju-se-yo</td><td>Decaf, please</td></tr>
+          <tr><td>연하게 해 주세요</td><td>yeon-ha-ge hae ju-se-yo</td><td>Make it weaker (more water), please</td></tr>
+          <tr><td><strong>포장이요</strong> / <strong>매장이요</strong></td><td>po-jang-i-yo / mae-jang-i-yo</td><td>To go / For here</td></tr>
+          <tr><td>영수증 주세요</td><td>yeong-su-jeung ju-se-yo</td><td>Receipt, please</td></tr>
+          <tr><td>와이파이 비밀번호가 뭐예요?</td><td>wa-i-pa-i bi-mil-beon-ho-ga mwo-ye-yo?</td><td>What is the Wi-Fi password?</td></tr>
+          <tr><td>카드로 할게요</td><td>ka-deu-ro hal-ge-yo</td><td>I'll pay by card</td></tr>
+          <tr><td>현금 돼요?</td><td>hyeon-geum dwae-yo?</td><td>Is cash OK?</td></tr>
+          <tr><td>봉투 필요 없어요</td><td>bong-tu pi-ryo eop-seo-yo</td><td>No bag, thanks</td></tr>
+          <tr><td>데워 주세요</td><td>de-wo ju-se-yo</td><td>Please heat it up (microwave)</td></tr>
+          <tr><td>티머니 충전해 주세요</td><td>T-money chung-jeon-hae ju-se-yo</td><td>Please top up my T-money</td></tr>
+          <tr><td>만 원 충전해 주세요</td><td>man-won chung-jeon-hae ju-se-yo</td><td>Please top up ₩10,000</td></tr>
+          <tr><td><strong>타이레놀정 500mg 주세요</strong></td><td>ta-i-re-nol-jeong 500mg ju-se-yo</td><td>Tylenol 500mg, please</td></tr>
+          <tr><td>어댑터 있어요?</td><td>eo-daep-teo i-sseo-yo?</td><td>Do you have a plug adapter?</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently Asked Questions</h2>
+    <details open>
+      <summary>Can I top up a T-money card with a foreign credit card in Korea?</summary>
+      <p>No. A physical T-money card is topped up with Korean won cash only, at convenience-store counters (CU, GS25, 7-Eleven, emart24) and subway reload machines: ₩1,000 to ₩90,000 per load in ₩1,000 steps, up to ₩500,000 balance. Since 17 March 2026 the new ticket machines at 273 stations on Seoul subway Lines 1–8 (440 machines) accept foreign Visa and Mastercard with an average fee of about 3.7%, but only for a Climate Card short-term pass (1, 2, 3, 5 or 7 days, ₩5,000–₩20,000 plus ₩3,000 card) or a single-journey ticket (₩1,650) — they do not top up T-money. For a cash-free card, use WOWPASS (top up the transit balance in the app by foreign card; the move costs ₩500), CHECK iN SEOUL, or Mobile T-money on iPhone, which takes Mastercard, Amex, UnionPay and JCB but not Visa.</p>
+    </details>
+    <details>
+      <summary>Can I use a foreign Visa or Mastercard at Korean convenience stores?</summary>
+      <p>Yes. CU, GS25, 7-Eleven and emart24 registers accept foreign Visa and Mastercard — insert the IC chip. Tapping a card or phone (Apple Pay or Google Wallet) works only where the card reader supports EMV contactless (look for the wave symbol; Toss Place and Naver Pay Connect terminals read phones). If a self-checkout lists only IC카드, insert the chip or pay at the staffed counter. If the terminal offers to bill you in your home currency, choose Korean won (KRW). Alipay, WeChat Pay and UnionPay are widely accepted at GS25 and CU, and GS25 runs a UnionPay discount at about 2,000 stores until 19 March 2027.</p>
+    </details>
+    <details>
+      <summary>Do Korean convenience stores charge for bags?</summary>
+      <p>Yes. Free disposable plastic bags have been banned at convenience stores, bakeries and small shops since 24 November 2022 (stores can be fined up to ₩3 million). A paper bag costs about ₩100–250, a reusable bag ₩500–1,000, and a volume-based waste bag (종량제 봉투, 10–20 L) ₩300–500. Say 봉투 필요 없어요 (no bag, thanks) if you carry your own.</p>
+    </details>
+    <details>
+      <summary>Which medicines can I buy at a convenience store late at night in Korea?</summary>
+      <p>Only the 13 designated 안전상비의약품 (safety OTC medicines), sold at registered 24-hour year-round stores: fever and pain — Tylenol 500mg (8 tablets, about ₩3,600–3,900), Tylenol 160mg, children's Tylenol 80mg, children's Tylenol suspension, children's Brufen syrup; cold — 판콜에이 liquid (₩2,600–3,300) and 판피린티 tablets (₩1,800–2,000); digestion — 베아제, 닥터베아제, 훼스탈골드, 훼스탈플러스; patches — 제일쿨파프 and 신신파스아렉스. Tylenol 160mg and children's Tylenol 80mg have been discontinued, so 11 are actually found. A registered store sells one pack per item at a time and does not sell to children under 12. Anything else needs a pharmacy (약국) — call 119 for a night or holiday pharmacy.</p>
+    </details>
+    <details>
+      <summary>How much is an Americano in Korea in 2026?</summary>
+      <p>In December 2026 a base-size hot / iced Americano costs ₩1,500 / ₩1,800 at Compose Coffee, ₩1,700 / ₩2,000 at Mega MGC Coffee and Paik's Coffee, ₩3,200 at Ediya Coffee, ₩4,700 for a tall at Starbucks Korea (grande ₩5,300, venti ₩6,100), and ₩5,000 at Coffee Bean. Convenience-store coffee is cheaper: GS25 Café25 hot is ₩1,000 and iced (L) ₩1,800. Budget chains charge ₩200–300 more for iced because the cup is bigger (Mega iced is 24 oz).</p>
+    </details>
+    <details>
+      <summary>How do I order at a cafe kiosk in Korea?</summary>
+      <p>Most budget chains (Mega MGC, Compose, Paik's) are kiosk-first. Tap the ENG or globe button in a corner of the screen, choose 매장 (for here) or 포장 (to go) first, then pick the drink, hot or iced, size and options (샷 추가 extra shot, 덜 달게 less sweet, 얼음 적게 less ice), pay by card and wait for your order number. Foreign Visa and Mastercard usually work; if the kiosk declines twice, order at the counter. Cash is only taken at the counter. Kiosk choices change the cup: 매장 gives a mug or glass, 포장 a disposable cup.</p>
+    </details>
+    <details>
+      <summary>What do 아아, 뜨아 and 아샷추 mean in Korean cafes?</summary>
+      <p>아아 (a-a) is short for 아이스 아메리카노 — iced Americano. 뜨아 (tteu-a) is 뜨거운 아메리카노 — hot Americano. 아샷추 (a-syat-chu) is 아이스티에 샷 추가 — iced peach tea with an espresso shot, about ₩3,500 at Compose and ₩4,000 at Mega with a zero-sugar, decaf shot. 샷추 means extra shot; 덜 달게 해 주세요 means less sweet; 연하게 해 주세요 means weaker (more water); 디카페인으로 해 주세요 means decaf.</p>
+    </details>
+    <details>
+      <summary>Do Korean cafes charge a cup deposit or require a reusable cup?</summary>
+      <p>The ₩300 disposable-cup deposit applies only in Jeju and Sejong, not Seoul. In June 2026 the government said it would not revive a nationwide deposit and is moving to a reusable-cup discount of ₩300–400 instead. Dine-in (매장) drinks are served in a mug or glass at Starbucks (standard since 2011) and many cafés; takeaway (포장) gets a disposable cup. Straws are provided only when you ask. At Starbucks, a personal cup earns ₩400 off or one Eco star.</p>
+    </details>
+    <details>
+      <summary>Can I get a tax refund at a Korean convenience store?</summary>
+      <p>Yes, at about 2,000 participating branches — CU about 800, GS25 about 690 (end October 2026) and 7-Eleven about 500 and rising to 1,000, concentrated in tourist areas such as Seoul, Jeju and Busan. Buy at least ₩15,000 on one receipt (under ₩1,000,000 per purchase, ₩5,000,000 per stay), bring your physical passport, look for the Tax Refund sticker and ask before paying. Tobacco, alcohol, non-taxable staples such as white milk, fruit and vegetables, and hot prepared food are excluded.</p>
+    </details>
+    <details>
+      <summary>Do Korean convenience stores have ATMs that take foreign cards?</summary>
+      <p>Not all of them, and fewer each year: GS25, CU and 7-Eleven stores with an ATM fell by 1,952 in the first half of 2026 to 28,783. Check the machine for a 글로벌 ATM sign and Visa, Mastercard, Plus or Cirrus logos, an English or 해외카드 button, and read the fee on the confirmation screen (about ₩3,500–6,000 per withdrawal, limit ₩300,000). Choose KRW (원화) if the screen offers home-currency conversion.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="aff-h">
+    <h2 id="aff-h">Useful Booking &amp; Prep Links</h2>
+    <p class="aff-note"><strong>Disclosure:</strong> links marked <strong>(Klook)</strong> or <strong>(KKday)</strong> are affiliate links (<code>rel="sponsored noopener noreferrer"</code>; Klook <code>?aid=147870</code>, KKday <code>?cid=28807</code>). We may earn a small commission at no extra cost to you. They never change the payment verdicts, prices or order cards on this page.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>WOWPASS card</h3>
+        <p>Pre-order the prepaid card that carries a T-money transit balance and a shopping balance; top up in the app with a foreign card and pay at stores that take only Korean cards.</p>
+        <a class="btn" href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>CHECK iN SEOUL + eSIM</h3>
+        <p>Data eSIM plus the CHECK iN SEOUL prepaid transit/shopping card, collected with a voucher barcode at Incheon Airport T1/T2 kiosks. Both balance transfers are free.</p>
+        <a class="btn" href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL (KKday)</a>
+      </div>
+      <div class="card">
+        <h3>SKT eSIM + T-money card</h3>
+        <p>4G data-only eSIM for 2–90 days; plans of 3+ days include a free T-money card collected at Incheon Airport SKT counters — pair it with a won-cash top-up.</p>
+        <a class="btn" href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM, SKT unlimited data (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>AREX Express Train</h3>
+        <p>Non-stop Incheon Airport to Seoul Station in about 43 minutes — book ahead for late or peak arrivals.</p>
+        <a class="btn" href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">AREX Express Train (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>Discover Seoul Pass</h3>
+        <p>Attraction entry (palaces, N Seoul Tower, Lotte World and more) plus a free 5-day eSIM for every buyer since July 2026.</p>
+        <a class="btn" href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Discover Seoul Pass (Klook)</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="src-h">
+    <h2 id="src-h">Data Sources</h2>
+    <ul class="src">
+      <li><a href="https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev" rel="noopener nofollow">Tmoney — Foreigner Guide (top-up in ₩1,000 units, ₩1,000–₩90,000, max ₩500,000; GS25, CU, 7-Eleven, emart24, subway stations)</a></li>
+      <li><a href="https://english.seoul.go.kr/climate-cards-and-single-journey-transit-tickets-now-accepting-international-credit-cards-no-cash-needed/" rel="noopener nofollow">Seoul Metropolitan Government — Climate Cards and single-journey tickets now accepting international credit cards (17 March 2026; 273 stations, 440 machines, ~3.7% fee)</a></li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener nofollow">Seoul Metropolitan Government — Climate Card short-term pass overview (1/2/3/5/7 days, ₩3,000 card)</a></li>
+      <li><a href="https://wowpass.oopy.io/en" rel="noopener nofollow">WOWPASS official FAQ (card fee ₩6,000 kiosk / ₩5,500 app; shopping and transit balances; ₩500 transfer; 16 currencies)</a></li>
+      <li><a href="https://www.lguplus.com/korea-sim/kor/pc/support/faq?tab=check-in-seoul" rel="noopener nofollow">CHECK iN SEOUL official FAQ (₩5,000 card, eZL transit, 16 currencies, top-up fees)</a></li>
+      <li><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173" rel="noopener nofollow">VISITKOREA — Explore Korea like a local at Korean Convenience Stores (instant tax refund at convenience stores: ₩15,000 minimum, ₩1,000,000 per purchase, ₩5,000,000 per stay, passport)</a></li>
+      <li><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596781" rel="noopener nofollow">VISITKOREA — Just tap to pay: a guide to contactless payment in Korea (December 2026)</a></li>
+      <li><a href="https://www.mohw.go.kr/menu.es?mid=a10702040200" rel="noopener nofollow">Ministry of Health and Welfare — 안전상비의약품 약국외 판매제도 (13 designated items, pack units, seller rules)</a></li>
+      <li><a href="https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldClsfSeq=17&amp;csmfldSeq=906&amp;itrfldNo=2&amp;itritmNo=1&amp;itrrlNo=2" rel="noopener nofollow">Easy Law (법제처) — 응급의료: 안전상비의약품 list and holiday pharmacy lookup (updated 15 November 2026)</a></li>
+      <li><a href="https://www.yna.co.kr/view/AKR20260619134300017" rel="noopener nofollow">Yonhap — 편의점 상비약 20종 확대 추진…약사회 “시기상조” (21 June 2026: 13 items; Tylenol 160mg and children's 80mg discontinued, 11 in practice)</a></li>
+      <li><a href="https://en.sedaily.com/business/2026/11/18/foreign-tourists-flock-to-korean-convenience-stores-for" rel="noopener nofollow">Seoul Economic Daily — Foreign tourists flock to Korean convenience stores for instant tax refunds (18 November 2026: ~800 CU, ~690 GS25, ~500→1,000 7-Eleven)</a></li>
+      <li><a href="https://en.sedaily.com/business/2026/09/02/korean-convenience-stores-resume-expansion-after-store-cuts" rel="noopener nofollow">Seoul Economic Daily — Korean convenience stores resume expansion after store cuts (2 September 2026: store counts)</a></li>
+      <li><a href="https://sateconomy.co.kr/news/view/1065596589617766" rel="noopener nofollow">SAT Economy — CU 점포수 1만 8,711개 vs GS25 1만 8,005개 (FTC franchise disclosures, 7 December 2026; 7-Eleven 11,040, emart24 5,510)</a></li>
+      <li><a href="https://www.m-i.kr/news/articleView.html?idxno=2033452" rel="noopener nofollow">Maeil Ilbo — 편의점 점포 수 5만 3,377개 (October 2026, Ministry of Trade, Industry and Energy)</a></li>
+      <li><a href="https://www.haniseoul.com/travels/korea/shopping-bag-fee-in-korea-stores" rel="noopener nofollow">HaniSeoul — paid shopping bags in Korea (ban on free disposable plastic bags at convenience stores since 24 Nov 2022; paper ₩100–500)</a></li>
+      <li><a href="https://www.starbucks.co.kr/responsibility/no_disposable_cup.do" rel="noopener nofollow">Starbucks Korea — no disposable cup stores (dine-in mugs since 2011; personal cup ₩400 discount or Eco star)</a></li>
+      <li><a href="https://www.ytn.co.kr/_ln/0103_202606050138286446" rel="noopener nofollow">YTN — 기후부 장관 “일회용컵 보증금제 대신 다회용컵 할인제로 정리” (4 June 2026)</a></li>
+      <li><a href="https://cosmo.or.kr/menu.es?mid=a10202000000" rel="noopener nofollow">자원순환보증금관리센터 — 1회용 컵 보증금제 (applies in Jeju and Sejong only, ₩300)</a></li>
+      <li><a href="https://kcprice.or.kr/file/downloadFile?fileNo=4073" rel="noopener nofollow">Korea Consumer Price Information — 편의점 다소비 제품 가격 조사 (banana milk ₩1,800; Shin Ramyun cup ₩1,250–1,500; triangle kimbap)</a></li>
+      <li><a href="https://www.epickor.com/blog/622" rel="noopener nofollow">EpicKor — Coffee prices in Korea: Starbucks vs Mega Coffee vs convenience-store cups (16 December 2026: americano price table with last-change dates)</a></li>
+      <li><a href="https://www.pullbbang.com/board/boardView.pull?code=17519470" rel="noopener nofollow">Mega MGC Coffee kiosk menu (December 2026: Americano ₩1,700/₩2,000, shot +₩600, ade ₩3,500, iced tea ₩3,000, herb tea ₩2,500)</a></li>
+      <li><a href="https://insideseoul.app/brands/compose-coffee" rel="noopener nofollow">Inside Seoul — Compose Coffee menu &amp; prices (Americano ₩1,500/₩1,800, latte ₩2,900, shot +₩500, ade ₩3,500, iced tea ₩3,000)</a></li>
+      <li><a href="https://pocketo.co.kr/2026%eb%85%84-%ec%8a%a4%ed%83%80%eb%b2%85%ec%8a%a4-%ed%94%84%eb%9e%9c%ec%b0%a8%ec%9d%b4%ec%a6%88-%eb%a9%94%eb%89%b4-%ea%b0%80%ea%b2%a9-%ec%a0%95%eb%a6%ac/" rel="noopener nofollow">Pocket O — Starbucks Korea 2026 menu prices (Americano ₩4,700, latte ₩5,200, decaf ₩5,000, grapefruit honey black tea ₩5,900)</a></li>
+      <li><a href="https://kconvenienceguide.org/convenience-store-atm-korea-foreign-card-2026" rel="noopener nofollow">Korea Convenience Store Guide — convenience-store ATMs in 2026 (28,783 stores with an ATM; Global ATM checks; fee and limit)</a></li>
+      <li><a href="https://koreamadeeasy.com/posts/korean-cafe-culture-etiquette-rules-seoul-guide-2026/" rel="noopener nofollow">Korea Made Easy — Korean cafe etiquette (1인 1음료, Wi-Fi and restroom codes on receipts)</a></li>
+      <li><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140041" rel="noopener nofollow">VISITKOREA — Electricity &amp; Communications (220V, 60Hz, two round holes; where to get an adapter)</a></li>
+      <li>Primary/secondary compilations checked 24 December 2026: T-money foreigner top-up guides, WOWPASS service guide, CU and GS25 tax-refund pages, Korea Convenience Store Guide (Apple Pay and converters), Seoul Fork (CU / GS25 / 7-Eleven / emart24 comparison), LACHA (parcel services), Incheon Airport store directory, Daiso Mall (₩5,000 USB multi-adapter).</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Other tools on this site:</strong>
+      <a href="/">Transit cards</a> ·
+      <a href="/incheon-airport-late-night-transport/">ICN late night</a> ·
+      <a href="/korea-tax-refund-calculator/">Tax refund</a> ·
+      <a href="/ktx-vs-bus-korea/">KTX vs bus</a> ·
+      <a href="/korea-esim-comparison/">Korea eSIM</a> ·
+      <a href="/seoul-attraction-pass-calculator/">Seoul Pass</a> ·
+      <a href="/korea-travel-budget-calculator/">Trip budget</a> ·
+      <a href="/seoul-luggage-storage-delivery/">Luggage</a> ·
+      <a href="/korea-dining-tipping-guide/">Dining &amp; tips</a> ·
+      <a href="/seoul-day-trips-comparison/">Day trips</a> ·
+      <a href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a>
+    </p>
+    <p><strong>Disclosure:</strong> Links marked (Klook) or (KKday) are affiliate links (<code>rel="sponsored noopener noreferrer"</code>). They don't change any payment verdict, price or order card. Primary sources: Tmoney, Seoul Metropolitan Government, WOWPASS, Lotte Card (CHECK iN SEOUL), VISITKOREA, Ministry of Health and Welfare, Fair Trade Commission franchise disclosures, Seoul Economic Daily and chain menus checked December 2026.</p>
+    <p>Page last updated 24 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+
+  /* ---------------- 1. Payment & Top-Up Checker ---------------- */
+  var CHECK = {
+    topup: {
+      card: {
+        tag: 'No — use this instead', state: 'state-danger',
+        title: 'A foreign card cannot top up T-money',
+        sub: 'Convenience-store and subway T-money top-ups are cash only. Since 17 March 2026 the new Seoul subway ticket machines take foreign cards — but only for a Climate Card pass or a single-journey ticket, not T-money.',
+        m: ['No', 'Climate Card pass or WOWPASS', 'Global ATM → cash', '~3.7% card fee at machines'],
+        ms: ['T-money top-up', 'buy at a new ticket machine', 'withdraw won first', '₩1,000–₩90,000 per load'],
+        tip: 'Option 1: at a new ticket machine (Lines 1–8, 273 stations, 440 machines) with your card, buy a Climate Card 1/2/3/5/7-day pass (₩5,000–₩20,000 + ₩3,000 card) or a single-journey ticket (₩1,650 + ₩500 deposit). Option 2: get a WOWPASS and top up its transit balance in the app with your foreign card. Option 3: withdraw won at a Global ATM (글로벌 ATM + Visa/Mastercard logo, choose KRW), then top up with cash at any convenience store.',
+        phrase: '교통카드 충전 (gyo-tong-ka-deu chung-jeon) — the “card reload” button on subway machines',
+        warn: 'Mobile T-money on iPhone accepts Mastercard, Amex, UnionPay and JCB — not Visa. A foreign Visa/Mastercard still cannot be tapped at a Seoul subway gate or bus reader in December 2026 (city-bus tap-to-ride is planned for 2027).',
+        aff: true
+      },
+      cash: {
+        tag: 'Yes', state: '',
+        title: 'Yes — cash at any convenience store or subway machine',
+        sub: 'Hand the card and won notes to the cashier at CU, GS25, 7-Eleven, emart24 or any T-money shop, or use the card reload machine at a subway station.',
+        m: ['Yes', 'Won cash at the counter', 'Subway reload machine', '₩1,000–₩90,000 per load'],
+        ms: ['T-money top-up', 'say: 만 원 충전해 주세요', 'cash only there too', 'max balance ₩500,000'],
+        tip: 'Top up in ₩1,000 units, ₩1,000–₩90,000 at a time; the card can hold up to ₩500,000. For ₩10,000 say “만 원 충전해 주세요” (man-won chung-jeon-hae ju-se-yo). The card fee (₩3,000 standard) is not refunded; a T-money refund at a convenience store costs ₩500.',
+        phrase: '만 원 충전해 주세요 (man-won chung-jeon-hae ju-se-yo) — “Please top up ₩10,000”',
+        warn: '', aff: false
+      },
+      wowpass: {
+        tag: 'Yes — in the WOWPASS app', state: 'state-info',
+        title: 'Load WOWPASS transit balance in the app',
+        sub: 'WOWPASS keeps its own T-money balance. Load the shopping balance, then move money into the transit balance in the WOWPASS app — the app accepts foreign cards.',
+        m: ['Yes (WOWPASS balance)', 'App transfer', 'Won cash at a counter', '₩500 transfer fee'],
+        ms: ['not a plain T-money card', 'shopping → transit, one-way', 'if you also buy a T-money', 'limit ₩1,000,000'],
+        tip: 'Moving shopping → transit costs ₩500 and is one-way (transit → shopping is impossible). The transit balance then works on subway, bus and taxis nationwide at the normal T-money fare. Card issuance is ₩6,000 at a kiosk (₩5,500 pre-booked in the app), and the card needs your passport.',
+        phrase: '', warn: 'A physical T-money card you buy separately still takes cash only — WOWPASS money stays inside WOWPASS.', aff: false
+      },
+      applepay: {
+        tag: 'No — use this instead', state: 'state-danger',
+        title: 'Apple Pay cannot top up T-money',
+        sub: 'Same as a foreign card: a contactless phone payment is not accepted for T-money stored value. Use a new subway ticket machine for a Climate Card or single ticket, or use WOWPASS.',
+        m: ['No', 'Climate Card pass or WOWPASS', 'Global ATM → cash', '~3.7% card fee at machines'],
+        ms: ['T-money top-up', 'buy at a new ticket machine', 'withdraw won first', '₩1,000–₩90,000 per load'],
+        tip: 'If you carry an iPhone only: Mobile T-money tops up with Mastercard, Amex, UnionPay or JCB (not Visa). Otherwise buy a Climate Card short-term pass with your phone at a new ticket machine, or withdraw cash at a Global ATM.',
+        phrase: '', warn: 'The new machines also accept Kakao Pay and Naver Pay, but both need a Korean account.', aff: true
+      },
+      tmoney: {
+        tag: 'Cash needed', state: 'state-warn',
+        title: 'You have the card — now add won cash',
+        sub: 'A physical T-money card is loaded with Korean won cash only: at a convenience store counter or a subway reload machine.',
+        m: ['Yes — with cash', 'Won cash at the counter', 'Subway reload machine', '₩1,000–₩90,000 per load'],
+        ms: ['you already own the card', 'fastest', 'cash only there too', 'max balance ₩500,000'],
+        tip: 'Hand the card and notes to the cashier at CU, GS25, 7-Eleven or emart24, or use the 교통카드 충전 (reload) machine at any subway station. Top up ₩1,000–₩90,000 per go, in ₩1,000 steps.',
+        phrase: '충전해 주세요 (chung-jeon-hae ju-se-yo) — “Please top up” (+ amount: 만 원)',
+        warn: 'A foreign card cannot load it, and the new subway ticket machines do not load T-money.', aff: false
+      }
+    },
+    snacks: {
+      card: {
+        tag: 'Yes', state: '',
+        title: 'Yes — insert the chip (tap only where the reader shows the wave)',
+        sub: 'Foreign Visa and Mastercard work at CU, GS25, 7-Eleven and emart24 registers. Tapping your card or phone works only where the terminal supports EMV contactless.',
+        m: ['Yes', 'Insert the chip', 'Staffed counter', 'Choose KRW at DCC'],
+        ms: ['all four chains', 'tap where the wave shows', 'if a tap declines', 'avoid home-currency billing'],
+        tip: 'Say “카드요” (ka-deu-yo, “card”) and wait for the won total; if the screen offers to charge you in your home currency, choose KRW (원화). If a tap declines, insert the chip, or pay at the staffed counter. Self-checkouts that list only IC카드 mean chip insert.',
+        phrase: '카드로 할게요 (ka-deu-ro hal-ge-yo) — “I’ll pay by card”',
+        warn: 'Bags are not free: a paper bag is ₩100–250. Say 봉투 필요 없어요 (no bag, thanks) or 봉투 주세요 (a bag, please).', aff: false
+      },
+      cash: {
+        tag: 'Yes', state: '',
+        title: 'Yes — won cash works at every chain',
+        sub: 'Every convenience store takes Korean won. Some GS25 branches also accept US dollar, yen, euro and yuan notes. Cash is also the only way to top up T-money.',
+        m: ['Yes', 'Won cash at the counter', '—', 'No tips'],
+        ms: ['every chain', 'change in coins is normal', '—', 'prices are final'],
+        tip: 'Hand over notes at the counter; change comes back in coins. Cash is the only way to top up T-money as well, so keep a few ₩10,000 notes.',
+        phrase: '현금으로 할게요 (hyeon-geum-eu-ro hal-ge-yo) — “I’ll pay cash”',
+        warn: '', aff: false
+      },
+      wowpass: {
+        tag: 'Yes', state: '',
+        title: 'Yes — insert the WOWPASS chip like a Korean card',
+        sub: 'WOWPASS pays wherever a Korean debit or credit card is accepted: press the card in at the register or hand it to the cashier.',
+        m: ['Yes', 'WOWPASS IC chip', 'Won cash', 'Shopping balance only'],
+        ms: ['all four chains', 'insert the chip', '—', 'transit balance is separate'],
+        tip: 'Load the WOWPASS shopping balance at a kiosk (16 currencies) or in the app. It is a prepaid card, so there is no bill at the end — only what you loaded.',
+        phrase: '', warn: 'The transit balance cannot be used for snacks; the app moves money shopping → transit only, never back.', aff: false
+      },
+      applepay: {
+        tag: 'Usually — reader depends', state: 'state-warn',
+        title: 'Usually yes — tap where the reader shows contactless',
+        sub: 'Foreign cards in Apple Wallet or Google Wallet pay wherever the terminal reads EMV contactless. Many CU, GS25 and 7-Eleven readers do (Toss Place, Naver Pay Connect terminals); older chip-only readers and self-checkouts that list only IC카드 do not.',
+        m: ['Usually', 'Tap the contactless reader', 'Insert chip / staffed counter', 'Choose KRW at DCC'],
+        ms: ['terminal by terminal', 'look for the wave mark', 'if the tap declines', 'avoid home-currency billing'],
+        tip: 'Look for the contactless wave, Apple Pay or NFC mark on the reader. If an older self-checkout only shows IC카드, insert a plastic chip card or move to the staffed counter.',
+        phrase: '터치 결제 돼요? (teo-chi gyeol-je dwae-yo?) — “Can I tap to pay?”',
+        warn: 'A Visa/Mastercard sticker on the door shows the card network only — the reader, not the sticker, decides whether a tap works.', aff: false
+      },
+      tmoney: {
+        tag: 'Usually — look for the T-money logo', state: 'state-warn',
+        title: 'Yes — at registers that show the T-money mark',
+        sub: 'T-money is the most widely accepted transit card and convenience stores sell and load it. Payment with the T-money balance is supported at registers marked with the T-money logo.',
+        m: ['Usually', 'T-money tap at the register', 'Won cash / card', 'Transit balance only'],
+        ms: ['look for the T-money mark', 'not at every till', '—', 'do not drain ride money'],
+        tip: 'Keep enough balance for your ride home before spending it on snacks — topping up again needs cash. If the till does not show the T-money mark, pay with cash or card.',
+        phrase: '', warn: 'Shopping with T-money uses the same balance as your subway rides.', aff: false
+      }
+    },
+    cafe: {
+      card: {
+        tag: 'Yes', state: '',
+        title: 'Yes — kiosks and counters take foreign Visa/Mastercard',
+        sub: 'Mega, Compose, Paik’s, Ediya and Starbucks kiosks take cards. If a kiosk declines your foreign card twice, stop and order at the counter instead.',
+        m: ['Yes', 'Card at the kiosk', 'Order at the counter', 'Choose KRW at DCC'],
+        ms: ['all five chains', 'tap ENG first', 'same order, another terminal', 'avoid home-currency billing'],
+        tip: 'On the kiosk: tap ENG (top corner) → choose 매장 (here) or 포장 (to go) first → pick drink, hot/iced, size, options → pay by card → wait for your number. If asked about home-currency conversion, choose KRW.',
+        phrase: '카드로 결제할게요 (ka-deu-ro gyeol-je-hal-ge-yo) — “I’ll pay by card”',
+        warn: 'A few kiosks accept only Korean-issued cards — the counter can run the same order on a different terminal.', aff: false
+      },
+      cash: {
+        tag: 'Counter only', state: 'state-warn',
+        title: 'Cash works only at the staffed counter',
+        sub: 'Budget chains (Mega, Compose, Paik’s) are mostly kiosk-only, and kiosks rarely take cash. Order and pay at the staffed counter if you only have won.',
+        m: ['Counter only', 'Won cash at the counter', 'Card at the kiosk', 'No cash at kiosks'],
+        ms: ['not at the kiosk', 'ask: 현금 돼요?', '—', '—'],
+        tip: 'Ask at the counter “현금 돼요?” (hyeon-geum dwae-yo? — “Is cash OK?”). Some kiosk-only branches will take the order by hand or point you to the counter machine.',
+        phrase: '현금 돼요? (hyeon-geum dwae-yo?) — “Is cash OK?”',
+        warn: 'At Starbucks and bigger cafés cash is normally fine at the counter.', aff: false
+      },
+      wowpass: {
+        tag: 'Yes', state: '',
+        title: 'Yes — WOWPASS works as a Korean card',
+        sub: 'Insert the WOWPASS IC chip at the kiosk card reader or hand it to the counter — it runs on the Korean debit network.',
+        m: ['Yes', 'WOWPASS IC chip', 'Card / counter', 'Shopping balance only'],
+        ms: ['all five chains', 'insert the chip', '—', 'transit balance is separate'],
+        tip: 'Keep a shopping balance loaded; the transit balance cannot pay for café drinks.',
+        phrase: '', warn: '', aff: false
+      },
+      applepay: {
+        tag: 'Usually — reader depends', state: 'state-warn',
+        title: 'Usually yes — tap where the reader shows contactless',
+        sub: 'Starbucks, McDonald’s, Olive Young and big chain cafés usually read contactless cards from Apple Wallet or Google Wallet; older kiosks may be chip-only.',
+        m: ['Usually', 'Tap the contactless reader', 'Insert a chip card / counter', 'Choose KRW at DCC'],
+        ms: ['terminal by terminal', 'look for the wave mark', 'if the tap declines', 'avoid home-currency billing'],
+        tip: 'If the kiosk declines the phone twice, order at the counter with a plastic card.',
+        phrase: '터치 결제 돼요? (teo-chi gyeol-je dwae-yo?) — “Can I tap to pay?”',
+        warn: '', aff: false
+      },
+      tmoney: {
+        tag: 'No — use a card or cash', state: 'state-danger',
+        title: 'T-money is not used to pay at Mega, Compose or Ediya',
+        sub: 'Budget café chains do not take T-money for drinks. Convenience-store coffee (GS25 Café25, CU get coffee) is where cheap coffee and a convenience-store till overlap — pay there with cash or card.',
+        m: ['No', 'Cash or card', 'Convenience-store coffee', '—'],
+        ms: ['at café chains', 'counter or kiosk', 'GS25 / CU', '—'],
+        tip: 'If T-money is all you have, withdraw cash at a Global ATM (choose KRW) or pay at the counter by card.',
+        phrase: '', warn: '', aff: false
+      }
+    },
+    meds: {
+      card: {
+        tag: 'Yes — at a registered 24h store', state: '',
+        title: 'Yes — pay by card, but only at a registered 24-hour store',
+        sub: 'Only stores registered as 안전상비의약품 sellers (24-hour, year-round, trained staff) sell these medicines. Paying is then an ordinary convenience-store purchase.',
+        m: ['Yes — if registered', 'Card at the counter', 'Won cash', '1 pack per item'],
+        ms: ['look for the medicine shelf', 'insert chip or tap', 'any chain', 'not to under-12'],
+        tip: 'Show this Korean name: “타이레놀정 500mg 주세요” (Tylenol 500, fever / pain, 8 tablets ₩3,600–3,900). Cold: 판콜에이 or 판피린티. Digestion: 베아제 / 훼스탈골드. Patches: 제일쿨파프 / 신신파스아렉스. Anything else → pharmacy (약국); night pharmacy: call 119.',
+        phrase: '타이레놀정 500mg 주세요 (ta-i-re-nol-jeong 500mg ju-se-yo) — “Tylenol 500mg, please”',
+        warn: 'Only the 13 designated items, one pack per item. Two (Tylenol 160mg, children’s Tylenol 80mg) are discontinued — 11 are actually found. Not sold to children under 12.', aff: false
+      },
+      cash: {
+        tag: 'Yes — at a registered 24h store', state: '',
+        title: 'Yes — won cash, at a registered 24-hour store',
+        sub: 'Only stores registered as 안전상비의약품 sellers (24-hour, year-round, trained staff) sell these medicines. Cash at the counter is the simplest way to pay.',
+        m: ['Yes — if registered', 'Won cash at the counter', 'Card', '1 pack per item'],
+        ms: ['look for the medicine shelf', 'say the product name', 'any chain', 'not to under-12'],
+        tip: 'Show this Korean name: “타이레놀정 500mg 주세요” (Tylenol 500, fever / pain, 8 tablets ₩3,600–3,900). Cold: 판콜에이 or 판피린티. Digestion: 베아제 / 훼스탈골드. Patches: 제일쿨파프 / 신신파스아렉스.',
+        phrase: '타이레놀정 500mg 주세요 (ta-i-re-nol-jeong 500mg ju-se-yo) — “Tylenol 500mg, please”',
+        warn: 'Only the 13 designated items, one pack per item. Anything else → pharmacy (약국); night pharmacy: call 119.', aff: false
+      },
+      wowpass: {
+        tag: 'Yes — at a registered 24h store', state: '',
+        title: 'Yes — WOWPASS chip at a registered 24-hour store',
+        sub: 'Only stores registered as 안전상비의약품 sellers (24-hour, year-round, trained staff) sell these medicines. Insert the WOWPASS chip at the register to pay.',
+        m: ['Yes — if registered', 'WOWPASS IC chip', 'Won cash', '1 pack per item'],
+        ms: ['look for the medicine shelf', 'insert the chip', '—', 'not to under-12'],
+        tip: 'Show this Korean name: “타이레놀정 500mg 주세요” (Tylenol 500, fever / pain, 8 tablets ₩3,600–3,900). Pay with the WOWPASS shopping balance (not the transit balance).',
+        phrase: '타이레놀정 500mg 주세요 (ta-i-re-nol-jeong 500mg ju-se-yo) — “Tylenol 500mg, please”',
+        warn: 'Only the 13 designated items, one pack per item. Anything else → pharmacy (약국); night pharmacy: call 119.', aff: false
+      },
+      applepay: {
+        tag: 'Usually — at a registered 24h store', state: 'state-warn',
+        title: 'Usually — tap if the reader accepts contactless',
+        sub: 'Only stores registered as 안전상비의약품 sellers sell these medicines. Whether Apple Pay taps depends on the terminal, like any convenience-store purchase.',
+        m: ['Usually', 'Tap the contactless reader', 'Insert chip / cash', '1 pack per item'],
+        ms: ['if registered 24h', 'look for the wave mark', 'if the tap declines', 'not to under-12'],
+        tip: 'Show this Korean name: “타이레놀정 500mg 주세요” (Tylenol 500, fever / pain, 8 tablets ₩3,600–3,900). If the reader has no wave mark, pay by chip or cash.',
+        phrase: '타이레놀정 500mg 주세요 (ta-i-re-nol-jeong 500mg ju-se-yo) — “Tylenol 500mg, please”',
+        warn: 'Only the 13 designated items, one pack per item. Anything else → pharmacy (약국); night pharmacy: call 119.', aff: false
+      },
+      tmoney: {
+        tag: 'Usually — at a registered 24h store', state: 'state-warn',
+        title: 'Usually — T-money at registers that show the mark',
+        sub: 'Only stores registered as 안전상비의약품 sellers sell these medicines. T-money payment works only at registers that show the T-money logo.',
+        m: ['Usually', 'T-money at the register', 'Won cash', '1 pack per item'],
+        ms: ['if registered 24h', 'look for the T-money mark', '—', 'not to under-12'],
+        tip: 'Show this Korean name: “타이레놀정 500mg 주세요” (Tylenol 500, fever / pain, 8 tablets ₩3,600–3,900). Keep enough T-money for your ride home.',
+        phrase: '타이레놀정 500mg 주세요 (ta-i-re-nol-jeong 500mg ju-se-yo) — “Tylenol 500mg, please”',
+        warn: 'Only the 13 designated items, one pack per item. Anything else → pharmacy (약국); night pharmacy: call 119.', aff: false
+      }
+    },
+    power: {
+      card: {
+        tag: 'Yes', state: '',
+        title: 'Yes — buy at the counter, or rent a shared power bank',
+        sub: 'Adapters, cables and shared power banks are sold or rented at convenience stores; 24-hour CU and GS25 at Incheon Airport sell adapters for about ₩15,000–25,000.',
+        m: ['Yes', 'Convenience store counter', 'Hotel desk / Daiso', 'Adapter only for 100–240V'],
+        ms: ['24h CU / GS25', 'ICN airport or city', 'Daiso USB ~₩5,000', 'not a converter'],
+        tip: 'Korea is 220V 60Hz Type C/F. A phone or laptop charger labelled INPUT 100–240V needs only a plug adapter. A single-voltage 100–120V hair dryer or curling iron needs a heavy step-down converter — use the hotel’s hair dryer instead.',
+        phrase: '어댑터 있어요? (eo-daep-teo i-sseo-yo?) — “Do you have a plug adapter?”',
+        warn: 'Avoid the ₩1,000 “돼지코” plug in Daiso — it is usually the reverse adapter for taking Korean plugs abroad.', aff: false
+      },
+      cash: {
+        tag: 'Yes', state: '',
+        title: 'Yes — won cash at the counter',
+        sub: 'Adapters, cables and shared power bank rentals are paid at the convenience-store counter or at the power bank unit (QR, card or app).',
+        m: ['Yes', 'Won cash at the counter', 'Hotel desk / Daiso', 'Adapter only for 100–240V'],
+        ms: ['24h CU / GS25', 'ICN airport or city', 'Daiso USB ~₩5,000', 'not a converter'],
+        tip: 'Korea is 220V 60Hz Type C/F; a charger labelled INPUT 100–240V needs only a plug adapter. Hotel front desks lend or sell adapters; Daiso sells a travel USB multi-adapter for about ₩5,000.',
+        phrase: '어댑터 있어요? (eo-daep-teo i-sseo-yo?) — “Do you have a plug adapter?”',
+        warn: 'Some shared power bank units are app-only — read the unit before relying on cash.', aff: false
+      },
+      wowpass: {
+        tag: 'Yes', state: '',
+        title: 'Yes — WOWPASS chip at the counter',
+        sub: 'Buy an adapter, cable or charge at a convenience store and insert the WOWPASS chip at the register — it works like a Korean card.',
+        m: ['Yes', 'WOWPASS IC chip', 'Hotel desk / Daiso', 'Adapter only for 100–240V'],
+        ms: ['buy at CU / GS25', 'insert the chip', 'ICN airport or city', 'not a converter'],
+        tip: 'Korea is 220V 60Hz Type C/F; a charger labelled INPUT 100–240V needs only a plug adapter. Use the WOWPASS shopping balance, not the transit balance.',
+        phrase: '어댑터 있어요? (eo-daep-teo i-sseo-yo?) — “Do you have a plug adapter?”', warn: '', aff: false
+      },
+      applepay: {
+        tag: 'Usually — reader depends', state: 'state-warn',
+        title: 'Usually — tap where the reader shows contactless',
+        sub: 'Buying an adapter or cable at a convenience store is an ordinary counter purchase: a tap works where the reader shows the contactless wave, otherwise insert a chip card or pay cash.',
+        m: ['Usually', 'Tap the contactless reader', 'Chip / cash', 'Adapter only for 100–240V'],
+        ms: ['terminal by terminal', 'look for the wave mark', 'if the tap declines', 'not a converter'],
+        tip: 'Korea is 220V 60Hz Type C/F; a charger labelled INPUT 100–240V needs only a plug adapter. Hotel front desks lend or sell adapters.',
+        phrase: '어댑터 있어요? (eo-daep-teo i-sseo-yo?) — “Do you have a plug adapter?”', warn: '', aff: false
+      },
+      tmoney: {
+        tag: 'Usually — look for the T-money logo', state: 'state-warn',
+        title: 'Usually — T-money at registers that show the mark',
+        sub: 'T-money can pay for shop purchases where the register shows the T-money logo; keep enough balance for your ride home.',
+        m: ['Usually', 'T-money at the register', 'Cash / card', 'Adapter only for 100–240V'],
+        ms: ['look for the T-money mark', 'not at every till', '—', 'not a converter'],
+        tip: 'Korea is 220V 60Hz Type C/F; a charger labelled INPUT 100–240V needs only a plug adapter.',
+        phrase: '어댑터 있어요? (eo-daep-teo i-sseo-yo?) — “Do you have a plug adapter?”', warn: '', aff: false
+      }
+    }
+  };
+
+  function renderCheck(){
+    var task = $('task').value, have = $('have').value;
+    var d = CHECK[task][have];
+    $('c-box').className = 'verdict ' + (d.state || '');
+    $('c-label').textContent = d.tag;
+    $('c-title').textContent = d.title;
+    $('c-sub').textContent = d.sub;
+    for (var i = 0; i < 4; i++){
+      $('c-m' + (i+1)).textContent = d.m[i];
+      $('c-m' + (i+1) + 's').textContent = d.ms[i];
+    }
+    var html = '';
+    if (d.tip) html += '<div class="notebox"><strong>Exact tip</strong>' + d.tip + '</div>';
+    if (d.phrase) html += '<div class="notebox"><strong>Say / show this</strong><span class="kr-phrase">' + d.phrase + '</span></div>';
+    if (d.warn) html += '<div class="notebox warn"><strong>Watch out</strong>' + d.warn + '</div>';
+    $('c-notes').innerHTML = html;
+    $('c-aff').hidden = !d.aff;
+  }
+
+  $('task').addEventListener('change', renderCheck);
+  $('have').addEventListener('change', renderCheck);
+
+  /* ---------------- 2. Korean Cafe Order Card Builder ---------------- */
+  var CHAIN = {
+    mega: { name: 'Mega MGC Coffee', priceName: 'Mega MGC', shot: 600, largeKor: '라지', largeRom: 'ra-ji', prices: {
+      americano: { hot: 1700, iced: 2000, label: 'Americano · 20 oz hot / 24 oz iced' },
+      decaf: { hot: 2500, iced: 3000, label: 'Decaf Americano · 20 oz hot / 24 oz iced' },
+      latte: { hot: 2900, iced: 2900, label: 'Cafe latte · 20 oz' },
+      ade: { iced: 3500, label: 'Grapefruit / lemon / green grape ade' },
+      'tea|복숭아 아이스티': { iced: 3000, label: 'Peach iced tea' },
+      'tea|녹차': { hot: 2500, iced: 2500, label: 'Green tea' },
+      'tea|캐모마일': { hot: 2500, iced: 2500, label: 'Chamomile' },
+      'tea|얼그레이': { hot: 2500, iced: 2500, label: 'Earl grey' }
+    }},
+    compose: { name: 'Compose Coffee', priceName: 'Compose', shot: 500, largeKor: '라지', largeRom: 'ra-ji', prices: {
+      americano: { hot: 1500, iced: 1800, label: 'Americano · 20 oz' },
+      decaf: { hot: 2500, iced: 2800, label: 'Decaf Americano · 20 oz' },
+      latte: { hot: 2900, iced: 2900, label: 'Cafe latte · 20 oz' },
+      ade: { iced: 3500, label: 'Fruit ade' },
+      'tea|복숭아 아이스티': { iced: 3000, label: 'Peach iced tea' },
+      'tea|녹차': { hot: 2500, iced: 2500, label: 'Green tea' },
+      'tea|캐모마일': { hot: 2500, iced: 2500, label: 'Chamomile' },
+      'tea|얼그레이': { hot: 2500, iced: 2500, label: 'Earl grey' }
+    }},
+    paiks: { name: "Paik's Coffee", priceName: "Paik's", shot: 600, largeKor: '라지', largeRom: 'ra-ji', prices: {
+      americano: { hot: 1700, iced: 2000, label: 'Americano · 510 ml hot / 660 ml iced' },
+      latte: { hot: 3200, iced: 3200, label: 'Cafe latte' }
+    }},
+    ediya: { name: 'Ediya Coffee', priceName: 'Ediya', shot: null, largeKor: '라지', largeRom: 'ra-ji', prices: {
+      americano: { hot: 3200, iced: 3200, label: 'Americano · 18 oz (532 ml)' },
+      decaf: { hot: 3700, iced: 3700, label: 'Decaf Americano · 18 oz' },
+      latte: { hot: 4500, iced: 4500, label: 'Cafe latte' },
+      ade: { iced: 5000, label: 'Ade · selected items' },
+      'tea|복숭아 아이스티': { iced: 3500, label: 'Peach iced tea' }
+    }},
+    starbucks: { name: 'Starbucks Korea', priceName: 'Starbucks', shot: 600, largeKor: '그란데', largeRom: 'geu-ran-de', prices: {
+      americano: { hot: 4700, iced: 4700, grande: 5300, label: 'Tall (355 ml) Americano' },
+      decaf: { hot: 5000, iced: 5000, label: 'Tall decaf Americano' },
+      latte: { hot: 5200, iced: 5200, label: 'Tall (355 ml) cafe latte' }
+    }}
+  };
+
+  var ROMAN = {
+    '아이스': 'a-i-seu', '따뜻한': 'tta-tteu-tan',
+    '아메리카노': 'a-me-ri-ka-no', '디카페인': 'di-ka-pe-in', '카페라떼': 'ka-pe-ra-tte',
+    '자몽 에이드': 'ja-mong e-i-deu', '레몬 에이드': 're-mon e-i-deu', '청포도 에이드': 'cheong-po-do e-i-deu',
+    '복숭아 아이스티': 'bok-sung-a a-i-seu-ti', '녹차': 'nok-cha', '캐모마일': 'kae-mo-ma-il', '얼그레이': 'eol-geu-re-i',
+    '라지': 'ra-ji', '그란데': 'geu-ran-de',
+    '한 잔': 'han jan', '두 잔': 'du jan', '세 잔': 'se jan', '네 잔': 'ne jan',
+    '주세요': 'ju-se-yo', '샷 추가해 주세요': 'syat chu-ga-hae ju-se-yo', '덜 달게 해 주세요': 'deol dal-ge hae ju-se-yo',
+    '시럽 빼주세요': 'si-reop bbae-ju-se-yo', '얼음 적게 주세요': 'eo-reum jeok-ge ju-se-yo',
+    '얼음 빼주세요': 'eo-reum bbae-ju-se-yo', '포장이요': 'po-jang-i-yo', '매장이요': 'mae-jang-i-yo'
+  };
+
+  var QTY = ['', '한 잔', '두 잔', '세 잔', '네 잔'];
+  var QTY_EN = ['', '1', '2', '3', '4'];
+  var temp = 'iced', where = 'to', lastKr = '';
+
+  function segSet(groupIds, activeId){
+    for (var i = 0; i < groupIds.length; i++){
+      var b = $(groupIds[i]);
+      b.setAttribute('aria-pressed', b.id === activeId ? 'true' : 'false');
+    }
+  }
+
+  function fmt(w){ return '₩' + w.toLocaleString('en-US'); }
+
+  function renderOrder(){
+    var chainKey = $('o-chain').value, chain = CHAIN[chainKey];
+    var drink = $('o-drink').value;
+    var flavor = $('o-flavor').value;
+    var tea = $('o-tea').value;
+    var size = $('o-size').value;
+    var sweet = $('o-sweet').value;
+    var ice = $('o-ice').value;
+    var qty = parseInt($('o-qty').value, 10) || 1;
+
+    // show / hide conditional controls
+    $('o-flavor-wrap').hidden = drink !== 'ade';
+    $('o-tea-wrap').hidden = drink !== 'tea';
+    var coffee = (drink === 'americano' || drink === 'decaf' || drink === 'latte');
+    $('o-shot-wrap').hidden = !coffee;
+    if (!coffee) $('o-shot').checked = false;
+
+    // temperature availability
+    var icedOnly = (drink === 'ade') || (drink === 'tea' && tea === '복숭아 아이스티');
+    $('o-hot').disabled = icedOnly;
+    if (icedOnly && temp === 'hot'){
+      temp = 'iced';
+      $('o-temp-hint').hidden = false;
+    } else {
+      $('o-temp-hint').hidden = true;
+    }
+    segSet(['o-iced', 'o-hot'], temp === 'iced' ? 'o-iced' : 'o-hot');
+    $('o-ice-wrap').hidden = temp !== 'iced';
+
+    // drink words & price key
+    var korName, romName, enName, priceKey = drink, naturalIced = false;
+    if (drink === 'ade'){ korName = flavor; romName = ROMAN[flavor]; enName = flavor.replace(' 에이드', ' ade'); naturalIced = true; }
+    else if (drink === 'tea'){ korName = tea; romName = ROMAN[tea]; enName = tea === '복숭아 아이스티' ? 'peach iced tea' : (tea === '녹차' ? 'green tea' : (tea === '캐모마일' ? 'chamomile tea' : 'earl grey tea')); priceKey = 'tea|' + tea; naturalIced = (tea === '복숭아 아이스티'); }
+    else if (drink === 'decaf'){ korName = '디카페인 아메리카노'; romName = 'di-ka-pe-in a-me-ri-ka-no'; enName = 'decaf Americano'; }
+    else if (drink === 'latte'){ korName = '카페라떼'; romName = 'ka-pe-ra-tte'; enName = 'cafe latte'; }
+    else { korName = '아메리카노'; romName = 'a-me-ri-ka-no'; enName = 'Americano'; }
+
+    var tempWord = '', tempRom = '', tempEn = '';
+    if (!naturalIced){
+      if (temp === 'iced'){ tempWord = '아이스 '; tempRom = 'a-i-seu '; tempEn = 'iced '; }
+      else { tempWord = '따뜻한 '; tempRom = 'tta-tteu-tan '; tempEn = 'hot '; }
+    }
+
+    // size
+    var sizeKor = '', sizeRom = '', sizeEn = '';
+    if (size === 'large'){
+      sizeKor = ' ' + chain.largeKor;
+      sizeRom = ' ' + chain.largeRom;
+      sizeEn = 'large ';
+    }
+
+    // Korean lines
+    var krLines = [], romLines = [];
+    krLines.push(tempWord + korName + sizeKor + ' ' + QTY[qty] + ' 주세요');
+    romLines.push((tempRom + romName + sizeRom + ' ' + ROMAN[QTY[qty]] + ' ju-se-yo').replace(/\s+/g, ' ').trim());
+
+    var optKor = [], optRom = [], optEn = [];
+    if (coffee && $('o-shot').checked){ optKor.push('샷 추가해 주세요'); optRom.push(ROMAN['샷 추가해 주세요']); optEn.push('extra shot'); }
+    if (sweet === 'less'){ optKor.push('덜 달게 해 주세요'); optRom.push(ROMAN['덜 달게 해 주세요']); optEn.push('less sweet'); }
+    if (sweet === 'nosyrup'){ optKor.push('시럽 빼주세요'); optRom.push(ROMAN['시럽 빼주세요']); optEn.push('no syrup'); }
+    if (temp === 'iced' && ice === 'less'){ optKor.push('얼음 적게 주세요'); optRom.push(ROMAN['얼음 적게 주세요']); optEn.push('less ice'); }
+    if (temp === 'iced' && ice === 'none'){ optKor.push('얼음 빼주세요'); optRom.push(ROMAN['얼음 빼주세요']); optEn.push('no ice'); }
+    if (optKor.length){
+      krLines.push(optKor.join(' '));
+      romLines.push(optRom.join(' '));
+    }
+    if (where === 'to'){ krLines.push('포장이요'); romLines.push(ROMAN['포장이요']); optEn.push('to go'); }
+    else { krLines.push('매장이요'); romLines.push(ROMAN['매장이요']); optEn.push('for here'); }
+
+    lastKr = krLines.join('\n');
+    $('o-kr').textContent = lastKr;
+    $('o-rom').textContent = romLines.join('\n');
+    var enMain = QTY_EN[qty] + ' ' + sizeEn + tempEn + enName + (qty > 1 ? 's' : '');
+    $('o-en').textContent = '“' + enMain + ' · ' + optEn.join(' · ') + '”';
+
+    // price
+    $('o-chainname').textContent = chain.priceName;
+    var p = chain.prices[priceKey];
+    var priceTxt = 'Check menu', priceSub = 'No 2026 price checked for this chain and drink.';
+    var shotOn = coffee && $('o-shot').checked;
+    var shotKnown = chain.shot;   // null for Ediya
+    if (p && p[temp] != null){
+      var base = p[temp];
+      priceTxt = fmt(base);
+      priceSub = p.label + ' · Dec 2026';
+      if (size === 'large'){
+        if (chainKey === 'starbucks' && drink === 'americano'){
+          priceTxt = fmt(p.grande);
+          priceSub = 'Grande (473 ml) Americano · venti ₩6,100';
+        } else {
+          priceSub = p.label + ' base price · size-up shown on the kiosk';
+        }
+      }
+      if (shotOn){
+        if (drink === 'decaf'){
+          priceSub = p.label + ' · decaf shot add ~₩1,000 at Mega · Dec 2026';
+        } else if (shotKnown){
+          priceTxt = fmt(base + shotKnown);
+          priceSub = 'base ' + fmt(base) + ' + shot ' + fmt(shotKnown);
+        } else {
+          priceSub = p.label + ' base price · shot price on the kiosk';
+        }
+      }
+    } else if (drink === 'ade' && chainKey === 'starbucks'){
+      priceSub = 'Not a Starbucks staple — closest: iced grapefruit honey black tea ₩5,900 (tall).';
+    } else if (drink === 'tea' && chainKey === 'starbucks'){
+      priceSub = 'Not checked — Starbucks closest: iced grapefruit honey black tea ₩5,900 (tall).';
+    }
+
+    $('o-price').textContent = priceTxt;
+    $('o-price-sub').textContent = priceSub;
+
+    $('o-shotp').textContent = shotKnown ? ('+' + fmt(shotKnown)) : 'see kiosk';
+    $('o-shotp-sub').textContent = shotKnown ? '샷 추가 at the kiosk' : 'shot price on the kiosk';
+
+    // notes
+    var notes = '<div class="notebox"><strong>At the kiosk</strong>Tap <b>ENG</b> (top corner) → pick <b>매장</b> (here) or <b>포장</b> (to go) <em>first</em> → drink → hot/iced → size → options → pay by card → wait for your number. If the kiosk declines your card twice, order at the counter.</div>';
+    notes += '<div class="notebox"><strong>At a staffed counter</strong>Show this card or say it — baristas read the Korean line easily even if your pronunciation is off.</div>';
+    if (where === 'here'){
+      notes += '<div class="notebox warn"><strong>Watch out</strong>For here (매장) is served in a mug or glass at Starbucks and many cafés — if you might leave, pick 포장. Many independent cafés expect one drink per seated person (1인 1음료).</div>';
+    } else {
+      notes += '<div class="notebox warn"><strong>Watch out</strong>To go (포장) gets a disposable cup; straws are given only if you ask. At many independent cafés each seated person orders one drink (1인 1음료).</div>';
+    }
+    if (drink === 'decaf'){
+      notes += '<div class="notebox"><strong>Decaf prices checked</strong>Mega ₩2,500 hot / ₩3,000 iced · Compose ₩2,500 / ₩2,800 · Starbucks ₩5,000 tall · Ediya ₩3,700.</div>';
+    }
+    $('o-notes').innerHTML = notes;
+  }
+
+  $('o-chain').addEventListener('change', renderOrder);
+  $('o-drink').addEventListener('change', renderOrder);
+  $('o-flavor').addEventListener('change', renderOrder);
+  $('o-tea').addEventListener('change', renderOrder);
+  $('o-size').addEventListener('change', renderOrder);
+  $('o-sweet').addEventListener('change', renderOrder);
+  $('o-ice').addEventListener('change', renderOrder);
+  $('o-shot').addEventListener('change', renderOrder);
+  $('o-qty').addEventListener('change', renderOrder);
+  $('o-iced').addEventListener('click', function(){ if (this.disabled) return; temp = 'iced'; renderOrder(); });
+  $('o-hot').addEventListener('click', function(){ if (this.disabled) return; temp = 'hot'; renderOrder(); });
+  $('o-to').addEventListener('click', function(){ where = 'to'; segSet(['o-to', 'o-here'], 'o-to'); renderOrder(); });
+  $('o-here').addEventListener('click', function(){ where = 'here'; segSet(['o-to', 'o-here'], 'o-here'); renderOrder(); });
+
+  $('o-copy').addEventListener('click', function(){
+    var btn = this, txt = lastKr;
+    function done(){ btn.textContent = 'Copied!'; setTimeout(function(){ btn.textContent = 'Copy Korean text'; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ fallbackCopy(txt); done(); });
+    } else { fallbackCopy(txt); done(); }
+  });
+  function fallbackCopy(txt){
+    var ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  renderCheck();
+  renderOrder();
+})();
+</script>
+</body>
+</html>
