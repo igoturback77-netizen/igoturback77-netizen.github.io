@@ -932,7 +932,7 @@
 
   function krw(n){ return '₩' + Math.round(n).toLocaleString('en-US'); }
   function rateLabel(key, c){
-    if(key === 'JPY') return '₩' + c.rate.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' per ¥100';
+    if(key === 'JPY') return '₩' + (c.rate * 100).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' per ¥100';
     return '₩' + c.rate.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' per ' + c.sym + '1';
   }
   function amtStr(n, c){
