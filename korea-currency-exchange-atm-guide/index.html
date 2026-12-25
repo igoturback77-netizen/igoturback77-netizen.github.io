@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Currency Exchange, ATM &amp; Foreign Card Fee Guide (2026): Won Cash, DCC, Global ATMs, WOWPASS vs CHECK iN SEOUL</title>
+<meta name="description" content="Free 2026 guide to money in Korea: Incheon Airport vs Myeongdong exchange spreads, Global ATM fees and limits, the 3–8% DCC trap, WOWPASS vs CHECK iN SEOUL fees, the US$10,000 customs rule, an exchange &amp; card fee calculator and a how-much-cash estimator.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-currency-exchange-atm-guide/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Travel Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Currency Exchange, ATM &amp; Foreign Card Fee Guide (2026)">
+<meta property="og:description" content="Change money in town, not at the airport; pay in KRW, never DCC. Compare 9 ways to turn your money into spendable won, see the 2026 ATM fees and limits, WOWPASS vs CHECK iN SEOUL, the US$10,000 customs rule and how much cash you really need.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-currency-exchange-atm-guide/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --danger:#9b1c1c; --danger-soft:#fdecec;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --danger:#f29b9b; --danger-soft:#2c1717;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1.1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:15px}
+  .field > label, .flabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .seg{display:inline-flex; border:1px solid var(--line); border-radius:10px; overflow:hidden}
+  .seg button{
+    font:inherit; font-size:.9rem; font-weight:650; padding:7px 16px; border:0; background:transparent; color:var(--brand); cursor:pointer
+  }
+  .seg button + button{border-left:1px solid var(--line)}
+  .seg button[aria-pressed="true"]{background:var(--brand); color:#fff}
+  .seg button:disabled{opacity:.4; cursor:not-allowed}
+  .check{display:flex; gap:10px; align-items:flex-start; cursor:pointer; font-size:.9rem; line-height:1.45; margin-top:6px}
+  .check input{margin-top:3px; width:17px; height:17px; accent-color:var(--brand); flex:0 0 auto}
+  .result{
+    padding:18px 20px 20px; border-left:1px solid var(--line);
+    background:linear-gradient(180deg,var(--brand-soft),transparent 210px);
+    display:flex; flex-direction:column; gap:13px
+  }
+  @media (max-width:700px){ .result{border-left:0; border-top:1px solid var(--line)} }
+  .verdict{border-radius:12px; padding:14px 16px; border:1px solid var(--line); background:var(--card)}
+  .vlabel{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--pass)}
+  .vtitle{font-size:1.25rem; font-weight:750; line-height:1.22; margin:4px 0 4px; font-variant-numeric:tabular-nums}
+  .vsub{font-size:.9rem; color:var(--muted); margin:0}
+  .verdict.state-info .vlabel{color:var(--brand)}
+  .verdict.state-warn .vlabel{color:var(--warn)}
+  .verdict.state-danger .vlabel{color:var(--danger)}
+  .metrics{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+  .metric .mlabel{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  .metric .mval{font-size:1.04rem; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px}
+  .metric .msub{font-size:.78rem; color:var(--muted)}
+  .notes{display:grid; gap:8px}
+  .notebox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:.86rem; line-height:1.5}
+  .notebox strong{display:block; font-size:.82rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-bottom:2px}
+  .notebox.warn{background:var(--warn-soft); border-color:var(--line)}
+  .notebox.danger{background:var(--danger-soft)}
+  .affbox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:.88rem}
+  .affbox strong{display:block; margin-bottom:4px; font-size:.9rem}
+  .affbox ul{margin:6px 0 0; padding-left:18px}
+  .affbox li{margin-bottom:4px}
+  .aff-note{font-size:.78rem; color:var(--muted); margin:8px 0 0}
+  .tablewrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+  table{width:100%; border-collapse:collapse; font-size:.9rem; min-width:760px}
+  th, td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  tr.bestrow td{background:var(--pass-soft)}
+  tr.worstrow td{background:var(--danger-soft)}
+  .badge{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--brand-soft); color:var(--brand); white-space:nowrap}
+  .badge.best{background:var(--pass-soft); color:var(--pass)}
+  .badge.worst{background:var(--danger-soft); color:var(--danger)}
+  .callout{border-radius:var(--radius); padding:16px 18px; border:1px solid var(--line); box-shadow:var(--shadow); margin:0 0 22px}
+  .callout h3{margin:0 0 6px; font-size:1.02rem}
+  .callout p:last-child{margin-bottom:0}
+  .callout.danger{background:var(--danger-soft); border-left:4px solid var(--danger)}
+  .callout.warn{background:var(--warn-soft); border-left:4px solid var(--warn)}
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr} }
+  .fcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px; box-shadow:var(--shadow)}
+  .fcard h3{margin:0 0 8px; font-size:1rem}
+  .fcard ul{margin:0; padding-left:18px; font-size:.9rem}
+  .fcard li{margin-bottom:6px}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow); display:flex; flex-direction:column}
+  .card h3{margin:0 0 6px; font-size:.98rem}
+  .card p{font-size:.85rem; color:var(--muted); margin:0 0 12px}
+  .card .btn{margin-top:auto; text-align:center}
+  .btn{display:inline-block; text-decoration:none; font-size:.84rem; font-weight:650; padding:8px 12px; border-radius:9px; background:var(--brand); color:#fff}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:10px}
+  summary{cursor:pointer; font-weight:650; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  details p{margin:8px 0 0; font-size:.92rem; color:var(--muted)}
+  ul.src{font-size:.86rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:6px; word-break:break-word}
+  footer{border-top:1px solid var(--line); padding:20px 0 36px; font-size:.84rem; color:var(--muted)}
+  footer p{margin:0 0 6px}
+  .pill{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--brand-soft); color:var(--brand); margin-left:6px; vertical-align:middle}
+  code{font-size:.86em}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Currency Exchange, ATM & Foreign Card Fee Guide (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-currency-exchange-atm-guide/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "description": "2026 guide to money in Korea: Incheon Airport vs Myeongdong exchange spreads, bank app pre-order discounts, Global ATM fees and limits, DCC markup, WOWPASS vs CHECK iN SEOUL fees, the US$10,000 customs rule, where cash is still needed, an exchange and card fee calculator comparing nine ways to get won, and a how-much-cash estimator."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I exchange money at Incheon Airport or in Myeongdong?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Change as little as possible at Incheon Airport and the rest in town. Every Incheon counter — Woori, Hana and KB Kookmin — charges a 4.20% spread on US dollar cash and 7.00% on yen (Korea Federation of Banks disclosure, December 2026), against 1.75% at a city bank counter (weekdays 09:00–16:00) and about 0.5–1% at a licensed Myeongdong money changer. On US$500 that is roughly ₩16,000–₩25,000 more in the city. Change or withdraw ₩30,000–₩50,000 at the airport for the train and the first meal, then change the rest in Myeongdong. If you land after 22:00, use a 24-hour airport counter (T1: KB near Arrival Hall B, Woori near exits 6 and 11; T2: Woori near exit 7) or the arrivals-hall Global ATM."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cheapest way to change US dollars, yen or euros to won in Seoul?",
+          "acceptedAnswer": {"@type": "Answer", "text": "For cash notes, a licensed Myeongdong booth quotes about 0.5–1% below the mid-market rate (a measured 0.3% at Money Box on 16 December 2026), with the commission inside the board price. The absolute cheapest is a Korean bank's app or internet pre-order at up to 90% off the spread — about 0.175% for USD, JPY and EUR — but it needs that bank's app login (in practice, a Korean account) and collection at a branch on a weekday or at the airport before security. A walk-in city bank branch counter is 1.75% (USD/JPY) to 1.99% (EUR); Incheon Airport is 4.20% for USD and 7.00% for JPY. Bring your passport and clean notes."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is it better to pay by card or with cash in Korea in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Pay by card for almost everything and keep a little cash. Foreign Visa and Mastercard work at hotels, cafés, restaurants, convenience stores, department stores and taxis — insert the IC chip. Cash is still needed to top up a physical T-money card (cash only), at traditional markets and street-food stalls, for coin lockers and self-service machines, and in some small rural shops. ₩50,000–₩100,000 per person covers a few days. If your card charges no foreign-transaction fee, paying in KRW is usually cheaper than any prepaid card."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is DCC and how much does it cost in Korea?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Dynamic currency conversion (DCC) is when a card terminal or ATM offers to charge you in your home currency instead of Korean won. The merchant's or ATM provider's rate includes a markup — commonly 3–7%, with Visa citing 3–5% and Korea's Financial Supervisory Service 3–8%; standalone convenience-store ATM kiosks have been reported at 5.5–8.2%. You may still pay your own card's foreign-transaction fee on top. Choose KRW (continue without conversion) on the screen and check that the receipt shows KRW. Visa and Mastercard rules require a genuine choice, both amounts and the rate to be shown, and no default to DCC; if you were charged home currency without being asked, ask the counter to void and re-run it in won."}
+        },
+        {
+          "@type": "Question",
+          "name": "What do Korean Global ATMs charge, and what are the withdrawal limits?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Look for a Global ATM sign and Visa, Mastercard, Plus or Cirrus logos. Bank-branch machines charge roughly ₩3,000–₩4,000 per withdrawal (Woori about ₩2,000–₩3,000; KB Kookmin, Hana and Shinhan ₩3,000–₩4,000, often around ₩3,600) and allow up to ₩1,000,000 per withdrawal. Convenience-store and subway kiosks charge about ₩3,500–₩6,000 and usually cap at ₩300,000 — use them only for emergencies. Your own bank adds a foreign-transaction fee of about 1–3% and sometimes a flat fee, and credit-card cash advances start charging interest immediately, so use a debit card. The fee appears on screen before you confirm, and you can cancel at no cost."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much cash do I need to bring to Korea?",
+          "acceptedAnswer": {"@type": "Answer", "text": "For a trip of a few days, ₩50,000–₩100,000 per person is enough for T-money top-ups, street food and the occasional cash-only moment — use the How Much Cash Do I Need estimator on the page. Carry small notes: ₩10,000 and ₩1,000 bills. A ₩50,000 note for a ₩3,000 snack is awkward at a stall, especially early in the day. Korean ATMs pay ₩10,000 and ₩50,000 notes."}
+        },
+        {
+          "@type": "Question",
+          "name": "WOWPASS or CHECK iN SEOUL — which is better value?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Both are prepaid cards for visitors. WOWPASS costs ₩6,000 (₩5,500 when pre-booked in the app; a 33% reservation discount was running in December 2026); its exchange rate was about 1.6% below the reference rate for USD, JPY, EUR, GBP, AUD, SGD and HKD (1.7% for TWD) in December 2026, and cash withdrawal costs ₩1,000 per ₩100,000. CHECK iN SEOUL costs ₩5,000; since 25 July 2026 topping it up by credit card costs 4% (app: Visa/Mastercard/JCB; kiosk: Mastercard/JCB), while foreign-cash top-up at a kiosk gets up to 90% exchange rate benefit and its screen rate has run slightly worse than WOWPASS (30 October 2026: ¥100 = ₩830.65 vs ₩837.35). If your own card has a 0–1% foreign-transaction fee, paying directly in KRW is cheaper than either."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use WOWPASS or CHECK iN SEOUL at Incheon Airport?",
+          "acceptedAnswer": {"@type": "Answer", "text": "You can get the card there, but not exchange or cash out. The WOWPASS machines at Incheon Airport (T1 CU branch 1, T2 CU branch 3) take Korean-won cash only for new cards and top-ups — no foreign-currency exchange and no balance withdrawal. CHECK iN SEOUL kiosks in Incheon T1/T2 can issue the card, but cannot pay out cash. Load foreign cash and withdraw leftover balance at a city kiosk (Seoul Station, Myeongdong, Hongdae); the Incheon Airport WOWPASS machines do not pay out even won."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to declare cash over US$10,000 when entering or leaving Korea?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you carry more than US$10,000 equivalent per person — foreign currency cash, Korean won cash, won-denominated traveler's checks and cashier's checks all added together — you must declare it to Korea Customs on arrival (mark Yes to item 3 on the Traveler Declaration Form or use the Customs Declaration for Travelers app) and on departure at the customs foreign-exchange desk before security screening. Failure to declare can bring a 5% fine of the undeclared amount up to US$30,000, and above US$30,000 up to one year in prison or a fine of up to ₩100 million. At or below US$10,000, no declaration is needed. Get the Certificate of Foreign Currency Declaration on arrival — it cannot be issued once you have left the immigration area."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change leftover won back to my currency before leaving?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes, but it costs you. At a bank, a non-resident can change won back up to the amount on an exchange receipt (외국환매입증명서) or, with no documents, up to the equivalent of US$10,000, recorded in your passport; exchanges over ₩1,000,000 require identification, and a day's exchange over US$10,000 is reported to the National Tax Service. Keep the receipt from the money changer for that reason. Changing won back at the airport costs the same 4.20% spread again — spend the won down, or change it back at a city branch on your last weekday. A licensed changer can only re-exchange up to the amount you bought from banks or changers since your latest entry."}
+        },
+        {
+          "@type": "Question",
+          "name": "Where is cash still required in Korea in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "In fewer places each year, but still: a physical T-money top-up (cash only), traditional markets such as Gwangjang and Namdaemun and street-food stalls (many small vendors take only cash or a Korean bank-transfer 계좌이체 sign, which a visitor cannot use), coin lockers, self-service laundries, parking machines and older vending machines, and some small rural shops or family guesthouses. Seoul listed 183 cashless bus routes in January 2026 (of about 396) with no fare box, and Gyeonggi expanded to 80 cashless routes on 1 April 2026 — T-money works on all of them; cash does not."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I top up T-money with a foreign card?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. A physical T-money card is topped up with Korean won cash only — at convenience-store counters and subway reload machines, in ₩1,000 steps, ₩1,000–₩90,000 per load, up to ₩500,000 balance (the ₩3,000 card fee is not refundable). Since 17 March 2026 the new ticket machines at 273 Seoul subway stations on Lines 1–8 accept foreign Visa and Mastercard (about 3.7% fee), but only for a Climate Card short-term pass or a single-journey ticket — not for T-money. For cash-free transit, use WOWPASS (load foreign cash at a city kiosk and move it to the T-money balance in the app for ₩500) or CHECK iN SEOUL (eZL transit; transport balance can be moved back to the spending balance in the app). Mobile T-money on iPhone takes Mastercard, Amex, UnionPay and JCB, but not Visa."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Seoul Travel Tools · 2026</span>
+      <nav class="topnav" aria-label="Related calculators">
+        <a class="toplink" href="/">Transit cards</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">ICN late night</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus</a>
+        <a class="toplink" href="/korea-esim-comparison/">Korea eSIM</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Seoul Pass</a>
+        <a class="toplink" href="/korea-travel-budget-calculator/">Trip budget</a>
+        <a class="toplink" href="/seoul-luggage-storage-delivery/">Luggage</a>
+        <a class="toplink" href="/korea-dining-tipping-guide/">Dining &amp; tips</a>
+        <a class="toplink" href="/seoul-day-trips-comparison/">Day trips</a>
+        <a class="toplink" href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a>
+        <a class="toplink" href="/korea-cafe-convenience-store-guide/">Cafe &amp; CVS</a>
+      </nav>
+    </div>
+    <h1>Korea Currency Exchange, ATM &amp; Foreign Card Fee Guide (2026)</h1>
+    <p class="sub">Incheon Airport or Myeongdong? Global ATM fees and limits, the DCC trap, WOWPASS vs CHECK iN SEOUL, the US$10,000 customs rule — plus a fee calculator comparing nine ways to turn your money into won and a how-much-cash estimator.</p>
+    <p class="stamp">Rates: <strong>Bank of Korea reference rate, 24 December 2026</strong> · Spreads &amp; fees: <strong>Korea Federation of Banks, WOWPASS, CHECK iN SEOUL (December 2026)</strong> · Customs: <strong>Korea Customs Service</strong> · Last verified: <strong>25 December 2026</strong></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="answer" aria-labelledby="ans-h">
+    <h2 id="ans-h">Quick Answer</h2>
+    <p><b>Exchange in town, not at the airport.</b> Every Incheon Airport counter (Woori, Hana, KB Kookmin) charges a <b>4.20% spread on US dollar cash</b> and <b>7.00% on yen</b> — against <b>1.75%</b> at a city bank counter (weekdays 09:00–16:00) and roughly <b>0.5–1%</b> at a licensed Myeongdong money changer. On US$500 that is about ₩16,000–₩25,000 more in your pocket from the city. Change or withdraw only <b>₩30,000–₩50,000</b> at the airport for the train and the first meal; landing after 22:00, use a 24-hour airport counter or the arrivals-hall ATM.</p>
+    <p><b>Pay in KRW — never accept DCC.</b> When a terminal or ATM offers to bill you in USD, EUR or another home currency, choose <b>Korean won</b> (decline conversion). DCC adds a <b>3–8%</b> markup (Visa: 3–5%; Korea's FSS: 3–8%) on top of whatever your own card charges. Korea is close to cashless: a foreign Visa or Mastercard works at hotels, cafés, convenience stores, taxis and most restaurants.</p>
+    <p><b>Still carry some cash.</b> <b>₩50,000–₩100,000 per person</b> covers a physical T-money top-up (cash only), traditional markets and street stalls, coin lockers and small rural shops. In 2026, <b>183 Seoul bus routes</b> (of about 396) and <b>80 Gyeonggi routes</b> take no cash fare at all — ride them with T-money.</p>
+    <p><b>Global ATMs:</b> look for the “Global ATM” sign and Visa / Mastercard / Plus / Cirrus logos. Bank-branch machines charge <b>₩3,000–₩4,000</b> per withdrawal (Woori about ₩2,000–₩3,000) and allow up to <b>₩1,000,000</b>; convenience-store machines charge ₩3,500–₩6,000 and cap at about ₩300,000. Choose KRW on screen; your own bank adds 1–3%.</p>
+    <p><b>Prepaid tourist cards:</b> <b>WOWPASS</b> (₩6,000 card; ~1.6% hidden FX margin; ₩1,000 per ₩100,000 cash withdrawal) and <b>CHECK iN SEOUL</b> (₩5,000 card; 4% credit-card top-up fee since 25 July 2026; 16-currency cash top-up). Either beats your own card only if that card charges more than ~1.6% abroad. <b>Customs:</b> more than <b>US$10,000 equivalent</b> in cash and checks, all currencies combined, must be declared when entering or leaving Korea.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="fx-h">
+    <div class="calc-head">
+      <h2 id="fx-h">1. Exchange &amp; Card Fee Calculator — what your money is worth in won</h2>
+      <p>Pick your currency and the amount you plan to spend or exchange. The calculator ranks nine ways to get spendable won, from a Myeongdong money changer to a DCC-charged card. Spreads are the published December 2026 benchmarks; the reference rate is the Bank of Korea rate of 24 December 2026 — a dated estimate, not a live quote.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="cur">Your home currency</label>
+          <select id="cur">
+            <option value="USD" selected>US dollar (USD)</option>
+            <option value="JPY">Japanese yen (JPY)</option>
+            <option value="EUR">Euro (EUR)</option>
+            <option value="GBP">British pound (GBP)</option>
+            <option value="SGD">Singapore dollar (SGD)</option>
+            <option value="TWD">Taiwan dollar (TWD)</option>
+            <option value="AUD">Australian dollar (AUD)</option>
+            <option value="HKD">Hong Kong dollar (HKD)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="amt">Amount to spend or exchange <span class="hint" id="amt-hint">in US dollars</span></label>
+          <input type="number" id="amt" min="1" step="1" value="500" inputmode="decimal">
+          <div class="quick" id="quick" aria-label="Quick amounts"></div>
+        </div>
+        <div class="field">
+          <label for="fxfee">Your card's foreign-transaction fee (%) <span class="hint">Check your card terms — typically 0–3%. Use 0 for a no-FX-fee card.</span></label>
+          <input type="number" id="fxfee" min="0" max="5" step="0.1" value="1.5" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="dcc">DCC markup if billed in home currency (%) <span class="hint">Commonly 3–8% (Visa cites 3–5%). Shown on the terminal screen or receipt.</span></label>
+          <input type="number" id="dcc" min="0" max="12" step="0.5" value="5" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="atm">ATM machine fee (Korean operator)</label>
+          <select id="atm">
+            <option value="2500">Woori Bank Global ATM — ₩2,500</option>
+            <option value="3600" selected>KB / Hana / Shinhan Global ATM — ₩3,600</option>
+            <option value="4000">Incheon Airport arrivals ATM — ₩4,000</option>
+            <option value="4800">Convenience-store ATM — ₩4,800</option>
+          </select>
+        </div>
+      </div>
+      <div class="result">
+        <div class="verdict state-info" id="fx-box">
+          <div class="vlabel" id="fx-label">Cheapest way</div>
+          <div class="vtitle" id="fx-title">—</div>
+          <p class="vsub" id="fx-sub">—</p>
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Mid-market value</div>
+            <div class="mval" id="fx-m1">—</div>
+            <div class="msub" id="fx-m1s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Cheapest — net KRW</div>
+            <div class="mval" id="fx-m2">—</div>
+            <div class="msub" id="fx-m2s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Worst — net KRW</div>
+            <div class="mval" id="fx-m3">—</div>
+            <div class="msub" id="fx-m3s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Best vs worst</div>
+            <div class="mval" id="fx-m4">—</div>
+            <div class="msub" id="fx-m4s">—</div>
+          </div>
+        </div>
+        <div class="tablewrap" style="box-shadow:none">
+          <table aria-label="Nine ways to get won, ranked by net KRW">
+            <thead>
+              <tr>
+                <th class="num">#</th>
+                <th>Way to get won</th>
+                <th class="num">Net KRW</th>
+                <th class="num">Cost vs mid-market</th>
+                <th>Note</th>
+              </tr>
+            </thead>
+            <tbody id="fx-rows"></tbody>
+          </table>
+        </div>
+        <div class="notes" id="fx-notes"></div>
+        <div class="affbox" id="fx-aff">
+          <strong>Prepaid cards compared above</strong>
+          <ul>
+            <li><a href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a> — reserve the card before you fly and pick it up at a kiosk.</li>
+            <li><a href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL (KKday)</a> — the CHECK iN SEOUL card bundled with a data eSIM.</li>
+          </ul>
+          <p class="aff-note"><strong>Affiliate links</strong> (<code>rel="sponsored noopener noreferrer"</code>). A commission never changes the ranking or numbers above.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="calc" aria-labelledby="cash-h">
+    <div class="calc-head">
+      <h2 id="cash-h">2. “How Much Cash Do I Need?” — quick estimator</h2>
+      <p>Trip length, party size and how you will get around. This estimates the <strong>won notes</strong> to carry for T-money top-ups, markets and cash-only gaps — not your whole trip budget, since hotels, cafés, convenience stores, taxis and most restaurants take your card.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="days">Trip length (days)</label>
+          <input type="number" id="days" min="1" max="30" step="1" value="5" inputmode="numeric">
+          <div class="quick" id="days-quick" aria-label="Quick trip lengths"></div>
+        </div>
+        <div class="field">
+          <label for="ppl">Travelers</label>
+          <input type="number" id="ppl" min="1" max="8" step="1" value="2" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="transit">Transit card for Seoul subway &amp; buses</label>
+          <select id="transit">
+            <option value="tmoney" selected>T-money card — top up with won cash (cash only)</option>
+            <option value="wowpass">WOWPASS card — load foreign cash at a kiosk / app</option>
+            <option value="climate">Climate Card short-term pass — buy by foreign card at a machine</option>
+            <option value="taxi">Mostly walking and taxis — no transit card</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="market">Street food &amp; traditional markets</label>
+          <select id="market">
+            <option value="rare">Rarely — one market meal for the trip</option>
+            <option value="some" selected>A few days — about half the days</option>
+            <option value="most">Most days — one market meal a day</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="check"><input type="checkbox" id="late"><span>Landing after 22:00 or on a weekend (banks and most city counters are shut)</span></label>
+          <label class="check"><input type="checkbox" id="lockers"><span>Coin lockers, self-service laundry or small rural shops</span></label>
+        </div>
+      </div>
+      <div class="result">
+        <div class="verdict state-info">
+          <div class="vlabel">Cash to carry</div>
+          <div class="vtitle" id="k-title">—</div>
+          <p class="vsub" id="k-sub">—</p>
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Per person</div>
+            <div class="mval" id="k-m1">—</div>
+            <div class="msub" id="k-m1s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">In your currency</div>
+            <div class="mval" id="k-m2">—</div>
+            <div class="msub" id="k-m2s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">T-money top-up cash</div>
+            <div class="mval" id="k-m3">—</div>
+            <div class="msub" id="k-m3s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Change on arrival</div>
+            <div class="mval" id="k-m4">—</div>
+            <div class="msub" id="k-m4s">—</div>
+          </div>
+        </div>
+        <div class="notes" id="k-notes"></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="rates-h">
+    <h2 id="rates-h">Reference Rates &amp; Spreads, 24 December 2026</h2>
+    <p>The mid-market anchor for the calculator is the Bank of Korea / Korea Eximbank <em>maemae gijunyul</em> (매매기준율) published on 24 December 2026. The spreads are the banks' own published commission rates for cash you sell for won.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Currency</th>
+            <th class="num">Reference rate (KRW)</th>
+            <th class="num">City bank counter, no discount</th>
+            <th class="num">Incheon Airport counter</th>
+            <th class="num">Myeongdong booth (benchmark)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>US dollar</strong> (USD 1)</td><td class="num">1,338.20</td><td class="num">1.75%</td><td class="num">4.20% (all three banks)</td><td class="num">~0.6%</td></tr>
+          <tr><td><strong>Japanese yen</strong> (JPY 100)</td><td class="num">826.79</td><td class="num">1.75%</td><td class="num">7.00% (all three banks)</td><td class="num">~0.6%</td></tr>
+          <tr><td><strong>Euro</strong> (EUR 1)</td><td class="num">1,428.39</td><td class="num">1.99%</td><td class="num">4.20% Hana · 4.30% Woori · 4.50% KB</td><td class="num">~0.7%</td></tr>
+          <tr><td><strong>British pound</strong> (GBP 1)</td><td class="num">1,706.54</td><td class="num">1.99%</td><td class="num">4.50% (all three banks)</td><td class="num">~1.0%</td></tr>
+          <tr><td><strong>Australian dollar</strong> (AUD 1)</td><td class="num">870.03</td><td class="num">1.99%</td><td class="num">4.50% Hana · 5.00–5.50% Woori/KB</td><td class="num">~1.0%</td></tr>
+          <tr><td><strong>Singapore dollar</strong> (SGD 1)</td><td class="num">1,028.40</td><td class="num">2.00%</td><td class="num">4.50% Hana · 5.00% Woori/KB</td><td class="num">~1.0%</td></tr>
+          <tr><td><strong>Hong Kong dollar</strong> (HKD 1)</td><td class="num">170.79</td><td class="num">1.99%</td><td class="num">5.00% (all three banks)</td><td class="num">~1.0%</td></tr>
+          <tr><td><strong>Taiwan dollar</strong> (TWD 1)</td><td class="num">40.46</td><td class="num">9.00%</td><td class="num">12.50% KB · 15.00% Woori/Hana</td><td class="num">~1.5%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note" style="margin-top:8px">Sources &amp; dates: reference rates — Bank of Korea / Korea Eximbank, 24 Dec 2026 (TWD: Shinhan Bank quote). City-bank spreads — Shinhan no-discount counter quotes, 24 Dec 2026 (USD 1,314.78 sell / 1,361.62 buy per $1). Incheon Airport spreads — Korea Federation of Banks airport commission disclosure, Woori 2 Dec, Hana 1 Dec, KB 7 Dec 2026, “selling foreign cash” side. Myeongdong — licensed booths measured 0.3–1% below mid-market (Nov–Dec 2026); the calculator uses the midpoint (0.6–1.5%). Spreads move daily; the board or screen at the counter is the final word.</p>
+  </section>
+
+  <section aria-labelledby="channels-h">
+    <h2 id="channels-h">Exchange Channels Compared (December 2026)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Channel</th>
+            <th>Cost on top of mid-market</th>
+            <th>Open</th>
+            <th>Best for</th>
+            <th>Catch</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Myeongdong licensed booth</strong></td>
+            <td>~0.5–1% USD/JPY/EUR (measured 0.3% at Money Box, 16 Dec); wider for TWD and Southeast Asian currencies</td>
+            <td>~09:00–21:00 daily; Jeil to 22:00; Money Box 24h kiosk (foreign cash → won only)</td>
+            <td>Most of your cash; evenings and weekends</td>
+            <td>Cash only; original passport; clean, undamaged notes; unlicensed street offers are illegal</td>
+          </tr>
+          <tr>
+            <td><strong>City bank counter (walk-in)</strong></td>
+            <td>USD/JPY 1.75%; EUR 1.99%; TWD 9%</td>
+            <td>Weekdays 09:00–16:00 (closed weekends and holidays)</td>
+            <td>Reliability near your hotel</td>
+            <td>The 90% discount lives in the bank's app, not at the counter</td>
+          </tr>
+          <tr>
+            <td><strong>Bank app / internet pre-order</strong></td>
+            <td>Up to 90% off the spread → ~0.175% USD/JPY/EUR (Shinhan SOL, Hana OneQ, Woori WON, KB, NH); ~1.0% GBP/AUD/HKD/SGD; 6.3% TWD</td>
+            <td>Order any time; collect at a branch on weekdays or at the airport before security</td>
+            <td>The cheapest route, if you have a Korean bank app login</td>
+            <td>Needs that bank's account/login; airside counters cannot release an online order</td>
+          </tr>
+          <tr>
+            <td><strong>Incheon Airport counters</strong></td>
+            <td>USD 4.20%; JPY 7.00%; EUR 4.20–4.50%; GBP/AUD/SGD 4.50–5.50%; TWD 12.5–15%</td>
+            <td>Mostly 06:00–22:00; some 24 hours (see table below)</td>
+            <td>Only the first ₩30,000–₩50,000</td>
+            <td>Most expensive channel — and it charges the same spread again when you change won back</td>
+          </tr>
+          <tr>
+            <td><strong>Global ATM</strong></td>
+            <td>Network rate + flat ₩2,500–4,800 + your bank's 1–3%</td>
+            <td>Many 24 hours</td>
+            <td>Cash without a counter; night arrivals</td>
+            <td>The flat fee hurts small withdrawals; decline DCC</td>
+          </tr>
+          <tr>
+            <td><strong>WOWPASS</strong></td>
+            <td>~1.6% FX margin (TWD 1.7%) + ₩6,000 card</td>
+            <td>Kiosks 24h (~450–490 nationwide)</td>
+            <td>Spending by card without carrying cash</td>
+            <td>Incheon kiosks: KRW cash only — no FX, no withdrawal</td>
+          </tr>
+          <tr>
+            <td><strong>CHECK iN SEOUL</strong></td>
+            <td>~2% benchmark + ₩5,000 card; credit-card top-up 4%; kiosk cash top-up “up to 90% exchange rate benefit”</td>
+            <td>Kiosks (~170–200 nationwide)</td>
+            <td>Lotte-group store discounts; eZL transit</td>
+            <td>Incheon kiosks cannot pay out cash; app top-up billed in USD</td>
+          </tr>
+          <tr>
+            <td><strong>Foreign card, pay in KRW</strong></td>
+            <td>Your issuer's FX fee 0–3% + network rate</td>
+            <td>Everywhere cards are taken</td>
+            <td>Almost everything</td>
+            <td>Some self-order kiosks take Korean cards only</td>
+          </tr>
+          <tr>
+            <td><strong>Foreign card, DCC (home currency)</strong></td>
+            <td>+3–8% markup on top</td>
+            <td>Everywhere</td>
+            <td>Nothing</td>
+            <td>Always choose KRW</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="airport-h">
+    <h2 id="airport-h">Incheon Airport Exchange Counters: Hours and 24-Hour Options</h2>
+    <p>All exchange counters at Incheon are run by <strong>Woori, Hana and KB Kookmin</strong> (Shinhan is not at the airport). By day they are on 1F arrivals and 3F departures; the bank branches proper open weekdays 09:00–16:00. <strong>Hana has no 24-hour counter</strong> — every Hana counter closes at 22:00. If you land after 22:00, head for one of these:</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Terminal</th>
+            <th>Counter</th>
+            <th>Where</th>
+            <th>Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>T1</strong></td><td>KB Kookmin</td><td>1F, near Arrival Hall B</td><td>24 hours</td></tr>
+          <tr><td><strong>T1</strong></td><td>Woori Bank</td><td>1F, near Exit 6</td><td>24 hours</td></tr>
+          <tr><td><strong>T1</strong></td><td>Woori Bank</td><td>1F, near Exit 11</td><td>24 hours</td></tr>
+          <tr><td><strong>T1</strong></td><td>KB Kookmin by check-in F · Woori near departure entrance 4 · Woori near Gate 11 (airside)</td><td>3F departures</td><td>24 hours</td></tr>
+          <tr><td><strong>T1</strong></td><td>Hana near Exit 4 · KB near Exit 9 · Hana inside baggage claim (Arrival Hall E)</td><td>1F arrivals</td><td>06:00–22:00 (KB's own guide says 24h at Exit 9; plan on 22:00)</td></tr>
+          <tr><td><strong>T2</strong></td><td>Woori Bank</td><td>1F, near Exit 7</td><td>24 hours</td></tr>
+          <tr><td><strong>T2</strong></td><td>KB Kookmin between entrances 4 and 5 · Woori near Gate 249 (airside)</td><td>3F departures</td><td>24 hours</td></tr>
+          <tr><td><strong>T2</strong></td><td>Woori near Arrival Hall A · Hana near Exit 4 and Exit 10 · KB between Exits 1–2 · KB near Arrival Hall B</td><td>1F arrivals</td><td>06:00–22:00 (KB Arrival Hall B 05:00–20:00)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note" style="margin-top:8px">Source: Incheon International Airport facility list (airport.kr), “Currency Exchange”, checked December 2026; KFB airport commission disclosure. All listed counters charge the same 4.20% on USD, so pick the shortest queue. The arrivals-hall ATM is usually the cheaper first stop: a ₩100,000 withdrawal at a Global ATM costs about ₩4,000 plus your bank's fee. Practical rule: take out or change ₩30,000–₩50,000 on arrival and leave the rest for the city.</p>
+  </section>
+
+  <section aria-labelledby="md-h">
+    <h2 id="md-h">Where to Change Money in Seoul — and How to Read a Board</h2>
+    <div class="facts">
+      <div class="fcard">
+        <h3>Myeongdong licensed booths</h3>
+        <ul>
+          <li>Cluster within a 5-minute walk of <strong>Myeongdong Station (Line 4) Exit 5</strong>: Embassy Exchange (26 Myeongdong 2-gil, 09:00–21:30), Money Box main (52-1 Namdaemun-ro, 09:00–21:00 + 24h kiosk), Jeil Exchange (68-1 Namdaemun-ro, 09:00–22:00), Money Planet (103 Toegye-ro, Mon–Sat 09:00–20:30, Sun 09:00–18:30).</li>
+          <li><strong>Best time:</strong> weekday 10:00–14:00 — all open, shortest queues.</li>
+          <li>Bring your <strong>original passport</strong> and clean notes. Coins are not accepted; torn or heavily marked bills can be refused or discounted.</li>
+          <li>Compare two or three boards on the same block and confirm at the counter: “How many won for US$100?”</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>The “no commission” trick</h3>
+        <ul>
+          <li>Every board shows two prices per currency; the headings differ from shop to shop. Find the number for <strong>foreign currency → won</strong>.</li>
+          <li>The fee is <strong>inside the spread</strong>, not a line at the till: spread % = (mid-market − board rate) ÷ mid-market × 100.</li>
+          <li>Every 1% of spread costs about <strong>US$5 on US$500</strong>. A Myeongdong booth: ~0.5–1%. City bank: 1.75%. Airport: 4.20%.</li>
+          <li>Yen is quoted <strong>per 100 yen</strong> (a board reading “201” is not a rate per yen). Rare currencies can be out of stock or widely priced — call ahead.</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Leftover won, receipts and the rules that matter</h3>
+    <ul>
+      <li><strong>Ask for the exchange receipt</strong> (외국환매입증명서). A non-resident can change won back at a bank up to the amount on the receipt, or up to US$10,000 equivalent without documents (recorded in your passport). A changer can only re-exchange up to what you bought from banks or changers since your latest entry — and needs the receipt, a re-exchange form and your passport.</li>
+      <li>A bank can change up to ₩1,000,000 equivalent without an ID check; above that bring ID. A day's exchanges above US$10,000 equivalent are reported to the National Tax Service. With a passport, KB Kookmin changes up to US$20,000 at any branch; above that you need a customs declaration or proof of source.</li>
+      <li><strong>Use licensed counters only.</strong> Unregistered money changing is a criminal offence in Korea; anyone approaching you on the street offering a better rate gives you no receipt and no recourse if the notes are counterfeit. You also see unlicensed “환전” deals in tourist WhatsApp groups — walk away.</li>
+      <li><strong>Don't change it back at the airport:</strong> the same 4.20% spread applies on the way out. Spend the won down, or change it back at a city branch before your last day.</li>
+    </ul>
+  </section>
+
+  <div class="callout danger" role="note" aria-labelledby="dcc-h">
+    <h3 id="dcc-h">⚠ DCC Warning: “Pay in USD/EUR?” — say no, pay in Korean won</h3>
+    <p><strong>Dynamic currency conversion (DCC)</strong> is when a card terminal, kiosk or ATM offers to charge you in your home currency instead of won. The rate is set by the merchant's or ATM operator's conversion provider and carries a markup — <strong>commonly 3–7%</strong>: Visa cites 3–5%, Korea's Financial Supervisory Service 3–8%, and standalone convenience-store ATM kiosks have been reported at 5.5–8.2%. Your own issuer's foreign-transaction fee may also still apply — choosing won does not remove your card's own fee, it only stops you paying a second markup.</p>
+    <p><strong>What to do:</strong> pick <strong>KRW / Korean won / local currency</strong> (look for “Continue without conversion”, “Decline conversion”, “Bill in KRW”). Check the receipt shows KRW. Visa and Mastercard rules require the terminal to offer a genuine choice, show both amounts, the rate and any fee, and never default to DCC — a home-currency total you did not choose can be voided and re-run in won at the counter, or disputed with your issuer using the receipt.</p>
+  </div>
+
+  <section aria-labelledby="atm-h">
+    <h2 id="atm-h">Global ATMs in Korea: Fees, Limits and How to Withdraw</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Where</th>
+            <th class="num">Machine fee</th>
+            <th class="num">Limit per withdrawal</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Woori Bank Global ATM</strong></td><td class="num">~₩2,000–3,000</td><td class="num">₩1,000,000</td><td>Cheapest of the big banks</td></tr>
+          <tr><td><strong>KB Kookmin / Hana / Shinhan Global ATM</strong></td><td class="num">~₩3,000–4,000 (often ~₩3,600)</td><td class="num">₩700,000–1,000,000</td><td>Widest English menu coverage; branch lobbies, some 24h</td></tr>
+          <tr><td><strong>Incheon Airport arrivals hall</strong></td><td class="num">~₩3,000–5,000</td><td class="num">₩1,000,000</td><td>24h at both terminals; better than the counter</td></tr>
+          <tr><td><strong>Convenience store / subway kiosk</strong></td><td class="num">₩3,500–6,000 (kiosks ₩4,000–4,800)</td><td class="num">~₩300,000</td><td>24h but lower cap and aggressive DCC prompts — emergencies only</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:10px">On top of the machine fee, your own bank adds a foreign-transaction fee of about <strong>1–3%</strong> and sometimes a flat per-withdrawal charge; a credit-card cash advance also starts charging interest immediately, so use a <strong>debit card</strong> where you can. Because the Korean fee is flat, one large withdrawal is far cheaper than three small ones: three ₩100,000 withdrawals at a ₩3,600 machine fee is ₩10,800 in fees; one ₩300,000 withdrawal is ₩3,600.</p>
+    <h3>How to withdraw in six steps</h3>
+    <ol>
+      <li>Look for a <strong>“Global ATM” / “Global Service”</strong> sign and Visa, Mastercard, Plus, Cirrus, UnionPay or JCB logos. Machines without logos are domestic-only and reject every foreign card.</li>
+      <li>Choose <strong>English</strong> (some also offer 中文 / 日本語).</li>
+      <li>Choose <strong>Withdraw</strong> and, if asked, <strong>KRW / won — not your home currency</strong>.</li>
+      <li>Enter the amount in <strong>₩10,000 units</strong> (the machine pays ₩10,000 and ₩50,000 notes).</li>
+      <li>Read the <strong>fee on screen before you confirm</strong> — you can cancel at no cost.</li>
+      <li>Take the receipt and count the notes. If the machine rejects your card at night, it may be maintenance — try another bank machine, not the same kiosk.</li>
+    </ol>
+    <p class="aff-note">Per-withdrawal limits vary by machine and your own bank's daily foreign ATM limit may be lower; check it in your banking app before you travel. Figures cross-checked against 2026 bank and ATM-operator guidance (KB Kookmin, Shinhan, Hana, Woori), the Korea Federation of Banks CD/ATM fee schedule and visitor reports — the screen before you confirm is the authoritative amount.</p>
+  </section>
+
+  <section aria-labelledby="prepaid-h">
+    <h2 id="prepaid-h">WOWPASS vs CHECK iN SEOUL vs Your Own Card (2026)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>WOWPASS</th>
+            <th>CHECK iN SEOUL</th>
+            <th>Foreign card, paid in KRW</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Card fee</strong></td>
+            <td>₩6,000 at a kiosk (non-refundable); ₩5,500 pre-booked in the app; a 33% reservation discount was shown on 3 Dec 2026 (~₩4,000 — check before booking)</td>
+            <td>₩5,000 (sometimes free at events/promotions); deducted from the first top-up</td>
+            <td>₩0</td>
+          </tr>
+          <tr>
+            <td><strong>Top-up</strong></td>
+            <td>16-currency cash at a kiosk, no separate fee (margin is in the rate); app top-up by foreign card or mobile wallet — “a small fee may apply” (about 4–6% per reviews; check the screen)</td>
+            <td>KRW cash top-up free; 16-currency cash at a kiosk, “up to 90% exchange rate benefit”; credit card 4% since 25 July 2026 (app: Visa/MC/JCB, billed in USD; kiosk: MC/JCB only)</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><strong>Exchange margin</strong></td>
+            <td>~1.6% below reference for USD, JPY, EUR, GBP, AUD, SGD, HKD; 1.7% TWD (measured 3 Dec 2026: US$1 credited 1.6% under the reference rate)</td>
+            <td>Illustrative ~2% benchmark (rate shows on the kiosk screen; 30 Oct 2026: ¥100 = ₩830.65 vs WOWPASS ₩837.35)</td>
+            <td>Your issuer's foreign-transaction fee 0–3% + card-network rate</td>
+          </tr>
+          <tr>
+            <td><strong>Cash withdrawal</strong></td>
+            <td>₩1,000 per withdrawal, up to ₩100,000 at a time — WOW Exchange machines only (not CU; not Incheon); need the app and the 8-digit code</td>
+            <td>₩1,000 per withdrawal, up to ₩100,000, max 5 per day — kiosks only; not at Incheon</td>
+            <td>Global ATM fees (above)</td>
+          </tr>
+          <tr>
+            <td><strong>Limits</strong></td>
+            <td>Balance ₩1,000,000 (₩500,000, raised to ₩1,000,000 with extra verification); kiosk ₩2,000,000/day, ₩10,000,000/week; app ₩200,000 per transaction, ₩1,000,000/month</td>
+            <td>Balance ₩500,000 (VISA card ₩2,000,000); passport verification once total top-ups pass ₩500,000</td>
+            <td>Your card limit</td>
+          </tr>
+          <tr>
+            <td><strong>Transit</strong></td>
+            <td>T-money balance — transfer in the app from the WOWPASS balance (₩500, one way only)</td>
+            <td>eZL balance — can be moved back to the spending balance in the app, free</td>
+            <td>No direct tap at Seoul gates or bus readers</td>
+          </tr>
+          <tr>
+            <td><strong>Kiosks / where</strong></td>
+            <td>~450–490 machines (subway stations, hotels, convenience stores)</td>
+            <td>~170–200 machines (7-Eleven, CU, Lotte Mart)</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><strong>At Incheon Airport</strong></td>
+            <td>T1 CU branch 1 and T2 CU branch 3: <strong>KRW cash only</strong> — new card, reissue, top-up; no foreign exchange, no withdrawal</td>
+            <td>T1/T2 kiosks can issue the card; <strong>cannot withdraw cash</strong></td>
+            <td>Works at shops and the train</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note" style="margin-top:8px">WOWPASS: official FAQ + official exchange-rate comparison (25 Dec 2026) and rate-margin measurements from the official rate table (23 Nov and 3 Dec 2026). CHECK iN SEOUL: LG U+ official FAQ and in-app notices (25 July 2026 fee revision), Japanese visitor reports (Dec 2026). <strong>The rule of thumb:</strong> if your own card charges 0–1% abroad, pay with it directly — a prepaid card's ~1.6% hidden margin is more expensive. If your card charges 2–3% and you carry cash, a prepaid card can be about even or slightly better, and it works at shops that only take Korean cards.</p>
+  </section>
+
+  <section aria-labelledby="cashonly-h">
+    <h2 id="cashonly-h">Cash in 2026: Where You Still Need Won</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Situation</th>
+            <th>Card works?</th>
+            <th>Cash needed?</th>
+            <th>What to know</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Top up a physical T-money card</strong></td><td>No — cash only</td><td><strong>Yes</strong></td><td>₩1,000 units, ₩1,000–₩90,000 per load, ₩500,000 max balance; card costs ₩3,000 and is not refundable. New subway machines take foreign cards for Climate Card short-term passes and single tickets only (~3.7% fee) — not for T-money.</td></tr>
+          <tr><td><strong>Traditional markets</strong> (Gwangjang, Namdaemun, Dongdaemun wholesale)</td><td>Mixed</td><td><strong>Yes</strong></td><td>Plenty of stalls take cards, plenty do not; some show a 계좌이체 bank-transfer sign, which needs a Korean account. Bring small notes.</td></tr>
+          <tr><td><strong>Street food stalls &amp; pojangmacha</strong></td><td>Mixed or no</td><td><strong>Yes</strong></td><td>₩10,000 and ₩1,000 notes. A ₩50,000 note for a ₩3,000 snack is a problem, especially early in the day.</td></tr>
+          <tr><td><strong>Coin lockers, self-service laundries, parking machines, older vending machines</strong></td><td>Varies (T-money sometimes)</td><td><strong>Yes</strong></td><td>No person to hand a card to — assume cash or T-money.</td></tr>
+          <tr><td><strong>Small rural shops &amp; family guesthouses</strong></td><td>Often no foreign card</td><td><strong>Yes</strong></td><td>The reader may reject a foreign card; keep ₩10,000–20,000 for these.</td></tr>
+          <tr><td><strong>Seoul city buses</strong></td><td>T-money works; many routes have no cash box</td><td>No — use T-money</td><td>183 cashless routes listed in January 2026 (of ~396); Gyeonggi expanded to 80 cashless routes on 1 April 2026. No cash fare — a fare slip lets you pay later by bank transfer, which a visitor cannot do.</td></tr>
+          <tr><td><strong>Hotels, chain cafés, restaurants, convenience stores, taxis, department stores</strong></td><td>Yes (Visa/Mastercard; insert the chip)</td><td>Rarely</td><td>Some self-order kiosks take Korean cards only; pay in KRW, never DCC.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note" style="margin-top:8px">Sources: Seoul Metropolitan Government cashless-bus route list (January 2026 edition, updated 6 March 2026); Gyeonggi Province 10 March 2026 announcement (80 routes from 1 April 2026); Tmoney Foreigner Guide; 2026 visitor payment guides (KelKorean, EpicKor, WalkAndRideKorea, KPlusTravel).</p>
+  </section>
+
+  <section aria-labelledby="customs-h">
+    <h2 id="customs-h">Bringing Cash In or Out: The US$10,000 Rule</h2>
+    <div class="callout warn" role="note">
+      <h3>More than US$10,000 equivalent per person → declare it to Korea Customs</h3>
+      <p>The threshold counts <strong>all means of payment combined</strong>: foreign-currency cash, Korean won cash, won-denominated traveler's checks and cashier's checks. At or below US$10,000 equivalent, no declaration is needed. Above it — on arrival or on departure — you must declare.</p>
+    </div>
+    <ul>
+      <li><strong>On arrival:</strong> check “Yes” to item 3 on the Traveler Declaration Form (or use the “Customs Declaration for Travelers” mobile app), enter the amount and hand it to a customs officer. You receive a <strong>Certificate of Foreign Currency Declaration</strong> — it cannot be issued once you have left the immigration area, and without it you cannot exchange that currency at a bank.</li>
+      <li><strong>On departure:</strong> declare at the customs foreign-exchange declaration desk <strong>before security screening</strong>. Emigrants, students abroad for 6+ months and long-term overseas residents must first get a confirmation slip from a designated foreign-exchange bank.</li>
+      <li><strong>Penalties:</strong> up to US$30,000 undeclared — a fine of 5% of the undeclared amount; above US$30,000 — up to one year in prison or a fine of up to ₩100 million. Funds of unclear origin can be restricted from moving at all.</li>
+      <li><strong>Legal basis:</strong> Foreign Exchange Transactions Regulations Articles 5-11(1), 6-2(2) and 6-3(1); Korea Customs Service Traveler and Crew Baggage Clearance Notice (제2026-16호, in force 1 April 2026), Article 64. Helpline 1577-8577.</li>
+      <li><strong>Also note:</strong> a duty-free allowance of US$800 per person for goods (separate from the cash rule), and exchanges over ₩1,000,000 equivalent at a bank require ID.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently Asked Questions</h2>
+    <details open>
+      <summary>Should I exchange money at Incheon Airport or in Myeongdong?</summary>
+      <p>Change as little as possible at Incheon Airport and the rest in town. Every Incheon counter — Woori, Hana and KB Kookmin — charges a 4.20% spread on US dollar cash and 7.00% on yen (Korea Federation of Banks disclosure, December 2026), against 1.75% at a city bank counter (weekdays 09:00–16:00) and about 0.5–1% at a licensed Myeongdong money changer. On US$500 that is roughly ₩16,000–₩25,000 more in the city. Change or withdraw ₩30,000–₩50,000 at the airport for the train and the first meal, then change the rest in Myeongdong. If you land after 22:00, use a 24-hour airport counter (T1: KB near Arrival Hall B, Woori near exits 6 and 11; T2: Woori near exit 7) or the arrivals-hall Global ATM.</p>
+    </details>
+    <details>
+      <summary>What is the cheapest way to change US dollars, yen or euros to won in Seoul?</summary>
+      <p>For cash notes, a licensed Myeongdong booth quotes about 0.5–1% below the mid-market rate (a measured 0.3% at Money Box on 16 December 2026), with the commission inside the board price. The absolute cheapest is a Korean bank's app or internet pre-order at up to 90% off the spread — about 0.175% for USD, JPY and EUR — but it needs that bank's app login (in practice, a Korean account) and collection at a branch on a weekday or at the airport before security. A walk-in city bank branch counter is 1.75% (USD/JPY) to 1.99% (EUR); Incheon Airport is 4.20% for USD and 7.00% for JPY. Bring your passport and clean notes.</p>
+    </details>
+    <details>
+      <summary>Is it better to pay by card or with cash in Korea in 2026?</summary>
+      <p>Pay by card for almost everything and keep a little cash. Foreign Visa and Mastercard work at hotels, cafés, restaurants, convenience stores, department stores and taxis — insert the IC chip. Cash is still needed to top up a physical T-money card (cash only), at traditional markets and street-food stalls, for coin lockers and self-service machines, and in some small rural shops. ₩50,000–₩100,000 per person covers a few days. If your card charges no foreign-transaction fee, paying in KRW is usually cheaper than any prepaid card.</p>
+    </details>
+    <details>
+      <summary>What is DCC and how much does it cost in Korea?</summary>
+      <p>Dynamic currency conversion (DCC) is when a card terminal or ATM offers to charge you in your home currency instead of Korean won. The merchant's or ATM provider's rate includes a markup — commonly 3–7%, with Visa citing 3–5% and Korea's Financial Supervisory Service 3–8%; standalone convenience-store ATM kiosks have been reported at 5.5–8.2%. You may still pay your own card's foreign-transaction fee on top. Choose KRW (continue without conversion) on the screen and check that the receipt shows KRW. Visa and Mastercard rules require a genuine choice, both amounts and the rate to be shown, and no default to DCC; if you were charged home currency without being asked, ask the counter to void and re-run it in won.</p>
+    </details>
+    <details>
+      <summary>What do Korean Global ATMs charge, and what are the withdrawal limits?</summary>
+      <p>Look for a Global ATM sign and Visa, Mastercard, Plus or Cirrus logos. Bank-branch machines charge roughly ₩3,000–₩4,000 per withdrawal (Woori about ₩2,000–₩3,000; KB Kookmin, Hana and Shinhan ₩3,000–₩4,000, often around ₩3,600) and allow up to ₩1,000,000 per withdrawal. Convenience-store and subway kiosks charge about ₩3,500–₩6,000 and usually cap at ₩300,000 — use them only for emergencies. Your own bank adds a foreign-transaction fee of about 1–3% and sometimes a flat fee, and credit-card cash advances start charging interest immediately, so use a debit card. The fee appears on screen before you confirm, and you can cancel at no cost.</p>
+    </details>
+    <details>
+      <summary>How much cash do I need to bring to Korea?</summary>
+      <p>For a trip of a few days, ₩50,000–₩100,000 per person is enough for T-money top-ups, street food and the occasional cash-only moment — use the How Much Cash Do I Need estimator on the page. Carry small notes: ₩10,000 and ₩1,000 bills. A ₩50,000 note for a ₩3,000 snack is awkward at a stall, especially early in the day. Korean ATMs pay ₩10,000 and ₩50,000 notes.</p>
+    </details>
+    <details>
+      <summary>WOWPASS or CHECK iN SEOUL — which is better value?</summary>
+      <p>Both are prepaid cards for visitors. WOWPASS costs ₩6,000 (₩5,500 when pre-booked in the app; a 33% reservation discount was running in December 2026); its exchange rate was about 1.6% below the reference rate for USD, JPY, EUR, GBP, AUD, SGD and HKD (1.7% for TWD) in December 2026, and cash withdrawal costs ₩1,000 per ₩100,000. CHECK iN SEOUL costs ₩5,000; since 25 July 2026 topping it up by credit card costs 4% (app: Visa/Mastercard/JCB; kiosk: Mastercard/JCB), while foreign-cash top-up at a kiosk gets up to 90% exchange rate benefit and its screen rate has run slightly worse than WOWPASS (30 October 2026: ¥100 = ₩830.65 vs ₩837.35). If your own card has a 0–1% foreign-transaction fee, paying directly in KRW is cheaper than either.</p>
+    </details>
+    <details>
+      <summary>Can I use WOWPASS or CHECK iN SEOUL at Incheon Airport?</summary>
+      <p>You can get the card there, but not exchange or cash out. The WOWPASS machines at Incheon Airport (T1 CU branch 1, T2 CU branch 3) take Korean-won cash only for new cards and top-ups — no foreign-currency exchange and no balance withdrawal. CHECK iN SEOUL kiosks in Incheon T1/T2 can issue the card, but cannot pay out cash. Load foreign cash and withdraw leftover balance at a city kiosk (Seoul Station, Myeongdong, Hongdae); the Incheon Airport WOWPASS machines do not pay out even won.</p>
+    </details>
+    <details>
+      <summary>Do I have to declare cash over US$10,000 when entering or leaving Korea?</summary>
+      <p>Yes. If you carry more than US$10,000 equivalent per person — foreign currency cash, Korean won cash, won-denominated traveler's checks and cashier's checks all added together — you must declare it to Korea Customs on arrival (mark “Yes” to item 3 on the Traveler Declaration Form or use the Customs Declaration for Travelers app) and on departure at the customs foreign-exchange desk before security screening. Failure to declare can bring a 5% fine of the undeclared amount up to US$30,000, and above US$30,000 up to one year in prison or a fine of up to ₩100 million. At or below US$10,000, no declaration is needed. Get the Certificate of Foreign Currency Declaration on arrival — it cannot be issued once you have left the immigration area.</p>
+    </details>
+    <details>
+      <summary>Can I change leftover won back to my currency before leaving?</summary>
+      <p>Yes, but it costs you. At a bank, a non-resident can change won back up to the amount on an exchange receipt (외국환매입증명서) or, with no documents, up to the equivalent of US$10,000, recorded in your passport; exchanges over ₩1,000,000 require identification, and a day's exchange over US$10,000 is reported to the National Tax Service. Keep the receipt from the money changer for that reason. Changing won back at the airport costs the same 4.20% spread again — spend the won down, or change it back at a city branch on your last weekday. A licensed changer can only re-exchange up to the amount you bought from banks or changers since your latest entry.</p>
+    </details>
+    <details>
+      <summary>Where is cash still required in Korea in 2026?</summary>
+      <p>In fewer places each year, but still: a physical T-money top-up (cash only), traditional markets such as Gwangjang and Namdaemun and street-food stalls (many small vendors take only cash or a Korean bank-transfer 계좌이체 sign, which a visitor cannot use), coin lockers, self-service laundries, parking machines and older vending machines, and some small rural shops or family guesthouses. Seoul listed 183 cashless bus routes in January 2026 (of about 396) with no fare box, and Gyeonggi expanded to 80 cashless routes on 1 April 2026 — T-money works on all of them; cash does not.</p>
+    </details>
+    <details>
+      <summary>Can I top up T-money with a foreign card?</summary>
+      <p>No. A physical T-money card is topped up with Korean won cash only — at convenience-store counters and subway reload machines, in ₩1,000 steps, ₩1,000–₩90,000 per load, up to ₩500,000 balance (the ₩3,000 card fee is not refundable). Since 17 March 2026 the new ticket machines at 273 Seoul subway stations on Lines 1–8 accept foreign Visa and Mastercard (about 3.7% fee), but only for a Climate Card short-term pass or a single-journey ticket — not for T-money. For cash-free transit, use WOWPASS (load foreign cash at a city kiosk and move it to the T-money balance in the app for ₩500) or CHECK iN SEOUL (eZL transit; transport balance can be moved back to the spending balance in the app). Mobile T-money on iPhone takes Mastercard, Amex, UnionPay and JCB, but not Visa.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="aff-h">
+    <h2 id="aff-h">Useful Booking &amp; Prep Links</h2>
+    <p class="aff-note"><strong>Disclosure:</strong> links marked <strong>(Klook)</strong> or <strong>(KKday)</strong> are affiliate links (<code>rel="sponsored noopener noreferrer"</code>; Klook <code>?aid=147870</code>, KKday <code>?cid=28807</code>). We may earn a small commission at no extra cost to you. They never change the fees, spreads or rankings on this page.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>WOWPASS card</h3>
+        <p>Pre-order the prepaid card that loads 16 currencies at a kiosk, pays at shops that take Korean cards, and carries a separate T-money transit balance.</p>
+        <a class="btn" href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>CHECK iN SEOUL + eSIM</h3>
+        <p>Data eSIM plus the CHECK iN SEOUL prepaid transit/shopping card, collected with a voucher barcode at Incheon Airport T1/T2 kiosks.</p>
+        <a class="btn" href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL (KKday)</a>
+      </div>
+      <div class="card">
+        <h3>SKT eSIM + T-money card</h3>
+        <p>4G data-only eSIM for 2–90 days; plans of 3+ days include a free T-money card collected at Incheon Airport SKT counters — pair it with a won-cash top-up.</p>
+        <a class="btn" href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM, SKT unlimited data (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>AREX Express Train</h3>
+        <p>Non-stop Incheon Airport to Seoul Station in about 43 minutes — book ahead for late or peak arrivals.</p>
+        <a class="btn" href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">AREX Express Train (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>Discover Seoul Pass</h3>
+        <p>Attraction entry (palaces, N Seoul Tower, Lotte World and more) plus a free 5-day eSIM for every buyer since July 2026.</p>
+        <a class="btn" href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Discover Seoul Pass (Klook)</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="src-h">
+    <h2 id="src-h">Data Sources</h2>
+    <ul class="src">
+      <li><a href="https://exchange.kfb.or.kr/page/airport_commission.php" rel="noopener nofollow">Korea Federation of Banks (은행연합회 외환길잡이) — Incheon Airport branch exchange commission disclosure (USD 4.20% Woori/Hana/KB; JPY 7.00%; EUR 4.20–4.50%; TWD 12.50–15.00%; reference dates 1–7 December 2026)</a></li>
+      <li><a href="https://exchange.kfb.or.kr/page/on_commission.php" rel="noopener nofollow">Korea Federation of Banks — internet exchange commission and discount rates by bank (up to 90% off the spread; Shinhan, Hana, Woori, KB, NH; December 2026)</a></li>
+      <li><a href="https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/731Y001/D/20261224/20261224/0000001" rel="noopener nofollow">Bank of Korea ECOS — daily reference exchange rates (3.1.1.1), 24 December 2026</a></li>
+      <li><a href="https://siseboda.com/fx/currencies" rel="noopener nofollow">Siseboda — Korea Eximbank / bank counter buy-sell rates by currency, 24 December 2026 (USD 1,338.20 · JPY 826.79 · EUR 1,428.39 · GBP 1,706.54 · AUD 870.03 · SGD 1,028.40 · HKD 170.79 · TWD 40.46)</a></li>
+      <li><a href="https://www.airport.kr/ap_en/1536/subview.do" rel="noopener nofollow">Incheon International Airport — Currency Exchange facility list and hours (Terminal 1 / Terminal 2), checked December 2026</a></li>
+      <li><a href="https://www.customs.go.kr/kcshome/main/selectMainList.do" rel="noopener nofollow">Korea Customs Service — traveler clearance and currency declaration guidance (over US$10,000 must be declared; penalty up to 1 year or ₩100 million)</a></li>
+      <li><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156744956" rel="noopener nofollow">Korea Policy Briefing (Korea Customs Service) — 해외여행 시 1만 달러를 초과하는 현찰은 반드시 신고하세요 (19 February 2026)</a></li>
+      <li><a href="https://en.sedaily.com/culture/2026/02/15/korea-customs-urges-lunar-new-year-travelers-to-declare" rel="noopener nofollow">Seoul Economic Daily — Korea Customs urges Lunar New Year travelers to declare currency over $10,000 (15 February 2026: 5% fine, $30,000 threshold)</a></li>
+      <li><a href="https://koreatourismtimes.com/article/2026-11-01/n3/en" rel="noopener nofollow">Korea Tourism Times — Bringing over $10,000 cash into or out of Korea 2026: do you need to declare it? (1 November 2026)</a></li>
+      <li><a href="https://seonhs.co.kr/laws/%EC%97%AC%ED%96%89%EC%9E%90%20%EB%B0%8F%20%EC%8A%B9%EB%AC%B4%EC%9B%90%20%ED%9C%B4%EB%8C%80%ED%92%88%20%ED%86%B5%EA%B4%80%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B3%A0%EC%8B%9C/64" rel="noopener nofollow">Korea Customs Service notice 제2026-16호 (in force 1 April 2026) Article 64 — declaration threshold (US$10,000)</a></li>
+      <li><a href="https://wowpass.oopy.io/en" rel="noopener nofollow">WOWPASS official FAQ (₩6,000 card, ₩1,000 withdrawal, 16 currencies, limits, Incheon Airport machines KRW only)</a></li>
+      <li><a href="https://www.wowpass.kr/ko/exchange-rate" rel="noopener nofollow">WOWPASS official exchange-rate comparison page (bank spreads vs WOWPASS, checked 25 December 2026)</a></li>
+      <li><a href="https://www.lguplus.com/korea-sim/eng/pc/support/faq?tab=check-in-seoul" rel="noopener nofollow">LG U+ — CHECK iN SEOUL official FAQ (card fee ₩5,000, top-up methods, withdrawal ₩1,000, kiosk cash “up to 90% exchange rate benefit”)</a></li>
+      <li><a href="https://www.tripkorean.com/posts/wowpass-korea-guide" rel="noopener nofollow">TripKorean — Is WOWPASS worth it for tourists in Korea? (3 December 2026: 1.6% margin measurement, limits, reservation discount)</a></li>
+      <li><a href="https://dontpanickorea.com/en/guides/wowpass-prepaid-card-two-balances" rel="noopener nofollow">Don't Panic Korea — WOWPASS card guide (23 November 2026: 1.6% credit margin vs 3.5% cash exchange, T-money refund)</a></li>
+      <li><a href="https://areforme.com/exchange-money-in-seoul-2026-myeongdong-vs-airport-vs-atm/" rel="noopener nofollow">Areforme — Exchange money in Seoul 2026: Myeongdong vs airport vs ATM (16 December 2026: Money Box 1,345.30 vs base 1,341.89)</a></li>
+      <li><a href="https://www.unniesays.com/2026/11/money-exchange-seoul-myeongdong-vs-airport.html" rel="noopener nofollow">Unnie Says — Money exchange in Seoul: Myeongdong vs airport rates (30 November 2026: 4.20% vs 1.75% vs Myeongdong board)</a></li>
+      <li><a href="https://tripnookdaily.com/myeongdong-money-exchange-guide/" rel="noopener nofollow">Trip Nook Daily — Myeongdong currency exchange: 4 best spots &amp; fee tips (20 December 2026: booth addresses and hours, 0.5–1% spread)</a></li>
+      <li><a href="https://www.epickor.com/blog/467" rel="noopener nofollow">EpicKor — Incheon Airport money exchange rate: 4.20% at every counter vs 1.75% in town (5 November 2026)</a></li>
+      <li><a href="https://askchingu.com/incheon-airport-currency-exchange-atm/" rel="noopener nofollow">Ask Chingu — Money at Incheon Airport: exchange counters, 24-hour options and ATMs (8 December 2026)</a></li>
+      <li><a href="https://howtodokorea.com/pay-in-krw-or-your-currency-dcc/" rel="noopener nofollow">How To Do Korea — Pay in KRW or your currency? The DCC trap (2 November 2026: Visa 3–5% markup)</a></li>
+      <li><a href="https://www.koreaclear.com/guides/p6-078-should-i-choose-korean-won-or-my-home-currency-when-paying-by-card" rel="noopener nofollow">KoreaClear — Should I choose Korean won or my home currency when paying by card? (Korea FSS: DCC adds 3–8%)</a></li>
+      <li><a href="https://expatwon.com/banking/paying-in-korea-with-a-foreign-card/" rel="noopener nofollow">ExpatWon — Paying in Korea with a foreign card (14 September 2026)</a></li>
+      <li><a href="https://lacha.co.kr/korea-guide/en/atm-cash-withdrawal-foreign-card-korea/" rel="noopener nofollow">LACHA — How to withdraw cash from Korean ATMs with foreign cards: fees, banks &amp; limits (August 2026)</a></li>
+      <li><a href="https://hellokoreaguide.com/which-atms-in-korea-accept-foreign-cards-2026-honest-guide/" rel="noopener nofollow">Hello Korea Guide — Global ATM Korea 2026: fees, limits &amp; where your card works (July 2026)</a></li>
+      <li><a href="https://intel.herohaunt.com/2026/06/korean-atm-withdrawal-fee-matrix-by.html" rel="noopener nofollow">HeroHaunt — Korean ATM withdrawal fee &amp; DCC markup database by bank 2026 (12 December 2026: kiosk ₩4,000–4,800, DCC 5.5–8.2%)</a></li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/508898" rel="noopener nofollow">Seoul Metropolitan Government — 현금 없는 버스 운영 노선번호 안내 ('26.1.) (January 2026 edition, updated 6 March 2026)</a></li>
+      <li><a href="https://gnews.gg.go.kr/news/news_detail.do?number=202603101209569181C048&amp;s_code=C048" rel="noopener nofollow">Gyeonggi Province — 현금없는 버스 4월 1일부터 80개 노선 확대 (10 March 2026)</a></li>
+      <li><a href="https://kelkorean.com/how-to-pay-in-korea/" rel="noopener nofollow">KelKorean — How to pay in Korea (2026): cards, cash &amp; T-money (27 September 2026)</a></li>
+      <li><a href="https://www.epickor.com/blog/595" rel="noopener nofollow">EpicKor — How to pay in Korea as a foreigner (27 November 2026)</a></li>
+      <li><a href="https://blog.fubukiefsf.info/entry/korea-check-in-seoul-card-guide" rel="noopener nofollow">ふぶき — CHECK iN SEOUL card guide (24 December 2026: 4% credit top-up fee revised 25 July 2026, limits, withdrawals)</a></li>
+      <li><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140040" rel="noopener nofollow">VISITKOREA — Currency exchange and money in Korea</a></li>
+      <li>Primary/secondary compilations checked 25 December 2026: KFB airport/internet commission tables, Bank of Korea ECOS rates, Incheon Airport facility list, Korea Customs Service guidance, WOWPASS FAQ and rate page, LG U+ CHECK iN SEOUL FAQ, Seoul and Gyeonggi cashless-bus notices, and December 2026 visitor guides.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Other tools on this site:</strong>
+      <a href="/">Transit cards</a> ·
+      <a href="/incheon-airport-late-night-transport/">ICN late night</a> ·
+      <a href="/korea-tax-refund-calculator/">Tax refund</a> ·
+      <a href="/ktx-vs-bus-korea/">KTX vs bus</a> ·
+      <a href="/korea-esim-comparison/">Korea eSIM</a> ·
+      <a href="/seoul-attraction-pass-calculator/">Seoul Pass</a> ·
+      <a href="/korea-travel-budget-calculator/">Trip budget</a> ·
+      <a href="/seoul-luggage-storage-delivery/">Luggage</a> ·
+      <a href="/korea-dining-tipping-guide/">Dining &amp; tips</a> ·
+      <a href="/seoul-day-trips-comparison/">Day trips</a> ·
+      <a href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a> ·
+      <a href="/korea-cafe-convenience-store-guide/">Cafe &amp; CVS</a>
+    </p>
+    <p><strong>Disclosure:</strong> Links marked (Klook) or (KKday) are affiliate links (<code>rel="sponsored noopener noreferrer"</code>). They don't change any fee, spread or ranking. Primary sources: Korea Federation of Banks, Bank of Korea / Korea Eximbank, Incheon International Airport, Korea Customs Service, WOWPASS, LG U+ (CHECK iN SEOUL), Seoul Metropolitan Government and Gyeonggi Province, checked December 2026.</p>
+    <p>Page last updated 25 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+
+  /* Rates: KRW per 1 unit of currency, Bank of Korea / Korea Eximbank reference rate 24 Dec 2026 (TWD: Shinhan quote).
+     Spreads in %: md = Myeongdong benchmark, bank = city bank counter no discount, pre = bank app 90% discount tier,
+     air = Incheon Airport counter (customer sells foreign cash), wow = WOWPASS margin, chk = CHECK iN SEOUL benchmark. */
+  var RATES = {
+    USD: {name:'US dollar', sym:'$', rate:1338.20, md:0.6, bank:1.75, pre:0.175, air:4.20, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    JPY: {name:'Japanese yen', sym:'¥', rate:8.2679, md:0.6, bank:1.75, pre:0.175, air:7.00, wow:1.6, chk:2.0, quick:[10000,30000,50000,100000], snap:1000},
+    EUR: {name:'Euro', sym:'€', rate:1428.39, md:0.7, bank:1.99, pre:0.199, air:4.20, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    GBP: {name:'British pound', sym:'£', rate:1706.54, md:1.0, bank:1.99, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[50,100,300,500], snap:10},
+    SGD: {name:'Singapore dollar', sym:'S$', rate:1028.40, md:1.0, bank:2.00, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    TWD: {name:'Taiwan dollar', sym:'NT$', rate:40.46, md:1.5, bank:9.00, pre:6.30, air:12.50, wow:1.7, chk:2.2, quick:[1000,3000,5000,10000], snap:500},
+    AUD: {name:'Australian dollar', sym:'A$', rate:870.03, md:1.0, bank:1.99, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    HKD: {name:'Hong Kong dollar', sym:'HK$', rate:170.79, md:1.0, bank:1.99, pre:1.00, air:5.00, wow:1.6, chk:2.0, quick:[500,1000,3000,5000], snap:100}
+  };
+
+  function krw(n){ return '₩' + Math.round(n).toLocaleString('en-US'); }
+  function amtStr(n, c){
+    var dec = (n < 100 && n % 1 !== 0) ? 2 : 0;
+    return c.sym + Number(n).toLocaleString('en-US', {minimumFractionDigits:0, maximumFractionDigits:dec});
+  }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(ch){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]; }); }
+
+  /* ---------------- 1. Exchange & Card Fee Calculator ---------------- */
+  var lastCur = $('cur').value;
+
+  function renderQuick(){
+    var key = $('cur').value, c = RATES[key];
+    var wrap = $('quick'); wrap.innerHTML = '';
+    c.quick.forEach(function(v){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = c.sym + v.toLocaleString('en-US');
+      b.setAttribute('data-val', v);
+      b.setAttribute('aria-pressed', String(Number($('amt').value) === v));
+      b.addEventListener('click', function(){ $('amt').value = v; updateFx(); });
+      wrap.appendChild(b);
+    });
+    $('amt-hint').textContent = 'in ' + c.name + 's (' + key + ')';
+  }
+
+  function updateFx(){
+    var key = $('cur').value, c = RATES[key];
+    var amt = parseFloat($('amt').value); if(!(amt > 0)) amt = 0;
+    var f = parseFloat($('fxfee').value); if(!(f >= 0)) f = 0;
+    var d = parseFloat($('dcc').value); if(!(d >= 0)) d = 0;
+    var atmFee = parseFloat($('atm').value) || 3600;
+    var mid = amt * c.rate;
+
+    var rows = [
+      {id:'md',   name:'Myeongdong licensed money changer',            sub:'cash · passport · ~09:00–21:00',                     net: mid * (1 - c.md/100)},
+      {id:'pre',  name:'Bank app / internet pre-order (90% off)',      sub:'needs a Korean bank app login · collect weekdays',    net: mid * (1 - c.pre/100)},
+      {id:'card', name:'Foreign card paid in KRW (no DCC)',            sub:'your card FX fee ' + f + '% + network rate',          net: mid / (1 + f/100)},
+      {id:'bank', name:'City bank counter — walk-in, no discount',     sub:'weekdays 09:00–16:00',                                net: mid * (1 - c.bank/100)},
+      {id:'atm',  name:'Global ATM withdrawal (bank branch)',          sub:'machine fee ' + krw(atmFee) + ' + card FX fee ' + f + '%', net: mid / (1 + f/100) - atmFee},
+      {id:'wow',  name:'WOWPASS prepaid card (cash top-up)',           sub:'₩6,000 card + ' + c.wow + '% FX margin',             net: mid * (1 - c.wow/100) - 6000},
+      {id:'chk',  name:'CHECK iN SEOUL prepaid card (cash top-up)',    sub:'₩5,000 card + ~' + c.chk + '% benchmark',            net: mid * (1 - c.chk/100) - 5000},
+      {id:'air',  name:'Incheon Airport bank counter',                 sub:'airport spread · 06:00–22:00, some 24h',             net: mid * (1 - c.air/100)},
+      {id:'dcc',  name:'Foreign card billed in home currency (DCC)',   sub:'DCC markup ' + d + '% — decline this',               net: mid / (1 + d/100)}
+    ];
+    rows.sort(function(a,b){ return b.net - a.net; });
+    rows.forEach(function(r, i){ r.rank = i + 1; });
+    var best = rows[0], worst = rows[rows.length - 1];
+    var gap = best.net - worst.net;
+
+    $('fx-label').textContent = 'Cheapest way';
+    $('fx-title').textContent = best.name + ' — ' + krw(best.net);
+    $('fx-sub').textContent = 'Keeps ' + krw(gap) + ' (' + (mid > 0 ? (gap / mid * 100).toFixed(1) : '0.0') + '% of the mid-market value) more than the worst option — ' + worst.name + ' (' + krw(worst.net) + ').';
+
+    $('fx-m1').textContent = krw(mid);
+    $('fx-m1s').textContent = amtStr(amt, c) + ' at ' + (key === 'JPY' ? '¥826.79/100' : c.sym + c.rate.toLocaleString('en-US')) + ' (24 Dec 2026)';
+    $('fx-m2').textContent = krw(best.net);
+    $('fx-m2s').textContent = best.name;
+    $('fx-m3').textContent = krw(worst.net);
+    $('fx-m3s').textContent = worst.name;
+    $('fx-m4').textContent = krw(gap);
+    $('fx-m4s').textContent = mid > 0 ? (gap / mid * 100).toFixed(1) + '% of your money' : '—';
+
+    var html = '';
+    rows.forEach(function(r){
+      var cost = mid - r.net;
+      var costPct = mid > 0 ? (cost / mid * 100) : 0;
+      var badge;
+      if(r.rank === 1) badge = '<span class="badge best">Cheapest</span>';
+      else if(r.rank === rows.length) badge = '<span class="badge worst">Worst</span>';
+      else if(r.id === 'dcc') badge = '<span class="badge worst">DCC trap</span>';
+      else if(r.id === 'pre') badge = '<span class="badge">Korean account</span>';
+      else badge = '<span class="badge">Option</span>';
+      var cls = r.rank === 1 ? ' class="bestrow"' : (r.rank === rows.length ? ' class="worstrow"' : '');
+      html += '<tr' + cls + '><td class="num">' + r.rank + '</td><td><strong>' + esc(r.name) + '</strong><span class="hint">' + esc(r.sub) + '</span></td><td class="num"><strong>' + krw(r.net) + '</strong></td><td class="num">' + krw(cost) + ' · ' + costPct.toFixed(2) + '%</td><td>' + badge + '</td></tr>';
+    });
+    $('fx-rows').innerHTML = html;
+
+    /* notes */
+    var notes = [];
+    notes.push({cls:'', h:'How to read this', p:'Net KRW is what you can actually spend after every fee. Reference rates are Bank of Korea rates of 24 December 2026; spreads are the published December 2026 benchmarks (KFB bank disclosures, WOWPASS rate table, measured booth spreads). Rates move daily — the counter screen is the final word.'});
+    if(worst.id === 'dcc'){
+      notes.push({cls:'danger', h:'DCC is the most expensive option here', p:'Billing your card in ' + c.name + ' instead of won loses ' + krw(mid - worst.net) + ' (' + (mid > 0 ? ((mid - worst.net) / mid * 100).toFixed(1) : '0') + '%). Choose KRW on the terminal and check that the receipt shows KRW.'});
+    } else if(worst.id === 'air'){
+      notes.push({cls:'warn', h:c.name + ' loses the most at Incheon Airport', p:'The airport spread on this currency is ' + c.air.toFixed(2) + '% — ' + krw(mid - worst.net) + ' on ' + amtStr(amt, c) + '. Change only ₩30,000–₩50,000 there and the rest in town.'});
+    }
+    if(best.id === 'pre'){
+      notes.push({cls:'', h:'The 90% bank-app rate needs a Korean bank app', p:'The up-to-90% spread discount is tied to a bank app login (in practice, an account with that bank). Without one, the Myeongdong booth is the best walk-in option.'});
+    }
+    if(best.id === 'card' && f === 0){
+      notes.push({cls:'', h:'0% FX fee card: paying in KRW is the cheapest', p:'With no foreign-transaction fee, your own card at the network rate beats every cash channel except the bank pre-order.'});
+    }
+    if(mid > 0 && mid < 400000 && (best.id === 'md' || best.id === 'card' || best.id === 'pre')){
+      notes.push({cls:'warn', h:'Small amount — the prepaid cards’ fixed fees bite', p:'At about ₩400,000 or less, the ₩6,000 WOWPASS and ₩5,000 CHECK iN SEOUL card fees outweigh their 1.6–2% margin. Change cash at a booth or pay by card.'});
+    }
+    if(f > 0){
+      var bracket = (1 - c.wow/100) - 1/(1 + f/100);
+      if(bracket > 0){
+        var beMid = 6000 / bracket;
+        var beAmt = Math.ceil((beMid / c.rate) / c.snap) * c.snap;
+        notes.push({cls:'', h:'WOWPASS break-even: about ' + amtStr(beAmt, c), p:'With a ' + f + '% card fee, WOWPASS beats your card only above about ' + krw(beMid) + ' (' + amtStr(beAmt, c) + '), because the ₩6,000 card fee is fixed.'});
+      } else {
+        notes.push({cls:'', h:'Your ' + f + '% FX card beats WOWPASS for spending', p:'WOWPASS’s ' + c.wow + '% hidden margin is higher than your card’s ' + f + '% fee, and the ₩6,000 card is extra — skip the prepaid card unless you need it for transit or your card gets declined.'});
+      }
+    }
+    if(c.air >= 7){
+      notes.push({cls:'warn', h:'Yen at the airport: ' + c.air.toFixed(2) + '% spread', p:'Japanese yen is the worst major currency to change at Incheon Airport. Change yen in Myeongdong or at a city bank counter.'});
+    }
+    var nh = '';
+    notes.forEach(function(n){
+      nh += '<div class="notebox ' + n.cls + '"><strong>' + esc(n.h) + '</strong>' + esc(n.p) + '</div>';
+    });
+    $('fx-notes').innerHTML = nh;
+
+    var pressed = document.querySelectorAll('#quick button');
+    pressed.forEach(function(b){ b.setAttribute('aria-pressed', String(Number(b.getAttribute('data-val')) === amt)); });
+  }
+
+  $('cur').addEventListener('change', function(){
+    var newKey = $('cur').value, oldC = RATES[lastCur], newC = RATES[newKey];
+    var oldAmt = parseFloat($('amt').value) || 0;
+    if(oldAmt > 0){
+      var converted = oldAmt * oldC.rate / newC.rate;
+      var snapped = Math.max(newC.snap, Math.round(converted / newC.snap) * newC.snap);
+      $('amt').value = snapped;
+    }
+    lastCur = newKey;
+    renderQuick();
+    updateFx();
+  });
+  $('amt').addEventListener('input', updateFx);
+  $('fxfee').addEventListener('input', updateFx);
+  $('dcc').addEventListener('input', updateFx);
+  $('atm').addEventListener('change', updateFx);
+
+  /* ---------------- 2. How Much Cash Do I Need? ---------------- */
+  function renderDaysQuick(){
+    var wrap = $('days-quick'); wrap.innerHTML = '';
+    [3, 5, 7, 10].forEach(function(v){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = v + ' days';
+      b.setAttribute('data-val', v);
+      b.setAttribute('aria-pressed', String(Number($('days').value) === v));
+      b.addEventListener('click', function(){ $('days').value = v; updateCash(); });
+      wrap.appendChild(b);
+    });
+  }
+
+  function updateCash(){
+    var days = parseInt($('days').value, 10) || 1; days = Math.min(30, Math.max(1, days));
+    var ppl = parseInt($('ppl').value, 10) || 1; ppl = Math.min(8, Math.max(1, ppl));
+    var transit = $('transit').value;
+    var market = $('market').value;
+    var late = $('late').checked;
+    var lockers = $('lockers').checked;
+    var key = $('cur').value, c = RATES[key];
+
+    function ceil10k(v){ return Math.ceil(v / 10000) * 10000; }
+
+    var tmLow = 0, tmHigh = 0;
+    if(transit === 'tmoney'){
+      tmLow = Math.min(500000, Math.max(10000, ceil10k(ppl * days * 3000 * 0.8)));
+      tmHigh = Math.min(500000, Math.max(10000, ceil10k(ppl * days * 5000)));
+    }
+
+    var meals;
+    if(market === 'rare') meals = ppl;
+    else if(market === 'some') meals = ppl * Math.max(1, Math.round(days * 0.5));
+    else meals = ppl * days;
+    var mkLow = ceil10k(meals * 8000);
+    var mkHigh = ceil10k(meals * 15000);
+
+    var lkLow = lockers ? 5000 : 0, lkHigh = lockers ? 10000 : 0;
+    var arrLow = late ? 30000 : 10000, arrHigh = late ? 50000 : 20000;
+
+    var totalLow = ceil10k(tmLow + mkLow + lkLow + arrLow);
+    var totalHigh = ceil10k(tmHigh + mkHigh + lkHigh + arrHigh);
+    if(totalHigh < totalLow) totalHigh = totalLow;
+
+    $('k-title').textContent = 'Carry about ' + krw(totalLow) + '–' + krw(totalHigh);
+    $('k-sub').textContent = '≈ ' + amtStr(Math.round(totalLow / c.rate), c) + '–' + amtStr(Math.round(totalHigh / c.rate), c) + ' at the 24 Dec 2026 reference rate (' + (key === 'JPY' ? '¥826.79/100' : c.sym + c.rate.toLocaleString('en-US')) + '). Cash is a backup: hotels, cafés, convenience stores, taxis and most restaurants take your card.';
+
+    $('k-m1').textContent = krw(Math.ceil(totalLow / ppl / 10000) * 10000) + '–' + krw(Math.ceil(totalHigh / ppl / 10000) * 10000);
+    $('k-m1s').textContent = 'for ' + ppl + ' traveler' + (ppl > 1 ? 's' : '') + ', ' + days + ' day' + (days > 1 ? 's' : '');
+    $('k-m2').textContent = amtStr(Math.round(totalLow / c.rate), c) + '–' + amtStr(Math.round(totalHigh / c.rate), c);
+    $('k-m2s').textContent = c.name + ' (' + key + ')';
+    $('k-m3').textContent = transit === 'tmoney' ? krw(tmLow) + '–' + krw(tmHigh) : '₩0';
+    $('k-m3s').textContent = transit === 'tmoney' ? 'top up in ₩10,000–20,000 chunks' : (transit === 'wowpass' ? 'WOWPASS: load foreign cash; app transfer ₩500' : (transit === 'climate' ? 'Climate Card pass bought by foreign card' : 'walking / taxi — no top-up'));
+    $('k-m4').textContent = krw(arrLow) + '–' + krw(arrHigh);
+    $('k-m4s').textContent = late ? 'late arrival / weekend: 24h counter or arrivals ATM' : 'first day, before you reach a city changer';
+
+    var notes = [];
+    notes.push({cls: transit === 'tmoney' ? 'warn' : '', h:'Transit: ' + (transit === 'tmoney' ? 'T-money top-up is cash only' : (transit === 'wowpass' ? 'WOWPASS needs no won notes' : (transit === 'climate' ? 'Climate Card short-term pass' : 'No transit card needed'))),
+      p: transit === 'tmoney' ? 'A physical T-money card takes Korean won cash only — ₩1,000 units, ₩1,000–₩90,000 per load, ₩500,000 max balance; card ₩3,000. Budget about ₩3,000–5,000 per person per day of rides and top up in ₩10,000–20,000 chunks at any convenience store.' :
+         (transit === 'wowpass' ? 'Load foreign cash at a WOWPASS kiosk (a city kiosk, not Incheon — Incheon takes KRW only) and move money to the T-money balance in the app for ₩500. No won notes needed for transit.' :
+         (transit === 'climate' ? 'The 1/2/3/5/7-day Climate Card short-term pass can be bought at 440 new machines in 273 Seoul subway stations with a foreign Visa/Mastercard (about 3.7% fee). Seoul only, not airport buses.' :
+         'Taxis take cards; walking is free. Keep a small buffer for the odd bus ride or locker.'))});
+    notes.push({cls:'', h:'Markets & street food: ' + krw(mkLow) + '–' + krw(mkHigh), p: meals + ' market meal' + (meals > 1 ? 's' : '') + ' budgeted at ₩8,000–15,000 per person. Gwangjang, Namdaemun and street stalls often expect cash or a Korean bank transfer; small notes (₩10,000, ₩1,000) are welcome.'});
+    if(lockers){
+      notes.push({cls:'', h:'Coin lockers, laundry & small shops: ' + krw(lkLow) + '–' + krw(lkHigh), p:'A locker at a big station is about ₩3,000–5,000 per use; self-service laundries, parking machines, older vending machines and small rural shops may still be cash-only.'});
+    }
+    notes.push({cls:'', h:'Arrival buffer: ' + krw(arrLow) + '–' + krw(arrHigh), p: late ?
+      'Landing after 22:00 or at a weekend means bank branches and most city counters are shut. Use a 24-hour Incheon counter (T1: KB near Arrival Hall B, Woori exits 6/11; T2: Woori exit 7) or the arrivals-hall Global ATM — the 4.2% spread matters little on ₩30,000–50,000.' :
+      'Change or withdraw only this on day one at a city bank counter or Myeongdong booth (better rate than the airport), or take ₩30,000–50,000 at Incheon only if you need the train fare straight away.'});
+    notes.push({cls:'', h:'Plan: where to get it', p:'1) Airport or city bank: only the arrival buffer. 2) The rest: a licensed Myeongdong booth (~0.5–1%) or a bank app pre-order (0.18%, Korean account needed). 3) Top up T-money at a convenience store in ₩10,000–20,000 chunks. 4) Everything else: pay by card in KRW — never accept DCC.'});
+    if(totalHigh / ppl < 50000){
+      notes.push({cls:'', h:'Below the usual range', p:'Your trip fits in less than the ₩50,000–₩100,000 per person most visitors carry — that is fine. Add ₩20,000–30,000 if you plan to buy souvenirs at a market or take a taxi paid in cash.'});
+    }
+    var nh = '';
+    notes.forEach(function(n){ nh += '<div class="notebox ' + n.cls + '"><strong>' + esc(n.h) + '</strong>' + esc(n.p) + '</div>'; });
+    $('k-notes').innerHTML = nh;
+
+    document.querySelectorAll('#days-quick button').forEach(function(b){
+      b.setAttribute('aria-pressed', String(Number(b.getAttribute('data-val')) === days));
+    });
+  }
+
+  $('days').addEventListener('input', updateCash);
+  $('ppl').addEventListener('input', updateCash);
+  $('transit').addEventListener('change', updateCash);
+  $('market').addEventListener('change', updateCash);
+  $('late').addEventListener('change', updateCash);
+  $('lockers').addEventListener('change', updateCash);
+  $('cur').addEventListener('change', updateCash);
+
+  /* init */
+  renderQuick();
+  renderDaysQuick();
+  updateFx();
+  updateCash();
+})();
+</script>
+</body>
+</html>

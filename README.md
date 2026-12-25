@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Eleven static pages, no build step, no third-party requests.
+Thirteen static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -42,6 +42,11 @@ Eleven static pages, no build step, no third-party requests.
   foreign cards for Climate Card and single tickets only), CU / GS25 / 7-Eleven / emart24
   comparison, bag charges, instant tax refunds, the 13 OTC medicines sold at 24-hour stores,
   2026 cafe americano prices and a payment checker + Korean cafe order card builder.
+- `korea-currency-exchange-atm-guide/index.html` — **Korea Currency Exchange, ATM & Foreign Card
+  Fee Guide (2026)** (page 13): Incheon Airport vs Myeongdong exchange spreads, bank app
+  pre-order discounts, Global ATM fees and limits, DCC markup, WOWPASS vs CHECK iN SEOUL,
+  the US$10,000 customs rule, an exchange & card fee calculator (9 options ranked) and a
+  how-much-cash estimator.
 
 ---
 
@@ -452,6 +457,58 @@ at a Korean cafe kiosk?** (Deployed 24 December 2026, linked from the site index
   (₩3,200, latte ₩4,500, decaf ₩3,700, iced tea ₩3,500), Starbucks (tall ₩4,700, grande ₩5,300,
   venti ₩6,100, latte ₩5,200, decaf ₩5,000, grapefruit honey black tea ₩5,900), Twosome ₩4,700,
   Coffee Bean ₩5,000; GS25 Café25 ₩1,000/₩1,800, CU get coffee ₩1,500/₩1,800.
+- Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 86208
+  (WOWPASS), 74292 (SKT eSIM + T-money), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday
+  `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL).
+
+
+---
+
+# Page 13 — Korea Currency Exchange, ATM & Foreign Card Fee Guide (2026)
+
+`korea-currency-exchange-atm-guide/index.html` — **should I change money at Incheon Airport or
+Myeongdong, what does a Global ATM cost, is DCC worth it, WOWPASS or CHECK iN SEOUL, and how much
+won cash do I actually need?** (Deployed 25 December 2026, linked from the site index, pages 11
+and 12, `sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Exchange & Card Fee Calculator): home currency (USD, JPY, EUR, GBP, SGD, TWD,
+  AUD, HKD) × amount to spend or exchange × your card's foreign-transaction fee (%) × DCC markup
+  (%) × ATM machine fee (Woori ₩2,500 / KB·Hana·Shinhan ₩3,600 / Incheon arrivals ₩4,000 /
+  convenience store ₩4,800).
+- Outputs: nine ways to get won ranked by net KRW — Myeongdong booth, bank app pre-order (90% off),
+  foreign card paid in KRW, city bank counter, Global ATM, WOWPASS, CHECK iN SEOUL, Incheon Airport
+  counter, DCC card — with best-vs-worst savings, cost vs mid-market per option, dynamic notes
+  (DCC warning, WOWPASS break-even amount, small-amount card-fee warning, yen airport warning),
+  WOWPASS / CHECK iN SEOUL affiliate box.
+- Inputs (widget 2 — How Much Cash Do I Need? estimator): trip days 1–30 × travelers 1–8 × transit
+  card (T-money cash top-up / WOWPASS / Climate Card short-term / none) × street-food and market
+  frequency (rare / few days / most days) × late-or-weekend arrival × coin lockers and small shops.
+- Outputs: won cash range (low–high), per person, foreign-currency equivalent, T-money top-up cash,
+  arrival buffer, and breakdown notes (transit rule, markets ₩8,000–15,000 per meal, lockers,
+  arrival buffer ₩30,000–50,000 when landing late/weekend, where to get it).
+- Data: Bank of Korea / Korea Eximbank reference rates 24 Dec 2026 — USD 1,338.20, JPY 100 826.79,
+  EUR 1,428.39, GBP 1,706.54, AUD 870.03, SGD 1,028.40, HKD 170.79, TWD 40.46 (Shinhan quote).
+  KFB Incheon Airport commission disclosure (Woori 2 Dec, Hana 1 Dec, KB 7 Dec 2026): USD 4.20%,
+  JPY 7.00% sell / 4.50% buy, EUR 4.20–4.50%, GBP 4.50%, AUD 4.50–5.50%, SGD 4.50–5.00%, HKD
+  5.00%, TWD 12.50–15.00%. City bank counter (Shinhan, no discount, 24 Dec): USD/JPY 1.75%, EUR
+  1.99%, SGD 2.00%, TWD 9.00%. KFB internet exchange up to 90% off the spread (Dec 2026; Shinhan
+  SOL, Hana OneQ, Woori WON, KB, NH). Myeongdong licensed booths ~0.5–1% (measured 0.3% at Money
+  Box 16 Dec 2026; 4 booths + hours listed). Incheon 24h counters from airport.kr (T1: KB Arrival
+  Hall B, Woori exits 6 & 11, 3F KB check-in F / Woori entrance 4 / Woori Gate 11; T2: Woori exit
+  7, 3F KB entrances 4–5 / Woori Gate 249); Hana has no 24h counter. Global ATM: bank branch
+  ₩3,000–4,000 (Woori ₩2,000–3,000), limit ₩1,000,000; corner-store kiosks ₩3,500–6,000, cap
+  ~₩300,000; issuer 1–3%; DCC 3–8% (Visa 3–5%, FSS 3–8%, kiosks 5.5–8.2%). WOWPASS: card ₩6,000
+  (₩5,500 pre-book, 33% reservation promo Dec 2026), 16-currency cash top-up at ~450–490 kiosks,
+  margin 1.6% major / 1.7% TWD, withdrawal ₩1,000/₩100,000, T-money transfer ₩500 one-way, limits
+  ₩1,000,000 balance / ₩2M day / ₩10M week kiosk / ₩200k tx / ₩1M month app, Incheon machines KRW
+  only. CHECK iN SEOUL: card ₩5,000, credit top-up 4% since 25 Jul 2026 (app VISA/MC/JCB billed in
+  USD; kiosk MC/JCB only), kiosk cash 16 currencies “up to 90% exchange rate benefit”, withdrawal
+  ₩1,000 (5×/day), balance ₩500,000 (VISA ₩2,000,000), eZL transit, ~170–200 kiosks, Incheon kiosk
+  cannot withdraw. Customs: over US$10,000 equivalent per person declared on arrival (form item 3 /
+  app) and departure (desk before security); penalty 5% up to US$30,000, above up to 1 year or ₩100M
+  (Foreign Exchange Transactions Regulations 5-11(1), 6-2(2), 6-3(1); KCS Notice 2026-16 Art. 64).
+  Cash in 2026: T-money top-up cash only; markets/street stalls; coin lockers/laundries; small rural
+  shops; 183 Seoul cashless bus routes (Jan 2026 of ~396) and 80 Gyeonggi routes (1 Apr 2026).
 - Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 86208
   (WOWPASS), 74292 (SKT eSIM + T-money), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday
   `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL).
