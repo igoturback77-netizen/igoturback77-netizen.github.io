@@ -920,17 +920,21 @@
      Spreads in %: md = Myeongdong benchmark, bank = city bank counter no discount, pre = bank app 90% discount tier,
      air = Incheon Airport counter (customer sells foreign cash), wow = WOWPASS margin, chk = CHECK iN SEOUL benchmark. */
   var RATES = {
-    USD: {name:'US dollar', sym:'$', rate:1338.20, md:0.6, bank:1.75, pre:0.175, air:4.20, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
-    JPY: {name:'Japanese yen', sym:'¥', rate:8.2679, md:0.6, bank:1.75, pre:0.175, air:7.00, wow:1.6, chk:2.0, quick:[10000,30000,50000,100000], snap:1000},
-    EUR: {name:'Euro', sym:'€', rate:1428.39, md:0.7, bank:1.99, pre:0.199, air:4.20, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
-    GBP: {name:'British pound', sym:'£', rate:1706.54, md:1.0, bank:1.99, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[50,100,300,500], snap:10},
-    SGD: {name:'Singapore dollar', sym:'S$', rate:1028.40, md:1.0, bank:2.00, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
-    TWD: {name:'Taiwan dollar', sym:'NT$', rate:40.46, md:1.5, bank:9.00, pre:6.30, air:12.50, wow:1.7, chk:2.2, quick:[1000,3000,5000,10000], snap:500},
-    AUD: {name:'Australian dollar', sym:'A$', rate:870.03, md:1.0, bank:1.99, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
-    HKD: {name:'Hong Kong dollar', sym:'HK$', rate:170.79, md:1.0, bank:1.99, pre:1.00, air:5.00, wow:1.6, chk:2.0, quick:[500,1000,3000,5000], snap:100}
+    USD: {name:'US dollar', plural:'US dollars', sym:'$', rate:1338.20, md:0.6, bank:1.75, pre:0.175, air:4.20, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    JPY: {name:'Japanese yen', plural:'Japanese yen', sym:'¥', rate:8.2679, md:0.6, bank:1.75, pre:0.175, air:7.00, wow:1.6, chk:2.0, quick:[10000,30000,50000,100000], snap:5000},
+    EUR: {name:'Euro', plural:'euros', sym:'€', rate:1428.39, md:0.7, bank:1.99, pre:0.199, air:4.20, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    GBP: {name:'British pound', plural:'British pounds', sym:'£', rate:1706.54, md:1.0, bank:1.99, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[50,100,300,500], snap:10},
+    SGD: {name:'Singapore dollar', plural:'Singapore dollars', sym:'S$', rate:1028.40, md:1.0, bank:2.00, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    TWD: {name:'Taiwan dollar', plural:'Taiwan dollars', sym:'NT$', rate:40.46, md:1.5, bank:9.00, pre:6.30, air:12.50, wow:1.7, chk:2.2, quick:[1000,3000,5000,10000], snap:500},
+    AUD: {name:'Australian dollar', plural:'Australian dollars', sym:'A$', rate:870.03, md:1.0, bank:1.99, pre:1.00, air:4.50, wow:1.6, chk:2.0, quick:[100,300,500,1000], snap:10},
+    HKD: {name:'Hong Kong dollar', plural:'Hong Kong dollars', sym:'HK$', rate:170.79, md:1.0, bank:1.99, pre:1.00, air:5.00, wow:1.6, chk:2.0, quick:[500,1000,3000,5000], snap:100}
   };
 
   function krw(n){ return '₩' + Math.round(n).toLocaleString('en-US'); }
+  function rateLabel(key, c){
+    if(key === 'JPY') return '₩' + c.rate.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' per ¥100';
+    return '₩' + c.rate.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' per ' + c.sym + '1';
+  }
   function amtStr(n, c){
     var dec = (n < 100 && n % 1 !== 0) ? 2 : 0;
     return c.sym + Number(n).toLocaleString('en-US', {minimumFractionDigits:0, maximumFractionDigits:dec});
@@ -952,7 +956,7 @@
       b.addEventListener('click', function(){ $('amt').value = v; updateFx(); });
       wrap.appendChild(b);
     });
-    $('amt-hint').textContent = 'in ' + c.name + 's (' + key + ')';
+    $('amt-hint').textContent = 'in ' + c.plural + ' (' + key + ')';
   }
 
   function updateFx(){
@@ -984,7 +988,7 @@
     $('fx-sub').textContent = 'Keeps ' + krw(gap) + ' (' + (mid > 0 ? (gap / mid * 100).toFixed(1) : '0.0') + '% of the mid-market value) more than the worst option — ' + worst.name + ' (' + krw(worst.net) + ').';
 
     $('fx-m1').textContent = krw(mid);
-    $('fx-m1s').textContent = amtStr(amt, c) + ' at ' + (key === 'JPY' ? '¥826.79/100' : c.sym + c.rate.toLocaleString('en-US')) + ' (24 Dec 2026)';
+    $('fx-m1s').textContent = amtStr(amt, c) + ' at ' + rateLabel(key, c) + ' (24 Dec 2026)';
     $('fx-m2').textContent = krw(best.net);
     $('fx-m2s').textContent = best.name;
     $('fx-m3').textContent = krw(worst.net);
@@ -1012,14 +1016,21 @@
     notes.push({cls:'', h:'How to read this', p:'Net KRW is what you can actually spend after every fee. Reference rates are Bank of Korea rates of 24 December 2026; spreads are the published December 2026 benchmarks (KFB bank disclosures, WOWPASS rate table, measured booth spreads). Rates move daily — the counter screen is the final word.'});
     if(worst.id === 'dcc'){
       notes.push({cls:'danger', h:'DCC is the most expensive option here', p:'Billing your card in ' + c.name + ' instead of won loses ' + krw(mid - worst.net) + ' (' + (mid > 0 ? ((mid - worst.net) / mid * 100).toFixed(1) : '0') + '%). Choose KRW on the terminal and check that the receipt shows KRW.'});
-    } else if(worst.id === 'air'){
+    } else {
+      var dccRow = null;
+      rows.forEach(function(r){ if(r.id === 'dcc') dccRow = r; });
+      if(mid > 0 && dccRow){
+        notes.push({cls:'warn', h:'DCC would cost ' + krw(mid - dccRow.net) + ' extra', p:'Billed in ' + c.name + ' at a ' + d + '% DCC markup, ' + amtStr(amt, c) + ' buys ' + krw(dccRow.net) + ' instead of ' + krw(mid) + ' at the mid-market rate. Always choose KRW — decline conversion.'});
+      }
+    }
+    if(worst.id === 'air'){
       notes.push({cls:'warn', h:c.name + ' loses the most at Incheon Airport', p:'The airport spread on this currency is ' + c.air.toFixed(2) + '% — ' + krw(mid - worst.net) + ' on ' + amtStr(amt, c) + '. Change only ₩30,000–₩50,000 there and the rest in town.'});
     }
     if(best.id === 'pre'){
       notes.push({cls:'', h:'The 90% bank-app rate needs a Korean bank app', p:'The up-to-90% spread discount is tied to a bank app login (in practice, an account with that bank). Without one, the Myeongdong booth is the best walk-in option.'});
     }
     if(best.id === 'card' && f === 0){
-      notes.push({cls:'', h:'0% FX fee card: paying in KRW is the cheapest', p:'With no foreign-transaction fee, your own card at the network rate beats every cash channel except the bank pre-order.'});
+      notes.push({cls:'', h:'0% FX fee card: paying in KRW is the cheapest', p:'With no foreign-transaction fee, your own card at the network rate is the cheapest option on this list — including the bank pre-order. Keep only a small cash stash for T-money, markets and stalls.'});
     }
     if(mid > 0 && mid < 400000 && (best.id === 'md' || best.id === 'card' || best.id === 'pre')){
       notes.push({cls:'warn', h:'Small amount — the prepaid cards’ fixed fees bite', p:'At about ₩400,000 or less, the ₩6,000 WOWPASS and ₩5,000 CHECK iN SEOUL card fees outweigh their 1.6–2% margin. Change cash at a booth or pay by card.'});
@@ -1110,7 +1121,7 @@
     if(totalHigh < totalLow) totalHigh = totalLow;
 
     $('k-title').textContent = 'Carry about ' + krw(totalLow) + '–' + krw(totalHigh);
-    $('k-sub').textContent = '≈ ' + amtStr(Math.round(totalLow / c.rate), c) + '–' + amtStr(Math.round(totalHigh / c.rate), c) + ' at the 24 Dec 2026 reference rate (' + (key === 'JPY' ? '¥826.79/100' : c.sym + c.rate.toLocaleString('en-US')) + '). Cash is a backup: hotels, cafés, convenience stores, taxis and most restaurants take your card.';
+    $('k-sub').textContent = '≈ ' + amtStr(Math.round(totalLow / c.rate), c) + '–' + amtStr(Math.round(totalHigh / c.rate), c) + ' at the 24 Dec 2026 reference rate (' + rateLabel(key, c) + '). Cash is a backup: hotels, cafés, convenience stores, taxis and most restaurants take your card.';
 
     $('k-m1').textContent = krw(Math.ceil(totalLow / ppl / 10000) * 10000) + '–' + krw(Math.ceil(totalHigh / ppl / 10000) * 10000);
     $('k-m1s').textContent = 'for ' + ppl + ' traveler' + (ppl > 1 ? 's' : '') + ', ' + days + ' day' + (days > 1 ? 's' : '');
