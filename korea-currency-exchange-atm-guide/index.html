@@ -1045,7 +1045,7 @@
         notes.push({cls:'', h:'Your ' + f + '% FX card beats WOWPASS for spending', p:'WOWPASS’s ' + c.wow + '% hidden margin is higher than your card’s ' + f + '% fee, and the ₩6,000 card is extra — skip the prepaid card unless you need it for transit or your card gets declined.'});
       }
     }
-    if(c.air >= 7){
+    if(key === 'JPY'){
       notes.push({cls:'warn', h:'Yen at the airport: ' + c.air.toFixed(2) + '% spread', p:'Japanese yen is the worst major currency to change at Incheon Airport. Change yen in Myeongdong or at a city bank counter.'});
     }
     var nh = '';
