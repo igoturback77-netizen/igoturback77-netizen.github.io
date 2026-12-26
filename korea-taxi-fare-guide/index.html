@@ -849,7 +849,7 @@
     </div>
     <ul>
       <li><strong>Receipts in English:</strong> since December 2025, Seoul taxi receipts print the final fare, pickup and drop-off times, any late-night or out-of-city surcharge, and the 120 reporting line in English alongside Korean.</li>
-      <li><strong>Apps show the toll separately:</strong> from January 2026 foreigner-facing apps (k.ride, TABA, Tada, Onda) show the metered fare (Meter Fare) and toll (Toll fee) as separate items, so you can check the toll against the receipt.</li>
+      <li><strong>Apps show the toll separately:</strong> in January 2026 Seoul announced that foreigner-facing apps (k.ride, TABA, Tada, Onda) would show the metered fare (Meter Fare) and toll (Toll fee) as separate items, so you can check the toll against the receipt.</li>
       <li><strong>Card refusal is an offence:</strong> a driver with a working card terminal and receipt printer who refuses a card request or a receipt faces a ₩200,000 fine and a warning (then ₩400,000 and a 10-day licence suspension). If the terminal is broken, the driver should call the card-taxi fault line (080-214-2992); the fare is settled with the operator's staff.</li>
       <li><strong>Evidence:</strong> keep the receipt, the card payment record, the app booking screen and the plate number (for example 서울32자1234). A complaint is far easier to prove with them.</li>
     </ul>
@@ -912,7 +912,7 @@
     <ul>
       <li><strong>Seoul fares:</strong> unchanged since 1 February 2023 (page updated 14 October 2026). The taxi industry has asked for a 10–15% rise — a base fare around ₩5,500 — but Seoul has not confirmed a change.</li>
       <li><strong>Weekday surcharge (not in force):</strong> on 6 November 2026 the Ministry of Land, Infrastructure and Transport gave administrative notice of an amendment to the taxi fare adjustment rules (notice 2026-1401, comments to 30 November 2026) that would let municipalities add weekday discounts or surcharges. No city had set a weekday rate in December 2026.</li>
-      <li><strong>Receipts and apps:</strong> English and surcharge labels on Seoul receipts since December 2025; from January 2026 foreigner-facing apps show the metered fare and toll as separate lines.</li>
+      <li><strong>Receipts and apps:</strong> English and surcharge labels on Seoul receipts since December 2025; in January 2026 Seoul announced foreigner-facing apps would show the metered fare and toll as separate lines.</li>
       <li><strong>Tolls:</strong> Yeongjong Bridge (Airport Expressway, Incheon Airport tollgate) small car ₩3,200 since October 2023; Incheon Bridge ₩2,000 since 18 December 2025.</li>
       <li><strong>New bridge:</strong> Cheongna Sky Bridge (Cheongna–Yeongjong, opened 5 January 2026) charges ₩2,000 for a small car; Seoul airport taxis normally use the Airport Expressway.</li>
     </ul>
@@ -1342,6 +1342,16 @@
       : city === "busan"
         ? "Busan: deluxe and large share one meter (₩7,500 for 3 km) with no surcharge."
         : "Jeju: deluxe and large both use the large-taxi meter (₩6,000 for 2 km).";
+
+    $("f-band-hint").textContent = city === "seoul"
+      ? (type === "standard"
+        ? "Seoul: 22:00–23:00 and 02:00–04:00 are the +20% band; 23:00–02:00 is the +40% peak band."
+        : "Seoul deluxe & large: one flat +20% night rate from 22:00 to 04:00 — no +40% peak band.")
+      : city === "busan"
+        ? (type === "standard"
+          ? "Busan: 23:00–24:00 and 02:00–04:00 are +20%; 00:00–02:00 is the +30% peak band."
+          : "Busan deluxe & large taxis: no night surcharge — the meter is the same at any hour.")
+        : "Jeju: 23:00–04:00 is a single +20% night band — there is no higher peak band.";
   }
 
   function renderFare(){
