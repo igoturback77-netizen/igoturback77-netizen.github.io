@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Taxi Fare Calculator &amp; App Guide (2026): Seoul, Busan &amp; Jeju Meters, Night Surcharge, k.ride, Kakao T, Uber, TABA</title>
+<meta name="description" content="Free 2026 Korea taxi guide: Seoul meters (₩4,800 for 1.6 km, 20%/40% night rates), Busan and Jeju fares, Incheon Airport tolls, a fare calculator, an app chooser (k.ride, Kakao T, Uber, TABA), payment rules, taxi-stand map numbers and Korean phrase cards.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-taxi-fare-guide/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Travel Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Taxi Fare Calculator &amp; App Guide (2026)">
+<meta property="og:description" content="What the meter should say in Seoul, Busan and Jeju — day, night peak, out-of-city and airport tolls — plus which taxi app to use with a foreign phone and card, and what to show the driver in Korean.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-taxi-fare-guide/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --danger:#9b1c1c; --danger-soft:#fdecec;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --danger:#f29b9b; --danger-soft:#2c1717;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1.1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:15px}
+  .field > label, .flabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  select:disabled{opacity:.55}
+  .quick{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .quick button{
+    font:inherit; font-size:.8rem; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .quick button[aria-pressed="true"]{background:var(--brand-soft); border-color:var(--brand)}
+  .seg{display:inline-flex; border:1px solid var(--line); border-radius:10px; overflow:hidden; flex-wrap:wrap}
+  .seg button{
+    font:inherit; font-size:.9rem; font-weight:650; padding:7px 16px; border:0; background:transparent; color:var(--brand); cursor:pointer
+  }
+  .seg button + button{border-left:1px solid var(--line)}
+  .seg button[aria-pressed="true"]{background:var(--brand); color:#fff}
+  .seg button:disabled{opacity:.4; cursor:not-allowed}
+  .check{display:flex; gap:10px; align-items:flex-start; cursor:pointer; font-size:.9rem; line-height:1.45; margin-top:6px}
+  .check input{margin-top:3px; width:17px; height:17px; accent-color:var(--brand); flex:0 0 auto}
+  .result{
+    padding:18px 20px 20px; border-left:1px solid var(--line);
+    background:linear-gradient(180deg,var(--brand-soft),transparent 210px);
+    display:flex; flex-direction:column; gap:13px
+  }
+  @media (max-width:700px){ .result{border-left:0; border-top:1px solid var(--line)} }
+  .verdict{border-radius:12px; padding:14px 16px; border:1px solid var(--line); background:var(--card)}
+  .vlabel{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--pass)}
+  .vtitle{font-size:1.25rem; font-weight:750; line-height:1.22; margin:4px 0 4px; font-variant-numeric:tabular-nums}
+  .vsub{font-size:.9rem; color:var(--muted); margin:0}
+  .verdict.state-info .vlabel{color:var(--brand)}
+  .verdict.state-warn .vlabel{color:var(--warn)}
+  .verdict.state-danger .vlabel{color:var(--danger)}
+  .metrics{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+  .metric .mlabel{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  .metric .mval{font-size:1.04rem; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px}
+  .metric .msub{font-size:.78rem; color:var(--muted)}
+  .notes{display:grid; gap:8px}
+  .notebox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:.86rem; line-height:1.5}
+  .notebox strong{display:block; font-size:.82rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-bottom:2px}
+  .notebox.warn{background:var(--warn-soft); border-color:var(--line)}
+  .notebox.danger{background:var(--danger-soft)}
+  .kr-phrase{display:block; font-size:1.06rem; font-weight:700; margin-top:2px}
+  .kr-card{
+    background:var(--brand-soft); border:2px dashed var(--brand); border-radius:12px;
+    padding:16px 14px; margin-top:6px; text-align:center; white-space:pre-line;
+    font-size:clamp(1.12rem,3.1vw,1.45rem); font-weight:750; line-height:1.5; word-break:keep-all; color:var(--ink)
+  }
+  .kr-rom{font-size:.86rem; color:var(--muted); text-align:center; margin:8px 0 0; line-height:1.5}
+  .copyrow{margin-top:10px; text-align:center}
+  .copybtn{
+    font:inherit; font-size:.8rem; font-weight:650; padding:6px 14px; border-radius:999px;
+    border:1px solid var(--brand); background:var(--card); color:var(--brand); cursor:pointer
+  }
+  .affbox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:.88rem}
+  .affbox strong{display:block; margin-bottom:4px; font-size:.9rem}
+  .affbox ul{margin:6px 0 0; padding-left:18px}
+  .affbox li{margin-bottom:4px}
+  .aff-note{font-size:.78rem; color:var(--muted); margin:8px 0 0}
+  .tablewrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); margin:0 0 14px}
+  table{width:100%; border-collapse:collapse; font-size:.9rem; min-width:760px}
+  th, td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  tr.bestrow td{background:var(--pass-soft)}
+  tr.worstrow td{background:var(--danger-soft)}
+  .badge{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--brand-soft); color:var(--brand); white-space:nowrap}
+  .badge.best{background:var(--pass-soft); color:var(--pass)}
+  .badge.worst{background:var(--danger-soft); color:var(--danger)}
+  .callout{border-radius:var(--radius); padding:16px 18px; border:1px solid var(--line); box-shadow:var(--shadow); margin:0 0 22px}
+  .callout h3{margin:0 0 6px; font-size:1.02rem}
+  .callout p:last-child{margin-bottom:0}
+  .callout.danger{background:var(--danger-soft); border-left:4px solid var(--danger)}
+  .callout.warn{background:var(--warn-soft); border-left:4px solid var(--warn)}
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr} }
+  .fcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px; box-shadow:var(--shadow)}
+  .fcard h3{margin:0 0 8px; font-size:1rem}
+  .fcard ul{margin:0; padding-left:18px; font-size:.9rem}
+  .fcard li{margin-bottom:6px}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow); display:flex; flex-direction:column}
+  .card h3{margin:0 0 6px; font-size:.98rem}
+  .card p{font-size:.85rem; color:var(--muted); margin:0 0 12px}
+  .card .btn{margin-top:auto; text-align:center}
+  .btn{display:inline-block; text-decoration:none; font-size:.84rem; font-weight:650; padding:8px 12px; border-radius:9px; background:var(--brand); color:#fff}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:10px}
+  summary{cursor:pointer; font-weight:650; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  details p{margin:8px 0 0; font-size:.92rem; color:var(--muted)}
+  ul.src{font-size:.86rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:6px; word-break:break-word}
+  footer{border-top:1px solid var(--line); padding:20px 0 36px; font-size:.84rem; color:var(--muted)}
+  footer p{margin:0 0 6px}
+  .pill{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--brand-soft); color:var(--brand); margin-left:6px; vertical-align:middle}
+  code{font-size:.86em}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Taxi Fare Calculator & App Guide (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-taxi-fare-guide/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "description": "2026 guide to Korean taxis: Seoul, Busan and Jeju meters (base fare, distance and time units, night bands, out-of-city surcharge, Jeju 20 km+ rate), Incheon Airport tolls and taxi ranks, International Taxi zone fares, a fare calculator, an app chooser for k.ride, Kakao T, Uber and TABA, payment rules, overcharge reporting, lost-property steps and Korean phrase cards."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much is a taxi in Seoul in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "A standard Seoul taxi starts at 4,800 won for the first 1.6 km from 04:00 to 22:00, then 100 won every 131 m and 100 won every 30 seconds when traffic is slower than 15.72 km/h. From 22:00 to 23:00 and 02:00 to 04:00 the meter uses the 20% night rates (5,800 won first 1.6 km; 120 won per 131 m or 30 s), and from 23:00 to 02:00 the 40% rates (6,700 won; 140 won). A deluxe (mobeom) or large 9-seater starts at 7,000 won for the first 3 km, 200 won per 151 m or 36 s, with a flat 20% night rate (8,400 won; 240 won) from 22:00 to 04:00. These fares have been unchanged since 1 February 2023 (Seoul Metropolitan Government, page updated 14 October 2026)."}
+        },
+        {
+          "@type": "Question",
+          "name": "When is the late-night surcharge applied in Seoul, Busan and Jeju?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Seoul: from 22:00 to 04:00, at 20% from 22:00 to 23:00 and 02:00 to 04:00 and 40% from 23:00 to 02:00. The night amounts are built into the meter rates, not added at the end. Seoul deluxe and large taxis charge a flat 20% from 22:00 to 04:00. Busan: 23:00 to 04:00, 20% from 23:00 to 24:00 and 02:00 to 04:00, 30% from 00:00 to 02:00; Busan deluxe and large taxis have no night surcharge. Jeju: 23:00 to 04:00, 20% on all taxi types. The surcharge follows the time the taxi is running."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a taxi from Incheon Airport to Seoul cost?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It runs on the meter plus the one-way toll. Seoul City's own estimate for a standard taxi is 47,000 to 52,000 won to Myeongdong (80 to 90 minutes), 44,000 to 48,500 won to Insadong and 53,000 to 58,500 won to Samseong-dong (COEX); add the 3,200 won Incheon Airport Expressway toll (Yeongjong Bridge, small car, cut from 6,600 won in October 2023) or 2,000 won on Incheon Bridge. The airport and Seoul are a joint taxi zone, so the 20% out-of-city surcharge does not apply. After 22:00 add 20 to 40%. International Taxi fixed zone fares (tolls included) are 70,000 to 95,000 won for a sedan and 100,000 to 140,000 won for a deluxe or large taxi."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do Seoul taxis take foreign credit cards?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Almost every Seoul taxi has a card terminal, and the law requires the driver to accept a card and issue a receipt when the taxi is equipped (Taxi Development Act Article 16(1)(4); a first offence is a 200,000 won fine). T-money's taxi payment service lists foreign-issued Visa, Mastercard, UnionPay, JCB and American Express, plus T-money and Cashbee cards. If the terminal offers to bill you in your home currency (DCC), choose KRW. A few older terminals, some Incheon cabs and some rural taxis may not read a foreign card or prepaid transit card, so keep a second card, a T-money or WOWPASS transit balance, or some cash."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is tipping expected in Korean taxis?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The fare on the meter plus any tolls is the total. There is no tipping culture and no service charge to add, whether you pay by card, cash or app."}
+        },
+        {
+          "@type": "Question",
+          "name": "Which taxi app should a foreign visitor use in Korea in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "If you have no Korean phone number, install k.ride: Kakao Mobility's visitor app signs up with your home number plus Google, Apple or email, takes overseas cards, PayPal, Alipay+ and WeChat Pay, and translates destination search and driver chat in 133 languages. It adds a 10% service fee, and its Standard car is a Blue Partner taxi. Kakao T is the cheapest (regular call: meter fare, no call fee) if you can create a Kakao account and verify your phone. Uber Taxi works with your existing Uber account and has an in-person payment option. TABA is the Seoul-government-verified app with the widest card list (Visa to UnionPay) but is not listed in Busan."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Uber in Korea with my foreign account?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Korea Uber dispatches licensed taxis (Uber Taxi, run by UT LLC; the service was renamed from UT to Uber Taxi in 2024) in Seoul, Busan, Daegu, Daejeon, Incheon and Ulsan. Your existing account works and an upfront estimate is shown before you call. If your card is refused, choose in-person payment before requesting and pay the driver in cash or by card at the end. Speed Call adds a 3,000 won service fee and Green (electric taxi) 1,000 won; Standard shows no booking fee."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a Korean phone number for k.ride or TABA?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Both accept an overseas phone number. k.ride verifies by SMS or WhatsApp and then links Google, Apple or email; TABA says a Korean number is not mandatory. Kakao T needs a Kakao account: Kakao lets you pick a country code from about 230 countries, but SMS codes to foreign numbers sometimes never arrive, so finish sign-up at home before you travel if you want Kakao T."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the out-of-city surcharge and when does it apply?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Seoul taxis add 20% when the trip leaves Seoul (Gwangmyeong is part of the integrated zone; Wirye New Town is a joint zone). It does not apply between Seoul and Incheon Airport, because Seoul, Incheon, Gwangmyeong, Bucheon, Gimpo and Goyang form a joint business zone; it starts beyond those six cities. Night and out-of-city surcharges can stack to 60% for a standard Seoul taxi (40% for deluxe or large). Busan adds 30% outside Busan (to Gimhae Airport, Gimhae, Yangsan, Ulsan), with a combined 40 to 50% at night. Jeju has a single island-wide zone and no out-of-city surcharge; instead its distance rate rises from 100 to 120 won per 126 m after 20 km."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much are the Incheon Airport tolls in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "3,200 won for a small car on the Incheon International Airport Expressway (Yeongjong Bridge, Incheon Airport tollgate, cut from 6,600 won on 2 October 2023) and 2,000 won on Incheon Bridge (cut from 5,500 won on 18 December 2025). You pay one way only, at actual cost, on top of the meter. Most Seoul trips use the Airport Expressway; routes from Songdo or southern Incheon use Incheon Bridge."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much is a taxi in Busan and Jeju?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Busan standard taxi: 4,800 won for 2 km, then 100 won per 132 m or 33 s; night 20% (23:00 to 24:00 and 02:00 to 04:00) or 30% (00:00 to 02:00); out-of-city 30%. Busan deluxe and large: 7,500 won for 3 km, 200 won per 140 m or 33 s, no surcharges. Jeju standard: 4,300 won for 2 km, 100 won per 126 m or 31 s, 120 won per 126 m after 20 km, night 20% (23:00 to 04:00); Jeju large: 6,000 won for 2 km, 200 won per 120 m or 29 s. Examples: Busan Station to Haeundae (18 km) about 16,900 to 19,000 won by day and 21,970 to 24,700 won at the 00:00 to 02:00 peak; Jeju Airport to Jungmun (40 km) about 37,460 to 39,760 won by day and 44,950 to 47,710 won at night."}
+        },
+        {
+          "@type": "Question",
+          "name": "What if the driver refuses a card, overcharges, or I leave something behind?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Get the receipt and note the plate number. Since December 2025 Seoul receipts print the fare, pickup and drop-off times and any late-night or out-of-city surcharge in English. Report overcharging, a meter not used or card refusal with the QR code sticker in the taxi or by calling 120 (Seoul Dasan Call Center, 02-120; for English press 9 then 1, weekdays 09:00 to 18:00; the 1330 Korea Travel Helpline is 24 hours in English, Japanese and Chinese) or email taxi120@seoul.go.kr. For a lost item, check the receipt for the taxi company. A card receipt lets you call the T-money lost-property line 1644-1188 (press 2 for credit cards; press 3 to get the result by SMS) or Cashbee 1644-6001. The taxi company keeps lost items for 7 days before handing them to police, searchable on Police Minwon 24 (lost112 merged into minwon24.police.go.kr on 26 January 2026)."}
+        },
+        {
+          "@type": "Question",
+          "name": "Are Seoul taxi fares going up in 2026 or 2027?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Seoul's 1 February 2023 rates are still in force (city page updated 14 October 2026). The taxi industry has asked for a 10 to 15% rise (a base fare around 5,500 won) but Seoul has not confirmed one. In November 2026 the Ministry of Land, Infrastructure and Transport proposed, in an administrative notice open 6 to 30 November 2026, letting municipalities add weekday discount or surcharge rules; it was not in force in December 2026 and no Seoul rate had been announced. Check the meter or the app quote."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can 4 or more people with luggage fit in a Korean taxi?",
+          "acceptedAnswer": {"@type": "Answer", "text": "A standard sedan takes 3 to 4 passengers with 2 suitcases; a deluxe sedan is the same size. A large (jumbo) taxi seats up to 8 or 9 and waits at Incheon Airport T1 stand 8C and T2 stand 7D. In apps, k.ride Comfort is a Venti van (up to 5), TABA has a Spacious 5-seater, and Uber Taxi seats 4. For 4 people with big bags, order a van or jumbo, or split into two taxis."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Seoul Travel Tools · 2026</span>
+      <nav class="topnav" aria-label="Related calculators">
+        <a class="toplink" href="/">Transit cards</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">ICN late night</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus</a>
+        <a class="toplink" href="/korea-esim-comparison/">Korea eSIM</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Seoul Pass</a>
+        <a class="toplink" href="/korea-travel-budget-calculator/">Trip budget</a>
+        <a class="toplink" href="/seoul-luggage-storage-delivery/">Luggage</a>
+        <a class="toplink" href="/korea-dining-tipping-guide/">Dining &amp; tips</a>
+        <a class="toplink" href="/seoul-day-trips-comparison/">Day trips</a>
+        <a class="toplink" href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a>
+        <a class="toplink" href="/korea-cafe-convenience-store-guide/">Cafe &amp; CVS</a>
+        <a class="toplink" href="/korea-currency-exchange-atm-guide/">Currency &amp; ATM</a>
+      </nav>
+    </div>
+    <h1>Korea Taxi Fare Calculator &amp; App Guide (2026)</h1>
+    <p class="sub">What the meter should say in Seoul, Busan and Jeju — day, night peak, out-of-city and Incheon Airport tolls — plus which app fits a foreign phone and card (k.ride, Kakao T, Uber, TABA), how to pay, and what to show the driver in Korean.</p>
+    <p class="stamp">Fares: <strong>Seoul Metropolitan Government (updated 14 Oct 2026) · Busan (1 Jun 2023) · Jeju (1 Jul 2024)</strong> · Tolls: <strong>Incheon Airport Expressway ₩3,200 · Incheon Bridge ₩2,000</strong> · USD at <strong>₩1,338.20 (Bank of Korea, 24 Dec 2026)</strong> · Last verified: <strong>26 December 2026</strong></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="answer" aria-labelledby="ans-h">
+    <h2 id="ans-h">Quick Answer</h2>
+    <p><b>Seoul meter (unchanged since 1 February 2023).</b> A standard taxi (중형) is <b>₩4,800 for the first 1.6 km</b> from 04:00 to 22:00, then <b>₩100 per 131 m</b> and <b>₩100 per 30 s</b> below 15.72 km/h. From <b>22:00–23:00 and 02:00–04:00</b> the meter runs at the <b>20% night rate</b> (₩5,800 for 1.6 km; ₩120 per 131 m / 30 s); from <b>23:00–02:00</b> at the <b>40% rate</b> (₩6,700; ₩140). Deluxe (모범) and large 9-seat taxis are <b>₩7,000 for 3 km</b>, ₩200 per 151 m or 36 s, with a flat <b>20% from 22:00–04:00</b> (₩8,400; ₩240).</p>
+    <p><b>Incheon Airport ↔ Seoul is a joint taxi zone</b> — there is <b>no 20% out-of-city surcharge</b> on that trip. The meter is the fare plus the one-way toll: <b>Airport Expressway (Yeongjong Bridge) ₩3,200</b> or <b>Incheon Bridge ₩2,000</b>. Seoul City's own estimate to Myeongdong is <b>₩47,000–52,000 plus toll</b>; the International Taxi fixed zone fare (tolls included) is ₩85,000 to Jung-gu, or ₩70,000–95,000 for a sedan by district.</p>
+    <p><b>Busan &amp; Jeju.</b> Busan: ₩4,800 for 2 km, then ₩100 per 132 m / 33 s; night 23:00–04:00 at 20% (30% from 00:00–02:00); out-of-city +30%; deluxe/large ₩7,500 for 3 km with <b>no</b> surcharge. Jeju: ₩4,300 for 2 km, ₩100 per 126 m / 31 s (₩120 per 126 m after 20 km), night 23:00–04:00 +20%; large ₩6,000 for 2 km.</p>
+    <p><b>Apps.</b> No Korean number? Use <b>k.ride</b> (overseas card, PayPal/Alipay+/WeChat Pay, 133-language chat, +10% service fee). <b>Kakao T</b> is the cheapest (regular call: no call fee) if you can verify a Kakao account. <b>Uber Taxi</b> works with your existing Uber account and has in-person payment. <b>TABA</b> takes the widest card list (Visa to UnionPay) and is Seoul-government-verified, but is not listed in Busan. No card at all? Hail a taxi or use a stand: the in-car terminal takes foreign Visa/Mastercard/UnionPay/JCB/Amex where fitted, plus T-money/WOWPASS transit balance and cash. <b>No tipping.</b></p>
+    <p><b>Watch the surcharges.</b> An out-of-city surcharge on an Incheon Airport trip is the most common overcharge Seoul finds. Since December 2025 Seoul receipts print the fare, times and any surcharge in English. Report a problem with the QR sticker in the car or <b>120</b> (02-120); lost property via the receipt → T-money <b>1644-1188</b> or 120.</p>
+  </section>
+
+  <section class="calc" aria-labelledby="fare-h">
+    <div class="calc-head">
+      <h2 id="fare-h">1. Korea Taxi Fare Calculator — Seoul, Busan &amp; Jeju</h2>
+      <p>Pick a city and taxi type, then enter the road distance, the minutes the car is likely to crawl or wait, and the time band. The result is a range: the low end is free-flowing traffic, the high end adds your slow-traffic minutes. All figures come from the published meter tables — the in-car meter is the only binding fare.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="f-city">City</label>
+          <select id="f-city">
+            <option value="seoul" selected>Seoul</option>
+            <option value="busan">Busan</option>
+            <option value="jeju">Jeju</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-type">Taxi type</label>
+          <select id="f-type">
+            <option value="standard" selected>Standard (중형 sedan)</option>
+            <option value="deluxe">Deluxe (모범 sedan)</option>
+            <option value="jumbo">Large / Jumbo (대형, 9-seat)</option>
+          </select>
+          <span class="hint" id="f-type-hint">Seoul: deluxe and large taxis share the same meter.</span>
+        </div>
+        <div class="field">
+          <label for="f-km">Road distance (km) <span class="hint">Use a map app's route distance; a straight line is shorter.</span></label>
+          <input type="number" id="f-km" min="0.1" max="200" step="0.1" value="10" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="f-slow">Slow or stopped time (minutes) <span class="hint">Minutes below roughly 15 km/h — signals, jams, pickup queues. Set 0 for a free-flowing ride.</span></label>
+          <input type="number" id="f-slow" min="0" max="240" step="1" value="5" inputmode="numeric">
+        </div>
+        <div class="field">
+          <span class="flabel" id="f-band-label">Time band</span>
+          <div class="seg" role="group" aria-labelledby="f-band-label">
+            <button type="button" id="f-band-day" aria-pressed="true">Day</button>
+            <button type="button" id="f-band-n20" aria-pressed="false">Night +20%</button>
+            <button type="button" id="f-band-n40" aria-pressed="false">Peak +40%</button>
+          </div>
+          <span class="hint" id="f-band-hint">Seoul: 22:00–23:00 and 02:00–04:00 are the +20% band; 23:00–02:00 is the +40% peak band.</span>
+        </div>
+        <div class="field">
+          <label class="check"><input type="checkbox" id="f-out"><span>Add out-of-city surcharge (trip leaves the city limits)</span></label>
+          <span class="hint" id="f-out-hint">Seoul: +20% once the trip leaves the city limits. Do not tick for Incheon Airport trips — Seoul ↔ ICN is a joint zone with no out-of-city surcharge.</span>
+        </div>
+        <div class="field">
+          <label for="f-toll">Incheon Airport toll (Seoul only)</label>
+          <select id="f-toll">
+            <option value="0" selected>No toll — in-city trip</option>
+            <option value="3200">Airport Expressway (Yeongjong Bridge) — ₩3,200</option>
+            <option value="2000">Incheon Bridge — ₩2,000</option>
+          </select>
+          <span class="hint" id="f-toll-hint">Tolls are paid at cost on top of the meter, one way only.</span>
+        </div>
+        <div class="field">
+          <label for="f-booking">Booking / app fee</label>
+          <select id="f-booking">
+            <option value="none" selected>Street hail or app regular call — no booking fee</option>
+            <option value="phone" data-cities="seoul">Seoul phone call taxi (120) — ₩1,000 day / ₩2,000 night</option>
+            <option value="jejucall" data-cities="jeju">Jeju call taxi — ₩1,000 per call</option>
+            <option value="kride">k.ride app — +10% service fee</option>
+            <option value="uberspeed">Uber Speed Call — +₩3,000</option>
+            <option value="ubergreen">Uber Green (electric) — +₩1,000</option>
+            <option value="kakaoblue">Kakao T Blue / Deluxe call fee — ₩0–5,000 (moves with demand)</option>
+          </select>
+          <span class="hint" id="f-booking-hint">Kakao T's regular call has no call fee; Blue and Deluxe calls add ₩0–5,000. k.ride adds 10% to every tier.</span>
+        </div>
+        <div class="field">
+          <span class="flabel">Popular routes — one tap fills the form</span>
+          <div class="quick" id="f-routes" aria-label="Popular routes"></div>
+          <span class="hint">Road-distance estimates for 2026. Standard taxi, daytime, no booking fee; airport routes include the ₩3,200 Airport Expressway toll. Busan airport routes include the out-of-city surcharge.</span>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="verdict state-info">
+          <div class="vlabel">Estimated fare</div>
+          <div class="vtitle" id="f-title">—</div>
+          <p class="vsub" id="f-sub">—</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Base fare</div>
+            <div class="mval" id="f-base">—</div>
+            <div class="msub" id="f-base-sub">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Distance charge</div>
+            <div class="mval" id="f-dist">—</div>
+            <div class="msub" id="f-dist-sub">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Slow-traffic time</div>
+            <div class="mval" id="f-time">—</div>
+            <div class="msub" id="f-time-sub">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Night / peak surcharge</div>
+            <div class="mval" id="f-night">—</div>
+            <div class="msub" id="f-night-sub">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Out-of-city surcharge</div>
+            <div class="mval" id="f-outv">—</div>
+            <div class="msub" id="f-outv-sub">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Toll + booking fee</div>
+            <div class="mval" id="f-extra">—</div>
+            <div class="msub" id="f-extra-sub">—</div>
+          </div>
+        </div>
+
+        <div class="tablewrap" style="box-shadow:none">
+          <table aria-label="Same trip at each time band (meter only)">
+            <thead>
+              <tr>
+                <th>Same trip, other time bands</th>
+                <th class="num">Meter incl. surcharge</th>
+                <th class="num">vs day</th>
+              </tr>
+            </thead>
+            <tbody id="f-band-rows"></tbody>
+          </table>
+        </div>
+        <p class="aff-note" style="margin-top:0">Meter only (before toll and booking fee), with the slow-traffic minutes entered above.</p>
+
+        <div class="notes" id="f-notes"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="calc" aria-labelledby="app-h">
+    <div class="calc-head">
+      <h2 id="app-h">2. Taxi App Chooser — which app, how to pay, what to show the driver</h2>
+      <p>Tick what describes your phone, your cards and your trip. The chooser picks the app that fits (k.ride, Kakao T, Uber Taxi, TABA or a plain street taxi), tells you how to pay without a double charge, and builds a Korean phrase card you can show or say to the driver.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls">
+        <div class="field">
+          <label for="a-city">Where are you riding?</label>
+          <select id="a-city">
+            <option value="seoul" selected>Seoul</option>
+            <option value="busan">Busan</option>
+            <option value="jeju">Jeju</option>
+            <option value="other">Another city in Korea</option>
+          </select>
+        </div>
+        <div class="field">
+          <span class="flabel">What you have</span>
+          <label class="check"><input type="checkbox" id="a-krnum"><span>I have a Korean 010 phone number that can receive SMS</span></label>
+          <label class="check"><input type="checkbox" id="a-card" checked><span>I have an overseas card or wallet (Visa / Mastercard / Amex / JCB — or Alipay+ / WeChat Pay / PayPal)</span></label>
+          <label class="check"><input type="checkbox" id="a-kraddr" checked><span>My destination is saved in Korean (or I can show it on a map)</span></label>
+          <label class="check"><input type="checkbox" id="a-luggage"><span>Heavy luggage, or 4+ people travelling together</span></label>
+          <label class="check"><input type="checkbox" id="a-uber"><span>The Uber app and account are already on my phone</span></label>
+          <label class="check"><input type="checkbox" id="a-airport"><span>I am going to or from Incheon / Gimpo / Jeju Airport</span></label>
+        </div>
+        <div class="field">
+          <label for="a-paymode">How you will pay this ride</label>
+          <select id="a-paymode">
+            <option value="auto" selected>Pay in the app (card auto-charged after the ride)</option>
+            <option value="card">Card at the in-car terminal</option>
+            <option value="cash">Cash to the driver</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="verdict state-info">
+          <div class="vlabel" id="a-label">Best fit</div>
+          <div class="vtitle" id="a-title">—</div>
+          <p class="vsub" id="a-sub">—</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="mlabel">Setup</div>
+            <div class="mval" id="a-m1" style="font-size:.95rem">—</div>
+            <div class="msub" id="a-m1s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Payment</div>
+            <div class="mval" id="a-m2" style="font-size:.95rem">—</div>
+            <div class="msub" id="a-m2s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Extra cost</div>
+            <div class="mval" id="a-m3" style="font-size:.95rem">—</div>
+            <div class="msub" id="a-m3s">—</div>
+          </div>
+          <div class="metric">
+            <div class="mlabel">Language</div>
+            <div class="mval" id="a-m4" style="font-size:.95rem">—</div>
+            <div class="msub" id="a-m4s">—</div>
+          </div>
+        </div>
+
+        <div class="affbox" id="a-backup">—</div>
+
+        <div class="verdict state-info">
+          <div class="vlabel">Show or say to the driver</div>
+          <div class="kr-card" id="a-kr">—</div>
+          <p class="kr-rom" id="a-rom">—</p>
+          <p class="vsub" id="a-en" style="margin-top:6px">—</p>
+          <div class="copyrow"><button type="button" class="copybtn" id="a-copy">Copy Korean text</button></div>
+        </div>
+
+        <div class="notes" id="a-tips"></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="seoul-h">
+    <h2 id="seoul-h">3. Seoul taxi fares in 2026 — the official meter</h2>
+    <p>Seoul's taxi fares have not changed since <strong>1 February 2023</strong> (Seoul Metropolitan Government taxi fare page, last updated 14 October 2026). The night surcharge is not added on top of a day fare: the meter runs at its own night rates, listed below. Seoul rounds the final fare to the nearest <strong>₩10</strong>.</p>
+    <div class="tablewrap">
+      <table aria-label="Seoul taxi fare table by time band">
+        <thead>
+          <tr>
+            <th>Period</th>
+            <th>Surcharge</th>
+            <th class="num">Standard base (1.6 km)</th>
+            <th class="num">Standard per 131 m / 30 s</th>
+            <th class="num">Deluxe &amp; large base (3 km)</th>
+            <th class="num">Deluxe &amp; large per 151 m / 36 s</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>04:00–22:00</td><td>—</td>
+            <td class="num">₩4,800</td><td class="num">₩100</td>
+            <td class="num">₩7,000</td><td class="num">₩200</td>
+          </tr>
+          <tr>
+            <td>22:00–23:00</td><td>+20%</td>
+            <td class="num">₩5,800</td><td class="num">₩120</td>
+            <td class="num">₩8,400</td><td class="num">₩240</td>
+          </tr>
+          <tr>
+            <td>23:00–02:00</td><td>+40%</td>
+            <td class="num">₩6,700</td><td class="num">₩140</td>
+            <td class="num">₩8,400</td><td class="num">₩240</td>
+          </tr>
+          <tr>
+            <td>02:00–04:00</td><td>+20%</td>
+            <td class="num">₩5,800</td><td class="num">₩120</td>
+            <td class="num">₩8,400</td><td class="num">₩240</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Standard (중형) meter:</strong> the distance charge (₩100 per 131 m) and the time charge (₩100 per 30 s) run together whenever the car is slower than <strong>15.72 km/h</strong>.</li>
+      <li><strong>Deluxe (모범) and large sedan (대형):</strong> the same ₩7,000 / 3 km meter; time is charged only below 15.10 km/h (above that, distance only). A large 9-seater is the best choice for 5–8 people or heavy luggage.</li>
+      <li><strong>Out-of-city +20%:</strong> applied when a trip starting in Seoul leaves the city limits (Gwangmyeong is in the integrated zone; Wirye New Town is joint). It is <strong>not applied between Seoul and Incheon Airport</strong> — Seoul, Incheon, Gwangmyeong, Bucheon, Gimpo and Goyang are one joint business zone. Night + out-of-city stack up to <strong>60%</strong> for a standard taxi and <strong>40%</strong> for deluxe/large.</li>
+      <li><strong>Phone booking fee:</strong> Seoul's standard call fee is <strong>₩1,000 by day and ₩2,000 at night</strong>, for phone bookings only. App calls follow each platform's registered fee (Kakao T regular call: none; Blue/Deluxe: ₩0–5,000; k.ride: +10%).</li>
+      <li><strong>Platform taxis (self-reported fares):</strong> Kakao Black ₩6,000 base (no base distance), ₩100 per 71.4 m / 15 s, ×0.7–4.0; Uber Black ₩8,000 base, ₩100 per 71.4 m / 12 s, ×0.8–4.0; Tada Plus ₩5,000 for 0.75 km, ₩100 per 123 m / 35 s, ×0.8–4.0; Kakao Venti ₩4,000 for 0.8 km, ₩100 per 123 m / 40 s, ×0.8–4.0. Their app quote is the price to check.</li>
+      <li><strong>Tipping:</strong> none. The meter (plus tolls) is the total.</li>
+    </ul>
+
+    <h3>Seoul's International Taxi — fixed Incheon Airport ↔ Seoul zone fares</h3>
+    <p>The International Taxi is Seoul's official foreign-language taxi: drivers speak English, Japanese or Chinese. Between Incheon Airport and Seoul the fare is a fixed zone price that <strong>includes tolls</strong> (no night surcharge on the zone fare); inside Seoul it runs on the meter with a possible <strong>20% foreign-passenger surcharge</strong> (combined with night and out-of-city, capped at 60% for a standard taxi). Book online or call <strong>1644-2255</strong> — reservations are taken at least <strong>48 hours</strong> ahead. The desk is at Incheon Airport T1 stand 4C / T2 stand 3C.</p>
+    <div class="tablewrap">
+      <table aria-label="International Taxi fixed zone fares, Incheon Airport to Seoul">
+        <thead>
+          <tr><th>Zone</th><th>Seoul districts</th><th class="num">Standard (중형)</th><th class="num">Deluxe / large</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>A</td><td>Gangseo</td><td class="num">₩70,000</td><td class="num">₩100,000</td></tr>
+          <tr><td>B</td><td>Yangcheon, Guro, Yeongdeungpo, Mapo (Hongdae), Eunpyeong, Seodaemun</td><td class="num">₩75,000</td><td class="num">₩110,000</td></tr>
+          <tr><td>C</td><td>Geumcheon, Gwanak, Dongjak, Yongsan, Jung (Myeongdong), Jongno</td><td class="num">₩85,000</td><td class="num">₩120,000</td></tr>
+          <tr><td>D</td><td>Seocho, Gangnam, Seongdong, Dongdaemun, Seongbuk, Gangbuk</td><td class="num">₩90,000</td><td class="num">₩130,000</td></tr>
+          <tr><td>E</td><td>Songpa (Jamsil), Gangdong, Gwangjin, Jungnang, Nowon, Dobong</td><td class="num">₩95,000</td><td class="num">₩140,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note">Charter (tolls extra): standard taxi 3 h ₩70,000 · 5 h ₩110,000 · 8 h ₩160,000 · 10 h ₩190,000 · full day ₩240,000; deluxe/large 3 h ₩90,000 · 5 h ₩130,000 · 8 h ₩180,000 · 10 h ₩210,000 · full day ₩260,000. Payment: cash or credit card (Visa, Mastercard, Amex and others).</p>
+  </section>
+
+  <section aria-labelledby="cities-h">
+    <h2 id="cities-h">4. Busan &amp; Jeju taxi fares — and how the three cities compare</h2>
+    <div class="tablewrap">
+      <table aria-label="Seoul, Busan and Jeju taxi meter comparison 2026">
+        <thead>
+          <tr>
+            <th>City · taxi</th>
+            <th>Base fare (includes)</th>
+            <th>Distance</th>
+            <th>Time (slow)</th>
+            <th>Night surcharge</th>
+            <th>Out-of-city / long distance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Seoul</strong> · Standard (중형)</td>
+            <td>₩4,800 (1.6 km)</td>
+            <td>₩100 / 131 m</td>
+            <td>₩100 / 30 s below 15.72 km/h</td>
+            <td>22–23 &amp; 02–04 +20% (₩5,800; ₩120); 23–02 +40% (₩6,700; ₩140)</td>
+            <td>+20% (night + out max 60%)</td>
+          </tr>
+          <tr>
+            <td><strong>Seoul</strong> · Deluxe (모범) &amp; large (대형)</td>
+            <td>₩7,000 (3 km)</td>
+            <td>₩200 / 151 m</td>
+            <td>₩200 / 36 s below 15.10 km/h</td>
+            <td>22–04 +20% flat (₩8,400; ₩240)</td>
+            <td>+20% (max 40%)</td>
+          </tr>
+          <tr>
+            <td><strong>Busan</strong> · Standard (중형)</td>
+            <td>₩4,800 (2 km)</td>
+            <td>₩100 / 132 m</td>
+            <td>₩100 / 33 s below 15 km/h</td>
+            <td>23–24 &amp; 02–04 +20%; 00–02 +30%</td>
+            <td>+30% (night + out combined 40–50%)</td>
+          </tr>
+          <tr>
+            <td><strong>Busan</strong> · Deluxe (모범) &amp; large (대형)</td>
+            <td>₩7,500 (3 km)</td>
+            <td>₩200 / 140 m</td>
+            <td>₩200 / 33 s</td>
+            <td>None</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td><strong>Jeju</strong> · Standard (중형)</td>
+            <td>₩4,300 (2 km)</td>
+            <td>₩100 / 126 m; ₩120 / 126 m after 20 km</td>
+            <td>₩100 / 31 s below 15 km/h</td>
+            <td>23–04 +20%</td>
+            <td>None (island-wide; 20 km+ rate instead)</td>
+          </tr>
+          <tr>
+            <td><strong>Jeju</strong> · Large (대형)</td>
+            <td>₩6,000 (2 km)</td>
+            <td>₩200 / 120 m (no long-distance rate)</td>
+            <td>₩200 / 29 s</td>
+            <td>23–04 +20%</td>
+            <td>None (island-wide)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note" style="margin-top:-6px">Effective dates: Seoul 1 Feb 2023 · Busan 1 Jun 2023 · Jeju 1 Jul 2024. Jeju also has a small taxi (소형: ₩3,000 for 2 km, ₩100 per 167 m or 41 s) — rarely flagged down by visitors.</p>
+    <ul>
+      <li><strong>Busan nights:</strong> the surcharge follows the time the taxi runs. 23:00–24:00 and 02:00–04:00 are +20%, 00:00–02:00 is +30%. Out-of-city (+30%) covers Gimhae Airport, Gimhae, Yangsan and Ulsan. At night the two are replaced by a <strong>combined</strong> surcharge of 40% (20% band) or 50% (00:00–02:00) — not 20% + 30% stacked.</li>
+      <li><strong>Busan deluxe/large:</strong> the bus table has no surcharge at all. Even so, a standard taxi is nearly always cheaper: 18 km from Busan Station to Haeundae is about ₩19,000 standard by day, ₩24,700 at the 00:00–02:00 peak, against about ₩33,000 for deluxe.</li>
+      <li><strong>Jeju in one zone:</strong> the whole island shares one fare table, so there is no out-of-city surcharge. Instead, standard taxis switch to ₩120 per 126 m once the trip passes <strong>20 km</strong> (which is where the 20% long-distance surcharge sits). Night +20% and the long-distance rate combine to about 40% on that far part. Large taxis have no long-distance rate.</li>
+      <li><strong>Jeju call fee:</strong> a call taxi that has registered a call fee charges ₩1,000 per call. Jeju Airport's taxi stand is across the crossing from Gate 3 on the arrivals level (1F).</li>
+      <li><strong>Busan &amp; Jeju airport note:</strong> Jeju Airport's own day-fare estimates are City Hall about ₩9,000, Aewol ₩25,000, Hallasan ₩30,000, Jungmun ₩35,000 and Seongsan ₩45,000 — broad day rates; the meter with the 20 km+ unit can come out a little higher (see the route table below).</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="routes-h">
+    <h2 id="routes-h">5. Representative routes — what the meter should show</h2>
+    <p>Calculated from the published meters for a standard (중형) taxi. The range is the same model the calculator above runs: <strong>low</strong> = free-flowing traffic, <strong>high</strong> = adding the slow-traffic minutes noted for the route. Tolls are shown separately.</p>
+    <div class="callout warn">
+      <h3>Cross-check against Seoul City's own Incheon Airport estimate</h3>
+      <p>Seoul City estimates a standard taxi from Incheon Airport at <strong>₩47,000–52,000 to Myeongdong</strong> (80–90 min), ₩44,000–48,500 to Insadong and ₩53,000–58,500 to Samseong-dong (COEX) — plus the expressway toll. Our meter model gives ₩51,000–54,000 to Myeongdong for 58 km <em>including</em> the ₩3,200 toll: it lands in the same place. Treat every number here as an estimate; the in-car meter is the only binding fare.</p>
+    </div>
+    <div class="tablewrap">
+      <table aria-label="Representative Seoul, Busan and Jeju taxi routes with estimated fares">
+        <thead>
+          <tr>
+            <th>Route (standard taxi)</th>
+            <th class="num">Road km</th>
+            <th class="num">Day (04:00–22:00)</th>
+            <th class="num">Night +20%</th>
+            <th class="num">Night peak</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Seoul Station → Myeongdong</td><td class="num">2.0</td><td class="num">₩5,100–5,500</td><td class="num">₩6,160–6,640</td><td class="num">₩7,120–7,680</td></tr>
+          <tr><td>Myeongdong → Hongdae</td><td class="num">7.0</td><td class="num">₩8,900–9,900</td><td class="num">₩10,720–11,920</td><td class="num">₩12,440–13,840</td></tr>
+          <tr><td>Myeongdong → Gangnam</td><td class="num">9.5</td><td class="num">₩10,800–12,200</td><td class="num">₩13,000–14,680</td><td class="num">₩15,100–17,060</td></tr>
+          <tr><td>Seoul Station → Gangnam</td><td class="num">10.0</td><td class="num">₩11,200–12,600</td><td class="num">₩13,480–15,160</td><td class="num">₩15,660–17,620</td></tr>
+          <tr><td>Myeongdong → Jamsil (Lotte World)</td><td class="num">14.0</td><td class="num">₩14,200–16,200</td><td class="num">₩17,080–19,480</td><td class="num">₩19,860–22,660</td></tr>
+          <tr><td>Hongdae → Incheon Airport T1 <span class="badge">incl. ₩3,200 toll</span></td><td class="num">52.0</td><td class="num">₩46,400–48,800</td><td class="num">₩55,080–57,960</td><td class="num">₩63,660–67,020</td></tr>
+          <tr><td>Myeongdong → Incheon Airport T1 <span class="badge">incl. ₩3,200 toll</span></td><td class="num">58.0</td><td class="num">₩51,000–54,000</td><td class="num">₩60,600–64,200</td><td class="num">₩70,100–74,300</td></tr>
+          <tr><td>Gangnam → Incheon Airport T1 <span class="badge">incl. ₩3,200 toll</span></td><td class="num">64.0</td><td class="num">₩55,600–59,200</td><td class="num">₩66,120–70,440</td><td class="num">₩76,540–81,580</td></tr>
+          <tr><td>Busan Station → Seomyeon</td><td class="num">5.6</td><td class="num">₩7,500–8,400</td><td class="num">₩9,000–10,080</td><td class="num">₩9,750–10,920</td></tr>
+          <tr><td>Seomyeon → Gwangalli Beach</td><td class="num">8.3</td><td class="num">₩9,500–10,500</td><td class="num">₩11,400–12,600</td><td class="num">₩12,350–13,650</td></tr>
+          <tr><td>Busan Station → Haeundae</td><td class="num">18.0</td><td class="num">₩16,900–19,000</td><td class="num">₩20,280–22,800</td><td class="num">₩21,970–24,700</td></tr>
+          <tr><td>Busan Station → Gimhae Airport <span class="badge">out-of-city +30%</span></td><td class="num">16.1</td><td class="num">₩20,020–21,840</td><td class="num">₩21,560–23,520</td><td class="num">₩23,100–25,200</td></tr>
+          <tr><td>Haeundae → Gimhae Airport <span class="badge">out-of-city +30%</span></td><td class="num">≈28.0</td><td class="num">₩31,720–34,450</td><td class="num">₩34,160–37,100</td><td class="num">₩36,600–39,750</td></tr>
+          <tr><td>Jeju Airport → Jeju City Hall</td><td class="num">4.5</td><td class="num">₩6,200–6,900</td><td class="num">₩7,440–8,280</td><td class="num">—</td></tr>
+          <tr><td>Jeju Airport → Aewol</td><td class="num">18.0</td><td class="num">₩16,900–18,400</td><td class="num">₩20,280–22,080</td><td class="num">—</td></tr>
+          <tr><td>Jeju Airport → Jungmun Resort <span class="badge">20 km+ rate</span></td><td class="num">40.0</td><td class="num">₩37,460–39,760</td><td class="num">₩44,950–47,710</td><td class="num">—</td></tr>
+          <tr><td>Jeju Airport → Seogwipo <span class="badge">20 km+ rate</span></td><td class="num">42.0</td><td class="num">₩39,380–42,280</td><td class="num">₩47,260–50,740</td><td class="num">—</td></tr>
+          <tr><td>Jeju Airport → Seongsan Ilchulbong <span class="badge">20 km+ rate</span></td><td class="num">47.0</td><td class="num">₩44,180–47,080</td><td class="num">₩53,020–56,500</td><td class="num">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-note">Night +20%: Seoul 22:00–23:00 &amp; 02:00–04:00 · Busan 23:00–24:00 &amp; 02:00–04:00 · Jeju 23:00–04:00. Night peak: Seoul 23:00–02:00 (+40%) · Busan 00:00–02:00 (+30%) · Jeju has no peak band. Slow-traffic minutes used for the high end: 2–10 min in Seoul city, 12–18 min on the airport runs, 5–12 min in Busan and 4–15 min on Jeju. Road distances are estimates for 2026; actual routes differ.</p>
+  </section>
+
+  <section aria-labelledby="apps-h">
+    <h2 id="apps-h">6. Taxi apps for foreign visitors — 2026 comparison</h2>
+    <div class="tablewrap">
+      <table aria-label="Taxi app comparison for Korea 2026: k.ride, Kakao T, Uber Taxi, TABA, International Taxi, street hail">
+        <thead>
+          <tr>
+            <th>App / way to ride</th>
+            <th>Sign-up</th>
+            <th>Foreign card / payment</th>
+            <th>Language</th>
+            <th>Fees on top of the fare</th>
+            <th>Where it works</th>
+            <th>Best for</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>k.ride</strong><br>(Kakao Mobility, for visitors)</td>
+            <td>Phone number + Google, Apple or email — no Kakao account, no Korean number</td>
+            <td>Overseas Visa, Mastercard, Amex, JCB, Diners, Discover; PayPal, Alipay+, WeChat Pay; auto-charged (Korean-issued cards refused)</td>
+            <td>App in English / Japanese / Chinese; search and driver chat auto-translated in 133 languages</td>
+            <td>+10% service fee on every tier; Standard = Blue Partner taxi (its own call fee may apply); cancel ₩2,000–5,000 + 10%</td>
+            <td>Korea-wide; airport pickup at Incheon T1/T2, Gimpo and Jeju</td>
+            <td>First-time visitors without a Korean number</td>
+          </tr>
+          <tr>
+            <td><strong>Kakao T</strong></td>
+            <td>Kakao account + phone SMS verification (foreign numbers possible, but SMS can fail)</td>
+            <td>Foreign Visa, Mastercard, JCB, Amex (name must match the account); or “pay to the driver” on a regular call — card, cash or T-money at the terminal</td>
+            <td>Korean, English, Japanese UI (some place names stay Korean)</td>
+            <td>Regular call: no call fee. Blue / Deluxe call fee ₩0–5,000; Venti / Black own formula; cancel ₩2,000 (Blue/Deluxe) / ₩5,000 (Black)</td>
+            <td>Nationwide — largest fleet</td>
+            <td>You have a 010 number and want the cheapest metered ride</td>
+          </tr>
+          <tr>
+            <td><strong>Uber Taxi</strong><br>(operator UT LLC)</td>
+            <td>Your existing Uber account — no new sign-up</td>
+            <td>Saved card in Uber (foreign card not guaranteed), or in-person payment — cash or card to the driver</td>
+            <td>Your app language; driver messages translated</td>
+            <td>Standard: no booking fee shown; Speed Call +₩3,000; Green (electric) +₩1,000; Uber Black fixed upfront</td>
+            <td>Seoul, Busan, Daegu, Daejeon, Incheon, Ulsan</td>
+            <td>You already use Uber; card-free fallback via in-person payment</td>
+          </tr>
+          <tr>
+            <td><strong>TABA</strong><br>(Seoul government-verified)</td>
+            <td>Phone (foreign number OK) / Google / Apple; no advance booking</td>
+            <td>Visa, Mastercard, Amex, Discover, Diners, JCB, UnionPay; auto-charged; a temporary hold may appear next to the final charge</td>
+            <td>English UI, address search in any language; drivers may not speak English</td>
+            <td>No published booking fee; user reviews report USD billing with a poor rate; no advance booking</td>
+            <td>Seoul &amp; surroundings, Incheon, Jeju, Chuncheon, Wonju, Daejeon, Gumi, Gwangju, Gimhae, Changwon — <strong>not Busan</strong></td>
+            <td>UnionPay / Discover / Diners cards; Seoul-verified dispatch</td>
+          </tr>
+          <tr>
+            <td><strong>International Taxi</strong><br>(booking, not an app)</td>
+            <td>Online or phone 1644-2255, at least 48 h ahead; desk at ICN T1 4C / T2 3C</td>
+            <td>Cash or credit card (Visa, Amex, Mastercard and others)</td>
+            <td>Drivers speak English, Japanese or Chinese</td>
+            <td>ICN ↔ Seoul fixed zone ₩70,000–95,000 (sedan) / ₩100,000–140,000 (deluxe·large) incl. tolls; in Seoul meter + up to 20% foreign-passenger surcharge; charter from ₩70,000 / 3 h</td>
+            <td>Seoul, Incheon / Gimpo Airport</td>
+            <td>Pre-booked airport transfer in your language</td>
+          </tr>
+          <tr>
+            <td><strong>Street hail / taxi stand</strong></td>
+            <td>None</td>
+            <td>In-car terminal: foreign Visa, Mastercard, UnionPay, JCB, Amex where fitted; T-money / Cashbee; WOWPASS transit balance; cash</td>
+            <td>Show the Korean address or map; 120 and 1330 interpret</td>
+            <td>Meter only; no booking fee (Seoul phone bookings ₩1,000 day / ₩2,000 night; Jeju call taxi ₩1,000)</td>
+            <td>Nationwide; official ranks at Incheon Airport</td>
+            <td>No data, no app, or no card that works in apps</td>
+          </tr>
+          <tr>
+            <td><strong>Seoul phone call taxi (120)</strong></td>
+            <td>Call 120 (02-120) — 24 h in Korean; foreign-language line 09:00–18:00 weekdays (press 9, then 1 English / 2 Chinese / 3 Japanese / 4 Vietnamese / 5 Mongolian)</td>
+            <td>Pay the driver: card, cash or T-money</td>
+            <td>Korean; third-party interpretation on the foreign line</td>
+            <td>Seoul call fee ₩1,000 by day / ₩2,000 at night</td>
+            <td>Seoul</td>
+            <td>Korean speaker, or a hotel front desk calling for you</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>k.ride's 10% is a service fee on the metered fare</strong> — the meter reading is the starting point, not the total. Its “Standard” tier calls a Kakao Blue Partner taxi (which has its own fee policy), not the plain street taxi; Comfort = Venti van (up to 5), Luxury = Kakao Black, Deluxe = 모범 taxi. Check the quote shown before you call.</li>
+      <li><strong>Kakao T foreign cards:</strong> Kakao's FAQ lists overseas-issued Visa, Mastercard, JCB and Amex for taxi rides — the cardholder name must match the Kakao T account, and some issuers still block registration. If it fails, use a regular call (일반호출) with “pay to the driver” (기사님께 직접결제).</li>
+      <li><strong>Uber's foreign-card caveat:</strong> Uber's Korean pages name UT LLC as the operator and offer in-person payment; a Korean notice on in-app payment said a Korean-issued card was needed, so if your saved foreign card is refused, switch to in-person payment <em>before</em> requesting.</li>
+      <li><strong>TABA:</strong> launched with Seoul Metropolitan Government support in December 2023 and partnered with T-money. Reviews report being billed in USD at a poor conversion rate — check the currency shown on the payment screen.</li>
+      <li><strong>Airport pickup:</strong> k.ride, Uber and TABA all pick up at Incheon T1/T2; or use the official taxi ranks (section 8).</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="pay-h">
+    <h2 id="pay-h">7. How to pay a Korean taxi — card, T-money, WOWPASS, cash or app</h2>
+    <div class="tablewrap">
+      <table aria-label="Ways to pay a Korean taxi">
+        <thead>
+          <tr>
+            <th>Pay with</th>
+            <th>How</th>
+            <th>Works with</th>
+            <th>Watch out</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Overseas credit card at the in-car terminal</td>
+            <td>Hand the card or insert the chip at the end of the ride</td>
+            <td>Visa, Mastercard, UnionPay, JCB, American Express (T-money taxi payment service)</td>
+            <td>If the terminal offers home-currency billing (DCC), choose <strong>KRW</strong>. A Seoul taxi with a card terminal must accept a card on request (fine ₩200,000, first offence).</td>
+          </tr>
+          <tr>
+            <td>T-money / Cashbee</td>
+            <td>Tap the card or phone on the terminal</td>
+            <td>T-money and Cashbee prepaid balances</td>
+            <td>Some Incheon taxi terminals cannot read prepaid transit cards — keep a card or cash as backup.</td>
+          </tr>
+          <tr>
+            <td>WOWPASS</td>
+            <td>Tap the card on the taxi terminal</td>
+            <td>WOWPASS's <strong>T-money transit balance</strong> (loaded separately from the shopping balance)</td>
+            <td>Load the T-money balance in the app first; the WOWPASS won (shopping) balance does not pay the taxi.</td>
+          </tr>
+          <tr>
+            <td>Cash (won)</td>
+            <td>Pay the driver</td>
+            <td>₩10,000 and ₩1,000 notes</td>
+            <td>Ask for the receipt before you get out (영수증 주세요). A ₩50,000 note for a short ride is awkward.</td>
+          </tr>
+          <tr>
+            <td>App auto-pay</td>
+            <td>Registered card or wallet charged after the ride</td>
+            <td>k.ride, Kakao T, Uber, TABA</td>
+            <td>Do not pay the driver again — check the app's ride history. A temporary hold next to the final charge is not a double fee.</td>
+          </tr>
+          <tr>
+            <td>“Pay to the driver” via app</td>
+            <td>Choose it <em>before</em> you call: Kakao T “pay to the driver” (regular call only), Uber “in-person payment”</td>
+            <td>Card at the terminal, cash or T-money</td>
+            <td>Changing after the ride is too late; do not double-pay a ride that was auto-charged.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Receipts in English:</strong> since December 2025, Seoul taxi receipts print the final fare, pickup and drop-off times, any late-night or out-of-city surcharge, and the 120 reporting line in English alongside Korean.</li>
+      <li><strong>Apps show the toll separately:</strong> from January 2026 foreigner-facing apps (k.ride, TABA, Tada, Onda) show the metered fare (Meter Fare) and toll (Toll fee) as separate items, so you can check the toll against the receipt.</li>
+      <li><strong>Card refusal is an offence:</strong> a driver with a working card terminal and receipt printer who refuses a card request or a receipt faces a ₩200,000 fine and a warning (then ₩400,000 and a 10-day licence suspension). If the terminal is broken, the driver should call the card-taxi fault line (080-214-2992); the fare is settled with the operator's staff.</li>
+      <li><strong>Evidence:</strong> keep the receipt, the card payment record, the app booking screen and the plate number (for example 서울32자1234). A complaint is far easier to prove with them.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="stands-h">
+    <h2 id="stands-h">8. Hailing a taxi — Incheon Airport ranks, taxi stands and the street</h2>
+    <p>At Incheon Airport, take a taxi only from the <strong>official ranks on the arrivals level (1F)</strong>. The airport warns about call vans posing as taxis and soliciting inside the hall — ignore anyone who approaches you and walk out to the numbered stand. The app shows live waiting taxis.</p>
+    <div class="tablewrap">
+      <table aria-label="Incheon Airport taxi stands and base fares">
+        <thead>
+          <tr><th>Taxi</th><th>Terminal 1 (1F)</th><th>Terminal 2 (1F)</th><th class="num">Base fare</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Standard — Seoul-bound</td><td>5C, 6C, 6D</td><td>7C</td><td class="num">₩4,800</td></tr>
+          <tr><td>Standard — Incheon</td><td>5C, 6C, 6D</td><td>5D</td><td class="num">₩4,800</td></tr>
+          <tr><td>Standard — Gyeonggi (Bucheon, Gwangmyeong, Gimpo, Goyang)</td><td>5C, 6C, 6D</td><td>6D</td><td class="num">₩4,800</td></tr>
+          <tr><td>Standard — other regions (out-of-city, +20%)</td><td>—</td><td>5C</td><td class="num">₩4,800</td></tr>
+          <tr><td>Deluxe (모범)</td><td>7C</td><td>7D</td><td class="num">₩7,000</td></tr>
+          <tr><td>Jumbo / large (9-seater)</td><td>8C</td><td>7D</td><td class="num">₩7,000</td></tr>
+          <tr><td>International Taxi / Smart Taxi (foreign-language)</td><td>4C</td><td>3C</td><td class="num">Fixed zone fare</td></tr>
+          <tr><td>Reserved taxi</td><td>1C, 14C</td><td>1C, 10C</td><td class="num">Pre-booked</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Seoul taxi stands</strong> sit at major hotels, stations and crossings (Myeongdong, Seoul Station, Gangnam, Hongdae, Jamsil). They are for <em>빈차</em> (for-hire) taxis; at night a queue moves faster than an app can find a car.</li>
+      <li><strong>At night,</strong> the meter runs the night rates automatically from 22:00 (Seoul) or 23:00 (Busan, Jeju). There is no separate fare to agree on; refuse a flat cash price that ignores the meter (the International Taxi zone fare and airport charter are the exceptions).</li>
+      <li><strong>Kakao T / k.ride / Uber pickups at the airport:</strong> follow the app's pickup point on the arrivals level; the driver's plate number is shown in the app — match it before you get in.</li>
+      <li><strong>Jeju Airport:</strong> taxi stand across the crossing from Gate 3 (1F). <strong>Gimpo Airport:</strong> taxi rank on the arrivals level; a standard taxi to central Seoul is about ₩23,000–30,000 (23 km).</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="fix-h">
+    <h2 id="fix-h">9. Overcharged, refused a card, or left something behind?</h2>
+    <div class="facts">
+      <div class="fcard">
+        <h3>Overcharged or refused a card</h3>
+        <ul>
+          <li><strong>QR report:</strong> scan the QR sticker in the taxi → choose your language → enter the date, plate, pickup, destination, fare and receipt (Seoul's Taxi QR complaint system, operating since June 2025).</li>
+          <li><strong>120 Dasan Call Center:</strong> dial 120 or 02-120 (24 h). Foreign language: press 9, then 1 English · 2 Chinese · 3 Japanese · 4 Vietnamese · 5 Mongolian (weekdays 09:00–18:00). Outside those hours call <strong>1330</strong> (Korea Travel Helpline, 24 h, English/Japanese/Chinese).</li>
+          <li><strong>Email:</strong> taxi120@seoul.go.kr with the receipt and photos; from abroad +82-2-731-2120.</li>
+          <li><strong>Keep:</strong> receipt, card record, app screen, plate number, date, time, pickup and drop-off.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Lost property in a taxi</h3>
+        <ul>
+          <li><strong>Same day:</strong> the receipt shows the taxi company (fleet taxi) or the driver's number (private taxi). An app booking has the car and trip in its ride history.</li>
+          <li><strong>Card or T-money payment → ARS:</strong> T-money (Korea Smart Card) <strong>1644-1188</strong> → 2 lost property → 1 T-money card / 2 credit card → enter the card number and date; press 3 to get the car number by SMS. Cashbee / Mybi: <strong>1644-6001</strong> → 4.</li>
+          <li><strong>7 days:</strong> companies hold lost items for about a week, then hand them to police. Search <strong>Police Minwon 24</strong> (minwon24.police.go.kr; LOST112 merged there on 26 January 2026) — the site and report form work in English.</li>
+          <li><strong>No clue:</strong> call 120 (Seoul) and give the time, place and plate if you have it. Bring your passport to collect.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="chg-h">
+    <h2 id="chg-h">10. What is changing in 2026–2027</h2>
+    <ul>
+      <li><strong>Seoul fares:</strong> unchanged since 1 February 2023 (page updated 14 October 2026). The taxi industry has asked for a 10–15% rise — a base fare around ₩5,500 — but Seoul has not confirmed a change.</li>
+      <li><strong>Weekday surcharge (not in force):</strong> on 6 November 2026 the Ministry of Land, Infrastructure and Transport gave administrative notice of an amendment to the taxi fare adjustment rules (notice 2026-1401, comments to 30 November 2026) that would let municipalities add weekday discounts or surcharges. No city had set a weekday rate in December 2026.</li>
+      <li><strong>Receipts and apps:</strong> English and surcharge labels on Seoul receipts since December 2025; from January 2026 foreigner-facing apps show the metered fare and toll as separate lines.</li>
+      <li><strong>Tolls:</strong> Yeongjong Bridge (Airport Expressway, Incheon Airport tollgate) small car ₩3,200 since October 2023; Incheon Bridge ₩2,000 since 18 December 2025.</li>
+      <li><strong>New bridge:</strong> Cheongna Sky Bridge (Cheongna–Yeongjong, opened 5 January 2026) charges ₩2,000 for a small car; Seoul airport taxis normally use the Airport Expressway.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently Asked Questions</h2>
+    <details open>
+      <summary>How much is a taxi in Seoul in 2026?</summary>
+      <p>A standard Seoul taxi starts at ₩4,800 for the first 1.6 km from 04:00 to 22:00, then ₩100 every 131 m and ₩100 every 30 s when traffic is slower than 15.72 km/h. From 22:00 to 23:00 and 02:00 to 04:00 the meter uses the 20% night rates (₩5,800 for 1.6 km; ₩120 per 131 m / 30 s), and from 23:00 to 02:00 the 40% rates (₩6,700; ₩140). A deluxe (모범) or large 9-seater starts at ₩7,000 for the first 3 km, ₩200 per 151 m or 36 s, with a flat 20% night rate (₩8,400; ₩240) from 22:00 to 04:00. These fares have been unchanged since 1 February 2023 (Seoul Metropolitan Government, page updated 14 October 2026).</p>
+    </details>
+    <details>
+      <summary>When is the late-night surcharge applied in Seoul, Busan and Jeju?</summary>
+      <p>Seoul: from 22:00 to 04:00 — 20% from 22:00 to 23:00 and 02:00 to 04:00, 40% from 23:00 to 02:00. The night amounts are built into the meter rates, not added at the end. Seoul deluxe and large taxis charge a flat 20% from 22:00 to 04:00. Busan: 23:00 to 04:00, 20% from 23:00 to 24:00 and 02:00 to 04:00, 30% from 00:00 to 02:00; Busan deluxe and large taxis have no night surcharge. Jeju: 23:00 to 04:00, 20% on all taxi types. The surcharge follows the time the taxi is running, so a ride that crosses a band boundary can mix rates.</p>
+    </details>
+    <details>
+      <summary>How much does a taxi from Incheon Airport to Seoul cost?</summary>
+      <p>It runs on the meter plus the one-way toll. Seoul City's own estimate for a standard taxi is ₩47,000–52,000 to Myeongdong (80–90 minutes), ₩44,000–48,500 to Insadong and ₩53,000–58,500 to Samseong-dong (COEX); add the ₩3,200 Incheon Airport Expressway toll (Yeongjong Bridge; small car, cut from ₩6,600 in October 2023) or ₩2,000 on Incheon Bridge. The airport and Seoul are a joint taxi zone, so the 20% out-of-city surcharge does NOT apply — if a meter shows it, report it. After 22:00 add 20–40%. International Taxi fixed zone fares (tolls included) are ₩70,000–95,000 for a sedan and ₩100,000–140,000 for a deluxe or large taxi.</p>
+    </details>
+    <details>
+      <summary>Do Seoul taxis take foreign credit cards?</summary>
+      <p>Yes — almost every Seoul taxi has a card terminal and the law requires the driver to accept a card and issue a receipt when the taxi is equipped (Taxi Development Act Article 16(1)(4); a first offence is a ₩200,000 fine). T-money's taxi payment service lists foreign-issued Visa, Mastercard, UnionPay, JCB and American Express, plus T-money and Cashbee cards. If the terminal asks whether to bill you in your home currency (DCC), choose KRW. A few older terminals, some Incheon cabs and some rural taxis may not read a foreign card or prepaid transit card — keep a second card, a T-money/WOWPASS transit balance or some cash.</p>
+    </details>
+    <details>
+      <summary>Is tipping expected in Korean taxis?</summary>
+      <p>No. The fare on the meter (plus tolls) is the total; there is no tipping culture and no service charge to add. Whether you pay by card, cash or app, no tip is expected.</p>
+    </details>
+    <details>
+      <summary>Which taxi app should a foreign visitor use in Korea in 2026?</summary>
+      <p>If you have no Korean phone number, install k.ride: Kakao Mobility's visitor app signs up with your home number plus Google, Apple or email, takes overseas cards, PayPal, Alipay+ and WeChat Pay, and translates the destination search and driver chat in 133 languages. It adds a 10% service fee, and its “Standard” car is a Blue Partner taxi. Kakao T is the cheapest (regular call: meter fare, no call fee) if you can create a Kakao account and verify your phone; Uber Taxi works with your existing Uber account (and has an in-person payment option); TABA is the Seoul-government-verified app with the widest card list (Visa to UnionPay) but is not listed in Busan.</p>
+    </details>
+    <details>
+      <summary>Can I use Uber in Korea with my foreign account?</summary>
+      <p>Yes. In Korea Uber dispatches licensed taxis (Uber Taxi, run by UT LLC; renamed from UT to Uber Taxi in 2024) in Seoul, Busan, Daegu, Daejeon, Incheon and Ulsan. Your existing account works and the price estimate is shown before you call. If your card is refused, choose in-person payment before requesting and pay the driver in cash or by card at the end. Speed Call adds a ₩3,000 service fee and Green (electric taxi) ₩1,000; Standard shows no booking fee.</p>
+    </details>
+    <details>
+      <summary>Do I need a Korean phone number for k.ride or TABA?</summary>
+      <p>No. Both accept an overseas phone number (k.ride verifies by SMS or WhatsApp and then links Google, Apple or email; TABA says a Korean number is not mandatory). Kakao T needs a Kakao account — Kakao lets you pick a country code from about 230 countries, but SMS codes to foreign numbers sometimes never arrive, so finish sign-up at home before you travel if you want Kakao T.</p>
+    </details>
+    <details>
+      <summary>What is the out-of-city surcharge and when does it apply?</summary>
+      <p>Seoul taxis add 20% when the trip leaves Seoul (Gwangmyeong is part of the integrated zone; Wirye New Town is a joint zone). It does not apply between Seoul and Incheon Airport, because Seoul, Incheon, Gwangmyeong, Bucheon, Gimpo and Goyang form a joint business zone; it starts beyond those six cities. Night and out-of-city surcharges can stack to 60% for a standard Seoul taxi (40% for deluxe/large). Busan adds 30% outside Busan (to Gimhae Airport, Gimhae, Yangsan, Ulsan), with a combined 40–50% at night. Jeju has a single island-wide zone and no out-of-city surcharge — instead its distance rate rises from ₩100 to ₩120 per 126 m after 20 km.</p>
+    </details>
+    <details>
+      <summary>How much are the Incheon Airport tolls in 2026?</summary>
+      <p>₩3,200 for a small car on the Incheon International Airport Expressway (Yeongjong Bridge, Incheon Airport tollgate — cut from ₩6,600 on 2 October 2023) and ₩2,000 on Incheon Bridge (cut from ₩5,500 on 18 December 2025). You pay one way only, at actual cost, on top of the meter. Most Seoul trips use the Airport Expressway; routes from Songdo or southern Incheon use Incheon Bridge.</p>
+    </details>
+    <details>
+      <summary>How much is a taxi in Busan and Jeju?</summary>
+      <p>Busan standard taxi: ₩4,800 for 2 km, then ₩100 per 132 m or 33 s; night 20% (23:00–24:00, 02:00–04:00) or 30% (00:00–02:00); out-of-city +30%. Busan deluxe/large: ₩7,500 for 3 km, ₩200 per 140 m or 33 s, no surcharges. Jeju standard: ₩4,300 for 2 km, ₩100 per 126 m or 31 s, ₩120 per 126 m after 20 km, night +20% (23:00–04:00); Jeju large: ₩6,000 for 2 km, ₩200 per 120 m or 29 s. Examples: Busan Station → Haeundae (18 km) about ₩16,900–19,000 by day and ₩21,970–24,700 at the 00:00–02:00 peak; Jeju Airport → Jungmun (40 km) about ₩37,460–39,760 by day and ₩44,950–47,710 at night.</p>
+    </details>
+    <details>
+      <summary>What if the driver refuses a card, overcharges, or I leave something behind?</summary>
+      <p>Get the receipt (since December 2025 Seoul receipts print the fare, pickup and drop-off times and any late-night or out-of-city surcharge in English) and note the plate number. Report overcharging, a meter not used or card refusal with the QR code sticker in the taxi (English/Chinese/Japanese form) or by calling 120 (Seoul Dasan Call Center, 02-120; for English press 9 then 1, weekdays 09:00–18:00; 1330 Korea Travel Helpline is 24 hours in English/Japanese/Chinese) or email taxi120@seoul.go.kr. For a lost item: check the receipt for the taxi company; a card receipt lets you call the T-money lost-property line 1644-1188 (press 2 for credit cards; press 3 to get the result by SMS) or Cashbee 1644-6001; the taxi company keeps lost items for 7 days before handing them to police, searchable on Police Minwon 24 (lost112 merged into minwon24.police.go.kr on 26 January 2026).</p>
+    </details>
+    <details>
+      <summary>Are Seoul taxi fares going up in 2026 or 2027?</summary>
+      <p>Seoul's 1 February 2023 rates are still in force (city page updated 14 October 2026). The taxi industry has asked for a 10–15% rise (a base fare around ₩5,500) but Seoul has not confirmed one. In November 2026 the Ministry of Land, Infrastructure and Transport gave administrative notice (6–30 November 2026) of letting municipalities add weekday discount or surcharge rules — it was not in force in December 2026 and no Seoul rate had been announced. Check the meter or the app quote.</p>
+    </details>
+    <details>
+      <summary>Can 4 or more people with luggage fit in a Korean taxi?</summary>
+      <p>A standard sedan takes 3–4 passengers with 2 suitcases; a deluxe sedan is the same size. A large (jumbo) taxi seats up to 8–9 and waits at Incheon Airport T1 stand 8C and T2 stand 7D. In apps, k.ride Comfort is a Venti van (up to 5), TABA has a Spacious 5-seater, and Uber Taxi seats 4. For 4 people with big bags, order a van or jumbo, or split into two taxis.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="aff-h">
+    <h2 id="aff-h">Useful Booking &amp; Prep Links</h2>
+    <p class="aff-note"><strong>Disclosure:</strong> links marked <strong>(Klook)</strong> or <strong>(KKday)</strong> are affiliate links (<code>rel="sponsored noopener noreferrer"</code>; Klook <code>?aid=147870</code>, KKday <code>?cid=28807</code>). We may earn a small commission at no extra cost to you. They never change the meters, estimates or app ranking on this page — the calculator uses only official fare tables. These are the alternatives to a taxi at the airport and the transit cards that work in a taxi terminal.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>WOWPASS card</h3>
+        <p>Prepaid card with a separate T-money transit balance — tap it on the taxi terminal; top up 16 currencies at a kiosk or by foreign card in the app.</p>
+        <a class="btn" href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">WOWPASS Card (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>AREX Express Train</h3>
+        <p>Incheon Airport to Seoul Station in about 43 minutes — the fixed-price alternative to a ₩50,000+ airport taxi, especially in rush hour.</p>
+        <a class="btn" href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">AREX Express Train (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>Incheon Airport limousine bus</h3>
+        <p>Door-to-door airport coach to Seoul hotels — cheaper than a taxi and easier with one suitcase; book a seat before you fly.</p>
+        <a class="btn" href="https://www.klook.com/activity/121308-incheon-airport-limousine-bus-ticket-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Airport Limousine Bus (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>SKT eSIM + T-money card</h3>
+        <p>4G data-only eSIM for 2–90 days; plans of 3+ days include a free T-money card (collect at Incheon Airport) to tap in the taxi terminal.</p>
+        <a class="btn" href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM, SKT unlimited data (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>CHECK iN SEOUL + eSIM</h3>
+        <p>Data eSIM plus the CHECK iN SEOUL prepaid card (eZL transit balance — tap it in taxis), collected with a voucher barcode at Incheon T1/T2 kiosks.</p>
+        <a class="btn" href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">Korea eSIM + CHECK iN SEOUL (KKday)</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="src-h">
+    <h2 id="src-h">Data Sources</h2>
+    <ul class="src">
+      <li><a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener nofollow">Seoul Metropolitan Government — 서울 택시요금 (taxi fare table: standard, deluxe/large, premium platform taxis, International Taxi zone fares, call fees; page modified 14 October 2026; rates effective 1 February 2023)</a></li>
+      <li><a href="https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/" rel="noopener nofollow">Seoul Metropolitan Government (English) — Taxi: fare system, International Taxi fares, surcharges and booking fees</a></li>
+      <li><a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200023" rel="noopener nofollow">Seoul Metropolitan Government — 서울시 물가정보 · 택시 (fare details, effective 1 February 2023)</a></li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/516037" rel="noopener nofollow">Seoul Metropolitan Government — 외국인 택시바가지 고리 끊는다… 택시영수증 영문 병기 등 서비스 개선 (20 January 2026: English receipts since December 2025; apps show meter fare and toll separately; QR report statistics)</a></li>
+      <li><a href="https://global.seoul.go.kr/hmpg/sinf/snew/snot/bordContDetail.do?bbs_no=9&amp;mode=&amp;pst_no=578EA744C02700BEE063C0A8A023098A" rel="noopener nofollow">Seoul Metropolitan Government — 서울 택시 부당요금·승차거부 시에는 QR코드로 간편 신고하세요 (27 July 2026)</a></li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/34972" rel="noopener nofollow">Seoul Metropolitan Government — 영수증 미발급 및 신용카드 결제 거부 (page modified 10 March 2026: fine levels, fault line 080-214-2992)</a></li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/34634" rel="noopener nofollow">Seoul Metropolitan Government — 교통신고절차 및 처분내용 (modified 26 November 2026)</a></li>
+      <li><a href="https://news.seoul.go.kr/traffic/archives/512887" rel="noopener nofollow">Seoul Metropolitan Government — 택시이용 불편민원 처리 안내 (modified 5 November 2026)</a></li>
+      <li><a href="https://www.bstaxi.co.kr/?mid=fee" rel="noopener nofollow">Busan Taxi Transportation Association — 택시요금안내 (standard taxi ₩4,800 / 132 m / 33 s; night 20–30%; out-of-city 30%; combined 40–50%; effective 1 June 2023)</a> · <a href="https://www.busan.go.kr/depart/ahtaxi03" rel="noopener nofollow">Busan Metropolitan City — 택시요금 안내 (standard, deluxe/large, tour taxi)</a></li>
+      <li><a href="https://busaneco.co.kr/articles/busan-taxi-fare-night-surcharge-guide-2026.html" rel="noopener nofollow">Busan Eco — 부산 택시비 총정리: 중형 4,800원, 심야 20~30%, 김해공항 30% (6 December 2026; route distances)</a></li>
+      <li><a href="https://www.ihalla.com/article.php?aid=1718517455758744073" rel="noopener nofollow">Hanra Ilbo — 다음달부터 제주 택시기본운임 오른다 (16 June 2024: medium ₩4,300, large ₩6,000, small ₩3,000 from 1 July 2024; night 20% kept)</a> · Jeju Bus Information System — 택시 운임 및 요율 (bus.jeju.go.kr)</li>
+      <li><a href="https://www.airport.co.kr/mKor/cms/frCon/index.do?CONTENTS_NO=7&amp;MENU_ID=290" rel="noopener nofollow">Korea Airports Corporation — Jeju Airport taxi fares by main destination (City Hall ₩9,000; Aewol ₩25,000; Hallasan ₩30,000; Jungmun ₩35,000; Seongsan ₩45,000)</a></li>
+      <li><a href="https://www.airport.kr/ap_ko/986/subview.do" rel="noopener nofollow">Incheon International Airport — 택시이용안내 (pickup stand numbers, base fares, night and boundary surcharges; checked 26 December 2026)</a> · <a href="https://iasc.airport.kr/ap_en/1514/subview.do" rel="noopener nofollow">English: Taxi Guide</a></li>
+      <li><a href="https://www.incheonbridge.com/info/tollfee" rel="noopener nofollow">Incheon Bridge Co. — toll fee (small car ₩2,000 since 18 December 2025)</a> · <a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148956627" rel="noopener nofollow">korea.kr / MOLIT — 인천대교 통행료 인하 (17 December 2025)</a></li>
+      <li><a href="https://m.blog.naver.com/mltmkr/223222081346" rel="noopener nofollow">MOLIT — 영종대교 통행료 인하 (26 September 2023: Incheon Airport tollgate ₩3,200 from 2 October 2023; Buk-Incheon ₩1,900; Cheongna ₩2,000)</a> · Incheon Bridge/airport expressway fare comparison (LifeBase, 21 November 2026)</li>
+      <li><a href="https://www.intltaxi.co.kr/services" rel="noopener nofollow">International Taxi — official service page</a> · <a href="https://www.intltaxi.co.kr/booking" rel="noopener nofollow">Booking page (reservations at least 48 h ahead; zone fare includes tolls; +20% foreign-language surcharge; cash or Visa/Mastercard/Amex)</a></li>
+      <li><a href="https://kride.kakaomobility.com/" rel="noopener nofollow">k.ride (Kakao Mobility) — official site</a> · <a href="https://play.google.com/store/apps/details?id=com.kakaomobility.kride" rel="noopener nofollow">Google Play listing (updated 15 November 2026: 35 countries, 133 languages, Alipay+ and WeChat Pay)</a> · Kakao Mobility press release (4 June 2024)</li>
+      <li><a href="https://koreadecoded.net/news/111-kride-taxi-app-korea-translated-chat-meter-service-fee" rel="noopener nofollow">Korea Decoded — k.ride taxi app in Korea: translated chat, but meter is not the full fare (9 December 2026: 10% service fee; Standard = Blue Partners; cancellation fees)</a> · <a href="https://koreafaq.com/k-ride-taxi-app-korea/" rel="noopener nofollow">Korea FAQ — k.ride Taxi App Korea (12 December 2026)</a></li>
+      <li><a href="https://kpoptrips.com/en/guides/taxi-apps/" rel="noopener nofollow">KpopTrips — Taxi apps in Korea 2026: Kakao T sign-up, k.ride, Uber, TABA (15 October 2026: Kakao T foreign cards, call fees)</a> · <a href="https://www.tripkorean.com/posts/kakao-taxi-signup-with-foreign-number-no-korean-sim" rel="noopener nofollow">TripKorean — Kakao Taxi sign-up with a foreign number (17 March 2026)</a></li>
+      <li><a href="https://askchingu.com/uber-in-korea/" rel="noopener nofollow">Ask Chingu — Uber in Korea: Uber Taxi, foreign cards and how it compares with Kakao T (20 November 2026: UT LLC, in-person payment, Speed Call ₩3,000, Green ₩1,000, cities)</a> · <a href="https://hantabi.org/en/korea/articles/uber-korea" rel="noopener nofollow">Hantabi — Does Uber Work in Korea? (14 November 2026)</a></li>
+      <li><a href="https://www.tabataxi.app/" rel="noopener nofollow">TABA — official site and FAQ (foreign number sign-up; coverage list; no advance booking; cards; no cash to the driver)</a> · <a href="https://play.google.com/store/apps/details?id=com.globaleur.taxi" rel="noopener nofollow">Google Play listing (10 March 2026: card brands)</a> · <a href="https://english.seoul.go.kr/taba-taxi-app-for-international-tourists-in-seoul/" rel="noopener nofollow">Seoul Metropolitan Government — TABA taxi app for international tourists (8 December 2023)</a></li>
+      <li><a href="https://www.tmoney.co.kr/aeb/biz/contents/contents10.dev" rel="noopener nofollow">Tmoney — 택시 결제 (foreign-issued Visa/Mastercard/UnionPay/JCB/Amex; T-money and Cashbee)</a> · Incheon Metropolitan City — 택시교통카드 안내 (some terminals cannot read prepaid transit cards)</li>
+      <li><a href="https://www.wowpass.io/ko/guide" rel="noopener nofollow">WOWPASS — official guide (T-money transit balance for taxis, separate from the WOWPASS balance)</a></li>
+      <li><a href="https://www.120dasan.or.kr/dsnc/main/contents.do?menuNo=200020" rel="noopener nofollow">120 Dasan Call Center — 외국어상담 / 전화상담 (02-120; 24 h Korean; foreign languages weekdays 09:00–18:00, press 9)</a></li>
+      <li><a href="https://lacha.co.kr/korea-guide/ko/lost-item-korea-transport/" rel="noopener nofollow">LACHA — 택시·지하철·버스·KTX 분실물 (19 September 2026: T-money 1644-1188, Cashbee 1644-6001, 7-day rule, Police Minwon 24)</a></li>
+      <li><a href="https://www.koreaherald.com/article/10915844" rel="noopener nofollow">The Korea Herald — What to know before taking a taxi in Seoul (27 October 2026: fare bands, airport surcharge exception, International Taxi)</a> · <a href="https://www.koreaherald.com/article/10659059" rel="noopener nofollow">Seoul adds English to taxi receipts (20 January 2026)</a></li>
+      <li><a href="https://www.hankyung.com/article/202603319934i" rel="noopener nofollow">Hankyung — 3년 참았다 택시업계 술렁…기본요금 5500원까지 오르나 (1 April 2026)</a> · <a href="https://www.greened.kr/news/articleView.html?idxno=350167" rel="noopener nofollow">Green Economy — 서울버스 3.2% 타결했지만…택시는 (15 September 2026)</a> · <a href="https://opinion.lawmaking.go.kr/gcom/admpp/47672" rel="noopener nofollow">MOLIT administrative notice 제2026-1401호 (6–30 November 2026: weekday discount/surcharge proposal)</a></li>
+      <li>Cross-checks (December 2026): K-TripKit — Seoul, Busan, Jeju 10 km meter comparison (13 December 2026); noerrorcalc — Seoul taxi fare table (23 December 2026); Korea Travel Note — Taxis in Seoul (12 November 2026); Jeju airport taxi guide (31 October 2026); Korea Airport Guide / kotrip — Jeju Airport to Jungmun (22 December 2026); minhajusa — Incheon Airport taxi fares 2026 (5 December 2026).</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Other tools on this site:</strong>
+      <a href="/">Transit cards</a> ·
+      <a href="/incheon-airport-late-night-transport/">ICN late night</a> ·
+      <a href="/korea-tax-refund-calculator/">Tax refund</a> ·
+      <a href="/ktx-vs-bus-korea/">KTX vs bus</a> ·
+      <a href="/korea-esim-comparison/">Korea eSIM</a> ·
+      <a href="/seoul-attraction-pass-calculator/">Seoul Pass</a> ·
+      <a href="/korea-travel-budget-calculator/">Trip budget</a> ·
+      <a href="/seoul-luggage-storage-delivery/">Luggage</a> ·
+      <a href="/korea-dining-tipping-guide/">Dining &amp; tips</a> ·
+      <a href="/seoul-day-trips-comparison/">Day trips</a> ·
+      <a href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a> ·
+      <a href="/korea-cafe-convenience-store-guide/">Cafe &amp; CVS</a> ·
+      <a href="/korea-currency-exchange-atm-guide/">Currency &amp; ATM</a>
+    </p>
+    <p><strong>Disclosure:</strong> Links marked (Klook) or (KKday) are affiliate links (<code>rel="sponsored noopener noreferrer"</code>). They don't change any meter, estimate or app ranking. Primary sources: Seoul Metropolitan Government, Busan Metropolitan City, Jeju Special Self-Governing Province, Incheon International Airport, Korea Airports Corporation, Ministry of Land, Infrastructure and Transport, Incheon Bridge Co., International Taxi, Kakao Mobility, Uber, TABA, Tmoney, WOWPASS and the 120 Dasan Call Center, checked December 2026.</p>
+    <p>Page last updated 26 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var RATE = 1338.20;
+
+  var CITY = {
+    seoul: {
+      label: "Seoul",
+      types: {
+        standard: {
+          name: "Standard (중형 sedan)",
+          baseKm: 1.6,
+          rows: {
+            day: { base: 4800, unitM: 131, unitFare: 100, sec: 30, secFare: 100 },
+            n20: { base: 5800, unitM: 131, unitFare: 120, sec: 30, secFare: 120 },
+            n40: { base: 6700, unitM: 131, unitFare: 140, sec: 30, secFare: 140 }
+          },
+          avail: ["day", "n20", "n40"],
+          outPct: 0.20,
+          bandShort: { day: "Day", n20: "Night +20%", n40: "Peak +40%" },
+          bandDetail: {
+            day: "Day 04:00–22:00 — no surcharge: ₩4,800 for the first 1.6 km, then ₩100 per 131 m or per 30 s.",
+            n20: "Night +20% · 22:00–23:00 and 02:00–04:00 — the meter runs at ₩5,800 for the first 1.6 km, then ₩120 per 131 m / 30 s.",
+            n40: "Night peak +40% · 23:00–02:00 — the meter runs at ₩6,700 for the first 1.6 km, then ₩140 per 131 m / 30 s."
+          }
+        },
+        deluxe: {
+          name: "Deluxe (모범 sedan)",
+          baseKm: 3.0,
+          rows: {
+            day: { base: 7000, unitM: 151, unitFare: 200, sec: 36, secFare: 200 },
+            n20: { base: 8400, unitM: 151, unitFare: 240, sec: 36, secFare: 240 }
+          },
+          avail: ["day", "n20"],
+          outPct: 0.20,
+          bandShort: { day: "Day", n20: "Night +20%" },
+          bandDetail: {
+            day: "Day 04:00–22:00 — ₩7,000 for the first 3 km, then ₩200 per 151 m or 36 s (distance only above 15.10 km/h).",
+            n20: "Night +20% · 22:00–04:00 (one flat night rate) — ₩8,400 for the first 3 km, then ₩240 per 151 m / 36 s."
+          }
+        },
+        jumbo: {
+          name: "Large / Jumbo (대형 9-seat)",
+          baseKm: 3.0,
+          rows: {
+            day: { base: 7000, unitM: 151, unitFare: 200, sec: 36, secFare: 200 },
+            n20: { base: 8400, unitM: 151, unitFare: 240, sec: 36, secFare: 240 }
+          },
+          avail: ["day", "n20"],
+          outPct: 0.20,
+          bandShort: { day: "Day", n20: "Night +20%" },
+          bandDetail: {
+            day: "Day 04:00–22:00 — same meter as deluxe: ₩7,000 for the first 3 km, then ₩200 per 151 m or 36 s.",
+            n20: "Night +20% · 22:00–04:00 — same meter as deluxe: ₩8,400 for the first 3 km, then ₩240 per 151 m / 36 s."
+          }
+        }
+      }
+    },
+    busan: {
+      label: "Busan",
+      types: {
+        standard: {
+          name: "Standard (중형 sedan)",
+          base: 4800, baseKm: 2.0, unitM: 132, unitFare: 100, sec: 33, secFare: 100,
+          pct: { day: 0, n20: 0.20, n40: 0.30 },
+          outPct: 0.30,
+          combined: { day: 0.30, n20: 0.40, n40: 0.50 },
+          avail: ["day", "n20", "n40"],
+          bandShort: { day: "Day", n20: "Night +20%", n40: "Peak +30%" },
+          bandDetail: {
+            day: "Day 04:00–23:00 — ₩4,800 for the first 2 km, then ₩100 per 132 m or per 33 s.",
+            n20: "Night +20% · 23:00–24:00 and 02:00–04:00 — 20% is added to the whole meter.",
+            n40: "Night peak +30% · 00:00–02:00 — 30% is added to the whole meter."
+          }
+        },
+        deluxe: {
+          name: "Deluxe (모범 sedan)",
+          base: 7500, baseKm: 3.0, unitM: 140, unitFare: 200, sec: 33, secFare: 200,
+          pct: { day: 0, n20: 0, n40: 0 },
+          combined: { day: 0, n20: 0, n40: 0 },
+          avail: ["day"],
+          bandShort: { day: "Any hour · no surcharge" },
+          bandDetail: {
+            day: "Busan deluxe and large taxis: ₩7,500 for the first 3 km, then ₩200 per 140 m or 33 s — no night, out-of-city or combined surcharge."
+          }
+        },
+        jumbo: {
+          name: "Large / Jumbo (대형)",
+          base: 7500, baseKm: 3.0, unitM: 140, unitFare: 200, sec: 33, secFare: 200,
+          pct: { day: 0, n20: 0, n40: 0 },
+          combined: { day: 0, n20: 0, n40: 0 },
+          avail: ["day"],
+          bandShort: { day: "Any hour · no surcharge" },
+          bandDetail: {
+            day: "Busan deluxe and large taxis: ₩7,500 for the first 3 km, then ₩200 per 140 m or 33 s — no night, out-of-city or combined surcharge."
+          }
+        }
+      }
+    },
+    jeju: {
+      label: "Jeju",
+      types: {
+        standard: {
+          name: "Standard (중형 sedan)",
+          base: 4300, baseKm: 2.0, unitM: 126, unitFare: 100, sec: 31, secFare: 100,
+          longFromKm: 20, longFare: 120,
+          pct: { day: 0, n20: 0.20 },
+          avail: ["day", "n20"],
+          bandShort: { day: "Day", n20: "Night +20%" },
+          bandDetail: {
+            day: "Day 04:00–23:00 — ₩4,300 for the first 2 km, then ₩100 per 126 m / 31 s; after 20 km the distance unit is ₩120 per 126 m.",
+            n20: "Night +20% · 23:00–04:00 — 20% is added to the whole meter (with the 20 km+ unit it reaches about 40% on that far part)."
+          }
+        },
+        deluxe: {
+          name: "Large (대형, up to 8 seats)",
+          base: 6000, baseKm: 2.0, unitM: 120, unitFare: 200, sec: 29, secFare: 200,
+          pct: { day: 0, n20: 0.20 },
+          avail: ["day", "n20"],
+          bandShort: { day: "Day", n20: "Night +20%" },
+          bandDetail: {
+            day: "Day 04:00–23:00 — ₩6,000 for the first 2 km, then ₩200 per 120 m or 29 s (no 20 km+ long-distance rate on large taxis).",
+            n20: "Night +20% · 23:00–04:00 — 20% is added to the whole meter."
+          }
+        },
+        jumbo: {
+          name: "Large (대형, up to 8 seats)",
+          base: 6000, baseKm: 2.0, unitM: 120, unitFare: 200, sec: 29, secFare: 200,
+          pct: { day: 0, n20: 0.20 },
+          avail: ["day", "n20"],
+          bandShort: { day: "Day", n20: "Night +20%" },
+          bandDetail: {
+            day: "Day 04:00–23:00 — ₩6,000 for the first 2 km, then ₩200 per 120 m or 29 s (no 20 km+ long-distance rate on large taxis).",
+            n20: "Night +20% · 23:00–04:00 — 20% is added to the whole meter."
+          }
+        }
+      }
+    }
+  };
+
+  var ROUTES = [
+    { n: "Seoul Station → Myeongdong", city: "seoul", km: 2.0, slow: 2 },
+    { n: "Myeongdong → Hongdae", city: "seoul", km: 7.0, slow: 5 },
+    { n: "Myeongdong → Gangnam", city: "seoul", km: 9.5, slow: 7 },
+    { n: "Seoul Station → Gangnam", city: "seoul", km: 10.0, slow: 7 },
+    { n: "Myeongdong → Jamsil", city: "seoul", km: 14.0, slow: 10 },
+    { n: "Hongdae → ICN T1", city: "seoul", km: 52.0, slow: 12, toll: 3200 },
+    { n: "Myeongdong → ICN T1", city: "seoul", km: 58.0, slow: 15, toll: 3200 },
+    { n: "Gangnam → ICN T1", city: "seoul", km: 64.0, slow: 18, toll: 3200 },
+    { n: "Busan Station → Seomyeon", city: "busan", km: 5.6, slow: 5 },
+    { n: "Seomyeon → Gwangalli", city: "busan", km: 8.3, slow: 6 },
+    { n: "Busan Station → Haeundae", city: "busan", km: 18.0, slow: 12 },
+    { n: "Busan Station → Gimhae Airport", city: "busan", km: 16.1, slow: 8, out: true },
+    { n: "Haeundae → Gimhae Airport", city: "busan", km: 28.0, slow: 12, out: true },
+    { n: "Jeju Airport → City Hall", city: "jeju", km: 4.5, slow: 4 },
+    { n: "Jeju Airport → Aewol", city: "jeju", km: 18.0, slow: 8 },
+    { n: "Jeju Airport → Jungmun", city: "jeju", km: 40.0, slow: 12 },
+    { n: "Jeju Airport → Seogwipo", city: "jeju", km: 42.0, slow: 15 },
+    { n: "Jeju Airport → Seongsan", city: "jeju", km: 47.0, slow: 15 }
+  ];
+
+  var band = "day";
+  var bands = ["day", "n20", "n40"];
+
+  function round10(x){ return Math.round(x / 10) * 10; }
+  function fmt(n){ return "₩" + Math.round(n).toLocaleString("en-US"); }
+  function usd(n){ return "US$" + (n / RATE).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function cfg(){ return CITY[$("f-city").value].types[$("f-type").value]; }
+
+  function withBand(st, b){
+    return { city: st.city, type: st.type, t: st.t, km: st.km, slow: st.slow, band: b, out: st.out, toll: st.toll, booking: st.booking };
+  }
+
+  function readState(){
+    var city = $("f-city").value, type = $("f-type").value;
+    var km = parseFloat($("f-km").value); if(isNaN(km)) km = 10; km = Math.min(200, Math.max(0.1, km));
+    var slow = parseFloat($("f-slow").value); if(isNaN(slow)) slow = 0; slow = Math.min(240, Math.max(0, slow));
+    var t = CITY[city].types[type];
+    if(t.avail.indexOf(band) < 0) band = "day";
+    var out = $("f-out").checked && !!t.outPct && t.outPct > 0;
+    var toll = city === "seoul" ? (parseInt($("f-toll").value, 10) || 0) : 0;
+    var booking = $("f-booking").value;
+    return { city: city, type: type, t: t, km: km, slow: slow, band: band, out: out, toll: toll, booking: booking };
+  }
+
+  function compute(st, slowMin){
+    var t = st.t;
+    var meters = Math.round(st.km * 1000);
+    var extraM = Math.max(0, meters - Math.round(t.baseKm * 1000));
+    var res = { base: 0, dist: 0, time: 0, meter: 0, pct: 0, sur: 0, total: 0 };
+    if(t.rows){
+      var row = t.rows[st.band];
+      res.base = row.base;
+      res.dist = Math.floor(extraM / row.unitM + 1e-9) * row.unitFare;
+      res.time = Math.floor(Math.round(slowMin * 60) / row.sec + 1e-9) * row.secFare;
+      res.meter = res.base + res.dist + res.time;
+      res.pct = (st.out && t.outPct) ? t.outPct : 0;
+      res.sur = round10(res.meter * res.pct);
+    } else {
+      res.base = t.base;
+      if(t.longFromKm && st.km > t.longFromKm){
+        var m1 = Math.min(extraM, Math.round((t.longFromKm - t.baseKm) * 1000));
+        var m2 = Math.max(0, meters - Math.round(t.longFromKm * 1000));
+        res.dist = Math.floor(m1 / t.unitM + 1e-9) * t.unitFare + Math.floor(m2 / t.unitM + 1e-9) * t.longFare;
+      } else {
+        res.dist = Math.floor(extraM / t.unitM + 1e-9) * t.unitFare;
+      }
+      res.time = Math.floor(Math.round(slowMin * 60) / t.sec + 1e-9) * t.secFare;
+      res.meter = res.base + res.dist + res.time;
+      res.pct = (st.out && t.combined) ? (t.combined[st.band] || 0) : (t.pct ? (t.pct[st.band] || 0) : 0);
+      res.sur = round10(res.meter * res.pct);
+    }
+    res.total = round10(res.meter + res.sur);
+    return res;
+  }
+
+  function bookFee(st, meterTotal, high){
+    switch(st.booking){
+      case "phone": return st.band === "day" ? 1000 : 2000;
+      case "jejucall": return 1000;
+      case "kride": return round10(meterTotal * 0.10);
+      case "uberspeed": return 3000;
+      case "ubergreen": return 1000;
+      case "kakaoblue": return high ? 5000 : 0;
+      default: return 0;
+    }
+  }
+
+  function syncBands(){
+    var t = cfg();
+    bands.forEach(function(b){
+      var btn = $("f-band-" + b);
+      var ok = t.avail.indexOf(b) >= 0;
+      btn.disabled = !ok;
+      btn.textContent = ok ? t.bandShort[b] : (b === "n40" ? "Peak" : (b === "n20" ? "Night +20%" : "Day"));
+      btn.setAttribute("aria-pressed", b === band ? "true" : "false");
+    });
+    if(t.avail.indexOf(band) < 0){
+      band = "day";
+      $("f-band-day").setAttribute("aria-pressed", "true");
+    }
+  }
+
+  function syncControls(){
+    var city = $("f-city").value, type = $("f-type").value;
+    var t = CITY[city].types[type];
+    syncBands();
+
+    var outOK = !!t.outPct && t.outPct > 0;
+    $("f-out").disabled = !outOK;
+    if(!outOK) $("f-out").checked = false;
+    $("f-out-hint").textContent = city === "seoul"
+      ? "Seoul: +20% once the trip leaves the city limits (Gwangmyeong is in the integrated zone; Wirye is joint). Do not tick for Incheon Airport trips — Seoul ↔ ICN is a joint zone with no out-of-city surcharge. Night + out-of-city caps at 60% for standard, 40% for deluxe/large."
+      : city === "busan"
+        ? (outOK ? "Busan: +30% outside Busan (Gimhae Airport, Gimhae, Yangsan, Ulsan). At night the combined surcharge replaces both: 40% (23–24, 02–04) or 50% (00–02)." : "Busan deluxe/large taxis carry no night, out-of-city or combined surcharge — the meter is the same at any hour.")
+        : "Jeju has one island-wide fare zone — no out-of-city surcharge. Standard taxis switch to ₩120 per 126 m after 20 km instead.";
+
+    $("f-toll").disabled = city !== "seoul";
+    $("f-toll-hint").textContent = city === "seoul"
+      ? "Tolls are paid at cost on top of the meter, one way only: Airport Expressway (Yeongjong Bridge) ₩3,200 · Incheon Bridge ₩2,000. Leave at ₩0 for in-city trips."
+      : "The Incheon Airport toll options apply to Seoul taxis only — no toll on this trip.";
+
+    var sel = $("f-booking");
+    Array.prototype.forEach.call(sel.options, function(opt){
+      var cs = opt.getAttribute("data-cities");
+      var hide = cs && cs.split(" ").indexOf(city) < 0;
+      opt.hidden = hide; opt.disabled = hide;
+    });
+    if(sel.options[sel.selectedIndex] && sel.options[sel.selectedIndex].disabled) sel.value = "none";
+
+    $("f-type-hint").textContent = city === "seoul"
+      ? "Seoul: deluxe and large taxis share the same meter (₩7,000 for 3 km)."
+      : city === "busan"
+        ? "Busan: deluxe and large share one meter (₩7,500 for 3 km) with no surcharge."
+        : "Jeju: deluxe and large both use the large-taxi meter (₩6,000 for 2 km).";
+  }
+
+  function renderFare(){
+    var st = readState();
+    var t = st.t;
+    var low = compute(st, 0);
+    var high = compute(st, st.slow);
+    var bLow = bookFee(st, low.total, false);
+    var bHigh = bookFee(st, high.total, true);
+    var totLow = low.total + st.toll + bLow;
+    var totHigh = high.total + st.toll + bHigh;
+
+    $("f-title").textContent = totLow === totHigh ? fmt(totLow) : fmt(totLow) + " – " + fmt(totHigh);
+    $("f-sub").textContent = (totLow === totHigh ? usd(totLow) : usd(totLow) + " – " + usd(totHigh)) +
+      " · " + CITY[st.city].label + " · " + t.name + " · " + st.km + " km · " + t.bandShort[st.band] +
+      (st.toll ? " · incl. " + fmt(st.toll) + " toll" : "");
+
+    $("f-base").textContent = fmt(high.base);
+    $("f-base-sub").textContent = "first " + t.baseKm + " km" + (t.rows && st.band !== "day" ? " · night rate" : "");
+
+    var extraM = Math.max(0, Math.round(st.km * 1000) - Math.round(t.baseKm * 1000));
+    var distSub, row = t.rows ? t.rows[st.band] : t;
+    if(high.dist === 0){
+      distSub = "included in the base fare";
+    } else if(t.rows){
+      distSub = Math.floor(extraM / row.unitM + 1e-9) + " × " + fmt(row.unitFare) + " per " + row.unitM + " m";
+    } else if(t.longFromKm && st.km > t.longFromKm){
+      var u1 = Math.floor(Math.min(extraM, Math.round((t.longFromKm - t.baseKm) * 1000)) / t.unitM + 1e-9);
+      var u2 = Math.floor(Math.max(0, Math.round(st.km * 1000) - Math.round(t.longFromKm * 1000)) / t.unitM + 1e-9);
+      distSub = u1 + " × ₩" + t.unitFare + " + " + u2 + " × ₩" + t.longFare + " (20 km+ rate) per " + t.unitM + " m";
+    } else {
+      distSub = Math.floor(extraM / t.unitM + 1e-9) + " × " + fmt(t.unitFare) + " per " + t.unitM + " m";
+    }
+    $("f-dist").textContent = fmt(high.dist);
+    $("f-dist-sub").textContent = distSub;
+
+    $("f-time").textContent = low.time === high.time ? fmt(high.time) : "₩0 – " + fmt(high.time);
+    $("f-time-sub").textContent = st.slow > 0
+      ? st.slow + " min at " + fmt(row.secFare) + " per " + row.sec + " s"
+      : "add slow or stopped minutes above";
+
+    var dayHigh = compute(withBand(st, "day"), st.slow);
+    var nightVal, nightSub;
+    if(st.band === "day"){
+      nightVal = "None"; nightSub = "daytime meter";
+    } else if(t.rows){
+      var nd = high.total - dayHigh.total;
+      nightVal = "+" + fmt(nd);
+      nightSub = (st.band === "n40" ? "+40% night peak" : "+20% night") + " — built into the meter rates";
+    } else if(st.out && t.combined){
+      nightVal = "+" + Math.round(high.pct * 100) + "% combined";
+      nightSub = "night + out-of-city combined (" + fmt(high.sur) + ") — not stacked";
+    } else {
+      var np = (t.pct && t.pct[st.band]) ? t.pct[st.band] : 0;
+      nightVal = "+" + Math.round(np * 100) + "%";
+      nightSub = fmt(round10(high.meter * np)) + " added to the meter";
+    }
+    $("f-night").textContent = nightVal;
+    $("f-night-sub").textContent = nightSub;
+
+    var outVal, outSub;
+    if(st.out && high.pct > 0){
+      if(t.rows){
+        outVal = "+" + Math.round(t.outPct * 100) + "%";
+        outSub = fmt(high.sur) + " on top of the meter";
+      } else if(t.combined && st.band !== "day"){
+        outVal = "In the combined rate";
+        outSub = "night + out-of-city = +" + Math.round(high.pct * 100) + "% (" + fmt(high.sur) + ")";
+      } else {
+        outVal = "+" + Math.round((t.combined ? t.combined.day : 0) * 100) + "%";
+        outSub = fmt(high.sur) + " added to the meter";
+      }
+    } else {
+      outVal = "None";
+      outSub = st.city === "seoul" ? "airport trips are exempt (joint zone)" : (st.city === "jeju" ? "single island-wide zone" : "not ticked");
+    }
+    $("f-outv").textContent = outVal;
+    $("f-outv-sub").textContent = outSub;
+
+    var bkNames = { phone: "Seoul phone call fee", jejucall: "Jeju call-taxi fee", kride: "k.ride +10%", uberspeed: "Uber Speed Call", ubergreen: "Uber Green", kakaoblue: "Kakao T Blue/Deluxe fee" };
+    var bkParts = [];
+    if(st.toll > 0) bkParts.push("toll " + fmt(st.toll));
+    if(st.booking !== "none"){
+      bkParts.push((bkNames[st.booking] || st.booking) + " " + (bHigh !== bLow ? fmt(bLow) + "–" + fmt(bHigh) : fmt(bHigh)));
+    }
+    $("f-extra").textContent = fmt(st.toll + bHigh);
+    $("f-extra-sub").textContent = bkParts.length ? bkParts.join(" · ") : "no toll or booking fee";
+
+    var rowsHtml = "";
+    var dayT = dayHigh.total;
+    t.avail.forEach(function(b){
+      var r = compute(withBand(st, b), st.slow);
+      var d = r.total - dayT;
+      var dText = b === "day" ? "—" : "+" + fmt(d) + " (+" + Math.round(d / dayT * 100) + "%)";
+      rowsHtml += "<tr" + (b === st.band ? " class=\"bestrow\"" : "") + "><td>" + t.bandShort[b] + "</td><td class=\"num\">" + fmt(r.total) + "</td><td class=\"num\">" + dText + "</td></tr>";
+    });
+    $("f-band-rows").innerHTML = rowsHtml;
+
+    var notes = [];
+    notes.push("<div class=\"notebox\"><strong>Selected time band</strong>" + t.bandDetail[st.band] + "</div>");
+    notes.push("<div class=\"notebox\"><strong>How this is calculated</strong>Estimates use the published meter units (each completed unit is charged; the total is rounded to the nearest ₩10) — the in-car meter is the only binding fare. Low = free-flowing traffic; high = adding your slow-traffic minutes.</div>");
+
+    if(st.city === "seoul"){
+      if(st.out){
+        notes.push("<div class=\"notebox warn\"><strong>Out-of-city ticked</strong>+20% added. Remember: Incheon Airport trips are inside the joint zone and must NOT carry the out-of-city surcharge.</div>");
+      } else {
+        notes.push("<div class=\"notebox\"><strong>Airport reminder</strong>Seoul ↔ Incheon Airport is a joint taxi zone (with Incheon, Gwangmyeong, Bucheon, Gimpo and Goyang) — no out-of-city surcharge on that trip.</div>");
+      }
+      if(st.band !== "day" && t.rows && st.type !== "standard"){
+        notes.push("<div class=\"notebox warn\"><strong>Deluxe &amp; large night rule</strong>One flat 20% night rate runs from 22:00 to 04:00 — the 23:00–02:00 40% band applies only to standard taxis.</div>");
+      }
+    }
+    if(st.city === "busan"){
+      if(st.type !== "standard"){
+        notes.push("<div class=\"notebox\"><strong>Busan deluxe / large</strong>This meter (₩7,500 for 3 km, ₩200 per 140 m or 33 s) carries no night, out-of-city or combined surcharge — but a standard taxi is almost always cheaper.</div>");
+      } else if(st.out && st.band !== "day"){
+        notes.push("<div class=\"notebox warn\"><strong>Busan combined surcharge</strong>Night + out-of-city is applied as one combined surcharge — 40% in the 20% night band, 50% at the 00:00–02:00 peak — not 20% + 30% stacked.</div>");
+      }
+    }
+    if(st.city === "jeju"){
+      if(st.type === "standard" && st.km > 20){
+        notes.push("<div class=\"notebox\"><strong>Jeju 20 km+ long-distance rate</strong>The distance charge switches to ₩120 per 126 m beyond 20 km (about 20% more), and the night +20% stacks on top of that part.</div>");
+      }
+      if(st.type !== "standard"){
+        notes.push("<div class=\"notebox\"><strong>Jeju large taxi</strong>Jeju publishes small, medium and large taxis; the Deluxe and Large options both use the large-taxi meter here (₩6,000 for 2 km, ₩200 per 120 m or 29 s), with no 20 km+ long-distance rate.</div>");
+      }
+    }
+    if(st.toll > 0){
+      notes.push("<div class=\"notebox\"><strong>Toll</strong>The toll is paid at actual cost on top of the meter, one way only — the return trip of an empty taxi is not your charge. Ask for the toll receipt too.</div>");
+    }
+    if(st.booking === "kride"){
+      notes.push("<div class=\"notebox\"><strong>k.ride</strong>+10% service fee on the metered fare, on every car tier. Its Standard tier calls a Blue Partner taxi, whose own call fee may also apply; the quote before you call is the price to compare.</div>");
+    } else if(st.booking === "kakaoblue"){
+      notes.push("<div class=\"notebox\"><strong>Kakao T Blue / Deluxe</strong>The call fee is ₩0–5,000 and moves with demand; the range above shows ₩0 at the low end and ₩5,000 at the high end. Kakao T's regular call has no call fee.</div>");
+    } else if(st.booking === "phone"){
+      notes.push("<div class=\"notebox\"><strong>Seoul phone call taxi</strong>Seoul's standard phone booking fee is ₩1,000 by day and ₩2,000 at night (phone bookings only; app calls follow the platform's fee).</div>");
+    } else if(st.booking === "jejucall"){
+      notes.push("<div class=\"notebox\"><strong>Jeju call taxi</strong>₩1,000 per call, for taxis that have registered a call fee. App products may add their own booking fee.</div>");
+    } else if(st.booking === "uberspeed" || st.booking === "ubergreen"){
+      notes.push("<div class=\"notebox\"><strong>Uber</strong>Speed Call adds a ₩3,000 service fee and Green (electric taxi) ₩1,000 — built into the price shown; Standard has no booking fee listed.</div>");
+    }
+    notes.push("<div class=\"notebox warn\"><strong>Check the meter</strong>If the driver skips the meter, quotes a flat price, or adds an out-of-city surcharge on an airport trip, note the plate and report it with the in-car QR sticker or 120.</div>");
+    $("f-notes").innerHTML = notes.join("");
+  }
+
+  function buildRoutes(){
+    var box = $("f-routes");
+    ROUTES.forEach(function(r){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = r.n;
+      b.addEventListener("click", function(){
+        $("f-city").value = r.city;
+        $("f-type").value = "standard";
+        $("f-km").value = r.km;
+        $("f-slow").value = r.slow;
+        band = "day";
+        syncControls();
+        $("f-out").checked = !!r.out;
+        $("f-toll").value = String(r.toll || 0);
+        $("f-booking").value = "none";
+        renderFare();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  $("f-city").addEventListener("change", function(){ syncControls(); renderFare(); });
+  $("f-type").addEventListener("change", function(){ syncControls(); renderFare(); });
+  $("f-km").addEventListener("input", renderFare);
+  $("f-slow").addEventListener("input", renderFare);
+  $("f-out").addEventListener("change", renderFare);
+  $("f-toll").addEventListener("change", renderFare);
+  $("f-booking").addEventListener("change", renderFare);
+  bands.forEach(function(b){
+    $("f-band-" + b).addEventListener("click", function(){
+      if(this.disabled) return;
+      band = b;
+      syncBands();
+      renderFare();
+    });
+  });
+
+  buildRoutes();
+  syncControls();
+  renderFare();
+
+  /* ---------------- Taxi app chooser ---------------- */
+
+  var APP = {
+    kride: {
+      name: "k.ride — Kakao Mobility's app for visitors",
+      m: [
+        ["Phone + Google / Apple / email", "no Korean number, no Kakao account"],
+        ["Overseas card / PayPal / Alipay+ / WeChat", "Korean-issued cards refused; auto-charged after the ride"],
+        ["+10% service fee", "all car tiers; Standard = Blue Partner taxi"],
+        ["EN / JA / ZH app", "search & driver chat translated in 133 languages"]
+      ]
+    },
+    kakao: {
+      name: "Kakao T — the regular call, at the plain meter fare",
+      m: [
+        ["Kakao account + SMS code", "foreign numbers from ~230 country codes, but SMS can fail"],
+        ["Foreign Visa / MC / JCB / Amex, or pay the driver", "cardholder name must match the account"],
+        ["Regular call: no call fee", "Blue / Deluxe call fee ₩0–5,000; cancel ₩2,000"],
+        ["Korean / English / Japanese UI", "some place names stay in Korean"]
+      ]
+    },
+    uber: {
+      name: "Uber Taxi — your existing Uber account",
+      m: [
+        ["Your Uber account", "no new sign-up; Seoul, Busan, Daegu, Daejeon, Incheon, Ulsan"],
+        ["Saved card, or in-person payment", "if the card is refused, choose in-person before requesting"],
+        ["Standard: no booking fee shown", "Speed Call +₩3,000 · Green +₩1,000"],
+        ["Your app language", "driver messages translated"]
+      ]
+    },
+    taba: {
+      name: "TABA — Seoul-government-verified app, widest card list",
+      m: [
+        ["Phone (foreign OK) / Google / Apple", "Korean number not mandatory; no advance booking"],
+        ["Visa, MC, Amex, Discover, Diners, JCB, UnionPay", "auto-charged; a temporary hold may appear"],
+        ["No published booking fee", "reviews report USD billing with a poor rate"],
+        ["English + all-language address search", "not listed in Busan"]
+      ]
+    },
+    street: {
+      name: "Hail a metered taxi / use a taxi stand",
+      m: [
+        ["No app", "taxi stands and street hails; Incheon Airport official ranks"],
+        ["In-car terminal / T-money / cash", "foreign Visa/MC/UnionPay/JCB/Amex where fitted"],
+        ["No booking fee", "the meter is the fare; tolls at cost"],
+        ["Show the Korean address or a map", "120 or 1330 can interpret"]
+      ]
+    }
+  };
+
+  var WHY = {
+    street: "No card that works in apps, or you want to pay cash: a street-hail or taxi-stand ride runs on the meter, and a Seoul taxi with a card terminal must accept a card and print a receipt. At Incheon Airport use the official ranks only (T1 5C/6C/6D, T2 7C) and ignore call-van solicitation.",
+    kakao: "You have a Korean 010 number and a card, so Kakao T's regular call is the best value: the meter fare with no call fee and the largest fleet. Register an overseas Visa / Mastercard / JCB / Amex card (the name must match your Kakao account); if registration fails, choose a regular call and “pay to the driver”.",
+    uber: "Keep the Uber app you already have: in Korea it calls licensed taxis (Uber Taxi, operator UT LLC). Your saved card is charged after the ride; if it is declined, switch to in-person payment before requesting and pay the driver in cash or by card. Speed Call adds ₩3,000, Green ₩1,000; Standard has no booking fee shown.",
+    kride: "k.ride is Kakao Mobility's visitor app: sign up with your home number plus Google, Apple or email, add an overseas card (or PayPal / Alipay+ / WeChat Pay) and search or chat in your own language. It adds a 10% service fee and its Standard car is a Blue Partner taxi — compare the quote shown before you call."
+  };
+
+  var BACKUP = {
+    kride: "k.ride — same drivers, no Kakao account, overseas card + 133-language translated chat; adds a 10% service fee.",
+    kakao: "Kakao T — regular call at the meter with no call fee; needs a Kakao account and phone verification; pay at the terminal if your card won't register.",
+    uber: "Uber Taxi — your existing Uber account, saved card or in-person payment; no booking fee on Standard.",
+    taba: "TABA — Seoul-government-verified, takes Visa, Mastercard, Amex, Discover, Diners, JCB and UnionPay; Seoul, Incheon and Jeju covered, not Busan.",
+    street: "Street hail / taxi stand — no app needed; pay by card at the terminal (foreign Visa/MC/UnionPay/JCB/Amex where fitted), T-money / WOWPASS transit balance, or cash."
+  };
+
+  function chooseApp(v){
+    var wantCash = v.paymode === "cash";
+    if(wantCash || !v.card){
+      return { top: "street", backup: v.krnum ? "kakao" : (v.uber ? "uber" : null) };
+    }
+    if(v.krnum) return { top: "kakao", backup: "kride" };
+    if(v.uber) return { top: "uber", backup: "kride" };
+    return { top: "kride", backup: (v.city === "busan" || v.city === "other") ? "street" : "taba" };
+  }
+
+  function effectiveMode(pick, v){
+    if(v.paymode === "auto"){
+      if(pick.top === "street") return v.card ? "card" : "cash";
+      return "auto";
+    }
+    return v.paymode;
+  }
+
+  function chooserTips(v, pick, eMode){
+    var tips = [];
+    if(v.luggage){
+      tips.push("<div class=\"notebox\"><strong>4+ people or heavy bags</strong>k.ride Comfort is a Venti van (up to 5), TABA has a Spacious 5-seater and Uber Taxi seats 4. At Incheon Airport hail a Jumbo 9-seater at T1 8C / T2 7D; Jeju large taxis (대형) take up to 8. Or split into two standard taxis.</div>");
+    }
+    if(!v.kraddr){
+      tips.push("<div class=\"notebox\"><strong>Destination not in Korean</strong>k.ride, Uber and TABA let you search in your own language; for a street taxi, show the address on a map or ask your hotel to write it in Korean.</div>");
+    }
+    if(v.airport){
+      tips.push("<div class=\"notebox\"><strong>Airport pickup</strong>Use the official ranks on arrivals level 1 — Seoul standard taxi T1 5C/6C/6D, T2 7C; deluxe T1 7C, T2 7D; Jumbo T1 8C, T2 7D; International Taxi T1 4C / T2 3C (1644-2255, book 48 h ahead). Ignore anyone who approaches you inside the hall.</div>");
+    }
+    if(v.city === "busan"){
+      tips.push("<div class=\"notebox\"><strong>Busan</strong>TABA does not list Busan — use k.ride, Kakao T or Uber. Busan's night surcharge is 23:00–04:00 (20%, or 30% from 00:00–02:00), and deluxe/large taxis carry no surcharge at all.</div>");
+    }
+    if(v.city === "jeju"){
+      tips.push("<div class=\"notebox\"><strong>Jeju</strong>Standard taxis charge a higher distance unit (₩120 per 126 m) after 20 km, and night runs 23:00–04:00 at +20%. TABA lists Jeju; k.ride and Kakao T pick up at Jeju Airport.</div>");
+    }
+    if(eMode === "auto" && (pick.top === "kakao" || pick.top === "uber")){
+      tips.push("<div class=\"notebox warn\"><strong>Auto-charge</strong>The app charges your card after the ride — do not pay the driver again. If your card was refused, switch to “pay to the driver” (Kakao T regular call) or “in-person payment” (Uber) before you request.</div>");
+    }
+    if(eMode === "card" && (pick.top === "kakao" || pick.top === "uber")){
+      tips.push("<div class=\"notebox\"><strong>Paying at the terminal</strong>Choose “pay to the driver” (Kakao T regular call) or “in-person payment” (Uber) before requesting, then pay by card at the in-car terminal. If DCC is offered, choose KRW.</div>");
+    }
+    if(eMode === "cash" && pick.top === "street"){
+      tips.push("<div class=\"notebox\"><strong>Cash</strong>Keep ₩10,000 and ₩1,000 notes — a ₩50,000 note for a short ride is awkward. Ask for a receipt (영수증) before you get out.</div>");
+    }
+    if(eMode === "card" && pick.top === "street"){
+      tips.push("<div class=\"notebox\"><strong>Card</strong>Insert the chip if tapping does nothing, choose KRW if DCC is offered, and ask for the receipt — since December 2025 Seoul receipts print the fare, times and any surcharge in English.</div>");
+    }
+    if(pick.top === "kakao" && eMode === "auto"){
+      tips.push("<div class=\"notebox\"><strong>Kakao T card setup</strong>My → Payment methods → Non-Korean card. Visa, Mastercard, JCB and Amex are supported; the cardholder name must match your Kakao account.</div>");
+    }
+    if(pick.top === "kride"){
+      tips.push("<div class=\"notebox\"><strong>k.ride notes</strong>Korean-issued cards are refused on purpose; a ₩100 temporary charge at card registration is a verification hold and is refunded. Cancelling more than 1 minute after a driver is assigned costs ₩2,000–5,000 + 10%.</div>");
+    }
+    if(pick.top === "uber"){
+      tips.push("<div class=\"notebox\"><strong>Uber notes</strong>Foreign cards on a Korean Uber account are not guaranteed — if your saved card is declined, in-person payment is the fallback. Uber's Korean pages name UT LLC as the operator.</div>");
+    }
+    if(pick.top === "street" && v.card && eMode !== "cash"){
+      tips.push("<div class=\"notebox\"><strong>Card at the terminal</strong>T-money's taxi payment service lists foreign-issued Visa, Mastercard, UnionPay, JCB and American Express — but some Incheon cabs' terminals cannot read prepaid transit cards, so keep a second card or cash.</div>");
+    }
+    if(pick.top === "taba"){
+      tips.push("<div class=\"notebox\"><strong>TABA notes</strong>No advance booking — request when you are ready to leave. Reviews report billing in USD with an unfavourable rate, so check the currency on the payment screen; do not pay the driver in cash as well.</div>");
+    }
+    return tips;
+  }
+
+  function buildPhrases(v, pick, eMode){
+    var lines = [];
+    lines.push({ kr: "이 주소로 가 주세요.", rom: "i ju-so-ro ga ju-se-yo.", en: "Please take me to this address." });
+    if(eMode === "auto"){
+      lines.push({ kr: "앱으로 자동결제했어요. 따로 결제 안 하셔도 돼요.", rom: "aep-eu-ro ja-dong-gyeol-je-haess-eo-yo. tta-ro gyeol-je an ha-syeo-do dwae-yo.", en: "It was paid automatically in the app — you don't need to charge me separately." });
+    } else if(eMode === "cash"){
+      lines.push({ kr: "현금으로 낼게요. 영수증 주세요.", rom: "hyeon-geum-eu-ro nael-ge-yo. yeong-su-jeung ju-se-yo.", en: "I'll pay in cash. Please give me a receipt." });
+    } else {
+      lines.push({ kr: "카드로 결제할게요. 영수증 주세요.", rom: "ka-deu-ro gyeol-je-hal-ge-yo. yeong-su-jeung ju-se-yo.", en: "I'll pay by card. Please give me a receipt." });
+    }
+    if(v.luggage){
+      lines.push({ kr: "짐이 많아서 대형택시가 필요해요.", rom: "jim-i man-a-seo dae-hyeong-taeksi-ga pil-yo-hae-yo.", en: "I have a lot of luggage, so I need a large taxi." });
+    }
+    return lines;
+  }
+
+  var lastKorean = "";
+
+  function renderChooser(){
+    var v = {
+      city: $("a-city").value,
+      krnum: $("a-krnum").checked,
+      card: $("a-card").checked,
+      kraddr: $("a-kraddr").checked,
+      luggage: $("a-luggage").checked,
+      uber: $("a-uber").checked,
+      airport: $("a-airport").checked,
+      paymode: $("a-paymode").value
+    };
+    var pick = chooseApp(v);
+    var app = APP[pick.top];
+    var eMode = effectiveMode(pick, v);
+
+    $("a-title").textContent = app.name;
+    $("a-sub").textContent = WHY[pick.top];
+    for(var i = 0; i < 4; i++){
+      $("a-m" + (i + 1)).textContent = app.m[i][0];
+      $("a-m" + (i + 1) + "s").textContent = app.m[i][1];
+    }
+
+    var bk = $("a-backup");
+    if(pick.backup){
+      bk.innerHTML = "<strong>Backup</strong>" + BACKUP[pick.backup];
+    } else {
+      bk.innerHTML = "<strong>Backup</strong>If no app fits, ask your hotel front desk to call a taxi, or call 120 (Seoul; English weekdays 09:00–18:00) / 1330 (24 h).";
+    }
+
+    var tips = chooserTips(v, pick, eMode);
+    $("a-tips").innerHTML = tips.join("");
+
+    var phrases = buildPhrases(v, pick, eMode);
+    lastKorean = phrases.map(function(p){ return p.kr; }).join("\n");
+    $("a-kr").textContent = phrases.map(function(p){ return p.kr; }).join("\n");
+    $("a-rom").textContent = phrases.map(function(p){ return p.rom; }).join(" ");
+    $("a-en").textContent = phrases.map(function(p){ return p.en; }).join(" ");
+  }
+
+  ["a-city", "a-krnum", "a-card", "a-kraddr", "a-luggage", "a-uber", "a-airport", "a-paymode"].forEach(function(id){
+    $(id).addEventListener("change", renderChooser);
+  });
+
+  $("a-copy").addEventListener("click", function(){
+    var btn = this, txt = lastKorean;
+    function done(){ btn.textContent = "Copied!"; setTimeout(function(){ btn.textContent = "Copy Korean text"; }, 1500); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ fallbackCopy(txt); done(); });
+    } else { fallbackCopy(txt); done(); }
+  });
+  function fallbackCopy(txt){
+    var ta = document.createElement("textarea");
+    ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  renderChooser();
+})();
+</script>
+</body>
+</html>

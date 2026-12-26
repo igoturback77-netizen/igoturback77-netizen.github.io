@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Thirteen static pages, no build step, no third-party requests.
+Fourteen static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -47,6 +47,10 @@ Thirteen static pages, no build step, no third-party requests.
   pre-order discounts, Global ATM fees and limits, DCC markup, WOWPASS vs CHECK iN SEOUL,
   the US$10,000 customs rule, an exchange & card fee calculator (9 options ranked) and a
   how-much-cash estimator.
+- `korea-taxi-fare-guide/index.html` — **Korea Taxi Fare Calculator & App Guide (2026)** (page 14):
+  Seoul / Busan / Jeju meters, night bands, out-of-city surcharge, Incheon Airport tolls,
+  International Taxi zone fares, a fare calculator, an app chooser (k.ride, Kakao T, Uber,
+  TABA), payment rules, taxi-stand numbers and Korean phrase cards.
 
 ---
 
@@ -63,7 +67,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — eleven URLs, the root and the ten tool pages.
+- `sitemap.xml` — fourteen URLs, the root and the thirteen tool pages.
 
 ## Affiliate links
 
@@ -512,3 +516,50 @@ and 12, `sitemap.xml`, `llms.txt`.)
 - Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 86208
   (WOWPASS), 74292 (SKT eSIM + T-money), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday
   `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL).
+
+
+---
+
+# Page 14 — Korea Taxi Fare Calculator & App Guide (2026)
+
+`korea-taxi-fare-guide/index.html` — **what the meter should say in Seoul, Busan and Jeju, which taxi
+app fits a foreign phone and card (k.ride, Kakao T, Uber, TABA), how to pay, and what to show the
+driver in Korean** (Deployed 26 December 2026, linked from the site index, pages 11–13,
+`sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Fare Calculator): city (Seoul / Busan / Jeju) × taxi type (standard, deluxe,
+  large/jumbo) × road distance (0.1–200 km) × slow or stopped minutes (0–240) × time band
+  (day / night +20% / night peak +40% or +30%) × out-of-city checkbox × Incheon Airport toll
+  (₩0 / Airport Expressway ₩3,200 / Incheon Bridge ₩2,000) × booking fee (none, Seoul phone ₩1,000
+  day / ₩2,000 night, Jeju call ₩1,000, k.ride +10%, Uber Speed Call ₩3,000, Uber Green ₩1,000,
+  Kakao T Blue/Deluxe ₩0–5,000) + 18 quick-route buttons.
+- Outputs: estimated range (low = free flow, high = with slow minutes) in won and USD at ₩1,338.20,
+  base / distance / slow-time / night / out-of-city / toll+booking breakdown, the same trip at every
+  available time band vs day, and dynamic notes (joint-zone reminder, Busan combined surcharge,
+  Jeju 20 km+ rate, deluxe night rule, toll, booking fees).
+- Inputs (widget 2 — Taxi App Chooser): city (Seoul / Busan / Jeju / other) × Korean 010 number ×
+  overseas card or wallet × Korean address × luggage/4+ people × Uber account × airport × payment
+  mode (auto / card at terminal / cash).
+- Outputs: best app (k.ride, Kakao T, Uber Taxi, TABA, street hail), backup, setup / payment /
+  extra cost / language metrics, scenario tips, and a Korean phrase card (destination, payment,
+  luggage) with a copy button.
+- Data (verified 26 December 2026): Seoul standard ₩4,800 / 1.6 km / ₩100 per 131 m / 30 s,
+  night +20% ₩5,800 ₩120, +40% ₩6,700 ₩140 (2023-02-01 rates, city page modified 14 Oct 2026);
+  deluxe & large ₩7,000 / 3 km / ₩200 per 151 m / 36 s, night 22–04 +20% ₩8,400 ₩240; out-of-city
+  +20% (not Seoul ↔ ICN joint zone), combined max 60% / 40%; phone call fee ₩1,000 / ₩2,000;
+  International Taxi zone A–E ₩70,000–95,000 sedan / ₩100,000–140,000 deluxe·large (tolls incl.,
+  book ≥48 h, 1644-2255); Airport Expressway toll ₩3,200, Incheon Bridge ₩2,000. Busan standard
+  ₩4,800 / 2 km / 132 m / 33 s, night 23–24 & 02–04 +20%, 00–02 +30%, out +30%, combined 40–50%;
+  deluxe & large ₩7,500 / 3 km / 140 m / 33 s, no surcharge. Jeju standard ₩4,300 / 2 km / 126 m /
+  31 s, ₩120 per 126 m after 20 km, night 23–04 +20%; large ₩6,000 / 2 km / 120 m / 29 s, night
+  +20%; small ₩3,000; call fee ₩1,000. Apps: k.ride +10% service fee, overseas cards + PayPal /
+  Alipay+ / WeChat Pay, 133-language chat, no Korean number; Kakao T regular call no fee, foreign
+  Visa/MC/JCB/Amex or pay driver; Uber Taxi (UT LLC) existing account, in-person payment, Speed
+  Call ₩3,000 / Green ₩1,000; TABA Seoul-verified, widest card list, not Busan; ICN ranks (Seoul
+  standard T1 5C/6C/6D, T2 7C; deluxe 7C/7D; jumbo 8C/7D; International 4C/3C). Payment: foreign
+  card via T-money taxi terminal (Visa/MC/UnionPay/JCB/Amex), T-money/Cashbee, WOWPASS T-money
+  balance, cash, app auto-pay / pay-to-driver; receipts in English since Dec 2025; QR complaint /
+  120 / 1330; lost property: T-money 1644-1188, Cashbee 1644-6001, Police Minwon 24 after 7 days.
+- Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 86208
+  (WOWPASS), 1163 (AREX Express), 121308 (Incheon Airport limousine bus), 74292 (SKT eSIM +
+  T-money); KKday `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL).
