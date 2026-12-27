@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Fourteen static pages, no build step, no third-party requests.
+Fifteen static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -51,6 +51,12 @@ Fourteen static pages, no build step, no third-party requests.
   Seoul / Busan / Jeju meters, night bands, out-of-city surcharge, Incheon Airport tolls,
   International Taxi zone fares, a fare calculator, an app chooser (k.ride, Kakao T, Uber,
   TABA), payment rules, taxi-stand numbers and Korean phrase cards.
+- `korea-pharmacy-hospital-guide/index.html` — **Korea Pharmacy, Clinic & Hospital Guide for
+  Tourists (2026)** (page 15): where to go for a cold, fever, sprain, sick child or emergency (24 h
+  convenience store OTC, pharmacy, local clinic, English-speaking international clinic, Moonlight
+  Children's Hospital, ER), 2026 uninsured costs and fee benchmarks, hotlines (119, 1330, 1339,
+  1577-7129, 129, 120, 1588-5644), travel-insurance receipts, medicine import rules, a care triage
+  helper and a Korean pharmacy & clinic phrase card builder.
 
 ---
 
@@ -67,7 +73,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — fourteen URLs, the root and the thirteen tool pages.
+- `sitemap.xml` — fifteen URLs, the root and the fourteen tool pages.
 
 ## Affiliate links
 
@@ -563,3 +569,56 @@ driver in Korean** (Deployed 26 December 2026, linked from the site index, pages
 - Affiliate links (all `rel="sponsored noopener noreferrer"`): Klook `?aid=147870` — 86208
   (WOWPASS), 1163 (AREX Express), 121308 (Incheon Airport limousine bus), 74292 (SKT eSIM +
   T-money); KKday `?cid=28807` — 121499 (eSIM + CHECK iN SEOUL).
+
+
+---
+
+# Page 15 — Korea Pharmacy, Clinic & Hospital Guide for Tourists (2026)
+
+`korea-pharmacy-hospital-guide/index.html` — **where to go when you get sick in Korea, what
+uninsured care costs, which hotline speaks English, what to show the pharmacist or doctor, and
+which receipts your travel insurer needs** (Deployed 27 December 2026, linked from the site index,
+pages 12–14, `sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Care Triage Helper): symptom (mild cold/headache, stomach/diarrhoea,
+  rash/allergy, injury, sick child, prescription refill, emergency) × time (weekday daytime /
+  evening-weekend-holiday / late night) × severity (mild / moderate / urgent) × language (English /
+  needs interpreter / Korean OK).
+- Outputs: recommended tier (24 h convenience store, neighborhood pharmacy, late-night/holiday
+  pharmacy, local clinic, international clinic, Moonlight Children's Hospital, ER/119), uninsured
+  cost range, opening hours, what to bring, how to find one (E-Gen path, pharm114, hotlines),
+  tel: hotline buttons and context notes (child red flags, language help, cost warning).
+- Inputs (widget 2 — Korean Pharmacy & Clinic Phrase Card Builder): 11 symptom checkboxes ×
+  duration (today / 1–2 days / 3+ days / a week+) × pharmacy vs clinic/ER × drug-allergy toggle
+  (optional medicine name) × pregnancy/breastfeeding × child age 0–17 × non-drowsy toggle.
+- Outputs: a large Korean card to show at the counter, romanization, English meaning, a Copy
+  button that switches to "Copied!", and setting-specific notes.
+- Data (verified 27 December 2026): 119 (24 h, free ambulance, Help Me 119 16 languages; private
+  ambulance fees from 14 Aug 2026 — general ₩40,000/10 km + ₩1,500/km, special ₩95,500 +
+  ₩2,300/km, +20% 18:00–09:00 & Sat/holiday); 1330 (24 h EN/JA/ZH, 08:00–19:00 RU/VI/TH/MY);
+  1339 KDCA 24 h; 1577-7129 Medical Korea 09:00–18:00 EN/ZH/JA/RU; 129 MOHW weekdays 09:00–18:00
+  Korean; 120 Dasan (foreign languages weekdays 09:00–18:00; English SMS); 1588-5644 BBB 24 h
+  20 languages; 112. Tiers: 24 h convenience store 13 designated / 11 sold (Tylenol 160 & 80 mg
+  discontinued since 2022; 1 pack per item; no sale under 12); public late-night pharmacies 240
+  nationwide / 39–40 Seoul 22:00–01:00; holiday duty pharmacies pharm114.or.kr; E-Gen Korean-only
+  search; Moonlight Children's Hospital 157 nationwide / 21 Seoul (Dec 2026); ER KTAS 1–5 and
+  Emergency Medical Service Act Art. 6(2). Costs: tourists not in NHIS, pay 100% of posted
+  non-covered/international rates (Medical Service Act Art. 45); 2026 NHIS benchmark clinic
+  ₩18,840 first visit (₩21,210 from Jan 2027) / ₩13,370 follow-up; hospital ₩17,500/₩12,680;
+  general ₩19,470/₩14,650; tertiary ₩21,440/₩16,620; estimates pharmacy OTC ₩3,000–15,000,
+  clinic + 3-day medicine ₩30,000–80,000, international clinic consultation ₩40,000–80,000+,
+  Moonlight ₩30,000–70,000, ER basic ₩100,000–300,000 / tests+IV ₩250,000–500,000 / CT
+  ₩600,000–1,000,000+; emergency medical management fee ₩23,000–68,000 (2026 points × ₩83.8);
+  Korea Herald 1 Dec 2026: 2.02–10.88× insured standard, ₩640,170 case; 30% night/holiday add-on
+  on consultation and dispensing fees. International clinics: SNUH +82-2-2072-0505, Severance
+  +82-2-2228-5800/5810, Samsung +82-2-3410-0200, Asan +82-2-3010-5001, Seoul St. Mary's
+  +82-2-2258-5745, Gangnam Severance +82-2-2019-3600, Kangbuk Samsung +82-2-2001-5100,
+  International Clinic Itaewon +82-2-790-0857. Documents: 진료비 영수증, 진료비 세부내역서,
+  진단서/진료확인서, 입퇴원확인서, 처방전, 약국 영수증; direct billing needs GOP. Import rules:
+  6 bottles / 3-month supply non-controlled; controlled drugs need MFDS permit via
+  nedrug.mfds.go.kr or narcotics@korea.kr at least 10 business days ahead, 90-day max, hand
+  luggage, no mail; dextromethorphan, codeine, amphetamine salts, benzodiazepines, CBD/THC listed.
+- Affiliate links (all `rel="sponsored noopener noreferrer"`; travel-prep products, explicitly not
+  medical or insurance services): Klook `?aid=147870` — 74292 (SKT eSIM + T-money), 86208
+  (WOWPASS), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday `?cid=28807` — 121499
+  (eSIM + CHECK iN SEOUL).
