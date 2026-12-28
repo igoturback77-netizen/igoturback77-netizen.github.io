@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Fifteen static pages, no build step, no third-party requests.
+Sixteen static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -57,6 +57,12 @@ Fifteen static pages, no build step, no third-party requests.
   Children's Hospital, ER), 2026 uninsured costs and fee benchmarks, hotlines (119, 1330, 1339,
   1577-7129, 129, 120, 1588-5644), travel-insurance receipts, medicine import rules, a care triage
   helper and a Korean pharmacy & clinic phrase card builder.
+- `korea-jjimjilbang-sauna-guide/index.html` — **Korea Jjimjilbang & Sauna Guide (2026)** (page 16):
+  2026 prices, hours and rules for Sparex Dongdaemun/Dongmyo, Riverside Spa Land, Club K Seoul,
+  Aquafield Hanam/Goyang/Anseong, Cimer, Hurshimchung, Busan Spa Land, Hongdae 24h Bulgama, Sea La La
+  and the local 24-hour saunas; the closed names (Dragon Hill, Siloam, Itaewon Land, Garden 5);
+  tattoo / child-age / minor / overnight rules; a jjimjilbang & spa budget calculator, a 12-step
+  etiquette checklist and a 27-phrase Korean card builder.
 
 ---
 
@@ -73,7 +79,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — fifteen URLs, the root and the fourteen tool pages.
+- `sitemap.xml` — sixteen URLs, the root and the fifteen tool pages.
 
 ## Affiliate links
 
@@ -622,3 +628,56 @@ pages 12–14, `sitemap.xml`, `llms.txt`.)
   medical or insurance services): Klook `?aid=147870` — 74292 (SKT eSIM + T-money), 86208
   (WOWPASS), 1163 (AREX Express), 3819 (Discover Seoul Pass); KKday `?cid=28807` — 121499
   (eSIM + CHECK iN SEOUL).
+
+
+---
+
+# Page 16 — Korea Jjimjilbang & Sauna Guide (2026)
+
+`korea-jjimjilbang-sauna-guide/index.html` — **what a Korean jjimjilbang or sauna costs in 2026,
+where you can actually sleep overnight, which famous venues closed, the tattoo / child-age /
+overnight rules, how a first visit works, and what to say at the counter** (Deployed 28 December
+2026, linked from the site index, pages 12–15, `sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Jjimjilbang & Spa Picker + Budget Calculator): area (anywhere, Seoul city-wide,
+  Dongdaemun/Dongmyo, Myeongdong/Jongno/Insadong, Gangnam/Seolleung, Hongdae/Sinchon,
+  Gangbyeon/Gwangjin, Yeongdeungpo/Mullae, Gyeonggi Starfield, Incheon Airport, Busan) × vibe
+  (any, traditional, budget 24 h, premium, family/water park, women only) × plan (day 4 h, evening
+  4 h, late night 3 h, overnight 12 h, full 24 h) × adults + children under 7 + children 7–12 ×
+  weekend × water-park toggle × add-ons (body scrub, sikhye + 2 eggs, massage chair).
+- Outputs: ranked list (up to 6) of matching venues with entry, overtime, add-ons and total in won
+  and US$; best-value verdict; first-timer pick note; hours/limits, rules, children and add-on
+  notes; area/vibe/water relaxation notes; Klook link for Sparex Dongdaemun, Aquafield or Spa Land.
+- Inputs (widget 2 — Etiquette Checklist): 12 ticks from "before you go" to "exit & settle", with
+  progress bar, localStorage persistence, Check all and Reset.
+- Inputs (widget 3 — Korean Phrase Card Builder): 27 phrases in 5 categories (counter, bath & sauna,
+  kids & rules, food & paying, luggage & exit), category filter chips; outputs a large Korean card
+  with romanisation and English plus a Copy button ("Copied!"; fallback "저기요" when nothing is ticked).
+- Data (verified 28 December 2026): Sparex Dongdaemun ₩14,000–15,000 day / ₩16,000–18,000 night
+  (Dec 2026 reviews split; Naver Place ₩15,000/₩18,000 on 31 Oct 2026), child ₩7,000/8,000 (2–7),
+  24 h from entry, luggage ₩20,000 (bag + one exit), lost key ₩20,000, 105 cm opposite-bath rule,
+  women's dryer ₩200/min, cleaning 01:00–03:00 (men 00:30–01:30, women 03:00–04:00; Klook
+  03:00–06:00); Sparex Dongmyo ₩15,000/₩18,000 from 19:00, child ₩10,000; Riverside Spa Land
+  jjimjil ₩15,000 day / ₩17,000 night, sauna ₩13,000, child ₩11,000/13,000, 15 h / 6 h, +₩1,000/h,
+  cleaning men 20:00–21:30 & 07:00–08:30, women 23:30–01:30, kiln 02:30–09:00 & 13:00–13:30;
+  Club K ₩17,000/19,000 12 h, ₩30,000 24 h, sauna ₩13,000 5 h, child ₩12,000, +₩2,000/h; Aquafield
+  ₩26,000/21,000 6 h, ₩18,000 after 16:00, ₩14,000 after 19:00, water park ₩48,000/38,000, multi
+  ₩58,000/48,000 9 h, +₩5,000/h, 36 m–elementary child, under 36 m free, hours 10:00–22:00 /
+  water park 10:00–19:00, outdoor cuts 12 Oct 2026, 2027 price notice 1 Jan 2027; Cimer ₩40,000/30,000
+  4 h (+₩10,000/h), aqua ₩70,000/60,000 winter (₩60,000/50,000 normal) 6 h, born 2019 or earlier,
+  closed 23–26 Mar 2027; Hurshimchung ₩15,000/18,000 + ₩4,000 gown, elementary ₩11,000/12,000,
+  preschool ₩7,000, 4 h / 6 h / 7 h, +₩2,000/h, tattoo ban, mixed bath ≤48 months & <100 cm;
+  Spa Land ₩26,000/21,000 4 h (+₩5,000/h; 6 h with ₩10,000 inside spend), 08:00–23:00 (last 22:00),
+  elementary+ same-gender guardian, luggage ₩3,000/5 h; Hongdae Bulgama ₩12,000/13,000 day,
+  ₩15,000/16,000 night, +₩2,000 clothes, 12 h (+₩1,500/h); Myeongdong Golden Sauna bath
+  ₩15,000/18,000, jjimjil ₩20,000 (women-only jjimjil/sleeping); Insadong Hanjeungmak ₩16,000;
+  Supsok Hanbang Land ₩16,000–17,000; Sea La La sauna ₩10,000, jjimjil ₩10,000+₩5,000 weekends/
+  holidays only since 24 Aug 2026, water park ₩60,000/50,000; Venue G Aqua24 ₩12,000/14,000;
+  Gold Rose ₩13,000/16,000 +₩2,000; Golden Spa ₩13,000/14,000; Spa Lei ₩22,000 8 h; HillSpa 24 h
+  (sauna cleaning 00:00–06:00), foreigner-only online 24 h US$20.25 / 4 h ~US$11.29. Closed:
+  Dragon Hill (shut since 2021), Siloam (Dec 2020), Itaewon Land (2019–20), Garden Five (~2020).
+- Affiliate links (all `rel="sponsored noopener noreferrer"`, `target="_blank"`): new verified Klook
+  tickets — Sparex Dongdaemun `244493` (from 133675 redirect, utm_campaign=147870), Aquafield Korea
+  Ticket `110249` (US$16.89), Spa Land Centum City `33180` (US$15.79); plus the five standard
+  links — Klook `?aid=147870` 74292 (SKT eSIM + T-money), 86208 (WOWPASS), 1163 (AREX Express), 3819
+  (Discover Seoul Pass); KKday `?cid=28807` 121499 (eSIM + CHECK iN SEOUL).
