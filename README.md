@@ -681,3 +681,69 @@ overnight rules, how a first visit works, and what to say at the counter** (Depl
   Ticket `110249` (US$16.89), Spa Land Centum City `33180` (US$15.79); plus the five standard
   links — Klook `?aid=147870` 74292 (SKT eSIM + T-money), 86208 (WOWPASS), 1163 (AREX Express), 3819
   (Discover Seoul Pass); KKday `?cid=28807` 121499 (eSIM + CHECK iN SEOUL).
+
+---
+
+# Page 17 — Korea Ski Resort & Winter Day-Trip Calculator (2026–2027)
+
+`korea-ski-resort-guide/index.html` — **five Korean ski resorts — Elysian Gangchon, Vivaldi Park, Mona
+Yongpyong, High1 and Phoenix Park — compared on 2026–27 opening dates, slopes, lift ticket, equipment,
+clothing, helmet, lesson and Seoul transport prices, with a cost calculator, a packing checklist and a
+Korean phrase card builder** (Deployed 29 December 2026, linked from the site index, pages 12–16,
+`sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Ski Resort Picker + Day-Trip Cost Calculator): transport (any cheapest public
+  transport, subway/ITX, KTX + local transfer, Seoul ski shuttle, drive) × level (first time, beginner,
+  intermediate/advanced) × resort (auto-recommend or one of the five) × session (morning 4 h,
+  afternoon 4 h, full day 6–8 h, night) × adults 1–8 + children 0–4 × weekend toggle × equipment,
+  clothing, helmet, goggles and lesson checkboxes.
+- Outputs: recommended resort for the conditions with total KRW and US$, per person, from-Seoul time
+  and mode, adult lift price; itemised breakdown (lift, equipment, clothing, helmet, goggles, lesson,
+  round-trip transport); notes (ITX-Cheongchun 40% lift / 50% rental trick for Elysian, weekend-rate
+  note, lesson assumption, High1 foreigner-bus note, excluded resorts, estimate disclosures);
+  five-resort comparison table ranked by total; KORAIL PASS (Klook) box when KTX is chosen.
+- Inputs (widget 2 — Winter Ski Day Packing Checklist): 20 items (14 before you go, 6 at the resort)
+  with progress bar, localStorage key `ski-day-checklist-2026-27`, Check all and Reset.
+- Inputs (widget 3 — Korean Phrase Card Builder): 35 phrases in 5 categories (rental & sizes, lessons,
+  lifts & slopes, shuttle & meeting point, safety & injury), category filter chips; large Korean card
+  with romanisation and English plus Copy button ("Copied!"; fallback "저기요" when nothing is ticked).
+- Data (verified 29 December 2026): seasons — Phoenix and Yongpyong opened 22 Nov 2026, High1 24 Nov,
+  Vivaldi 27 Nov, Elysian 28 Nov; closes Vivaldi 1 Mar 2027, High1 21 Mar 2027 (planned), Elysian and
+  Yongpyong March 2027 (TBA), Phoenix TBA (pass to 1 Mar 2027). Elysian: 10 slopes (8 beginner/
+  intermediate), 3h/4h/6h ₩70,000/₩75,000/₩85,000 weekday and ₩86,000/₩91,000/₩101,000 weekend, child
+  ₩57,000/₩61,000/₩69,000 and ₩69,000/₩73,000/₩81,000, rental ≤4h ₩33,000 / >4h ₩38,000, clothing
+  ₩25,000/₩30,000, helmet ₩5,000/₩8,000, subway Sangbong–Baegyang-ri ₩2,650 (61–68 min) + free
+  shuttle, ITX via Gapyeong ₩7,250 one way, ITX 40% lift / 50% rental discount, Home Ticket 6h ₩52,000,
+  ski school 2.5h ₩320,000/₩370,000 per team +₩70,000 per extra person. Vivaldi: 10 slopes, 10 lifts,
+  5h/6h/7h ₩75,000/₩79,000/₩83,000 weekday and ₩91,000/₩95,000/₩99,000 weekend, child ₩68,000/₩82,000,
+  ₩71,000/₩86,000, ₩75,000/₩89,000, rental 6h/7h/8h ₩34,000/₩36,000/₩38,000 weekday, ₩43,000/₩45,000/
+  ₩47,000 weekend, helmet ₩5,000–7,000, ski school 5:1 2h ₩100,000 / 4h ₩150,000, Seoul bus ₩10,000 /
+  ₩8,000 one way (₩20,000/₩16,000 return), closed 8–14 Dec 2026. Yongpyong: 28 slopes (29.1 km,
+  Rainbow 5.6 km), 4h/6h/8h ₩79,000/₩89,000/₩99,000, child ₩69,000/₩79,000/₩89,000, rental ₩44,000/
+  ₩49,000/₩54,000, clothing ₩22,000 half-day / ₩33,000 day / ₩50,000 day+night, helmet ~₩5,000–10,000,
+  ski school 1:5 2h ₩80,000 (min 4), private 1–3 2h ₩250,000 / 3h ₩350,000 / day ₩400,000, KTX
+  Seoul–Jinbu ₩21,900 (Cheongnyangni ₩20,300), Jinbu station shuttle (winter 09:15–21:20 Fri–Sun),
+  foreigner bus ₩22,000/₩44,000, taxi ₩21,000–23,000. High1: 19 slopes (4.2 km), 3h/4h/7h/day
+  ₩66,000/₩73,000/₩88,000/₩111,000 same adult/child (5–13, none under 5), rental 4h/7h/day ₩28,000/
+  ₩38,000/₩54,000, helmet free, no resort clothing (~₩15,000 shop), private 2h ₩280,000, child 1:1
+  ₩310,000, family 3–5 ₩380,000, foreigner bus ₩26,000/₩52,000, high1global.com peak 4h ₩51,100 /
+  7h ₩61,600 / day ₩77,700 (off-peak ₩43,800/₩52,800/₩66,600), night from 12 Dec 2026 to 28 Feb 2027.
+  Phoenix: 18 slopes (6 Olympic venues), 4h/6h ₩89,000/₩99,000, night ₩79,000 (6h late-night ₩89,000),
+  rental ₩38,000/₩45,000/₩50,000, helmet ₩10,000 (child ₩3,000), lesson 1:1–1:4 ₩160,000/₩200,000/
+  ₩250,000/₩300,000, KTX Seoul–Pyeongchang ₩19,700 (Cheongnyangni ₩18,000) + taxi (station shuttle
+  ended 17 Mar 2025), ski bus ₩19,000/₩34,000, activity sale to 31 Dec 2026 (4h ₩63,300, 6h ₩70,300,
+  6h+rental ₩83,300, night ₩56,300).
+- Affiliate links (all `rel="sponsored noopener noreferrer"`, `target="_blank"`, disclosure on page):
+  existing verified links only — Klook `?aid=147870` 2847 (KORAIL PASS), 1163 (AREX Express), 74292 (SKT
+  eSIM + T-money), 86208 (WOWPASS), 3819 (Discover Seoul Pass); KKday `?cid=28807` 121499 (eSIM + CHECK
+  iN SEOUL). New Klook ski products could not be verified (search did not render on 29 Dec 2026), so
+  none were added; no `s.klook.com` links. KORAIL PASS link appears in the result box only when the
+  KTX transport mode is selected.
+- Tests: quickjs DOM harness — 360 input combinations (5 transport × 3 levels × 6 resorts × 4 sessions ×
+  weekend/party variants), 0 errors, 0 empty results; scenario checks Elysian subway 2 adults half
+  ₩286,600, Vivaldi weekend full 2 adults + 1 child with lesson/goggles ₩1,055,000, High1 shuttle 2
+  adults night ₩336,000, Phoenix KTX full 2 adults ₩476,800, Yongpyong KTX half 2 adults ₩431,600,
+  auto+KTX+advanced → Yongpyong, auto+subway → Elysian, Phoenix+subway fallback via shuttle ₩382,000,
+  High1 family lesson ₩872,000, Elysian 2-adult lesson ₩676,600; checklist 0→2→20→0 + localStorage;
+  35 phrases / 3 defaults, chip filter, copy "Copied!". All affiliate anchors have `sponsored
+  noopener noreferrer` and `target="_blank"`.
