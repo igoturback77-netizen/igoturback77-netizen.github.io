@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Sixteen static pages, no build step, no third-party requests.
+Eighteen static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -63,6 +63,15 @@ Sixteen static pages, no build step, no third-party requests.
   and the local 24-hour saunas; the closed names (Dragon Hill, Siloam, Itaewon Land, Garden 5);
   tattoo / child-age / minor / overnight rules; a jjimjilbang & spa budget calculator, a 12-step
   etiquette checklist and a 27-phrase Korean card builder.
+- `korea-ski-resort-guide/index.html` — **Korea Ski Resort & Winter Day-Trip Calculator (2026–2027)**
+  (page 17): Elysian Gangchon, Vivaldi Park, Mona Yongpyong, High1 and Phoenix Park compared on
+  2026–27 opening dates, lift, equipment, clothing, helmet, lesson and Seoul transport prices, with
+  a resort picker and cost calculator, a 20-item packing checklist and a 35-phrase Korean card.
+- `seoul-traditional-market-guide/index.html` — **Seoul Traditional Markets & Street Food Guide (2026)**
+  (page 18): Gwangjang Market, Myeongdong Night Market, Mangwon Market, Tongin Market, Namdaemun
+  Market and Noryangjin Fish Market compared on 2026 street food prices, opening hours, closed days,
+  card vs cash rules and overcharging traps, with a market matcher and street food budget calculator,
+  an 18-item etiquette and anti-scam checklist and a 37-phrase Korean market card builder.
 
 ---
 
@@ -746,4 +755,77 @@ Korean phrase card builder** (Deployed 29 December 2026, linked from the site in
   auto+KTX+advanced → Yongpyong, auto+subway → Elysian, Phoenix+subway fallback via shuttle ₩382,000,
   High1 family lesson ₩872,000, Elysian 2-adult lesson ₩676,600; checklist 0→2→20→0 + localStorage;
   35 phrases / 3 defaults, chip filter, copy "Copied!". All affiliate anchors have `sponsored
+  noopener noreferrer` and `target="_blank"`.
+
+
+---
+
+# Page 18 — Seoul Traditional Markets & Street Food Guide (2026)
+
+`seoul-traditional-market-guide/index.html` — **six Seoul traditional markets and street food spots —
+Gwangjang Market, Myeongdong Night Market, Mangwon Market, Tongin Market, Namdaemun Market and
+Noryangjin Fish Market — compared on verified 2026 food prices, opening hours, closed days, card vs
+cash rules and overcharging traps, with a market matcher and street food budget calculator, an
+18-item etiquette and anti-scam checklist and a 37-phrase Korean market card builder** (Deployed
+30 December 2026, linked from the site index, pages 12–17, `sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Market Matcher & Street Food Budget Calculator): priority (best first visit,
+  local vibe, seafood, lunchbox experience, late evening) × payment (any, card first, cash only) ×
+  party size 1–8 × 16 dishes with quantities (bindaetteok ₩6,000, mayak gimbap ₩4,000, tteokbokki
+  ₩5,000, sundae ₩8,000, kalguksu ₩7,000, hotteok ₩3,000, bungeoppang 4 pc ₩5,000, twist donut
+  ₩1,000, tanghulu ₩5,000, egg bread ₩2,500, fish cake ₩2,000, croquette ₩700, yukhoe 200 g ₩23,000,
+  galchi-jorim ₩14,000, mixed sashimi ₩50,000, Tongin yeopjeon lunchbox ₩12,000).
+- Outputs: best-matching market with reasons, total KRW + US$ (₩1,336.70, BOK 29 Dec 2026),
+  per person, suggested cash buffer (50% at card-mixed markets, 10–15% at card-friendly markets,
+  minimum ₩5,000), hours, closed days, nearest station, card & cash guidance, watch-outs, itemised
+  food breakdown, conditional notes (card-mixed warning, Noryangjin 2F table-setting fee, party of
+  5+, cash rule of thumb), WOWPASS / CHECK iN SEOUL box when card-first is chosen, and a ranked
+  six-market comparison table (match label, hours, closed, card, station, typical budget).
+- Inputs (widget 2 — Etiquette & Anti-Scam Checklist): 18 items (7 before you go, 11 at the market)
+  with progress bar, localStorage key `seoul-market-checklist-2026`, Check all and Reset.
+- Inputs (widget 3 — Korean Market Phrase Card Builder): 37 phrases in 5 categories (ordering &
+  portions, price & payment, spice & dietary, takeaway & eat-in, politeness & thanks), category
+  filter chips; large Korean card with romanisation and English plus Copy button ("Copied!";
+  fallback "저기요" when nothing is ticked).
+- Data (verified 30 December 2026): Gwangjang — food alley 09:00–23:00 daily, general market
+  09:00–18:00 and 2F vintage arcade 10:00–19:00 (both closed Sundays); Jongno 5-ga Exit 8 62 m;
+  bindaetteok ₩6,000 (mixed ₩16,000), mayak gimbap ₩4,000, yukhoe ₩23,000, kalguksu ₩7,000, sundae
+  ₩8,000; card mixed (80% claimed Nov 2025 vs 1/10 tested; foreign cards can fail); 88 QR-menu
+  stalls in 20 languages; stall real-name system from 1 Jun 2026; restaurant price-display rule from
+  1 Sep 2026; overcharging cases Nov 2025 / Apr 2026 / Aug 2026; 29–30 Dec 2026 presidential remark
+  and Ministry of SMEs penalty; mystery shoppers 316 checks/238 problems. Myeongdong — no official
+  hours (permit 15:00 winter weekdays, 14:00 weekends; carts ~16:00–17:00 weekdays, from ~14:00
+  weekends, pack up 22:00–23:00; best 17:00–19:00); 346 stalls (243 food) Mar 2026; alternate-day
+  rota; Dec 2026 boards: fish cake ₩2,000, egg bread ₩2,000–2,500, hotteok ₩3,000–4,000, tteokbokki
+  ₩5,000–7,000, corn dog ₩4,000, bungeoppang 4 for ₩5,000, candied sweet potato ₩7,000, lobster
+  ₩20,000; 118/250 card readers Jun 2024 (~47%); price labels since 1 Jan 2025; no tax refund.
+  Mangwon — ~10:00–20:00 (shops to 21:00), no market-wide closing day; shop days off (Hoonhoon
+  Hotteok Mon, Mangwon Croquette Sun, Busan Daewon Eomuk Wed–Thu, Mangwon Tteokgalbi Mon); Mangwon
+  Exit 2 350 m; croquette ₩700–1,000, hotteok ₩1,500–2,000, kkwabaegi ₩1,000, kalguksu ₩5,000–6,000,
+  tteokbokki ₩3,500, eomuk ₩500; card-wide (2023 report 100%, 94 Onnuri merchants Sep 2024).
+  Tongin — market 07:00–21:00; yeopjeon ₩500 (10 = ₩5,000; typical start ₩10,000 pp), sold 11:00–15:00
+  weekdays / 11:00–16:00 weekends; closed Mon & 3rd Sun (changed from Tue 1 Apr 2026); rice & soup
+  ₩1,000 each; Gyeongbokgung Exit 2 515 m; customer-centre renovation 29 Sep 2026–30 Jan 2027
+  (planned) with pop-up yeopjeon store across the lane and outdoor tables; card/cash/bank transfer at
+  counter. Namdaemun — closed every Sunday (both alleys); Kalguksu Alley 06:00–21:00 (36 m from
+  Hoehyeon Exit 5), Galchi-jorim Alley 03:00–21:00 (179 m); arcades close 17:00–18:30 (accessory
+  arcades Sat 14:00); kalguksu set ₩9,000–10,000; galchi-jorim ₩14,000 pp; cash-oriented.
+  Noryangjin — sales daily (premium live fish 24 h, general 01:30–22:00, shellfish 01:00–22:00);
+  auctions 00:00–03:00, closed Sundays, 1 Jan, Seollal/Chuseok; Noryangjin Exit 9 150–200 m (Line 9
+  Exit 7 ~70 m); mixed hoe ₩50,000 (Aug 2026); 2F table fee ₩4,000–5,000 pp (2025), some ₩6,000
+  without maeuntang; maeuntang ~₩30,000 for 3; king crab cooking ₩8,000/kg, trimming ₩10,000/portion;
+  cards accepted, Onnuri vouchers; Wednesday Fisheries Day 20–30% + table-fee coupon.
+- Affiliate links (all `rel="sponsored noopener noreferrer"`, `target="_blank"`, disclosure on page):
+  existing verified links only — Klook `?aid=147870` 86208 (WOWPASS), 74292 (SKT eSIM + T-money),
+  1163 (AREX Express), 3819 (Discover Seoul Pass); KKday `?cid=28807` 121499 (eSIM + CHECK iN SEOUL).
+  No new affiliate product added; no `s.klook.com` links; the page states that none of the cards is
+  required to buy street food.
+- Tests: quickjs DOM harness — 240 calculator combinations (5 priorities × 3 payment modes × 4 party
+  sizes × 4 dish sets), 0 errors; scenario checks default Gwangjang ₩14,000 (2 people, buffer ₩7,000),
+  locals+card → Mangwon (buffer ₩5,000, WOWPASS box), seafood+sashimi → Noryangjin ₩50,000 (table-fee
+  note), lunchbox+dosirak ×2 → Tongin ₩24,000 (+tteokbokki ₩29,000), no dishes → ₩0, late+cash
+  Myeongdong foods → Myeongdong ₩17,500, first+card Namdaemun foods → Namdaemun ₩21,000 with
+  card-mixed warning, party 4 per person ₩5,250 and party-of-5 note; checklist 0→2→18→0 +
+  localStorage; 37 phrases / 5 defaults, price-chip filter (8), copy "Copied!" and reset, empty →
+  "저기요"; JSON-LD `WebApplication` + `FAQPage` (12); all 7 affiliate anchors have `sponsored
   noopener noreferrer` and `target="_blank"`.
