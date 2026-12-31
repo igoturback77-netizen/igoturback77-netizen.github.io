@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Eighteen static pages, no build step, no third-party requests.
+Nineteen static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -72,6 +72,12 @@ Eighteen static pages, no build step, no third-party requests.
   Market and Noryangjin Fish Market compared on 2026 street food prices, opening hours, closed days,
   card vs cash rules and overcharging traps, with a market matcher and street food budget calculator,
   an 18-item etiquette and anti-scam checklist and a 37-phrase Korean market card builder.
+- `korea-post-shipping-guide/index.html` — **Korea Post & International Shipping Calculator (2026)**
+  (page 19): EMS, Air Parcel, Surface Parcel, K-Packet and Small Packet rates for 23 destinations
+  from the official 1 July 2026 Korea Post tariff (MSIT Notice 2026-46) in won and US$, Korea Post
+  box sizes and prices (0호–5호), volumetric weight, a prohibited and restricted items checker
+  (lithium batteries, perfume, kimchi and ramen rules by country), a 15-item shipping checklist,
+  a 44-phrase Korean post office card builder and Seoul and Incheon Airport post office hours.
 
 ---
 
@@ -88,7 +94,7 @@ work on Seoul transport should I buy for my trip — and what will it cost?**
   links a visitor clicks (a few of them affiliate links, below).
 - `llms.txt` — plain-text summary for AI answer engines.
 - `robots.txt` — allows search engines and the main AI crawlers, points to the sitemap.
-- `sitemap.xml` — sixteen URLs, the root and the fifteen tool pages.
+- `sitemap.xml` — nineteen URLs, the root and the eighteen tool pages.
 
 ## Affiliate links
 
@@ -829,3 +835,86 @@ cash rules and overcharging traps, with a market matcher and street food budget 
   localStorage; 37 phrases / 5 defaults, price-chip filter (8), copy "Copied!" and reset, empty →
   "저기요"; JSON-LD `WebApplication` + `FAQPage` (12); all 7 affiliate anchors have `sponsored
   noopener noreferrer` and `target="_blank"`.
+
+
+---
+
+# Page 19 — Korea Post & International Shipping Calculator (2026)
+
+`korea-post-shipping-guide/index.html` — **Korea Post international shipping calculator from the official
+1 July 2026 tariff (MSIT Notice 2026-46): EMS, Air Parcel, Surface Parcel, K-Packet and Small Packet for
+23 destinations and 0.5–30 kg in won and US$, with box sizes and prices, volumetric weight, a prohibited
+and restricted items checker, destination customs rules, a 15-item shipping checklist and a 44-phrase
+Korean post office card builder** (Deployed 31 December 2026, linked from the site index, pages 12–18,
+`sitemap.xml`, `llms.txt`.)
+
+- Inputs (widget 1 — Korea Post Shipping Calculator): destination (23 options in 7 groups: US, Canada,
+  Japan, China, Taiwan, Hong Kong, Vietnam, Thailand, Singapore, Philippines, Malaysia, Indonesia, UK,
+  Germany, France, Spain, Australia, New Zealand, Brazil, and zone groups Z1–Z4) × packed weight
+  0.5–30 kg (number + slider, presets 1 kg skincare / 3 kg snacks / 7 kg clothes / 15 kg extra bag /
+  25 kg heavy box) × Korea Post box (none, 0호 ₩300, 1호 ₩700, 2호 ₩800, 2-1호 ₩900, 3호 ₩1,100,
+  4호 ₩1,700, 5호 ₩2,300) × 6 checkboxes (food, skincare/liquids, lithium batteries/electronics,
+  fragile, excess luggage, EMS 5% online pre-registration).
+- Outputs: best-value tracked service (cheapest of EMS / Air Parcel / K-Packet, excluding surface and
+  untracked Small Packet), total incl. box in KRW + US$, transit time, tracking, billable weight
+  (actual vs volumetric), price breakdown, dynamic warnings (flag × destination food/cosmetics rules,
+  volumetric note, over-20 kg / EMS limit note, K-Packet no-insurance note, customs note for the
+  destination), and a five-service comparison table (price KRW/US$, transit, tracking, max, step, note)
+  with Best value / Fastest / Cheapest / No tracking badges.
+- Inputs/outputs (widget 2 — Prohibited & Restricted Items Checker): 16 items (power bank/lithium
+  battery/e-cigarette, phone/laptop/tablet, perfume, aerosol, nail polish, AA/AAA, skincare, kimchi,
+  ramen, packaged snacks, meat, dairy, ginseng/supplements, alcohol, fresh produce/seeds, fragile
+  ceramics) × 23 destinations → Usually OK / Check at the counter / Not allowed by Korea Post, with
+  the destination-specific note.
+- Inputs (widget 3 — Shipping Prep Checklist): 15 items in three groups (Before you go 1–7, At the
+  post office 8–12, After you post 13–15), progress bar, localStorage key
+  `korea-post-shipping-checklist-2026`, Check all and Reset.
+- Inputs (widget 4 — Korean Post Office Phrase Card Builder): 44 phrases in 5 categories (post office
+  & service, box & packing, customs & contents, fragile & delivery, address & payment), category
+  chips; large Korean card with romanisation and English; Copy button ("Copied!"; empty → "저기요"),
+  7 default phrases.
+- Data (verified 31 December 2026): rates parsed directly from **MSIT Notice No. 2026-46 — 국제우편에
+  관한 요금 (effective 1 July 2026)**: EMS 비서류 (0.5–2 kg in 0.25 kg steps, then 0.5 kg to 30 kg),
+  Air Parcel (0.5 kg steps to 20 kg), Surface Parcel (1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 kg),
+  K-Packet and Small Packet (100 g steps to 2 kg), zone list (별표 8). Examples: US 1 kg EMS ₩46,000 /
+  Air ₩28,000 / K-Packet ₩23,430 / Small Packet ₩18,230 / Surface ₩12,000; US 3 kg Air ₩48,000;
+  7 kg ₩94,000; 15 kg ₩185,500; 20 kg Air ₩242,500 / Surface ₩74,000; 25 kg EMS only ₩545,500;
+  30 kg ₩650,000; Japan 1 kg EMS ₩28,500 / Air ₩18,000 / K-Packet ₩14,090 / Surface ₩9,900; UK 1 kg
+  K-Packet ₩17,590; China 1 kg K-Packet ₩15,400 / EMS ₩20,000. USD at ₩1,332.80 (Bank of Korea,
+  30 Dec 2026; Tools 17–18 used ₩1,336.70). Max weight: 30 kg EMS (20 kg to Spain and Australia),
+  20 kg Air/Surface, 2 kg K-Packet/Small Packet. K-Packet 19 countries. Volumetric weight
+  L×W×H÷6,000 for EMS/Air/K-Packet/Small Packet (not Surface). EMS 5% online pre-registration
+  discount (not with stamps); EMS pick-up ₩3,000 + ₩1,000/extra (max ₩5,000).
+- Boxes: 0호 22.5×15.5×3 cm ₩300 (reported 2026; ₩500 at launch Jul 2025); 1호 22×19×9 ₩700;
+  2호 27×18×15 ₩800; 2-1호 35×25×10 ₩900; 3호 34×25×21 ₩1,100; 4호 41×31×28 ₩1,700;
+  5호 48×38×34 ₩2,300; EMS M ₩2,000 / L ₩2,700. No 6호 in the official list. Volumetric weight of
+  the box: 0.17 / 0.63 / 1.22 / 1.46 / 2.98 / 5.93 / 10.34 kg.
+- Prohibited items: Korea Post bans rechargeable lithium batteries and any device with a built-in
+  lithium battery, perfume, aerosol sprays; disposable AA/AAA OK; button cells only installed (max 2).
+  Kimchi: metal can, ≤70%, EMS sticker — US (not AK/HI), Japan (not Okinawa), Canada, Australia, NZ,
+  China, Thailand, Philippines, Malaysia, UK & France (from 1 Dec 2026); suspended Germany, Spain,
+  Vietnam; Hong Kong no meat/fish foods. US page lists food, meat products and ramen (incl. soup) as
+  prohibited; Australia quarantine; Spain returns noodles/canned food; Germany few foods; NZ MPI.
+- Customs: US de minimis suspended (EO 14388, 20 Feb 2026; CBP mail informal entry from 24 Jul 2026,
+  ≤ US$2,500); EU VAT all imports + flat €3 duty per item from 26 Jun 2026; DE gift €45 / fee €7.50;
+  FR fee €21; ES 20 kg + fee €16.48; JP ¥10,000 + ¥200; CA C$60/C$20; UK £39/£15; AU A$1,000;
+  NZ NZ$1,000; CN CNY 50; PH ₱10,000; MY MYR 500; HK free port (HK$4,000 declaration); VN VND
+  1,000,000; TH duty on all goods + VAT from 1 Jan 2026.
+- Post offices: Seoul Central (70 Sogong-ro, Jung-gu; Mon–Fri 09:00–18:00, banking 16:30; cut-off
+  17:30; Myeongdong Exit 5 5 min; 02-6450-1114); Seoul Trade Center (COEX Mall B1, Samseong;
+  09:00–18:00; 02-551-1607); Seogyo-dong/Hongdae (62 Yanghwa-ro; 02-332-0288); Itaewon
+  (212 Noksapyeong-daero; 09:00–12:00, 13:00–18:00; 02-798-2005); Incheon T1 mail office
+  (2F central general area, 09:00–18:00, reported weekdays only); Incheon T2 — no post office
+  (postbox 3F Gate 6, Hanjin domestic courier 24h 3F west Gate 1).
+- Affiliate links: existing verified links only — Klook `?aid=147870` 1163 (AREX), 121308 (limousine
+  bus), 86208 (WOWPASS), 74292 (SKT eSIM + T-money), 3819 (Discover Seoul Pass); KKday `?cid=28807`
+  121499 (eSIM + CHECK iN SEOUL). No new affiliate product; no `s.klook.com` links; the page states
+  none of them is a postal or shipping service.
+- Tests: quickjs DOM harness — 828 lockstep calculator combinations (23 destinations × 9 weights ×
+  3 boxes × online) matched an independent computation from the parsed MSIT notice; named scenarios
+  US 1 kg K-Packet ₩23,430, US 3 kg Air ₩48,000, US 7 kg ₩94,000, US 15 kg ₩185,500, US 25 kg EMS
+  ₩545,500, US 30 kg ₩650,000, ES/AU 25 kg no service, US 2 kg 5호 box billable 10.34 kg → Air
+  ₩136,300, JP 1 kg 3호 box 2.98 kg → Air ₩24,600, US 1 kg EMS online ₩43,700; item checker 36 cases
+  + 16×23 grid; checklist 0→2→15→0 + localStorage reload; 44 phrases / 7 defaults / chip filter (9) /
+  copy "Copied!" and empty → "저기요"; JSON-LD `WebApplication` + `FAQPage` (12); 6 affiliate anchors
+  with `sponsored noopener noreferrer` + `target="_blank"`; 18 topnav links.

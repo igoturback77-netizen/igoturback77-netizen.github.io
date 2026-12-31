@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Post Shipping Calculator (2026): EMS, Air Parcel, Surface Parcel, K-Packet &amp; Box Prices Explained</title>
+<meta name="description" content="Free 2026 Korea Post international shipping calculator — official EMS, Air Parcel, Surface Parcel, K-Packet and Small Packet rates to the US, Japan, China, Europe, Australia and more, in won and US$. Box sizes and prices (1호–5호), volumetric weight, lithium battery and perfume bans, kimchi and ramen rules by country, a prohibited-item checker, a shipping checklist, Korean post office phrase cards and Seoul &amp; Incheon Airport post office hours.">
+<link rel="canonical" href="https://igoturback77-netizen.github.io/korea-post-shipping-guide/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Seoul Travel Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Post Shipping Calculator (2026): EMS, Air Parcel, Surface Parcel, K-Packet &amp; Box Prices">
+<meta property="og:description" content="Official 1 July 2026 Korea Post rates for EMS, Air Parcel, Surface Parcel, K-Packet and Small Packet — destination, weight and box in, cost, transit time and tracking out. Plus what you cannot send (lithium batteries, perfume, kimchi rules by country), box sizes, post office hours and Korean phrase cards.">
+<meta property="og:url" content="https://igoturback77-netizen.github.io/korea-post-shipping-guide/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f4c81">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5a6577; --line:#e2e8f0; --bg:#f6f8fa; --card:#ffffff;
+    --brand:#0f4c81; --brand-soft:#e8f1f8; --pass:#0f766e; --pass-soft:#e7f6f1;
+    --cash:#475569; --cash-soft:#eef1f5; --warn:#8a5a00; --warn-soft:#fdf6e3;
+    --danger:#9b1c1c; --danger-soft:#fdecec;
+    --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.06), 0 8px 24px -12px rgba(15,23,42,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#e6edf5; --muted:#9aa8ba; --line:#26313d; --bg:#0d1319; --card:#141c24;
+      --brand:#7cc0ea; --brand-soft:#102435; --pass:#4ade9b; --pass-soft:#122a22;
+      --cash:#b6c2d1; --cash-soft:#1b242e; --warn:#e8c07a; --warn-soft:#2a2415;
+      --danger:#f29b9b; --danger-soft:#2c1717;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header.top{border-bottom:1px solid var(--line); background:var(--card)}
+  .topinner{max-width:880px; margin:0 auto; padding:22px 20px 20px}
+  .brandline{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--brand); display:inline-block}
+  .topnav{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+  .toplink{font-size:12.5px; letter-spacing:0; text-transform:none; text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 11px; color:var(--brand); font-weight:600}
+  h1{font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.22; margin:10px 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:1rem}
+  .stamp{margin-top:12px; font-size:.82rem; color:var(--muted)}
+  .stamp strong{color:var(--ink); font-weight:600}
+  main{padding:28px 0 8px}
+  section{margin:0 0 34px}
+  h2{font-size:1.28rem; letter-spacing:-.01em; margin:0 0 12px}
+  h3{font-size:1.02rem; margin:22px 0 8px}
+  p{margin:0 0 12px}
+  a{color:var(--brand); text-underline-offset:3px}
+  .answer{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--brand);
+    border-radius:var(--radius); padding:18px 20px; box-shadow:var(--shadow)
+  }
+  .answer h2{font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px}
+  .answer p{margin:0 0 10px; font-size:1.01rem}
+  .answer p:last-child{margin-bottom:0}
+  .answer b{font-weight:650}
+  .calc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+  .calc-head{padding:18px 20px 0}
+  .calc-head h2{margin-bottom:4px}
+  .calc-head p{color:var(--muted); font-size:.92rem; margin:0 0 6px}
+  .calc-body{display:grid; grid-template-columns:1fr 1.1fr; gap:0}
+  @media (max-width:700px){ .calc-body{grid-template-columns:1fr} }
+  .controls{padding:16px 20px 20px}
+  .field{margin-bottom:15px}
+  .field > label, .flabel{display:block; font-weight:600; font-size:.9rem; margin-bottom:6px}
+  .hint{display:block; font-weight:400; color:var(--muted); font-size:.8rem; margin-top:3px}
+  select, input[type="number"], input[type="text"]{
+    width:100%; font:inherit; font-size:.95rem; padding:9px 10px; color:var(--ink);
+    background:var(--card); border:1px solid var(--line); border-radius:10px; font-variant-numeric:tabular-nums
+  }
+  select:disabled{opacity:.55}
+  .wrow{display:grid; grid-template-columns:96px 1fr; gap:10px; align-items:center}
+  .wrow input[type="range"]{width:100%; accent-color:var(--brand)}
+  .presetbar{display:flex; gap:6px; flex-wrap:wrap; margin-top:8px}
+  .check{display:flex; gap:10px; align-items:flex-start; cursor:pointer; font-size:.9rem; line-height:1.45; margin-top:6px}
+  .check input{margin-top:3px; width:17px; height:17px; accent-color:var(--brand); flex:0 0 auto}
+  .result{
+    padding:18px 20px 20px; border-left:1px solid var(--line);
+    background:linear-gradient(180deg,var(--brand-soft),transparent 210px);
+    display:flex; flex-direction:column; gap:13px
+  }
+  @media (max-width:700px){ .result{border-left:0; border-top:1px solid var(--line)} }
+  .verdict{border-radius:12px; padding:14px 16px; border:1px solid var(--line); background:var(--card)}
+  .vlabel{font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--pass)}
+  .vtitle{font-size:1.22rem; font-weight:750; line-height:1.24; margin:4px 0 4px; font-variant-numeric:tabular-nums}
+  .vsub{font-size:.9rem; color:var(--muted); margin:0}
+  .verdict.state-info .vlabel{color:var(--brand)}
+  .verdict.state-warn .vlabel{color:var(--warn)}
+  .verdict.state-danger .vlabel{color:var(--danger)}
+  .metrics{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+  .metric .mlabel{font-size:.76rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+  .metric .mval{font-size:1rem; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px}
+  .metric .msub{font-size:.78rem; color:var(--muted)}
+  .notes{display:grid; gap:8px}
+  .notebox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:.86rem; line-height:1.5}
+  .notebox strong{display:block; font-size:.82rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-bottom:2px}
+  .notebox.warn{background:var(--warn-soft); border-color:var(--line)}
+  .notebox.danger{background:var(--danger-soft)}
+  .notebox.good{background:var(--pass-soft); border-color:var(--line)}
+  .notebox a{font-weight:650}
+  .break{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:.86rem}
+  .break .bhead{font-size:.82rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; font-weight:700; margin:2px 0 4px}
+  .break .brow{display:flex; justify-content:space-between; gap:10px; padding:4px 0; border-bottom:1px dashed var(--line)}
+  .break .brow:last-child{border-bottom:0; font-weight:750}
+  .break .bname{flex:1 1 auto}
+  .break .bval{font-variant-numeric:tabular-nums; white-space:nowrap}
+  .break .bdet{display:block; font-size:.76rem; color:var(--muted); line-height:1.4}
+  .copybtn{
+    font:inherit; font-size:.8rem; font-weight:650; padding:6px 14px; border-radius:999px;
+    border:1px solid var(--brand); background:var(--card); color:var(--brand); cursor:pointer
+  }
+  .affbox{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:.88rem}
+  .affbox strong{display:block; margin-bottom:4px; font-size:.9rem}
+  .affbox ul{margin:6px 0 0; padding-left:18px}
+  .affbox li{margin-bottom:4px}
+  .aff-note{font-size:.78rem; color:var(--muted); margin:8px 0 0}
+  .tablewrap{overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); margin:0 0 14px}
+  table{width:100%; border-collapse:collapse; font-size:.9rem; min-width:760px}
+  th, td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  tr.bestrow td{background:var(--pass-soft)}
+  tr.worstrow td{background:var(--danger-soft)}
+  .badge{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--brand-soft); color:var(--brand); white-space:nowrap}
+  .badge.best{background:var(--pass-soft); color:var(--pass)}
+  .badge.worst{background:var(--danger-soft); color:var(--danger)}
+  .callout{border-radius:var(--radius); padding:16px 18px; border:1px solid var(--line); box-shadow:var(--shadow); margin:0 0 22px}
+  .callout h3{margin:0 0 6px; font-size:1.02rem}
+  .callout p:last-child{margin-bottom:0}
+  .callout.danger{background:var(--danger-soft); border-left:4px solid var(--danger)}
+  .callout.warn{background:var(--warn-soft); border-left:4px solid var(--warn)}
+  .callout.good{background:var(--pass-soft); border-left:4px solid var(--pass)}
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr} }
+  .fcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px; box-shadow:var(--shadow)}
+  .fcard h3{margin:0 0 8px; font-size:1rem}
+  .fcard ul{margin:0; padding-left:18px; font-size:.9rem}
+  .fcard li{margin-bottom:6px}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow); display:flex; flex-direction:column}
+  .card h3{margin:0 0 6px; font-size:.98rem}
+  .card p{font-size:.85rem; color:var(--muted); margin:0 0 12px}
+  .card .btn{margin-top:auto; text-align:center}
+  .btn{display:inline-block; text-decoration:none; font-size:.84rem; font-weight:650; padding:8px 12px; border-radius:9px; background:var(--brand); color:#fff}
+  details{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:10px}
+  summary{cursor:pointer; font-weight:650; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:" +"; color:var(--brand); font-weight:700}
+  details[open] summary::after{content:" –"}
+  details p{margin:8px 0 0; font-size:.92rem; color:var(--muted)}
+  ul.src{font-size:.86rem; padding-left:18px; color:var(--muted)}
+  ul.src li{margin-bottom:6px; word-break:break-word}
+  footer{border-top:1px solid var(--line); padding:20px 0 36px; font-size:.84rem; color:var(--muted)}
+  footer p{margin:0 0 6px}
+  .pill{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--brand-soft); color:var(--brand); margin-left:6px; vertical-align:middle}
+  code{font-size:.86em}
+  .progress{height:10px; background:var(--line); border-radius:999px; overflow:hidden; margin:10px 0 4px}
+  .progress > span{display:block; height:100%; width:0%; background:var(--pass); transition:width .2s ease}
+  .progressline{display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; font-size:.84rem; color:var(--muted); margin-bottom:12px}
+  .steps{display:grid; gap:10px}
+  .step{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; box-shadow:var(--shadow)}
+  .step.done{border-color:var(--pass); background:var(--pass-soft)}
+  .stephead{display:flex; gap:10px; align-items:flex-start; cursor:pointer}
+  .stephead input{margin-top:3px; width:18px; height:18px; accent-color:var(--pass); flex:0 0 auto}
+  .stephead .t{flex:1 1 auto}
+  .stepno{display:inline-block; font-size:.72rem; font-weight:750; letter-spacing:.06em; text-transform:uppercase; color:var(--brand); margin-right:6px}
+  .steptitle{font-weight:700; font-size:.98rem}
+  .stepmeta{display:block; font-size:.78rem; color:var(--muted); margin-top:2px}
+  .steppts{margin:8px 0 0 28px; padding-left:16px; font-size:.86rem; line-height:1.55}
+  .steppts li{margin-bottom:3px}
+  .btnrow{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px}
+  .btnrow button{
+    font:inherit; font-size:.8rem; font-weight:650; padding:6px 13px; border-radius:999px;
+    border:1px solid var(--brand); background:var(--card); color:var(--brand); cursor:pointer
+  }
+  .chipbar{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px}
+  .chip{
+    font:inherit; font-size:.8rem; font-weight:650; padding:5px 12px; border-radius:999px;
+    border:1px solid var(--line); background:transparent; color:var(--brand); cursor:pointer
+  }
+  .chip[aria-pressed="true"]{background:var(--brand); color:#fff; border-color:var(--brand)}
+  .phrasegroup{margin-top:8px}
+  .phrasegroup h3{margin:14px 0 4px; font-size:.86rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted)}
+  .plist{display:grid; gap:2px}
+  .plist label{display:flex; gap:9px; align-items:flex-start; font-size:.88rem; line-height:1.45; cursor:pointer; padding:3px 0}
+  .plist input{margin-top:3px; width:16px; height:16px; accent-color:var(--brand); flex:0 0 auto}
+  .plist .ko{font-weight:650}
+  .plist .en{color:var(--muted); font-size:.82rem}
+  .phr-card{
+    background:var(--brand-soft); border:2px dashed var(--brand); border-radius:12px;
+    padding:16px 14px; margin-top:6px; text-align:left;
+    font-size:clamp(1.04rem,2.7vw,1.24rem); font-weight:750; line-height:1.6; word-break:keep-all; color:var(--ink)
+  }
+  .phr-card .row{padding:6px 0; border-bottom:1px dashed rgba(127,140,160,.35)}
+  .phr-card .row:last-child{border-bottom:0}
+  .phr-card .en{display:block; font-size:.82rem; font-weight:500; color:var(--muted); margin-top:2px}
+  .phr-card .rom{display:block; font-size:.8rem; font-weight:500; color:var(--muted)}
+  .mini{font-size:.8rem; color:var(--muted)}
+  .tick{color:var(--pass); font-weight:800}
+  .cross{color:var(--danger); font-weight:800}
+
+  /* —— Tool 19 additions —— */
+  .calc-foot{padding:0 20px 18px}
+  .calc-foot .tablewrap{box-shadow:none; margin-bottom:8px}
+  .calc-foot table{min-width:680px}
+  .muted{color:var(--muted)}
+  .mcards{display:grid; gap:14px}
+  .mcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow)}
+  .mcard h3{margin:0 0 2px; font-size:1.06rem}
+  .mcard .mmeta{font-size:.8rem; color:var(--muted); margin:0 0 8px}
+  .mcard ul{margin:0 0 8px; padding-left:18px; font-size:.9rem}
+  .mcard li{margin-bottom:5px}
+  .mcard .tagline{display:inline-block; font-size:.72rem; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--brand-soft); color:var(--brand); margin-left:4px; vertical-align:middle}
+  .checker{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:16px 20px 18px}
+  .checker-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  @media (max-width:700px){ .checker-grid{grid-template-columns:1fr} }
+  .checker .verdict{margin-top:12px}
+  .copyrow{margin-top:10px}
+  .flag-note{font-size:.78rem; color:var(--muted); margin-top:8px}
+  .srcnote{font-size:.8rem; color:var(--muted)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Post & International Shipping Calculator (2026)",
+      "url": "https://igoturback77-netizen.github.io/korea-post-shipping-guide/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "description": "2026 Korea Post international shipping calculator using the official tariff (MSIT Notice 2026-46, effective 1 July 2026) — EMS, Air Parcel, Surface Parcel, K-Packet and Small Packet rates by destination and weight in won and US$, with box prices, volumetric weight, transit times, tracking, a prohibited and restricted items checker (lithium batteries, perfume, kimchi, ramen, cosmetics), destination customs rules, a shipping checklist, Korean post office phrase cards and Seoul and Incheon Airport post office hours."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does it cost to send a 1 kg parcel from Korea to the US?",
+          "acceptedAnswer": {"@type": "Answer", "text": "From the official 2026 Korea Post tariff (MSIT Notice 2026-46, effective 1 July 2026), 1 kg to the United States costs ₩46,000 by EMS (about US$34.51), ₩28,000 by Air Parcel (about US$21.01) and ₩23,430 by K-Packet (about US$17.58; up to 2 kg, online pre-registration only). The cheapest air option is Small Packet at ₩18,230 (about US$13.68) but it has no tracking. Surface Parcel by sea is ₩12,000 (about US$9.00) and can take months. A Korea Post box (1호 ₩700 to 5호 ₩2,300) is extra, and a light parcel in a big box is billed on volumetric weight (length × width × height in cm ÷ 6,000). EMS is 5% cheaper when pre-registered online."}
+        },
+        {
+          "@type": "Question",
+          "name": "When did Korea Post's international rates change, and how is the price calculated?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The current international tariff is Ministry of Science and ICT Notice No. 2026-46, in force since 1 July 2026. Rates are set by destination and weight step: EMS in 0.25 kg steps up to 2 kg and then 0.5 kg steps to 30 kg (20 kg to Spain and Australia); Air Parcel in 0.5 kg steps to 20 kg; K-Packet and Small Packet in 100 g steps to 2 kg; Surface Parcel at 1, 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20 kg. EMS (non-documents), Air Parcel, K-Packet and Small Packet are billed on the higher of actual weight and volumetric weight (L × W × H cm ÷ 6,000); Surface Parcel is billed on actual weight only. EMS drops 5% when you pre-register online (not when paying with stamps), and an EMS pick-up costs ₩3,000 for the first parcel plus ₩1,000 for each additional one, up to ₩5,000."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cheapest way to send a parcel from Korea?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Surface Parcel is the cheapest by far: ₩9,900 for 1 kg to zone 1 (Japan, China, Taiwan, Hong Kong) rising to ₩13,000 for zone 4 (Latin America, Africa), and ₩57,000 to ₩89,000 for 20 kg. The catch is time — Korea Post warns surface mail can take months (a practical guide is 2–6 weeks to Asia and 6–12 weeks to the Americas and Europe). For 2 kg or less with tracking, K-Packet is the cheapest (500 g to the US ₩15,280, to Japan ₩9,340). Without tracking, Small Packet is slightly cheaper by air. EMS is the fastest and most expensive."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is K-Packet, and how do I send one?",
+          "acceptedAnswer": {"@type": "Answer", "text": "K-Packet is Korea Post's tracked small-parcel service for items up to 2 kg, sent to 19 countries: Australia, Brazil, Canada, China, France, Germany, Hong Kong, Indonesia, Japan, Malaysia, New Zealand, the Philippines, Singapore, Spain, Taiwan, Thailand, the UK, the US and Vietnam. You pre-register online (국제우편 스마트접수 at epost.go.kr) and bring the parcel to a post office counter. Delivery is without a signature but is traceable, takes about 4–7 days to major cities if customs does not hold it, and has no insurance or add-on services. The price sits between Small Packet and EMS, in 100 g steps (for example the US: 500 g ₩15,280, 1 kg ₩23,430, 2 kg ₩45,690)."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I send lithium batteries, a power bank, a phone or a laptop by Korea Post?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Korea Post's international mail rules (the aircraft-loading ban list) do not accept rechargeable lithium batteries or any device with a built-in lithium battery — power banks, phones, tablets, laptops, e-readers, wireless chargers, Bluetooth headsets, e-cigarettes, smartwatches and heated clothing. If a device's battery is removable, send only the body without the battery. Disposable AA or AAA batteries are accepted; button cells only when installed in a device, up to 2 items. Parcels caught by the airport X-ray are returned to the post office that accepted them and the postage is refunded after a fee."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I mail kimchi, ramen or Korean snacks abroad?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It depends on the destination. Kimchi is accepted only in a metal can filled to 70% or less, with the EMS handling sticker — for example to the US (not Alaska or Hawaii), Japan (not Okinawa), Canada, Australia, New Zealand, China, Thailand, the Philippines, Malaysia, and the UK and France (from 1 December 2026) — while Germany, Spain and Vietnam have suspended kimchi. Ramen with meat soup is prohibited to the US (Korea Post lists ramen, including the soup sachet), Australia and Spain, and Spain returns canned food and noodles. Australia quarantines most food and Germany clears very few foods. Check the item checker and declare every food item."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I ship perfume, cosmetics or skincare products?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Perfume and aerosol or compressed-gas sprays (sunscreen spray, deodorant, hairspray) cannot be sent by Korea Post to any country. Creams, pump toners and sheet masks are accepted if they are sealed, labelled and carry no flame or DG mark; samples need an MSDS. The Korea Post UK page states that liquids such as cosmetics are not accepted; Thailand bans liquids; Germany requires the ingredients in German; Japan may require an importer's permit for cosmetics; Vietnam can tax, seize or destroy them; the US lists cosmetics as restricted, so declare them by name and value."}
+        },
+        {
+          "@type": "Question",
+          "name": "How long does EMS take, and how do I track the parcel?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Korea Post's average delivery periods: Japan, China, Hong Kong, Southeast Asia, North America and Oceania 3–5 days by EMS; Europe 6–8 days; South Asia 8–12 days; Africa and Latin America 10–15 days. Air Parcel takes 5–10 days to Asia, North America and Oceania and 7–9 days to Europe; K-Packet 4–7 days to major cities; surface mail 2–12 weeks or more. Customs can add days. EMS and K-Packet are traceable internationally on epost.go.kr or koreapost.go.kr (EMS tracking is available for 59+ countries); Small Packet has no tracking."}
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my light parcel charged at a heavier weight?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Because of volumetric weight: Korea Post bills EMS (non-documents), Air Parcel, K-Packet and Small Packet at the higher of actual weight and length × width × height (cm) ÷ 6,000. A Korea Post 5호 box (48 × 38 × 34 cm) is 10.34 kg volumetric even if it weighs 2 kg, so the parcel is charged at the 10.5 kg step; a 3호 box (34 × 25 × 21 cm) is 2.98 kg and a 4호 (41 × 31 × 28 cm) is 5.93 kg. Use the smallest box that fits and pack it densely. Surface Parcel is not charged on volumetric weight."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much are Korea Post boxes in 2026?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Korea Post counter prices: 1호 (22 × 19 × 9 cm) ₩700, 2호 (27 × 18 × 15 cm) ₩800, 2-1호 (35 × 25 × 10 cm) ₩900, 3호 (34 × 25 × 21 cm) ₩1,100, 4호 (41 × 31 × 28 cm) ₩1,700, 5호 (48 × 38 × 34 cm) ₩2,300; EMS-only boxes M ₩2,000 and L ₩2,700; the 0호 box (22.5 × 15.5 × 3 cm), launched in July 2025, is reported at ₩300 in 2026 (₩500 at launch). Box prices are separate from postage. There is no 6호 box in the official Korea Post list — use your own sturdy carton for anything bigger."}
+        },
+        {
+          "@type": "Question",
+          "name": "What customs duty or VAT will the recipient pay?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It depends on the destination. The US has suspended its US$800 de minimis exemption for all countries, so postal parcels are dutiable (Executive Order 14388 of 20 February 2026; CBP's new mail informal-entry process applies from 24 July 2026, with informal entry up to US$2,500). EU countries charge VAT on all imports (since 1 July 2021) and from 26 June 2026 the EU's €150 duty-free threshold was abolished, with a flat €3 duty per item on parcels up to €150. Canada: gift C$60 and goods C$20 duty-free. UK: gift £39 and goods £15. Japan: ¥10,000 including postage, with a ¥200 customs fee. Australia A$1,000; New Zealand NZ$1,000; China CNY 50; Philippines ₱10,000; Malaysia MYR 500. Duty is collected from the recipient by the destination postal or customs service."}
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I post a parcel in Seoul, and what are the post office hours?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Post office counters are open Monday to Friday 09:00–18:00 (banking 09:00–16:30) and closed on weekends and public holidays. Seoul Central Post Office (서울중앙우체국, 70 Sogong-ro, Jung-gu — Myeongdong Station Exit 5, 5 minutes) is open 09:00–18:00 with a 17:30 same-day dispatch cut-off. Other convenient branches are Seoul Trade Center (COEX Mall B1, Samseong), Seogyo-dong (Hongdae) and Itaewon, plus the Incheon Airport T1 mail office (Terminal 1, 2F central area, 09:00–18:00; reported closed weekends and holidays). Incheon Airport T2 has no post office — only a 24-hour postbox and a domestic Hanjin courier desk. Korea Post customer centre: 1588-1300 (weekdays 09:00–18:00); tourist interpretation: 1330."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="topinner">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Seoul Travel Tools · 2026</span>
+      <nav class="topnav" aria-label="Related calculators">
+        <a class="toplink" href="/">Transit cards</a>
+        <a class="toplink" href="/incheon-airport-late-night-transport/">ICN late night</a>
+        <a class="toplink" href="/korea-tax-refund-calculator/">Tax refund</a>
+        <a class="toplink" href="/ktx-vs-bus-korea/">KTX vs bus</a>
+        <a class="toplink" href="/korea-esim-comparison/">Korea eSIM</a>
+        <a class="toplink" href="/seoul-attraction-pass-calculator/">Seoul Pass</a>
+        <a class="toplink" href="/korea-travel-budget-calculator/">Trip budget</a>
+        <a class="toplink" href="/seoul-luggage-storage-delivery/">Luggage</a>
+        <a class="toplink" href="/korea-dining-tipping-guide/">Dining &amp; tips</a>
+        <a class="toplink" href="/seoul-day-trips-comparison/">Day trips</a>
+        <a class="toplink" href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a>
+        <a class="toplink" href="/korea-cafe-convenience-store-guide/">Cafe &amp; CVS</a>
+        <a class="toplink" href="/korea-currency-exchange-atm-guide/">Currency &amp; ATM</a>
+        <a class="toplink" href="/korea-taxi-fare-guide/">Taxi fares</a>
+        <a class="toplink" href="/korea-pharmacy-hospital-guide/">Pharmacy &amp; hospital</a>
+        <a class="toplink" href="/korea-jjimjilbang-sauna-guide/">Jjimjilbang &amp; sauna</a>
+        <a class="toplink" href="/korea-ski-resort-guide/">Ski resorts</a>
+        <a class="toplink" href="/seoul-traditional-market-guide/">Markets &amp; street food</a>
+      </nav>
+    </div>
+    <h1>Korea Post &amp; International Shipping Calculator (2026)</h1>
+    <p class="sub">How much does it cost to post souvenirs, snacks, skincare or an extra suitcase home from Korea? Pick a destination, weight and box to compare <b>EMS, Air Parcel, Surface Parcel, K-Packet and Small Packet</b> on the official Korea Post tariff — then check what you are not allowed to put inside.</p>
+    <p class="stamp">Verified: <strong>31 December 2026</strong> · Rates: <strong>Ministry of Science and ICT Notice No. 2026-46 — Korea Post international tariff effective 1 July 2026</strong> · Country rules: <strong>Korea Post EMS destination conditions (checked 31 Dec 2026)</strong> · USD at <strong>₩1,332.80 (Bank of Korea reference rate, 30 Dec 2026)</strong></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="answer" aria-labelledby="ans-h">
+    <h2 id="ans-h">Quick Answer</h2>
+    <p><b>Cheapest tracked way to send a gift from Korea (under 2 kg): K-Packet.</b> From the tariff effective 1 July 2026, <b>1 kg to the US: ₩23,430 (≈US$17.58) by K-Packet</b> vs ₩28,000 Air Parcel and ₩46,000 EMS; <b>500 g to Japan ₩9,340</b>; 1 kg to the UK ₩17,590. For <b>3–20 kg, Air Parcel</b> beats EMS on price — 3 kg to the US ₩48,000 vs ₩86,000; 7 kg ₩94,000 vs ₩171,000; 15 kg ₩185,500 vs ₩336,000. For heavy boxes with no deadline, <b>Surface Parcel</b> is the cheapest of all (20 kg to the US: ₩74,000) but takes weeks to months. <b>EMS is the fastest</b> (3–5 days to North America and East Asia, 6–8 to Europe) and 5% cheaper when you pre-register online.</p>
+    <p><b>The box changes the price.</b> Korea Post boxes cost 1호 ₩700, 2호 ₩800, 2-1호 ₩900, 3호 ₩1,100, 4호 ₩1,700, 5호 ₩2,300 — on top of postage. And because EMS, Air Parcel, K-Packet and Small Packet are billed on <b>volumetric weight</b> (length × width × height ÷ 6,000), a 5호 box is charged as <b>10.34 kg</b> even if it holds 2 kg of clothes; a 3호 box is 2.98 kg and a 4호 is 5.93 kg. Pick the smallest box that fits.</p>
+    <p><b>What you cannot send:</b> <b>no power banks and no device with a built-in lithium battery</b> (phone, laptop, tablet, earbuds, e-cigarette) — Korea Post bans rechargeable lithium batteries from international mail; <b>no perfume, no aerosol sprays</b>. Food rules depend on the country: the US prohibits meat and <b>ramen (including the soup sachet)</b>; Australia quarantines most food and destroys pork products; Germany, Spain and Vietnam have suspended kimchi. Kimchi elsewhere only in a <b>metal can filled to ≤70%</b>.</p>
+    <p><b>Where to post it:</b> Seoul Central Post Office (서울중앙우체국) by Myeongdong Station Exit 5 — weekdays 09:00–18:00, same-day dispatch cut-off 17:30. Also COEX Mall B1 (Samseong), Seogyo-dong (Hongdae) and Itaewon. Incheon Airport T1 has a mail office on 2F (09:00–18:00; reported closed weekends/holidays) — <b>T2 has no post office</b>. Korea Post customer centre: <b>1588-1300</b> (weekdays 09:00–18:00), tourist interpretation <b>1330</b>.</p>
+  </section>
+
+  <div class="callout warn" role="note">
+    <h3>Before you trust a price</h3>
+    <p>All rates come from the official Korea Post international tariff — <b>MSIT Notice No. 2026-46 (effective 1 July 2026)</b> — checked on 31 December 2026, and country rules from Korea Post's EMS destination pages. The calculator shows the <b>published tariff before optional fees</b>: an EMS home pick-up adds ₩3,000 for the first parcel (₩1,000 each extra, max ₩5,000) and insurance is extra. Box prices are counter prices and stock varies by branch. Weight is billed in steps (for example 2.1 kg by EMS is charged at the 2.5 kg rate), so the quote at <a href="https://ems.epost.go.kr/" rel="noopener nofollow">epost.go.kr</a> or 1588-1300 is the final word. USD uses <b>₩1,332.80</b> (Bank of Korea, 30 December 2026). This page is not affiliated with Korea Post; rules and customs change often — confirm before you hand over the parcel. This page contains affiliate links, marked (Klook) / (KKday). They are travel add-ons only — <b>none of them is a postal or shipping service</b> — and they never change the rates, recommendations or warnings, which come solely from the official Korea Post tables.</p>
+  </div>
+
+  <section class="calc" aria-labelledby="calc-h">
+    <div class="calc-head">
+      <h2 id="calc-h">1. Korea Post Shipping Calculator (2026 tariff)</h2>
+      <p>Choose the destination, the packed weight and your Korea Post box. The right side compares all five services from the official tariff in won and US$, adds the box, shows transit time and tracking, and raises the rules that apply to what is inside. Presets are typical parcels: 1 kg skincare, 3 kg snacks, 7 kg clothes, 15 kg an extra bag, 25 kg a heavy box.</p>
+    </div>
+    <div class="calc-body">
+      <div class="controls" id="calcForm">
+        <div class="field">
+          <label for="d-dest">Destination</label>
+          <select id="d-dest"></select>
+        </div>
+        <div class="field">
+          <label for="d-weight">Packed weight (kg)<span class="hint">Actual weight of the parcel with box and cushioning — 0.5 to 30 kg. Billed at the next step up.</span></label>
+          <div class="wrow">
+            <input type="number" id="d-weight" min="0.5" max="30" step="0.1" value="3" inputmode="decimal">
+            <input type="range" id="d-weight-range" min="0.5" max="30" step="0.1" value="3" aria-label="Packed weight in kilograms">
+          </div>
+          <div class="presetbar" role="group" aria-label="Weight presets">
+            <button type="button" class="chip" data-w="1" aria-pressed="false">1 kg · skincare</button>
+            <button type="button" class="chip" data-w="3" aria-pressed="true">3 kg · snacks</button>
+            <button type="button" class="chip" data-w="7" aria-pressed="false">7 kg · clothes</button>
+            <button type="button" class="chip" data-w="15" aria-pressed="false">15 kg · extra bag</button>
+            <button type="button" class="chip" data-w="25" aria-pressed="false">25 kg · heavy box</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="d-box">Korea Post box</label>
+          <select id="d-box"></select>
+          <span class="hint">The box price is added to postage. EMS, Air Parcel, K-Packet and Small Packet are billed on the higher of actual weight and volumetric weight (L×W×H ÷ 6,000); Surface Parcel is billed on actual weight only.</span>
+        </div>
+        <div class="field">
+          <span class="flabel">What is inside? Tick all that apply — warnings update</span>
+          <label class="check"><input type="checkbox" id="f-food"> <span><b>Food — snacks, kimchi, ramen</b><span class="hint">Food rules differ sharply by country (US, Australia, Germany, Spain, Vietnam are the strictest).</span></span></label>
+          <label class="check"><input type="checkbox" id="f-skin"> <span><b>Skincare / cosmetics / liquids</b><span class="hint">No aerosol sprays, no perfume, no flame or DG mark.</span></span></label>
+          <label class="check"><input type="checkbox" id="f-batt"> <span><b>Lithium batteries / electronics</b><span class="hint">Power banks and built-in batteries cannot be posted.</span></span></label>
+          <label class="check"><input type="checkbox" id="f-fragile"> <span><b>Fragile — ceramics, glass, gifts</b></span></label>
+          <label class="check"><input type="checkbox" id="f-baggage"> <span><b>Excess luggage / heavy box</b></span></label>
+          <label class="check"><input type="checkbox" id="f-online"> <span><b>I will pre-register online — EMS 5% off</b><span class="hint">국제우편 스마트접수 at epost.go.kr, then pay at the counter (not with stamps).</span></span></label>
+        </div>
+      </div>
+      <div class="result">
+        <div class="verdict" id="c-verdict">
+          <div class="vlabel" id="c-vlabel">Best value — tracked</div>
+          <div class="vtitle" id="c-vtitle">—</div>
+          <p class="vsub" id="c-vsub">—</p>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="mlabel">Total with box</div><div class="mval" id="c-m-total">—</div><div class="msub" id="c-m-usd">—</div></div>
+          <div class="metric"><div class="mlabel">Transit time</div><div class="mval" id="c-m-days" style="font-size:.9rem">—</div><div class="msub" id="c-m-daysnote">—</div></div>
+          <div class="metric"><div class="mlabel">Tracking</div><div class="mval" id="c-m-track" style="font-size:.9rem">—</div><div class="msub" id="c-m-tracknote">—</div></div>
+          <div class="metric"><div class="mlabel">Billable weight</div><div class="mval" id="c-m-bill" style="font-size:.9rem">—</div><div class="msub" id="c-m-vol">—</div></div>
+        </div>
+        <div class="break" id="c-break"></div>
+        <div class="notes" id="c-notes"></div>
+      </div>
+    </div>
+    <div class="calc-foot">
+      <div class="tablewrap">
+        <table aria-label="Korea Post service comparison for the chosen parcel">
+          <thead>
+            <tr><th>Service</th><th class="num">Postage + box</th><th class="num">US$</th><th>Transit (Korea Post)</th><th>Tracking</th><th>Max</th><th>Notes</th></tr>
+          </thead>
+          <tbody id="c-tbody"></tbody>
+        </table>
+      </div>
+      <p class="mini" id="c-foot">Official Korea Post tariff — MSIT Notice 2026-46, effective 1 July 2026 — weight step applied upward. US$ at ₩1,332.80 (Bank of Korea, 30 Dec 2026). Box prices: Korea Post counter list (1호–5호 since 2022; 0호 from Jul 2025). Transit times are Korea Post average delivery periods by region (EMS = documents; customs adds days). Surface mail times are a guide only — Korea Post says it can take months. Confirm the final quote at epost.go.kr or 1588-1300.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="svc-h">
+    <h2 id="svc-h">2. Which Korea Post Service Should You Use?</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Max weight</th><th>Delivery (Korea Post average)</th><th>Tracking</th><th>Insurance</th><th>Best for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>EMS (국제특급)</b></td><td>30 kg<br><span class="mini">20 kg to Spain &amp; Australia</span></td><td>3–5 days to Japan, China, Hong Kong, Southeast Asia, North America, Oceania · 6–8 days Europe · 8–15 days South Asia, Africa, Latin America</td><td>Yes — 59+ countries</td><td>Yes</td><td>Fastest; urgent gifts and documents; 5% off with online pre-registration. Billed on volumetric weight.</td></tr>
+          <tr><td><b>Air Parcel (항공소포)</b></td><td>20 kg</td><td>5–10 days (Asia, North America, Oceania) · 7–9 days (Europe) · 10–20 days further</td><td>Yes — Korea to destination (may not show inside the destination)</td><td>Yes</td><td>3–20 kg: the cheapest tracked air option on most routes. Billed on volumetric weight.</td></tr>
+          <tr><td><b>Surface Parcel (선편소포)</b></td><td>20 kg</td><td>Months (Korea Post). Guide: 2–6 weeks Asia, 6–12 weeks Americas &amp; Europe</td><td>Same as Air Parcel</td><td>Yes</td><td>Heavy, non-urgent boxes — the cheapest of all, and <b>no volumetric weight</b>.</td></tr>
+          <tr><td><b>K-Packet</b></td><td>2 kg</td><td>4–7 days to major cities (if customs clears)</td><td>Yes — L… number</td><td>No</td><td>Under 2 kg, tracked, 19 countries; must be pre-registered online; no signature on delivery.</td></tr>
+          <tr><td><b>Small Packet (항공소형포장물)</b></td><td>2 kg</td><td>5–10 days (Asia, Southeast Asia) · 6–9 days (North America) · 7–9 days (Europe)</td><td><b>No</b></td><td>No</td><td>Cheapest air option for light items — max longest side 60 cm, L+W+H ≤ 90 cm.</td></tr>
+          <tr><td><b>EMS Premium</b></td><td>Ask</td><td>2–5 days (partner carrier)</td><td>Yes</td><td>Yes</td><td>Routes EMS does not serve; priced separately at the counter — not in the public tariff.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="facts">
+      <div class="fcard">
+        <h3>Weight steps (how the price jumps)</h3>
+        <ul>
+          <li><b>EMS:</b> 0.5–2 kg in 0.25 kg steps (0.5, 0.75, 1.0 … 2.0), then 0.5 kg steps to 30 kg.</li>
+          <li><b>Air Parcel:</b> 0.5 kg steps to 20 kg. <b>Surface Parcel:</b> 1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 kg.</li>
+          <li><b>K-Packet and Small Packet:</b> 100 g steps to 2 kg.</li>
+          <li>Anything over a step is charged at the next step: 2.1 kg by EMS = the 2.5 kg price.</li>
+        </ul>
+      </div>
+      <div class="fcard">
+        <h3>Volumetric weight &amp; fees</h3>
+        <ul>
+          <li><b>Volumetric weight (kg) = L × W × H (cm) ÷ 6,000</b> — applies to EMS (non-documents), Air Parcel, K-Packet and Small Packet. The higher of actual and volumetric is billed.</li>
+          <li>Surface Parcel is billed on actual weight only.</li>
+          <li>EMS online pre-registration (<b>스마트접수</b>): <b>5% off</b>, except when paying with stamps.</li>
+          <li>EMS home pick-up: ₩3,000 first parcel, ₩1,000 each extra, max ₩5,000.</li>
+          <li>Customs declaration: <b>CN22</b> up to 300 SDR; <b>CN23</b> above that.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="box-h">
+    <h2 id="box-h">3. Korea Post Box Sizes &amp; Prices (2026)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>Box</th><th>Size L×W×H (cm)</th><th class="num">Price</th><th class="num">Volumetric weight (÷6,000)</th><th>Typical for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>0호</b></td><td>22.5 × 15.5 × 3</td><td class="num">₩300 <span class="mini">reported; ₩500 at launch</span></td><td class="num">0.17 kg</td><td>Sheet masks, jewellery, phone accessories, documents</td></tr>
+          <tr><td><b>1호</b></td><td>22 × 19 × 9</td><td class="num">₩700</td><td class="num">0.63 kg</td><td>Skincare, small gifts, a few snacks</td></tr>
+          <tr><td><b>2호</b></td><td>27 × 18 × 15</td><td class="num">₩800</td><td class="num">1.22 kg</td><td>Snacks, books, cosmetics sets</td></tr>
+          <tr><td><b>2-1호</b></td><td>35 × 25 × 10</td><td class="num">₩900</td><td class="num">1.46 kg</td><td>Clothes, flat items</td></tr>
+          <tr><td><b>3호</b></td><td>34 × 25 × 21</td><td class="num">₩1,100</td><td class="num">2.98 kg</td><td>Clothes, medium gifts (stays under the 3 kg EMS step if light)</td></tr>
+          <tr><td><b>4호</b></td><td>41 × 31 × 28</td><td class="num">₩1,700</td><td class="num">5.93 kg</td><td>Shoes, boxed goods, larger gift sets</td></tr>
+          <tr><td><b>5호</b></td><td>48 × 38 × 34</td><td class="num">₩2,300</td><td class="num">10.34 kg</td><td>Big hauls — light packing is billed at 10.5 kg</td></tr>
+          <tr><td><b>EMS M</b></td><td>—</td><td class="num">₩2,000</td><td class="num">—</td><td>EMS-only box</td></tr>
+          <tr><td><b>EMS L</b></td><td>54 × 39 × 34 <span class="mini">(reported)</span></td><td class="num">₩2,700</td><td class="num">≈11.9 kg</td><td>EMS-only box</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mini">Prices are the Korea Post counter list: 1호–5호 have been ₩700 / ₩800 / ₩1,100 / ₩1,700 / ₩2,300 since the 15 April 2022 increase and unchanged in 2026 price reports; 2-1호 (₩900) and 0호 are as reported in 2026 (0호 launched 21 July 2025 at ₩500 and was reported at ₩300 in 2026; a ₩300 cut was announced in May 2026). <b>There is no 6호 box in the official Korea Post list</b> — old 6호 dimensions (52 × 48 × 40 cm) circulate online but Korea Post's public size list has 0호, 1호, 2호, 2-1호, 3호, 4호 and 5호 only. Box stock varies by branch; buy the box at the counter or reuse a sturdy carton. The box price is separate from postage.</p>
+    <div class="callout warn">
+      <h3>Why the box matters as much as the weight</h3>
+      <p>EMS, Air Parcel, K-Packet and Small Packet are billed on the <b>higher of actual weight and volumetric weight</b> (L × W × H ÷ 6,000). A 5호 box holds a lot but bills at <b>10.34 kg</b> even if it weighs 2 kg — 10.5 kg to the US by Air Parcel is ₩128,500, while the same 2 kg in a 2호 box (1.22 kg volumetric → 1.5 kg step) is ₩31,000. Pack densely, cut down a big box, or split into two smaller ones — but remember you pay another base step for each parcel. If the box is bigger than needed only because the item is bulky, compare <b>Surface Parcel</b>, which is not charged on volumetric weight.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="item-h">
+    <h2 id="item-h">4. Prohibited &amp; Restricted Items Checker</h2>
+    <p>Pick what you want to send and where. Korea Post applies its own aircraft-security list to <b>every</b> international parcel (no lithium rechargeable batteries, no perfume, no aerosols), and then the destination country's import rules apply on top. The verdict below reflects both.</p>
+    <div class="checker">
+      <div class="checker-grid">
+        <div>
+          <label class="flabel" for="i-item">What is it?</label>
+          <select id="i-item"></select>
+        </div>
+        <div>
+          <label class="flabel" for="i-dest">Sending to</label>
+          <select id="i-dest"></select>
+        </div>
+      </div>
+      <div class="verdict state-info" id="i-verdict" aria-live="polite">
+        <div class="vlabel" id="i-vlabel">Usually OK</div>
+        <div class="vtitle" id="i-vtitle" style="font-size:1.05rem">—</div>
+        <p class="vsub" id="i-vsub">—</p>
+      </div>
+    </div>
+    <h3>Quick reference — the rules that catch most travellers</h3>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Korea Post (all countries)</th><th>Destination notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Power bank, rechargeable lithium battery, e-cigarette</b></td><td><span class="cross">Not accepted</span></td><td>Any rechargeable lithium battery, any type or capacity. Caught by the airport X-ray → returned to the post office.</td></tr>
+          <tr><td><b>Phone, laptop, tablet, smartwatch, wireless earbuds</b></td><td><span class="cross">Not accepted</span></td><td>Any device with a built-in battery. If the battery is removable, send the body only without the battery.</td></tr>
+          <tr><td><b>Perfume / cologne</b></td><td><span class="cross">Not accepted</span></td><td>Ethyl alcohol (DG class 3). Hong Kong and France also list it as prohibited.</td></tr>
+          <tr><td><b>Aerosol spray</b> (sunscreen spray, deodorant, hairspray, paint)</td><td><span class="cross">Not accepted</span></td><td>Compressed-gas containers are banned from aircraft.</td></tr>
+          <tr><td><b>Skincare — cream, pump toner, sheet masks</b></td><td><span class="tick">Accepted*</span></td><td>*If sealed, labelled and no flame/DG mark; not an aerosol; samples need an MSDS. <b>UK: liquids/cosmetics not accepted; Thailand: liquids banned; Germany: German ingredients label; Japan: importer permit may apply; Vietnam: tax/seizure risk.</b></td></tr>
+          <tr><td><b>Kimchi</b></td><td><span class="tick">Accepted*</span></td><td>*Only in a <b>metal can filled to ≤70%</b>, with the EMS handling sticker. US (not Alaska/Hawaii), Japan (not Okinawa), Canada, Australia, NZ, China, Thailand, Philippines, Malaysia, UK &amp; France (from 1 Dec 2026). <b>Suspended: Germany, Spain, Vietnam.</b> Hong Kong: not by post.</td></tr>
+          <tr><td><b>Ramen / soup with meat seasoning</b></td><td><span class="tick">Check</span></td><td><b>US, Australia, Spain: prohibited</b> (US page lists ramen, including the soup sachet). Hong Kong, Vietnam, Thailand: not by post. Japan: meat extract can be refused.</td></tr>
+          <tr><td><b>Packaged snacks without meat</b> (chips, cookies, candy)</td><td><span class="tick">Usually OK</span></td><td>Declare them. Australia and New Zealand quarantine and inspect all food — keep original packaging. Vietnam and Thailand ban food by post.</td></tr>
+          <tr><td><b>Meat, sausage, jerky, canned meat</b></td><td><span class="cross">Not accepted</span></td><td>Prohibited almost everywhere by post (US, Japan, Australia, Europe).</td></tr>
+          <tr><td><b>Alcohol</b> (soju, wine, beer)</td><td><span class="tick">Check</span></td><td>Sealed retail bottle under 60% ABV only (Korea Post). Canada, France, Spain, Germany, Thailand: prohibited by post. Many others: duty or permit.</td></tr>
+          <tr><td><b>Fresh fruit, vegetables, seeds, plants</b></td><td><span class="cross">Not accepted</span></td><td>Prohibited by every destination here.</td></tr>
+          <tr><td><b>Ceramics, glass, fragile souvenirs</b></td><td><span class="tick">Accepted</span></td><td>Not a Korea Post special-handling category — pack in a double box with ≥5 cm cushioning, mark 취급주의 (FRAGILE), add EMS insurance.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mini">Source: Korea Post EMS 「보낼 수 있는 물품 / 보낼 수 없는 물품」 and 「항공탑재금지물품」 list; Korea Post EMS destination conditions pages for the US, Japan, China, Taiwan, Hong Kong, Vietnam, Thailand, Singapore, Philippines, Malaysia, Indonesia, the UK, Germany, France, Spain, Australia, New Zealand and Brazil (checked 31 December 2026); CBP and APHIS for US agricultural rules. Rules change — ask at the counter (1588-1300) with the product name, battery type, volume and destination.</p>
+  </section>
+
+  <section aria-labelledby="check-h">
+    <h2 id="check-h">5. Shipping Prep Checklist (saved on this device)</h2>
+    <div class="progress" aria-hidden="true"><span id="chk-bar"></span></div>
+    <div class="progressline">
+      <span id="chk-count">0 of 15 items ready</span>
+      <span class="btnrow" style="margin-top:0">
+        <button type="button" id="chk-all">Check all</button>
+        <button type="button" id="chk-reset">Reset</button>
+      </span>
+    </div>
+    <div class="steps" id="chk-list"></div>
+    <p class="mini">Your ticks are kept only in this browser (localStorage key <code>korea-post-shipping-checklist-2026</code>).</p>
+  </section>
+
+  <section aria-labelledby="phr-h">
+    <h2 id="phr-h">6. Korean Post Office Phrase Card Builder — Sending, Packing, Customs &amp; Payment</h2>
+    <p>Tick the phrases you need, then show the large Korean card at the counter or copy the text into a translation app.</p>
+    <div class="chipbar" id="p-chipbar" role="group" aria-label="Phrase categories">
+      <button type="button" class="chip" id="p-chip-all" aria-pressed="true">All</button>
+      <button type="button" class="chip" id="p-chip-office" aria-pressed="false">Post office &amp; service</button>
+      <button type="button" class="chip" id="p-chip-box" aria-pressed="false">Box &amp; packing</button>
+      <button type="button" class="chip" id="p-chip-customs" aria-pressed="false">Customs &amp; contents</button>
+      <button type="button" class="chip" id="p-chip-delivery" aria-pressed="false">Fragile &amp; delivery</button>
+      <button type="button" class="chip" id="p-chip-address" aria-pressed="false">Address &amp; payment</button>
+    </div>
+    <div id="p-list"></div>
+    <div class="result" style="border-left:0; border:1px solid var(--line); border-radius:12px; margin-top:14px; background:var(--card)">
+      <div class="vlabel" id="p-vlabel">Show this card at the counter</div>
+      <div class="phr-card" id="p-card"><span class="mini">Tick a phrase on the left and it appears here in large Korean text.</span></div>
+      <div class="copyrow"><button type="button" class="copybtn" id="p-copy">Copy Korean text</button></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="po-h">
+    <h2 id="po-h">7. Seoul &amp; Incheon Airport Post Offices (2026)</h2>
+    <p>Korea Post counter hours are the same almost everywhere: <b>Monday–Friday 09:00–18:00</b> (banking 09:00–16:30), <b>closed Saturday, Sunday and public holidays</b>; the same-day dispatch cut-off differs by branch (Seoul Central: 17:30). International mail of every kind is accepted at major offices. Call <b>1588-1300</b> (weekdays 09:00–18:00) or ask <b>1330</b> for interpretation.</p>
+    <div class="mcards">
+      <div class="mcard">
+        <h3>Seoul Central Post Office <span class="tagline">Best for Myeongdong · Namdaemun · City Hall</span></h3>
+        <p class="mmeta">서울중앙우체국 · 70 Sogong-ro, Jung-gu, Seoul (서울 중구 소공로 70, 충무로1가) 04535</p>
+        <ul>
+          <li><b>Hours:</b> postal Mon–Fri 09:00–18:00 · banking 09:00–16:30 · closed Sat, Sun &amp; public holidays · <b>same-day dispatch cut-off 17:30</b> · no lunch closure</li>
+          <li><b>Getting there:</b> Myeongdong Stn (Line 4) Exit 5 — 5 min (329 m); Hoehyeon Stn (Line 4) Exit 7 — 6 min; Euljiro 1-ga (Line 2) Exit 6 — 10 min</li>
+          <li><b>Phone:</b> 02-6450-1114 · 365 ATM inside · 294 parking spaces</li>
+          <li><b>Good to know:</b> the full international counter (EMS, Air Parcel, Surface Parcel, K-Packet with online pre-registration) — the biggest post office near the tourist centre.</li>
+        </ul>
+      </div>
+      <div class="mcard">
+        <h3>Seoul Trade Center Post Office <span class="tagline">Best for Gangnam · COEX · Samseong</span></h3>
+        <p class="mmeta">서울무역센터우체국 · COEX Mall B1, 513 Yeongdong-daero, Gangnam-gu (삼성동) 06164</p>
+        <ul>
+          <li><b>Hours:</b> Mon–Fri 09:00–18:00 · banking 09:00–16:30 · closed weekends &amp; holidays</li>
+          <li><b>Getting there:</b> Samseong Stn (Line 2) — connected to COEX Mall, B1</li>
+          <li><b>Phone:</b> 02-551-1607</li>
+        </ul>
+      </div>
+      <div class="mcard">
+        <h3>Seogyo-dong Post Office — Hongdae <span class="tagline">Best for Hongdae · Mapo</span></h3>
+        <p class="mmeta">서울서교동우체국 · 62 Yanghwa-ro, Mapo-gu (서교동) 04045</p>
+        <ul>
+          <li><b>Hours:</b> Mon–Fri 09:00–18:00 · banking 09:00–16:30 · closed weekends &amp; holidays</li>
+          <li><b>Getting there:</b> Hongik University Stn (Line 2 / Gyeongui–Jungang / AREX), Yanghwa-ro side</li>
+          <li><b>Phone:</b> 02-332-0288</li>
+        </ul>
+      </div>
+      <div class="mcard">
+        <h3>Itaewon Post Office <span class="tagline">Best for Itaewon · Yongsan</span></h3>
+        <p class="mmeta">서울이태원우체국 · 212 Noksapyeong-daero, Yongsan-gu (이태원동) 04345</p>
+        <ul>
+          <li><b>Hours:</b> Mon–Fri 09:00–12:00 and 13:00–18:00 (lunch break) · closed weekends &amp; holidays</li>
+          <li><b>Getting there:</b> Noksapyeong Stn (Line 6) Exit 2</li>
+          <li><b>Phone:</b> 02-798-2005</li>
+        </ul>
+      </div>
+      <div class="mcard">
+        <h3>Incheon Airport T1 Mail Office <span class="tagline">Last chance before departure</span></h3>
+        <p class="mmeta">인천공항 우편취급국 · Terminal 1, 2F, central general area (2층 일반지역 중앙)</p>
+        <ul>
+          <li><b>Hours:</b> 09:00–18:00 — airport data lists 09:00–18:00; visitor reports say <b>weekdays only (closed Sat/Sun/holidays), lunch 12:00–13:00, dispatch cut-off around 17:00</b> — call 1588-1300 to check the day</li>
+          <li><b>Phone:</b> 1588-1300 (reported direct line 032-710-8190)</li>
+          <li><b>Good to know:</b> a small mail office (우편취급국) — services can be limited, so confirm EMS acceptance on the day and bring the parcel ready to weigh.</li>
+        </ul>
+      </div>
+      <div class="mcard">
+        <h3>Incheon Airport T2 — <span class="tagline">No post office</span></h3>
+        <p class="mmeta">Terminal 2 · 3F near Gate 6 (postbox) · Hanjin courier desks in the terminal</p>
+        <ul>
+          <li><b>No post office at T2.</b> A <b>24-hour postbox</b> is on 3F in front of Gate 6.</li>
+          <li><b>Hanjin (domestic courier):</b> 24h at 3F west Gate 1 (032-743-5835) and 1F east end Gate 10 (032-743-5840); 07:00–21:00 at 1F west end Gate 1 (032-743-5834) — domestic only, not international mail.</li>
+          <li><b>For international mail from T2:</b> use the T1 mail office (take the free terminal shuttle/train) or a Seoul post office before you go to the airport.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mini">Sources: Korea Post Seoul Central Post Office page and location finder; Korea Post branch data (Aug 2026 public data); Incheon International Airport convenience &amp; public facilities list (Terminal 1 and Terminal 2, 2026). Branch hours can change — call before a special trip.</p>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">8. Frequently Asked Questions</h2>
+    <details open>
+      <summary>How much does it cost to send a 1 kg parcel from Korea to the US?</summary>
+      <p>From the official 2026 Korea Post tariff (MSIT Notice 2026-46, effective 1 July 2026), 1 kg to the United States costs <b>₩46,000</b> by EMS (≈US$34.51), <b>₩28,000</b> by Air Parcel (≈US$21.01) and <b>₩23,430</b> by K-Packet (≈US$17.58; up to 2 kg, online pre-registration only). The cheapest air option is <b>Small Packet at ₩18,230</b> (≈US$13.68) but it has no tracking. Surface Parcel by sea is <b>₩12,000</b> (≈US$9.00) and can take months. A Korea Post box (1호 ₩700 to 5호 ₩2,300) is extra, and a light parcel in a big box is billed on volumetric weight (length × width × height ÷ 6,000). EMS is 5% cheaper when pre-registered online.</p>
+    </details>
+    <details>
+      <summary>When did Korea Post's international rates change, and how is the price calculated?</summary>
+      <p>The current international tariff is <b>Ministry of Science and ICT Notice No. 2026-46, in force since 1 July 2026</b>. Rates are set by destination and weight step: <b>EMS</b> in 0.25 kg steps up to 2 kg then 0.5 kg steps to 30 kg (20 kg to Spain and Australia); <b>Air Parcel</b> in 0.5 kg steps to 20 kg; <b>K-Packet and Small Packet</b> in 100 g steps to 2 kg; <b>Surface Parcel</b> at 1, 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20 kg. EMS (non-documents), Air Parcel, K-Packet and Small Packet are billed on the higher of actual and volumetric weight (L × W × H cm ÷ 6,000); Surface Parcel is billed on actual weight only. EMS drops 5% when you pre-register online (not when paying with stamps), and an EMS pick-up costs ₩3,000 for the first parcel plus ₩1,000 for each additional one, up to ₩5,000.</p>
+    </details>
+    <details>
+      <summary>What is the cheapest way to send a parcel from Korea?</summary>
+      <p><b>Surface Parcel</b> is the cheapest by far: ₩9,900 for 1 kg to zone 1 (Japan, China, Taiwan, Hong Kong) rising to ₩13,000 for zone 4 (Latin America, Africa), and ₩57,000 to ₩89,000 for 20 kg. The catch is time — Korea Post warns surface mail can take months (a practical guide is 2–6 weeks to Asia and 6–12 weeks to the Americas and Europe). For <b>2 kg or less with tracking, K-Packet</b> is the cheapest (500 g to the US ₩15,280, to Japan ₩9,340). Without tracking, Small Packet is slightly cheaper by air. EMS is the fastest and most expensive.</p>
+    </details>
+    <details>
+      <summary>What is K-Packet, and how do I send one?</summary>
+      <p>K-Packet is Korea Post's tracked small-parcel service for items up to 2 kg, sent to <b>19 countries</b>: Australia, Brazil, Canada, China, France, Germany, Hong Kong, Indonesia, Japan, Malaysia, New Zealand, the Philippines, Singapore, Spain, Taiwan, Thailand, the UK, the US and Vietnam. You <b>pre-register online</b> (국제우편 스마트접수 at epost.go.kr) and bring the parcel to a post office counter. Delivery is without a signature but is traceable, takes about <b>4–7 days</b> to major cities if customs does not hold it, and has <b>no insurance or add-on services</b>. The price sits between Small Packet and EMS, in 100 g steps (for example the US: 500 g ₩15,280, 1 kg ₩23,430, 2 kg ₩45,690).</p>
+    </details>
+    <details>
+      <summary>Can I send lithium batteries, a power bank, a phone or a laptop by Korea Post?</summary>
+      <p><b>No.</b> Korea Post's international mail rules (the aircraft-loading ban list) do not accept <b>rechargeable lithium batteries or any device with a built-in lithium battery</b> — power banks, phones, tablets, laptops, e-readers, wireless chargers, Bluetooth headsets, e-cigarettes, smartwatches and heated clothing. If a device's battery is removable, send only the body without the battery. Disposable AA or AAA batteries are accepted; button cells only when installed in a device, up to 2 items. Parcels caught by the airport X-ray are <b>returned to the post office</b> that accepted them and the postage is refunded after a fee.</p>
+    </details>
+    <details>
+      <summary>Can I mail kimchi, ramen or Korean snacks abroad?</summary>
+      <p>It depends on the destination. <b>Kimchi</b> is accepted only in a <b>metal can filled to 70% or less</b>, with the EMS handling sticker — for example to the US (not Alaska or Hawaii), Japan (not Okinawa), Canada, Australia, New Zealand, China, Thailand, the Philippines, Malaysia, and the UK and France (from 1 December 2026) — while <b>Germany, Spain and Vietnam have suspended kimchi</b>. <b>Ramen with meat soup</b> is prohibited to the US (Korea Post lists ramen, including the soup sachet), Australia and Spain, and Spain returns canned food and noodles. Australia quarantines most food and Germany clears very few foods. Check the item checker and declare every food item.</p>
+    </details>
+    <details>
+      <summary>Can I ship perfume, cosmetics or skincare products?</summary>
+      <p><b>Perfume and aerosol or compressed-gas sprays</b> (sunscreen spray, deodorant, hairspray) cannot be sent by Korea Post to any country. Creams, pump toners and sheet masks are accepted if they are sealed, labelled and carry no flame or DG mark; samples need an MSDS. The <b>UK</b> Korea Post page states that liquids such as cosmetics are not accepted; <b>Thailand</b> bans liquids; <b>Germany</b> requires the ingredients in German; <b>Japan</b> may require an importer's permit for cosmetics; <b>Vietnam</b> can tax, seize or destroy them; the <b>US</b> lists cosmetics as restricted, so declare them by name and value.</p>
+    </details>
+    <details>
+      <summary>How long does EMS take, and how do I track the parcel?</summary>
+      <p>Korea Post's average delivery periods: Japan, China, Hong Kong, Southeast Asia, North America and Oceania <b>3–5 days</b> by EMS; Europe <b>6–8 days</b>; South Asia 8–12 days; Africa and Latin America 10–15 days. Air Parcel takes 5–10 days to Asia, North America and Oceania and 7–9 days to Europe; K-Packet 4–7 days to major cities; surface mail 2–12 weeks or more. Customs can add days. EMS and K-Packet are traceable internationally on <a href="https://ems.epost.go.kr/" rel="noopener nofollow">epost.go.kr</a> or koreapost.go.kr (EMS tracking is available for 59+ countries); Small Packet has no tracking.</p>
+    </details>
+    <details>
+      <summary>Why is my light parcel charged at a heavier weight?</summary>
+      <p>Because of <b>volumetric weight</b>: Korea Post bills EMS (non-documents), Air Parcel, K-Packet and Small Packet at the higher of actual weight and length × width × height (cm) ÷ 6,000. A Korea Post <b>5호 box (48 × 38 × 34 cm) is 10.34 kg volumetric</b> even if it weighs 2 kg, so the parcel is charged at the 10.5 kg step; a 3호 box (34 × 25 × 21 cm) is 2.98 kg and a 4호 (41 × 31 × 28 cm) is 5.93 kg. Use the smallest box that fits and pack it densely. Surface Parcel is not charged on volumetric weight.</p>
+    </details>
+    <details>
+      <summary>How much are Korea Post boxes in 2026?</summary>
+      <p>Korea Post counter prices: <b>1호</b> (22 × 19 × 9 cm) ₩700, <b>2호</b> (27 × 18 × 15 cm) ₩800, <b>2-1호</b> (35 × 25 × 10 cm) ₩900, <b>3호</b> (34 × 25 × 21 cm) ₩1,100, <b>4호</b> (41 × 31 × 28 cm) ₩1,700, <b>5호</b> (48 × 38 × 34 cm) ₩2,300; EMS-only boxes M ₩2,000 and L ₩2,700; the <b>0호</b> box (22.5 × 15.5 × 3 cm), launched in July 2025, is reported at ₩300 in 2026 (₩500 at launch). Box prices are separate from postage. There is <b>no 6호 box</b> in the official Korea Post list — use your own sturdy carton for anything bigger.</p>
+    </details>
+    <details>
+      <summary>What customs duty or VAT will the recipient pay?</summary>
+      <p>It depends on the destination. The <b>US</b> has suspended its US$800 de minimis exemption for all countries, so postal parcels are dutiable (Executive Order 14388 of 20 February 2026; CBP's new mail informal-entry process applies from 24 July 2026, with informal entry up to US$2,500). <b>EU</b> countries charge VAT on all imports (since 1 July 2021) and from 26 June 2026 the EU's €150 duty-free threshold was abolished, with a flat €3 duty per item on parcels up to €150. <b>Canada</b>: gift C$60 and goods C$20 duty-free. <b>UK</b>: gift £39 and goods £15. <b>Japan</b>: ¥10,000 including postage, with a ¥200 customs fee. <b>Australia</b> A$1,000; <b>New Zealand</b> NZ$1,000; <b>China</b> CNY 50; <b>Philippines</b> ₱10,000; <b>Malaysia</b> MYR 500. Duty is collected from the recipient by the destination postal or customs service.</p>
+    </details>
+    <details>
+      <summary>Where can I post a parcel in Seoul, and what are the post office hours?</summary>
+      <p>Post office counters are open <b>Monday to Friday 09:00–18:00</b> (banking 09:00–16:30) and closed on weekends and public holidays. <b>Seoul Central Post Office</b> (서울중앙우체국, 70 Sogong-ro, Jung-gu — Myeongdong Station Exit 5, 5 minutes) is open 09:00–18:00 with a <b>17:30 same-day dispatch cut-off</b>. Other convenient branches are Seoul Trade Center (COEX Mall B1, Samseong), Seogyo-dong (Hongdae) and Itaewon, plus the <b>Incheon Airport T1</b> mail office (Terminal 1, 2F central area, 09:00–18:00; reported closed weekends and holidays). <b>Incheon Airport T2 has no post office</b> — only a 24-hour postbox and a domestic Hanjin courier desk. Korea Post customer centre: <b>1588-1300</b> (weekdays 09:00–18:00); tourist interpretation: <b>1330</b>.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="aff-h">
+    <h2 id="aff-h">9. Travel Add-ons (Affiliate Links)</h2>
+    <p>Everything above is official Korea Post pricing — <b>none of the cards below is a postal or shipping service</b> and you do not need any of them to send a parcel. They cover the trip around the post office: getting in from the airport, paying in shops, data for Naver Map and Papago, and sightseeing.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>AREX Airport Express train <span class="badge">Klook</span></h3>
+        <p>Non-stop Incheon Airport to Seoul Station in 43 minutes — Seoul Station is a short taxi or two subway stops from Seoul Central Post Office.</p>
+        <a class="btn" href="https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">AREX Express (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>Incheon Airport limousine bus <span class="badge">Klook</span></h3>
+        <p>Airport limousine bus ticket to central Seoul — if you are carrying the box to a city post office instead of posting at the airport.</p>
+        <a class="btn" href="https://www.klook.com/activity/121308-incheon-airport-limousine-bus-ticket-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Airport Limousine (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>WOWPASS prepaid card <span class="badge">Klook</span></h3>
+        <p>Prepaid travel card with a T-money transit balance, issued at airport and city kiosks — for shops, cafés and the subway to the post office.</p>
+        <a class="btn" href="https://www.klook.com/activity/86208-wowpass-card-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">WOWPASS (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>SKT 4G eSIM + free T-money card <span class="badge">Klook</span></h3>
+        <p>Unlimited-data eSIM plus a T-money card to collect at Incheon Airport — handy for Naver Map, Papago and checking your tracking number.</p>
+        <a class="btn" href="https://www.klook.com/activity/74292-4g-esim-southkorea/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">SKT eSIM + T-money (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>Discover Seoul Pass <span class="badge">Klook</span></h3>
+        <p>Attraction and transport add-on for the rest of your Seoul days (palaces, N Seoul Tower, AREX and more).</p>
+        <a class="btn" href="https://www.klook.com/activity/3819-discover-seoul-pass-seoul/?aid=147870" target="_blank" rel="sponsored noopener noreferrer">Discover Seoul Pass (Klook)</a>
+      </div>
+      <div class="card">
+        <h3>Korea eSIM + CHECK iN SEOUL card <span class="badge">KKday</span></h3>
+        <p>Data eSIM bundled with the CHECK iN SEOUL prepaid transit card (collect at Incheon Airport kiosks with your passport).</p>
+        <a class="btn" href="https://www.kkday.com/en/product/121499-korea-esim-unlimited-data-south-korea?cid=28807" target="_blank" rel="sponsored noopener noreferrer">eSIM + CHECK iN SEOUL (KKday)</a>
+      </div>
+    </div>
+    <p class="aff-note">Disclosure: links marked (Klook) or (KKday) are affiliate links (<code>rel="sponsored noopener noreferrer"</code>) — this site may earn a commission at no extra cost to you. They never change the rates, recommendations or warnings, which come solely from the official Korea Post tariff and destination rules. None of these is a postal, courier or shipping service and none affects what you can send.</p>
+  </section>
+
+  <section aria-labelledby="src-h">
+    <h2 id="src-h">10. Sources &amp; How the Numbers Were Checked</h2>
+    <ul class="src">
+      <li><a href="https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=54280&amp;fileOrd=8" rel="noopener nofollow">과학기술정보통신부 고시 제2026-46호 — 국제우편에 관한 요금 (effective 1 July 2026)</a> and <a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=166636743" rel="noopener nofollow">law.go.kr copy</a> — full tariff tables: 항공통상·항공소형포장물 (별표1), 선편통상 (별표2), 항공소포·선편소포 (별표3), K-Packet (별표4), EMS 서류·비서류 (별표5), 한·중 해상특송 (별표6), zone country list (별표8); volumetric weight L×W×H÷6,000 for 항공소형포장물, 항공소포, K-Packet, EMS 비서류. All calculator rates were parsed directly from this notice.</li>
+      <li><a href="https://ems.epost.go.kr/front.EmsDeliveryDelivery02.postal" rel="noopener nofollow">Korea Post EMS — 국가별 요금안내 (EMS/프리미엄 요금표)</a> · <a href="https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf" rel="noopener nofollow">2026 EMS 요금 안내 PDF</a> · <a href="https://ems.epost.go.kr/front.EmsApply1100s.postal" rel="noopener nofollow">국제우편스마트접수</a> (EMS 5% online pre-registration discount; pick-up fee; volumetric weight) · <a href="https://ems.epost.go.kr/parcel/mobile/smartEmsSubMenu.jsp" rel="noopener nofollow">EMS notice</a> (EU customs change effective 26 June 2026: €150 duty-free threshold abolished, flat €3 duty per item up to €150).</li>
+      <li>Korea Post EMS country conditions (checked 31 Dec 2026): <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=US" rel="noopener nofollow">US</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=JP" rel="noopener nofollow">JP</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=CN" rel="noopener nofollow">CN</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=TW" rel="noopener nofollow">TW</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=HK" rel="noopener nofollow">HK</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=VN" rel="noopener nofollow">VN</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=TH" rel="noopener nofollow">TH</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=SG" rel="noopener nofollow">SG</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=PH" rel="noopener nofollow">PH</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=MY" rel="noopener nofollow">MY</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=ID" rel="noopener nofollow">ID</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=GB" rel="noopener nofollow">GB</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=DE" rel="noopener nofollow">DE</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=FR" rel="noopener nofollow">FR</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=ES" rel="noopener nofollow">ES</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=AU" rel="noopener nofollow">AU</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=CA" rel="noopener nofollow">CA</a>, <a href="https://ems.epost.go.kr/front.EmsApplyGoCondition.postal?nation=NZ" rel="noopener nofollow">NZ</a> — weight limits, size limits, prohibited/restricted items, duty-free allowances and customs fees.</li>
+      <li>Korea Post prohibited items and air-loading bans: <a href="https://ems.epost.go.kr/front.Introduction04Newpop.postal" rel="noopener nofollow">보낼 수 있는 물품 / 보낼 수 없는 물품 (항공탑재금지물품)</a> · <a href="https://ems.epost.go.kr/front.Introduction04.postal" rel="noopener nofollow">EMS — 보낼 수 있는/없는 물품</a> · <a href="https://www.koreapost.go.kr/kpost/subIndex/4334.do" rel="noopener nofollow">우편금지물품 — 항공운송금지품목</a> · <a href="https://kphi.koreapost.go.kr/kpost/subIndex/265.do" rel="noopener nofollow">우편법상의 우편금지물품</a>.</li>
+      <li>K-Packet: <a href="https://ems.epost.go.kr/front.Introduction14.postal" rel="noopener nofollow">EMS — K-Packet 서비스 개요</a> (2 kg, 19 countries, 4–7 days, no signature, no add-on services) · <a href="https://www.koreapost.go.kr/kpost/subIndex/145.do" rel="noopener nofollow">우정사업본부 — K-Packet</a> · <a href="https://ems.epost.go.kr/front.EmsKPacketSendCondition.postal" rel="noopener nofollow">K-Packet 발송조건</a>.</li>
+      <li>Delivery periods, hours and CN22/CN23: <a href="https://postman.koreapost.go.kr/kpost/subIndex/288.do" rel="noopener nofollow">우정사업본부 — 국제우편물 송달 소요기간</a> · <a href="https://koreapost.go.kr/kpost/subIndex/130.do" rel="noopener nofollow">우정사업본부 — 이용시간 (우편 09:00–18:00, 금융 09:00–16:30)</a> · <a href="https://postman.koreapost.go.kr/kpost/subIndex/251.do?pSiteIdx=125" rel="noopener nofollow">EMS 서비스 안내</a> (59+ tracking countries) · <a href="https://ems.epost.go.kr/front.Introduction04.postal" rel="noopener nofollow">EMS 안내</a>.</li>
+      <li>Box sizes and prices: 우정사업본부 공공데이터 소포상자 규격별 판매 현황 (1호 22×19×9, 2호 27×18×15, 2-1호 35×25×10, 3호 34×25×21, 4호 41×31×28, 5호 48×38×34) · 2026 price reports (<a href="https://m.blog.naver.com/okid0ki/224422018943" rel="noopener nofollow">오키도키, 24 Sep 2026</a>; <a href="https://m.blog.naver.com/jini4998/224419674948" rel="noopener nofollow">끌림, 22 Sep 2026</a>; <a href="https://impulsewave.kr/bbs/board.php?bo_table=news&amp;wr_id=1565" rel="noopener nofollow">임펄스웨이브, 22 Apr 2026</a>) · <a href="https://atoz-express.com/blog/expert-column/epost-box-size-price-guide/" rel="noopener nofollow">에이투지 — 우체국 박스 사이즈·가격 총정리 (25 Nov 2026)</a> (0호 Jul 2025, no 6호 in the official list, EMS M/L).</li>
+      <li>Post offices: <a href="https://koreapost.go.kr/100/index.do" rel="noopener nofollow">서울중앙우체국</a> · <a href="https://www.koreapost.go.kr/100/subIndex/1544.do" rel="noopener nofollow">서울중앙우체국 — 찾아오시는길</a> · <a href="https://korean.visitseoul.net/area/Seoul-Central-Post-Office-kr/KOP024591" rel="noopener nofollow">VisitSeoul — 서울중앙우체국</a> · <a href="https://www.starfield.co.kr/coexmall/tenant/tenantDetail/TN201708291105570522" rel="noopener nofollow">스타필드 코엑스몰 — 서울무역센터우체국 B1</a> · <a href="https://www.koreapost.go.kr/121/subIndex/3927.do" rel="noopener nofollow">서울마포우체국 관할 (서울서교동우체국, 양화로 62)</a> · <a href="https://www.koreapost.go.kr/140/subIndex/3977.do" rel="noopener nofollow">서울용산우체국 관할 (서울이태원우체국, 녹사평대로 212)</a> · <a href="https://www.airport.kr/ap_ko/1008/subview.do?srchMlsfc=16&amp;srchTerminalId=P01" rel="noopener nofollow">인천공항 T1 편의·공공시설 (우편취급국 2층 일반지역 중앙 09:00–18:00)</a> · <a href="https://www.airport.kr/ap_ko/1008/subview.do?srchMlsfc=16&amp;srchTerminalId=P03" rel="noopener nofollow">인천공항 T2 편의·공공시설 (우체국 없음, 우체통 3층 6번 게이트, 한진택배)</a>.</li>
+      <li>Customs and agricultural rules: <a href="https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs" rel="noopener nofollow">CBP — E-Commerce FAQs (de minimis suspension; mail informal entry from 24 July 2026)</a> · <a href="https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/" rel="noopener nofollow">Executive Order 14388 (20 Feb 2026)</a> · <a href="https://www.federalregister.gov/documents/full_text/html/2026/06/24/2026-12670.html" rel="noopener nofollow">CBP interim final rule (24 Jun 2026)</a> · <a href="https://www.cbp.gov/travel/clearing-cbp/bringing-agricultural-products-united-states" rel="noopener nofollow">CBP — Bringing agricultural products into the US (11 Jun 2026)</a> · <a href="https://www.aphis.usda.gov/traveling-with-ag-products" rel="noopener nofollow">APHIS — Traveling with food or agricultural products</a> · <a href="https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items" rel="noopener nofollow">CBP — Prohibited and restricted items</a>.</li>
+      <li>Exchange rate: <a href="https://ecos.bok.or.kr/" rel="noopener nofollow">Bank of Korea ECOS — USD/KRW reference rate ₩1,332.80 (30 Dec 2026)</a> (Tools 17–18 used ₩1,336.70 on 29 Dec 2026). Related tools: <a href="/seoul-luggage-storage-delivery/">Tool 8 — luggage storage &amp; airport delivery</a> · <a href="/korea-currency-exchange-atm-guide/">Tool 13 — currency &amp; ATM</a> · <a href="/korea-tax-refund-calculator/">Tool 3 — tax refund</a> · <a href="/korea-esim-comparison/">Tool 5 — eSIM</a>.</li>
+    </ul>
+    <p class="mini">Checked 31 December 2026. Rates are the official published tariff and exclude optional fees (EMS pick-up, insurance, customs charges). Weight-step rounding follows Korea Post's table (the first step at or above the billable weight). Box prices and branch hours can change by location. Rules quoted for each destination are Korea Post's own published conditions on 31 December 2026; customs and quarantine authorities have the final word.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Other tools on this site:</strong>
+      <a href="/">Transit cards</a> ·
+      <a href="/incheon-airport-late-night-transport/">ICN late night</a> ·
+      <a href="/korea-tax-refund-calculator/">Tax refund</a> ·
+      <a href="/ktx-vs-bus-korea/">KTX vs bus</a> ·
+      <a href="/korea-esim-comparison/">Korea eSIM</a> ·
+      <a href="/seoul-attraction-pass-calculator/">Seoul Pass</a> ·
+      <a href="/korea-travel-budget-calculator/">Trip budget</a> ·
+      <a href="/seoul-luggage-storage-delivery/">Luggage</a> ·
+      <a href="/korea-dining-tipping-guide/">Dining &amp; tips</a> ·
+      <a href="/seoul-day-trips-comparison/">Day trips</a> ·
+      <a href="/korea-weather-packing-plug-guide/">Weather &amp; plugs</a> ·
+      <a href="/korea-cafe-convenience-store-guide/">Cafe &amp; CVS</a> ·
+      <a href="/korea-currency-exchange-atm-guide/">Currency &amp; ATM</a> ·
+      <a href="/korea-taxi-fare-guide/">Taxi fares</a> ·
+      <a href="/korea-pharmacy-hospital-guide/">Pharmacy &amp; hospital</a> ·
+      <a href="/korea-jjimjilbang-sauna-guide/">Jjimjilbang &amp; sauna</a> ·
+      <a href="/korea-ski-resort-guide/">Ski resorts</a> ·
+      <a href="/seoul-traditional-market-guide/">Markets &amp; street food</a>
+    </p>
+    <p><strong>Disclosure:</strong> Links marked (Klook) or (KKday) are affiliate links (<code>rel="sponsored noopener noreferrer"</code>); they never change the calculator, rates or recommendations, and none is a postal or shipping service. Rates: Ministry of Science and ICT Notice No. 2026-46 (Korea Post international tariff, 1 July 2026); destination rules: Korea Post EMS country conditions; exchange rate: Bank of Korea reference rate, 30 December 2026 — checked 31 December 2026.</p>
+    <p>Informational only — weight steps, box stock, branch hours and customs rules change; confirm at epost.go.kr or 1588-1300 (weekdays 09:00–18:00) and with the destination customs service. Tourist interpretation: 1330. Page last updated 31 December 2026 · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var RATE = 1332.80;
+  var RAW = {"emsW":[0.5,0.75,1.0,1.25,1.5,1.75,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0,20.5,21.0,21.5,22.0,22.5,23.0,23.5,24.0,24.5,25.0,25.5,26.0,26.5,27.0,27.5,28.0,28.5,29.0,29.5,30.0],"airW":[0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0],"kpW":[100.0,200.0,300.0,400.0,500.0,600.0,700.0,800.0,900.0,1000.0,1100.0,1200.0,1300.0,1400.0,1500.0,1600.0,1700.0,1800.0,1900.0,2000.0],"smW":[100.0,200.0,300.0,400.0,500.0,600.0,700.0,800.0,900.0,1000.0,1100.0,1200.0,1300.0,1400.0,1500.0,1600.0,1700.0,1800.0,1900.0,2000.0],"surfW":[1.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0],"EMS":{"AU":[33500,37000,40500,44000,47500,51000,55000,59000,63000,67000,71500,76000,81000,85500,90500,96000,102000,107500,113500,119500,125000,131000,136500,142000,147500,153500,159500,165000,171000,176500,182000,188000,193500,199500,205000,211000,216500,222000,228000,233500,239500,245500,252000,259000,266000,272500,279000,285500,291500,297000,303000,308500,314500,320000,326000,332000,337500,344000,349500,355500,361500,367000,373000],"BR":[42000,47500,52500,57000,62500,67500,72500,79500,88000,95500,103500,111000,118500,127500,138500,149500,160500,171500,182500,193500,204500,215500,226500,237500,248000,259000,270000,281000,292000,303000,314000,324500,335500,346500,357500,368500,379500,390500,401000,412500,423500,434500,447500,461000,474500,488000,499000,510500,521500,532500,543500,555000,566000,577000,588500,599500,610500,622000,633000,644000,655000,667000,678000],"CA":[30000,32500,36000,39000,42500,46000,49500,56000,62000,68500,75500,82500,89500,96500,104500,112500,120500,127500,135000,142000,149500,158000,166500,175000,183000,190500,198000,206000,214500,223000,231500,240000,249000,257500,265500,273500,281500,289500,297000,304500,312500,319500,327500,335000,342500,350500,357500,365500,373000,380500,388500,396000,403500,411000,418500,426500,434000,442000,449000,457000,464500,472000,480000],"CN":[17500,19000,20000,21500,23000,24500,26500,28000,30000,32000,34000,36500,39000,42000,44500,46500,48500,50500,52500,54500,56500,58500,60500,62000,64000,65500,67000,69500,71500,74000,77000,79500,82500,84500,86500,89500,91500,94000,96500,98500,100000,101500,103000,104500,106000,107500,109000,110500,112500,114500,116500,119000,121000,123000,125000,127000,129000,131500,133500,135500,137500,139500,141500],"FR":[31500,34000,36000,38500,40500,43000,45000,50000,54500,59000,63500,68500,73500,78500,83000,87000,92000,98000,104000,110000,115000,120500,125500,130500,136500,142500,148500,154500,160000,166000,172000,178000,183500,189500,195000,201000,207000,213000,219000,224500,230500,236000,242000,248000,253500,259500,265500,271500,277500,283000,288500,294500,300500,306500,312500,318000,324000,330000,336000,341500,347000,353000,359000],"DE":[43500,47000,50000,53000,55000,57500,60500,64500,69000,74000,79000,83500,88500,94000,100500,107000,114000,120500,126000,131500,138000,144000,150500,157000,163500,169500,176500,182500,188500,195500,201500,208000,214500,221000,227000,234000,240000,246000,253000,259000,266000,272000,278500,285000,291000,297500,304000,310500,316500,323500,329500,336000,342500,348500,355000,361500,368000,374000,381000,387000,393000,400000,406000],"HK":[26000,27000,28000,29000,30000,31000,32000,33000,34000,35000,36000,37500,39000,40500,42000,43500,45000,46500,48500,50500,52500,54000,55500,57500,59000,60500,62000,63500,65000,66500,68500,70500,72500,74500,76000,78000,80000,82000,84000,86000,87500,89500,91000,92500,93500,95000,96500,98500,100000,102000,104000,106000,108000,109500,111000,113000,115000,117000,119000,120500,122500,124500,126500],"ID":[23000,24500,26500,28500,30500,32000,34000,37000,39500,42500,45000,47500,50000,52500,56000,59000,62000,65000,66500,69500,73000,76000,79000,82500,85500,88500,90500,94000,97500,101000,105000,108500,112000,115500,119500,123000,126500,130000,133500,137500,140500,144500,148000,152000,155000,159000,162500,166000,169500,173000,177000,180500,184000,187500,191500,195000,198500,202000,205500,209500,213000,216500,220000],"JP":[26000,27000,28500,30000,31500,33500,35500,37000,38000,39000,40500,42000,43500,45500,47500,50000,52000,54000,56000,58000,60500,62000,63500,64500,66500,68500,70500,72000,74000,75500,77500,79000,80500,82500,84000,85500,87500,89000,90500,92500,94000,96000,98500,100000,102000,103500,105000,107000,108500,110500,112000,113500,115500,117000,119000,120500,122000,124000,125500,127500,129000,130500,132500],"MY":[20500,22000,23000,24000,25500,26500,27500,29500,31500,33500,37000,40000,43500,47500,51000,54000,56500,60000,63000,66500,69500,73000,76000,79500,82500,86000,89000,92500,95500,99000,102500,105500,109000,112000,115500,118500,122000,125000,128500,131500,135000,138000,141500,148000,151000,154500,158000,161500,164000,167500,171000,174500,177500,181000,184500,188000,191500,194500,197500,201000,204500,207500,211000],"NZ":[31500,34500,36500,40500,43500,47500,51500,55500,62000,69000,75000,81000,86500,91000,97000,102500,107500,114500,122000,130000,136500,142500,149000,155500,162500,168500,175000,181500,187500,194500,201000,207500,213500,220500,227000,233500,239500,246000,253000,259500,265500,272000,279000,285000,291500,298000,304500,311000,317500,324000,330500,336500,343500,350000,356500,362500,369500,376000,382000,388500,395000,402000,408000],"PH":[22500,24000,25500,26500,27500,28500,30000,32500,34500,37000,39500,42000,44500,47000,50000,52000,54500,57000,59500,62500,65500,68500,71500,74500,77000,80500,83500,86000,89000,92000,95500,98000,101000,104500,107000,110000,113000,116000,119500,122500,125000,128000,131500,135000,138500,142000,145000,148000,151500,154500,157000,160000,163000,166500,169500,172000,175000,178500,181500,184500,187000,190000,193500],"SG":[14000,15500,16500,18000,19500,21000,22500,25000,27500,30000,33000,36000,38500,41500,44000,46000,49000,51500,53500,56500,60000,63000,65500,68500,70500,73500,76000,78500,81000,84000,86000,89000,91500,94000,96500,99000,101500,104500,106500,109500,112000,114500,117500,121000,124000,127500,130000,132500,135500,138000,140500,143000,146000,148500,151000,154000,156000,159000,162000,164000,167000,169000,172000],"ES":[27500,30500,33500,36500,39500,43000,45500,51500,57000,62500,70000,77500,85000,92000,98500,104500,111500,117500,123500,131000,139000,147000,154000,160000,166500,173500,180000,186500,193500,200000,206000,213000,219500,226000,233000,239500,245500,252500,259000,265500,273500,282000,290000,296500,304500,311500,318000,325000,332000,338000,345000,351500,358500,365500,372000,379000,385000,392000,399000,405500,412500,419000,425500],"TW":[22500,23500,25500,27000,29000,30000,32000,33500,36000,39000,41500,43500,45500,47500,51000,55000,58500,61500,64500,67500,70000,72500,75500,79000,82000,84500,88000,91500,94000,96000,99000,102000,105500,109500,113000,115500,118500,121500,125000,129000,131500,134000,137500,140000,143000,146000,149000,152500,155500,158500,161500,165000,168000,171000,174000,177000,180500,183500,187000,189500,193000,196000,199500],"TH":[20500,21000,22000,22500,23500,24500,25500,26500,28000,30000,32000,34500,37000,39500,41500,43500,45500,47500,50000,53000,56000,59000,61500,64500,67000,69500,72000,74500,77500,79500,82500,85000,87500,90000,92500,95500,98000,100500,103000,105500,108500,111000,114000,117000,120500,124000,126500,129000,131500,134500,137000,139500,142000,145000,147500,150000,152500,155500,158000,161000,163000,166000,168500],"GB":[39500,42000,44500,47500,50000,53000,55500,61000,66500,72000,79000,85000,91000,98000,105000,111500,117500,124500,133000,140500,148500,156500,163000,170500,177500,184500,192000,198500,206000,213000,220000,227500,234000,241000,248500,255500,263000,269500,276500,284000,291000,298000,307000,315500,324500,333000,340000,348000,355000,362000,369500,376500,384000,391000,398000,405500,412500,420000,427500,434500,442000,449000,456000],"US":[39000,42500,46000,51000,57000,62500,68500,76500,86000,96500,107000,117500,128500,139500,150500,161000,171000,180500,191000,201500,212000,223000,233500,244000,254500,264000,273500,283500,294500,304500,315000,325500,336000,346500,357000,367500,377500,388500,398500,409500,420000,430000,441000,451000,461500,472000,482500,493500,503500,514000,524500,535000,545500,556000,566500,576500,587500,597500,608500,619000,629000,640000,650000],"VN":[18000,18500,19500,20500,21500,22500,23500,25500,28000,30500,32500,34500,36000,37500,38500,40000,41500,43500,45500,47500,49500,51500,53500,56000,58000,59500,62000,64000,66500,68500,70000,72500,74500,77000,79000,80500,83000,85000,87500,89500,90500,92500,93500,95000,96500,98000,99000,101000,103000,104500,107000,109000,111000,113000,114500,117000,119000,121000,123000,124500,127000,129000,131000],"Z1":[24500,26000,27500,29000,30500,32000,33000,35000,38000,40500,43500,46500,49500,51500,54500,57500,60500,63500,66000,69000,71000,73500,76500,80000,83500,87000,89500,93000,96500,99000,102500,106000,109000,112000,115500,118500,121500,125000,128000,131000,134500,138000,140500,143500,146000,147500,149000,151000,153000,155000,158500,161000,164500,167500,170000,173500,176500,179000,182500,185500,189000,191500,194500],"Z2":[24000,26000,27500,29000,30500,32500,34500,37000,41000,44000,49000,52500,56500,60000,63500,67500,71000,75500,79500,84000,89500,95500,102000,109500,116500,123000,128500,134500,140500,146500,153000,158500,165000,171000,177000,183000,189000,195000,201000,208000,214000,220500,227500,233500,240000,247000,253000,260000,266500,273000,278500,285000,291500,297000,303500,310000,315500,322000,328000,334500,340500,346500,353000],"Z3":[37500,41000,43500,46000,48000,51000,54500,60000,64500,69500,74500,79500,86000,91500,96500,102000,108500,115500,122000,128500,135500,142500,150000,157500,165500,173000,181000,188000,196000,203000,210500,217500,224000,231000,238000,245000,252000,259000,266500,273500,280500,289000,296000,304500,313000,321500,328500,336000,343000,350500,357500,364500,372000,379000,386500,393500,401000,407500,414500,422000,429000,436500,443500],"Z4":[41500,45500,49500,53000,56000,60000,64000,69500,77000,87500,97500,108000,118000,128500,138500,148500,159000,169500,179500,189500,199500,209500,221500,233000,244500,257000,268500,279500,290500,300500,311000,321500,332000,343000,353500,364000,374000,384500,395000,406000,416500,427000,438500,450000,462000,475000,487500,500000,510500,521000,532000,543000,553500,564000,575000,585500,596500,607000,618000,628500,639000,650500,661000]},"AIR":{"AU":[18500,21000,24500,28500,32500,36500,40000,44000,48000,52000,56000,60000,64000,68000,72000,75500,79500,83500,87500,91500,95500,99500,103000,107000,111000,115000,119000,123000,127000,130500,134500,138500,142500,146500,150500,154500,158500,162000,166000,170000],"BR":[28000,32000,36000,40000,43000,49500,55500,62000,68000,74500,80500,86500,93000,99000,105000,111500,117500,124000,130000,136000,142500,148500,155000,161000,167000,173500,179500,186000,192000,198500,204500,210500,217000,223000,229500,235500,241500,248000,254000,260500],"CA":[23000,27000,31000,35000,39000,43000,47000,51000,55000,59000,63000,67000,71500,75000,79500,83500,87500,91500,95500,99500,103500,107500,111500,115500,119500,123500,127500,131500,136000,139500,143500,147500,151500,156000,159500,163500,167500,172000,176000,180000],"CN":[17000,19500,21000,23500,25000,27500,29000,31000,33000,35000,37000,39000,41000,43000,44500,46000,47500,49000,50500,52000,53500,55000,56500,58000,59500,61000,62500,64000,65500,67000,68500,70000,71500,73000,74500,76000,77500,79000,80500,82000],"FR":[25000,27000,29000,31000,33000,34000,36000,37000,38000,39000,40500,43000,46000,48500,51000,53500,56000,58500,61000,64000,66500,69000,71500,74000,76500,79500,82000,84500,87000,89500,92000,95000,97500,100000,102500,105000,107500,110500,113000,115500],"DE":[19500,23000,26500,29500,33000,36500,40000,43500,47000,50000,53500,57000,60500,64000,67500,70500,74000,77500,81000,84500,88000,91000,94500,98000,101500,105000,108000,111500,115000,118500,122000,125000,128500,132000,135500,139000,142000,145500,149000,152500],"HK":[17000,19000,20500,22000,23500,25000,26500,28000,29500,31000,32500,34000,35500,37000,38500,40000,41500,43500,44500,46000,47500,49500,51000,52500,54000,55500,57000,58500,60000,61500,63000,64500,66000,67500,69000,70500,72000,73500,75000,76500],"ID":[17000,20000,23000,25000,26500,28000,30000,32000,33500,35500,37500,39500,41500,43000,45000,47000,49000,51000,52500,54500,56500,58500,60000,62000,64000,66000,68000,70000,71500,73500,75500,77500,79000,81000,83000,85000,87000,89000,90500,92500],"JP":[17000,18000,19500,21000,22500,23500,25000,26000,27500,28500,30000,31500,32500,34000,35000,36500,38000,39000,40500,42000,43000,44500,46000,47000,48500,50000,51000,52500,54000,55000,56500,57500,59000,60500,61500,63000,64500,65500,67000,68000],"MY":[16000,19000,21500,24500,25000,27300,29600,31900,34200,36500,38800,41100,43400,45700,48000,50300,52600,54900,57200,59500,61800,64100,66400,68700,71000,73300,75600,77900,80200,82500,84800,87100,89400,91700,94000,96300,98600,100900,103200,105500],"NZ":[19500,23500,27000,30000,33500,37000,40500,44000,47500,51000,54500,58000,61500,65000,68500,72000,75500,79000,82500,86000,89500,92500,96000,99500,103000,106500,110000,113500,117000,120500,124000,127500,131000,134500,138000,141500,144500,148500,151500,155000],"PH":[16000,19000,21500,24500,25500,27000,28500,30000,31500,33000,34500,36000,37500,39000,40500,42000,43500,45000,46500,48000,49500,51000,52500,54000,55500,57000,58500,60000,61500,63000,64500,66000,67500,69000,70500,72000,73500,75000,76500,78000],"SG":[16500,18000,19500,21000,25500,26000,26500,27000,28500,30000,31500,33000,34500,36000,37500,39000,40500,42000,43500,44500,46000,48000,49500,50500,52500,53500,55000,56500,58000,59500,61000,62500,64000,65500,67000,68500,70000,71500,73000,74500],"ES":[19500,23000,26500,30000,33500,37000,40500,44000,47000,50500,54000,57500,61000,64500,68000,71500,75000,78500,81500,85000,88500,92000,95500,99000,102500,106000,109500,113000,116500,119500,123000,126500,130000,133500,137000,140000,143500,147000,150500,154000],"TW":[14000,16000,18000,20000,20500,22000,23500,25000,26500,28000,29500,31000,32500,34000,35500,37000,38500,40000,41500,43000,44500,46000,47500,49000,50500,52000,53500,55000,56500,58000,59500,61000,62500,64000,65500,67000,68500,70000,71500,73000],"TH":[17000,20000,23000,25500,26000,27500,29000,30500,32000,33500,35000,36500,38000,39500,41000,42500,44500,46500,48500,50500,52500,54500,56500,58500,60500,62500,64500,66500,68500,70500,72500,74500,76500,78500,80500,82500,84500,86500,88500,90500],"GB":[26000,30500,32000,34000,35500,37000,40500,44000,47500,51000,54500,58000,61500,65000,68500,72000,75500,79000,82500,86000,89500,93000,96500,100000,103500,107000,110500,114000,117500,121000,124500,128000,131500,135000,138500,142000,145500,149000,152500,156000],"US":[23500,28000,31000,37000,42500,48000,54000,59500,65500,71000,77000,82500,88000,94000,99500,105500,111000,117000,122500,128000,134000,139500,145500,151000,157000,162500,168500,174000,179500,185500,191000,197000,202500,208500,214000,219500,225500,231000,237000,242500],"VN":[12500,14000,15500,17000,18500,20500,22000,24000,26000,28000,30000,31500,33500,35500,37500,39000,41000,43000,45000,47000,48500,50500,52500,54500,56000,58000,60000,62000,63500,65500,67500,69500,71500,73000,75000,77000,79000,80500,82500,84500],"Z1":[13500,15500,17000,19000,21000,23000,24500,27000,28500,30500,32500,34500,36500,38500,40500,42000,44000,46000,48000,50000,52000,54000,56000,57500,59500,61500,63500,65500,67500,69000,71500,73000,75000,77000,79000,81000,83000,85000,86500,88500],"Z2":[18000,21500,24500,27500,31000,34000,37000,40000,43500,46500,49500,53000,56000,59000,62000,65500,68500,71500,74500,78000,81000,84000,87500,90500,93500,97000,100000,103000,106000,109500,112500,115500,119000,122000,125000,128000,131500,134500,137500,140500],"Z3":[20500,24500,28000,31500,35000,39000,42500,46000,49500,53500,57000,60500,64500,68000,71500,75000,78500,82500,86000,89500,93500,97000,100500,104000,108000,111500,115000,118500,122500,126000,129500,133000,136500,140500,144000,147500,151000,155000,158500,162000],"Z4":[22000,27500,33500,39000,45500,52000,58500,65000,71500,78000,84500,91000,97500,104500,110500,117500,124000,130500,137000,143500,150000,156500,163000,169500,176000,182500,189000,195500,202000,209000,215000,221500,228500,235000,241500,248000,254500,261000,267500,274000]},"KP":{"AU":[4670,6080,7500,8920,10360,11460,12560,13660,14770,15890,16910,17930,18950,19970,20990,22010,23030,24050,25070,26090],"BR":[5410,7030,8660,10280,11900,13380,14870,16350,17840,19340,21310,23270,25240,27210,29160,30920,32690,34450,36210,37970],"CA":[5540,7240,8920,10610,12310,13620,14930,16240,17560,18890,20780,22670,24560,26460,28340,29430,30520,31620,32710,33800],"CN":[4680,5920,7140,8370,9620,10600,11580,12570,13540,14530,15400,16260,17130,17990,18900,19410,19940,20460,20970,21520],"FR":[5510,7180,8850,10530,12220,13520,14820,16120,17420,18750,19710,20670,21630,22590,23550,24510,25470,26430,27390,28350],"DE":[5450,7100,8770,10420,12090,13390,14670,15950,17250,18550,19560,20560,21570,22580,23590,24590,25600,26610,27610,28620],"HK":[4160,5250,6340,7420,8540,9410,10280,11140,12010,12890,13660,14430,15200,15960,16770,17230,17690,18150,18610,19100],"ID":[4680,5800,6910,8030,9150,10210,11270,12330,13390,14450,15650,16850,17500,18210,18930,19640,20360,21070,21790,22500],"JP":[4550,5730,6930,8120,9340,10290,11240,12190,13130,14090,14930,15770,16610,17450,18330,18840,19340,19840,20350,20880],"MY":[4880,6040,7210,8380,9540,10650,11750,12860,13960,15070,15950,16830,17710,18590,19470,20350,21230,22110,22990,23870],"NZ":[4560,5950,7330,8720,10120,11200,12270,13350,14430,15520,17080,18630,20190,21750,23290,24680,26070,27450,28840,30260],"PH":[4480,5550,6620,7690,8760,9770,10790,11800,12820,13830,14980,16130,17270,18420,19580,20460,21340,22220,23100,23980],"SG":[4710,5830,6960,8090,9210,10280,11340,12410,13480,14540,15750,16960,17160,18000,18500,19500,20000,21000,22000,23000],"ES":[5430,7080,8730,10380,12060,13340,14620,15900,17180,18490,19630,20770,21910,23050,24190,25330,26470,27310,28270,29170],"TW":[4330,5460,6590,7720,8880,9790,10690,11590,12500,13410,14210,15000,15800,16600,17450,17920,18400,18880,19350,19870],"TH":[4620,5720,6830,7930,9040,10090,11130,12180,13220,14270,15460,16640,17370,18100,18830,19570,20300,21000,21800,22500],"GB":[5170,6740,8300,9870,11470,12690,13910,15120,16340,17590,19090,20590,22090,23590,25090,26590,28090,29590,31090,32590],"US":[8090,8980,11060,13170,15280,16910,18530,20160,21780,23430,25780,28130,30480,32810,35160,37270,39350,41440,43530,45690],"VN":[5090,5860,6620,7380,8140,8910,9670,10430,11190,11950,12720,13480,14240,14740,15240,15740,16240,16740,17240,17740]},"SMALL":{"Z1":[4460,4990,5520,6050,7130,7840,8550,9260,9970,10680,11380,12080,12780,13480,14180,14880,15580,16280,16980,17680],"Z2":[5020,5740,6460,7180,8630,9220,9810,10400,10990,11540,13040,13940,14840,15740,16490,17590,19290,20990,22690,24390],"Z3":[5120,6130,7140,8150,10200,11150,12100,13050,14000,14940,16840,18140,19440,20740,21620,22920,23920,24920,25920,26920],"Z4":[5450,6580,7710,8840,11140,12550,13960,15370,16780,18230,19630,21030,22430,23830,24910,26910,28910,30910,32910,34910],"U":[8410,9420,10430,11440,13490,14440,15390,16340,17290,18230,20130,21430,22730,24030,24910,26210,28110,30010,31910,33810]},"SURF":{"Z1":[9900,15500,20000,24500,29000,34000,38500,43000,47500,52500,57000],"Z2":[11000,17000,21500,26000,30500,35500,40000,44500,49000,54000,58500],"Z3":[12000,18500,24500,30500,37000,43000,49000,55500,61500,67500,74000],"Z4":[13000,20000,27500,35500,43000,50500,58500,66000,74000,81500,89000]}};
+  var EMS_W = RAW.emsW, AIR_W = RAW.airW, KP_W = RAW.kpW, SM_W = RAW.smW, SURF_W = RAW.surfW;
+  var DATA = { EMS: RAW.EMS, AIR: RAW.AIR, KP: RAW.KP, SMALL: RAW.SMALL, SURF: RAW.SURF };
+
+  function fmt(n){ return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function won(n){ return "₩" + fmt(n); }
+  function usd(n){ var v = n / RATE; return "US$" + (v >= 100 ? fmt(Math.round(v)) : v.toFixed(2)); }
+  function fmt1(n){ return (Math.round(n * 100) / 100).toString(); }
+  function stepLabel(s){ if (!s || !s.step) return ""; return (s.id === "kp" || s.id === "small") ? fmt(s.step) + " g" : fmt1(s.step) + " kg"; }
+  function esc(s){ return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+
+  /* ================= DESTINATIONS (Korea Post conditions, checked 31 Dec 2026) ================= */
+  var DESTS = {
+    US: { name:"United States", kr:"미국", region:"NA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 2.75 m", kp:true, small:"U", surf:"Z3",
+      duty:"<b>US de minimis (US$800) is suspended for all countries</b> — postal parcels are dutiable. Executive Order 14388 (20 Feb 2026) continued the suspension and CBP's new mail informal-entry process applies from 24 Jul 2026 (informal entry up to US$2,500). Korea Post's US page still lists a US$100 gift allowance and a US$2,500 clearance limit — check cbp.gov before you send. A wrong or missing apartment/STE number can mean a return (returns take a month+)." },
+    CA: { name:"Canada", kr:"캐나다", region:"NA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z3", surf:"Z3",
+      duty:"Gift C$60 / goods C$20 duty-free; informal clearance up to C$1,600. Alcohol, tobacco, plants, knives and firearms are prohibited in the mail; food, drugs and commercial clothing need permits. Recipient phone, e-mail and the full postal code are required; parcels over 15 kg can be held for pickup." },
+    JP: { name:"Japan", kr:"일본", region:"EA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z1", surf:"Z1",
+      duty:"Duty-free up to <b>¥10,000 including postage</b>; customs fee ¥200; imports of ¥200,000+ need self-assessment and 2 English invoice copies attached outside. Meat, uncooked frozen meat/fish/egg/dairy and seeds are prohibited; alcohol and food under 10 kg are restricted; ginseng ≤ 6 roots; laver (김) ≤ 1,000 sheets; cosmetics need an importer permit. Kimchi accepted (not Okinawa) in a metal can." },
+    CN: { name:"China", kr:"중국", region:"EA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z1", surf:"Z1",
+      duty:"Duty-free ≤ <b>CNY 50</b> (since 1 Dec 2024); personal food under 30 kg; multiple items worth over CNY 2,000 may be refused. The recipient's China mobile number is mandatory (customs SMS); no PO box; insurance is suspended. Fresh fruit, vegetables, soil and animal products are banned; kimchi in a metal can (≤70%) is accepted." },
+    TW: { name:"Taiwan", kr:"대만", region:"EA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z1", surf:"Z1",
+      duty:"Taiwan customs: meat and agricultural products are restricted — check the country page before packing. Taiwan Post contacts the recipient for duty." },
+    HK: { name:"Hong Kong", kr:"홍콩", region:"EA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z1", surf:"Z1",
+      duty:"Hong Kong is a free port — no duty or VAT on most goods; only alcohol over 30% ABV, tobacco and hydrocarbons are taxed. An import declaration is required if the contents exceed HK$4,000. <b>Meat/fish foods, perfume, e-cigarettes and CBD are prohibited in the mail</b>; other foods, medicines, seeds and dangerous goods need licences." },
+    VN: { name:"Vietnam", kr:"베트남", region:"SEA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z2", surf:"Z2",
+      duty:"Gift allowance VND 1,000,000. Customs is strict: <b>used goods, electronics, tobacco, dried fish, meat products and all non-canned food are prohibited</b>; cosmetics, phones and alcohol can be heavily taxed, seized or destroyed. Clearance holds of 1–3 weeks are common; the recipient's full English name and local phone number are required. <b>Kimchi is suspended.</b>" },
+    TH: { name:"Thailand", kr:"태국", region:"SEA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z2", surf:"Z2",
+      duty:"From 1 Jan 2026 Thailand charges duty on all goods and 7% VAT applies to all low-value goods. <b>Food, grain, alcohol, tobacco, liquids and China-origin goods are prohibited by post</b>; food, medicines and cosmetics need Thai FDA approval. Shipments over 40,000 THB need formal clearance." },
+    SG: { name:"Singapore", kr:"싱가포르", region:"SEA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z2", surf:"Z2",
+      duty:"Singapore: check the country page for prohibited items; GST and duty are collected from the recipient by SingPost. Food imports are inspected by the Singapore Food Agency." },
+    PH: { name:"Philippines", kr:"필리핀", region:"SEA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z2", surf:"Z2",
+      duty:"Duty-free allowance ₱10,000. Customs holds require the recipient to clear in person; EMS is not available to Palawan/Mindoro; Cebu and Iloilo can take 4+ weeks; food, liquids, powder and batteries move by surface from Manila (1+ month). The recipient's full name as on the passport is required." },
+    MY: { name:"Malaysia", kr:"말레이시아", region:"SEA", maxEms:30, size:"L ≤ 1.05 m · L+W+H ≤ 2 m", kp:true, small:"Z2", surf:"Z2",
+      duty:"Duty-free MYR 500; personal postal imports up to MYR 200. <b>Milk and dairy, rice, sugar, textiles, video cameras and alcohol-related goods are prohibited by post</b>; kimchi in a metal can is accepted; commercial invoice ×2. Max length 1.05 m." },
+    ID: { name:"Indonesia", kr:"인도네시아", region:"SEA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z2", surf:"Z2",
+      duty:"Indonesia: check the country page for prohibited items; duty and VAT are collected above the exemption." },
+    GB: { name:"United Kingdom", kr:"영국", region:"EU", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z3", surf:"Z3",
+      duty:"Gift £39 / goods £15 duty-free; above that a low-value single import duty applies (reported £12; high-value over £873 £25). The Korea Post UK page does not accept <b>liquids such as cosmetics</b>, vacuum-unpacked or perishable food; meat/fish over 1 kg needs a veterinary certificate; <b>kimchi accepted from 1 Dec 2026</b> (metal can, ≤70%, EMS sticker). Full postcode and phone number required; no PO box." },
+    DE: { name:"Germany", kr:"독일", region:"EU", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z3", surf:"Z3",
+      duty:"<b>EU:</b> VAT on all imports since 1 Jul 2021; from 26 Jun 2026 the €150 duty-free threshold is abolished and a <b>flat €3 duty per item</b> applies to parcels up to €150. Germany: gift ≤ €45 duty-free, customs fee €7.50, clearance limit €1,000. Most foods are not cleared; <b>kimchi is suspended</b>; cosmetics need German ingredient labels; recipient phone and e-mail are required." },
+    FR: { name:"France", kr:"프랑스", region:"EU", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:true, small:"Z3", surf:"Z3",
+      duty:"<b>EU:</b> VAT on all imports; from 26 Jun 2026 a flat €3 duty per item on parcels up to €150. France: no duty-free gift allowance, customs fee €21, an invoice (proforma or commercial, signed) attached outside the box, the recipient's full name, door code and mobile number. Perfume, alcohol, medicines and wood are prohibited; <b>kimchi accepted from 1 Dec 2026</b> (metal can, ≤70%)." },
+    ES: { name:"Spain", kr:"스페인", region:"EU", maxEms:20, size:"L ≤ 1.05 m · L+W+H ≤ 2 m", kp:true, small:"Z3", surf:"Z3",
+      duty:"<b>EU:</b> VAT on all imports; from 26 Jun 2026 a flat €3 duty per item on parcels up to €150. Spain: <b>max 20 kg and 1.05 m length</b>; customs fee €16.48; meat products, alcohol, tobacco and medicines prohibited; noodles and canned food are returned; <b>kimchi is suspended</b>." },
+    AU: { name:"Australia", kr:"호주", region:"OC", maxEms:20, size:"L ≤ 1.05 m · L+W+H ≤ 2.45 m", kp:true, small:"Z3", surf:"Z3",
+      duty:"AUD 1,000 duty-free. <b>Quarantine is the strictest in the world:</b> most food is refused, destroyed or returned (returns can take up to 6 months); pork and pork-containing sausages, jerky, ham and cans are destroyed on sight; rice, beans and many seeds cannot be posted; meat and milk powder need permits; kimchi only in a metal can ≤70%. Never reuse a food-graphic box. <b>Max 20 kg, 1.05 m.</b>" },
+    NZ: { name:"New Zealand", kr:"뉴질랜드", region:"OC", maxEms:30, size:"L ≤ 1.05 m · L+W+H ≤ 2 m", kp:true, small:"Z3", surf:"Z3",
+      duty:"NZD 1,000 duty-free. All food is referred to the Ministry for Primary Industries and inspected; most animal products are refused; medicines and health supplements are restricted; kimchi accepted in a metal can ≤70%. Max length 1.05 m." },
+    BR: { name:"Brazil", kr:"브라질", region:"LA", maxEms:30, size:"check the country page", kp:true, small:"Z4", surf:"Z4",
+      duty:"Brazil: check the destination page for prohibited items and duty. Brazil has its own EMS, Air Parcel and K-Packet rates and falls in surface zone 4." },
+    Z1: { name:"Other Asia — Laos, Cambodia, Myanmar, Mongolia (EMS zone 1)", kr:"기타 아시아 1지역", region:"SEA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:false, small:"Z2", surf:"Z2",
+      duty:"EMS/Air zone 1 (Macau is also zone 1); surface zone 2. Check the country page for prohibited items." },
+    Z2: { name:"South Asia — India, Pakistan, Sri Lanka, Nepal, Bangladesh… (EMS zone 2)", kr:"남아시아 2지역", region:"SA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:false, small:"Z3", surf:"Z3",
+      duty:"EMS/Air zone 2; surface zone 3. Check the country page for prohibited items and size limits." },
+    Z3: { name:"Other Europe, Middle East & Pacific islands (EMS zone 3)", kr:"기타 유럽·중동 3지역", region:"EU", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:false, small:"Z3", surf:"Z3",
+      duty:"EMS/Air zone 3 (Italy, Netherlands, Switzerland, Belgium, the Nordics, Poland, Turkey, Israel, Guam…); surface zone 3. EU members charge VAT on all imports and, from 26 Jun 2026, a flat €3 duty per item up to €150. Check the country page." },
+    Z4: { name:"Latin America, Africa & South Pacific (EMS zone 4)", kr:"중남미·아프리카 4지역", region:"LA", maxEms:30, size:"L ≤ 1.5 m · L+W+H ≤ 3 m", kp:false, small:"Z4", surf:"Z4",
+      duty:"EMS/Air zone 4; surface zone 4. Customs and quarantine rules vary — check the country page." }
+  };
+  var DEST_GROUPS = [
+    ["North America", ["US","CA"]],
+    ["East Asia", ["JP","CN","TW","HK"]],
+    ["Southeast Asia", ["VN","TH","SG","PH","MY","ID"]],
+    ["Europe", ["GB","DE","FR","ES"]],
+    ["Oceania", ["AU","NZ"]],
+    ["Brazil", ["BR"]],
+    ["Other country groups (zone rates)", ["Z1","Z2","Z3","Z4"]]
+  ];
+  var REG = {
+    EA:  { ems:"3–5 days", air:"5–8 days", small:"5–10 days", surf:"2–6 weeks (guide)" },
+    SEA: { ems:"3–5 days", air:"5–10 days", small:"5–10 days", surf:"4–8 weeks (guide)" },
+    NA:  { ems:"3–5 days", air:"5–8 days", small:"6–9 days", surf:"6–12 weeks (guide)" },
+    EU:  { ems:"6–8 days", air:"7–9 days", small:"7–9 days", surf:"6–12 weeks (guide)" },
+    OC:  { ems:"3–5 days", air:"7–10 days", small:"7–10 days", surf:"6–12 weeks (guide)" },
+    SA:  { ems:"8–12 days", air:"10–15 days", small:"10–15 days", surf:"6–12 weeks (guide)" },
+    LA:  { ems:"10–15 days", air:"15–20 days", small:"15–20 days", surf:"8–16 weeks (guide)" }
+  };
+
+  var BOXES = [
+    {id:"none", name:"My own box / no box", price:0, vol:0},
+    {id:"b0", name:"0호 — 22.5×15.5×3 cm — ₩300", price:300, vol:0.17},
+    {id:"b1", name:"1호 — 22×19×9 cm — ₩700", price:700, vol:0.63},
+    {id:"b2", name:"2호 — 27×18×15 cm — ₩800", price:800, vol:1.22},
+    {id:"b21", name:"2-1호 — 35×25×10 cm — ₩900", price:900, vol:1.46},
+    {id:"b3", name:"3호 — 34×25×21 cm — ₩1,100", price:1100, vol:2.98},
+    {id:"b4", name:"4호 — 41×31×28 cm — ₩1,700", price:1700, vol:5.93},
+    {id:"b5", name:"5호 — 48×38×34 cm — ₩2,300", price:2300, vol:10.34}
+  ];
+  var BOX_BY_ID = {};
+  (function(){ for (var i = 0; i < BOXES.length; i++) BOX_BY_ID[BOXES[i].id] = BOXES[i]; })();
+
+  /* ================= FLAG RULES ================= */
+  var BATT_TEXT = "Korea Post does not accept <b>rechargeable lithium batteries (power banks) or any device with a built-in lithium battery</b> in international mail — phones, tablets, laptops, e-readers, wireless chargers, Bluetooth headsets, e-cigarettes, smartwatches, heated clothing. If the battery is removable, send the body only, without the battery. Disposable AA/AAA batteries are accepted; button cells only installed in a device (max 2 items). Parcels caught by the airport X-ray are <b>returned to the post office</b> that accepted them.";
+  var FRAGILE_TEXT = "Fragile is not a separate Korea Post service. Pack in a <b>double box</b> with ≥5 cm of cushioning on every side, seal all seams with tape, write <b>취급주의 (FRAGILE)</b> on the outside, and add <b>insurance (EMS only)</b>. K-Packet has no insurance or add-on services. Tell the counter what is inside so the customs description is right.";
+  var BAGGAGE_TEXT = "Over 20 kg, Air Parcel and Surface Parcel stop and only EMS goes up to 30 kg (20 kg to Spain and Australia) — so split into two boxes. Light but bulky luggage is billed on volumetric weight: a 5호 box is 10.34 kg even if it holds 2 kg of clothes. Surface Parcel is the cheapest for non-urgent heavy boxes and is not charged on volumetric weight.";
+
+  var FOOD = {
+    US: ["danger", "US-bound food: Korea Post lists <b>food, meat products (ham, retort meals) and ramen (including the soup sachet)</b> as prohibited. Kimchi is accepted only in a <b>metal can filled to ≤70%</b>, and not to Alaska or Hawaii. Meat-flavoured snacks and ramen are refused or destroyed."],
+    CA: ["warn", "Canada restricts <b>all agricultural products</b> — meat, dairy, eggs and plants need import permits. Declare everything; unlabelled food is refused."],
+    JP: ["warn", "Japan bans <b>meat (sausage, ham, jerky), uncooked frozen meat/fish/egg/dairy and seeds</b>. Food is limited to <b>10 kg</b>, laver (김) to 1,000 sheets, ginseng to 6 roots. Kimchi is accepted (not Okinawa) in a metal can. Attach 2 copies of an English invoice outside the box."],
+    CN: ["warn", "China bans fresh fruit, vegetables, soil and animal products; personal food must be <b>under 30 kg</b>; the recipient's China mobile number is mandatory. Kimchi in a metal can (≤70%) is accepted."],
+    TW: ["warn", "Taiwan restricts meat and agricultural products strictly — declare all food and check the country page before packing."],
+    HK: ["danger", "Hong Kong does not accept <b>meat or fish foods</b> by post; other packaged foods need an import licence."],
+    VN: ["danger", "Vietnam bans <b>meat products, dried fish and all non-canned foods</b>; customs holds of 1–3 weeks are common."],
+    TH: ["danger", "Thailand bans <b>food, grain and liquids</b> in the mail (a small personal amount of food may clear); foods need Thai FDA approval."],
+    SG: ["warn", "Singapore inspects food imports (Singapore Food Agency) — meat and processed foods are restricted; declare exactly what is inside."],
+    PH: ["warn", "Philippines: food, liquids and powders for destinations outside Metro Manila move by surface from Manila (1 month+). Duty-free allowance ₱10,000."],
+    MY: ["warn", "Malaysia bans <b>milk and dairy products, rice and sugar</b> in the mail; kimchi in a metal can is accepted."],
+    ID: ["warn", "Indonesia restricts food and animal products — check the country page and declare everything."],
+    GB: ["warn", "UK: vacuum-unpacked or perishable food is prohibited; meat and fish over <b>1 kg</b> need a veterinary certificate. Kimchi is accepted from 1 Dec 2026 (metal can, ≤70%, EMS sticker)."],
+    DE: ["danger", "Germany clears <b>very few foods</b>; kimchi is suspended; animal products are prohibited."],
+    FR: ["warn", "France prohibits alcohol, perfume and medicines; kimchi is accepted from 1 Dec 2026 (metal can, ≤70%, EMS sticker). Attach an invoice outside the box."],
+    ES: ["danger", "Spain returns <b>noodles and canned food</b> and bans meat products; kimchi is suspended."],
+    AU: ["danger", "Australia has the strictest quarantine: most food is refused, destroyed or returned (returns take up to 6 months). <b>Pork and pork-containing sausages, jerky, ham and cans are destroyed on sight</b>; rice, beans and seeds cannot be posted. Kimchi only in a metal can (≤70%)."],
+    NZ: ["danger", "New Zealand passes all food to the Ministry for Primary Industries for inspection; most animal products are refused. Kimchi in a metal can is allowed."],
+    BR: ["warn", "Brazil restricts animal products — check the country page and declare all food."],
+    Z1: ["warn", "Check the country page for food rules before packing."],
+    Z2: ["warn", "Check the country page for food rules before packing."],
+    Z3: ["warn", "Many EU countries restrict meat, dairy and food; check the country page."],
+    Z4: ["warn", "Check the country page for food and quarantine rules."]
+  };
+  var SKIN_DEFAULT = ["warn", "No aerosol sprays, no perfume, and no product with a flame/DG mark. Sealed creams, pump toners and sheet masks are accepted if labelled; samples need an MSDS."];
+  var SKIN = {
+    US: ["warn", "US: cosmetics are on the restricted list — declare them by name and value. No aerosol or DG-marked products."],
+    GB: ["danger", "The Korea Post UK page says <b>liquids such as cosmetics are not accepted</b>."],
+    TH: ["danger", "Thailand bans <b>liquids</b> in the mail."],
+    DE: ["warn", "Germany: the ingredients and product description must be in <b>German</b>, or the parcel is returned."],
+    JP: ["warn", "Japan: cosmetics may need an importer's permit and medicine-handling licence; keep it to personal-use amounts."],
+    VN: ["danger", "Vietnam can heavily tax, seize or destroy cosmetics."],
+    FR: ["warn", "France requires an invoice attached outside the box for every cosmetics parcel."],
+    ES: ["warn", "Spain: perfume (max 5 bottles where allowed) and DG-marked products are restricted."]
+  };
+
+  /* ================= ITEM CHECKER ================= */
+  var ITEMS = [
+    {id:"batt", label:"Power bank / rechargeable lithium battery / e-cigarette", base:"no", note:"Korea Post does not accept rechargeable lithium batteries or e-cigarettes in international mail — any type or capacity."},
+    {id:"device", label:"Phone, laptop, tablet, smartwatch or Bluetooth earbuds", base:"no", note:"A device with a built-in lithium battery cannot be posted. If the battery is removable, send the body only, without the battery."},
+    {id:"perfume", label:"Perfume / cologne", base:"no", note:"Contains ethyl alcohol (DG class 3) — not accepted to any country."},
+    {id:"aerosol", label:"Aerosol spray (sunscreen spray, deodorant, hairspray)", base:"no", note:"Compressed-gas containers are banned from aircraft and from the post."},
+    {id:"nail", label:"Nail polish / nail polish remover", base:"check", note:"Nail polish only if there is no flame mark; nail polish remover (acetone) is not accepted."},
+    {id:"aa", label:"AA / AAA disposable batteries", base:"ok", note:"Non-rechargeable, single-use batteries are accepted."},
+    {id:"skincare", label:"Skincare, cream, toner, sheet masks", base:"check", note:"Pump/jar with no flame (DG) mark, not an aerosol, sealed and labelled; samples need an MSDS.",
+      overrides:{GB:["no"], TH:["no"], DE:["check","Germany: German ingredient label required."], JP:["check","Japan: importer permit may be required."], VN:["check","Vietnam: heavy tax / seizure risk."], US:["check","US restricted list — declare by name and value."], FR:["ok"], ES:["ok"], TW:["ok"], HK:["ok"], SG:["ok"], PH:["ok"], MY:["ok"], ID:["ok"], AU:["ok"], NZ:["ok"], CA:["ok"]}},
+    {id:"kimchi", label:"Kimchi", base:"check", note:"Metal can only, filled to ≤70%, and ask for the EMS handling sticker at the counter.",
+      overrides:{
+        US:["ok","Accepted in a metal can ≤70% — not to Alaska or Hawaii."],
+        JP:["ok","Accepted (not Okinawa) in a metal can."],
+        CA:["ok","Accepted in a metal can ≤70%."],
+        AU:["ok","Accepted in a metal can ≤70%."],
+        NZ:["ok","Accepted in a metal can ≤70%."],
+        MY:["ok","Accepted in a metal can."],
+        PH:["ok","Accepted in a metal can."],
+        TH:["ok","Accepted in a metal can."],
+        GB:["ok","Accepted since 1 Dec 2026 — metal can, ≤70%, EMS sticker."],
+        FR:["ok","Accepted since 1 Dec 2026 — metal can, ≤70%, EMS sticker."],
+        CN:["ok","Accepted in a metal can ≤70%."],
+        TW:["check","Check at the counter — food rules apply."],
+        SG:["check","Check Singapore food import rules."],
+        ID:["check","Check at the counter."],
+        HK:["no","Hong Kong does not accept meat/fish foods by post; kimchi with fish sauce is risky."],
+        DE:["no","Kimchi acceptance is suspended."],
+        ES:["no","Kimchi acceptance is suspended."],
+        VN:["no","Kimchi acceptance is suspended."],
+        BR:["check","Check at the counter."],
+        Z1:["check"], Z2:["check"], Z3:["check"], Z4:["check"]
+      }},
+    {id:"ramen", label:"Ramen / soup mix with meat seasoning", base:"check", note:"Read the soup sachet: beef or chicken extract counts as an animal product.",
+      overrides:{
+        US:["no","Korea Post lists ramen (including the soup sachet) as prohibited for the US."],
+        AU:["no","Australia refuses most food; meat-flavoured noodles are refused."],
+        ES:["no","Spain returns noodles."],
+        HK:["no","Hong Kong does not accept animal foods by post."],
+        VN:["no","Vietnam bans non-canned foods."],
+        TH:["no","Thailand bans food by post."],
+        JP:["check","Meat extract can be refused — check the country page."],
+        CN:["check"], CA:["check"], GB:["check"], NZ:["check"], DE:["check"], FR:["check"], TW:["check"], SG:["check"], PH:["check"], MY:["check"], ID:["check"], BR:["check"], Z1:["check"], Z2:["check"], Z3:["check"], Z4:["check"]
+      }},
+    {id:"snacks", label:"Packaged snacks — chips, cookies, candy (no meat)", base:"check", note:"Meat-free, commercially packaged snacks are the easiest food to send — declare them and keep the original packaging.",
+      overrides:{
+        JP:["ok","Under 10 kg; declare it."], FR:["ok"], TW:["ok"], SG:["ok"], PH:["ok"], ID:["ok"], GB:["ok"],
+        VN:["no","All non-canned food is banned."], TH:["no","Food is banned by post."],
+        US:["check","Declare every food item; the US page lists foods as prohibited."],
+        AU:["check","Quarantine inspects all food — keep original packaging."],
+        NZ:["check","Food is inspected by MPI."],
+        DE:["check"], ES:["check"], HK:["check"], CN:["check"], CA:["check"], MY:["check"], BR:["check"], Z1:["check"], Z2:["check"], Z3:["check"], Z4:["check"]
+      }},
+    {id:"meat", label:"Meat, sausage, jerky, canned meat", base:"no", note:"Meat and meat products are prohibited almost everywhere by post (US, Japan, Australia, Europe)."},
+    {id:"dairy", label:"Milk powder, dairy products", base:"check", note:"Dairy is an animal product — many countries require a permit.",
+      overrides:{MY:["no","Malaysia bans milk and dairy products by post."], JP:["no","Uncooked dairy is prohibited."], TH:["no","Foods need Thai FDA approval."], AU:["check","Australian quarantine permit required."], NZ:["check","MPI inspection."], US:["check"], CA:["check"], CN:["check"], GB:["check"], DE:["check"], FR:["check"], ES:["check"], TW:["check"], HK:["check"], VN:["check"], SG:["check"], PH:["check"], ID:["check"], BR:["check"], Z1:["check"], Z2:["check"], Z3:["check"], Z4:["check"]}},
+    {id:"ginseng", label:"Ginseng, red ginseng, vitamins, supplements", base:"check", note:"Health supplements are restricted in many countries — declare them by name and value.",
+      overrides:{JP:["check","Ginseng up to 6 roots; food under 10 kg."], US:["check","US restricted list — declare."], AU:["check","Food quarantine."], NZ:["check","MPI health products."], VN:["check","Can be taxed or seized."], TH:["no","Health foods need Thai FDA approval."], CN:["check"], CA:["check"], GB:["check"], DE:["check"], FR:["check"], ES:["check"], TW:["check"], HK:["check"], SG:["check"], PH:["check"], MY:["check"], ID:["check"], BR:["check"], Z1:["check"], Z2:["check"], Z3:["check"], Z4:["check"]}},
+    {id:"alcohol", label:"Alcohol — soju, wine, beer", base:"check", note:"Sealed retail bottles only, and under 60% ABV; many destinations prohibit or tax it heavily.",
+      overrides:{CA:["no","Alcohol is prohibited in the mail."], FR:["no","France prohibits alcohol in the mail."], ES:["no","Spain bans alcohol in the mail."], DE:["no","Germany lists drinks as prohibited."], TH:["no","Thailand bans alcohol by post."], JP:["check","Under 10 kg; duty applies."], CN:["check","Restricted; duty."], HK:["check","Only ≤30% ABV is duty-free; alcohol can be restricted."], VN:["check","Heavily taxed, seized or destroyed."], US:["check","Declare; duty and state rules apply."], AU:["check","Permit and duty."], NZ:["check","Duty applies."], GB:["check","Duty applies."], TW:["check"], SG:["check"], PH:["check"], MY:["check"], ID:["check"], BR:["check"], Z1:["check"], Z2:["check"], Z3:["check"], Z4:["check"]}},
+    {id:"fresh", label:"Fresh fruit, vegetables, seeds, plants", base:"no", note:"Fresh produce, seeds and plants are prohibited by post in every destination here."},
+    {id:"fragile", label:"Ceramics, glass, fragile souvenirs", base:"ok", note:"Not forbidden — but pack in a double box with ≥5 cm cushioning, write 취급주의 (FRAGILE) on the box and add EMS insurance (K-Packet has no insurance)."}
+  ];
+  var ITEM_BY_ID = {};
+  (function(){ for (var i = 0; i < ITEMS.length; i++) ITEM_BY_ID[ITEMS[i].id] = ITEMS[i]; })();
+
+  /* ================= BUILD SELECTS ================= */
+  function fillDestSelect(sel){
+    var html = "";
+    for (var g = 0; g < DEST_GROUPS.length; g++){
+      html += '<optgroup label="' + esc(DEST_GROUPS[g][0]) + '">';
+      for (var i = 0; i < DEST_GROUPS[g][1].length; i++){
+        var id = DEST_GROUPS[g][1][i];
+        html += '<option value="' + id + '">' + esc(DESTS[id].name + " · " + DESTS[id].kr) + '</option>';
+      }
+      html += '</optgroup>';
+    }
+    sel.innerHTML = html;
+  }
+  fillDestSelect($("d-dest"));
+  $("d-dest").value = "US";
+  fillDestSelect($("i-dest"));
+  $("i-dest").value = "US";
+
+  (function(){
+    var html = "";
+    for (var i = 0; i < BOXES.length; i++) html += '<option value="' + BOXES[i].id + '">' + esc(BOXES[i].name) + '</option>';
+    $("d-box").innerHTML = html;
+    $("d-box").value = "b2";
+  })();
+
+  (function(){
+    var html = "";
+    for (var i = 0; i < ITEMS.length; i++) html += '<option value="' + ITEMS[i].id + '">' + esc(ITEMS[i].label) + '</option>';
+    $("i-item").innerHTML = html;
+    $("i-item").value = "batt";
+  })();
+
+  /* ================= CALCULATOR ================= */
+  function stepIndex(weights, w, mul){
+    var x = w * (mul || 1);
+    for (var i = 0; i < weights.length; i++){ if (x <= weights[i] + 1e-6) return i; }
+    return -1;
+  }
+
+  function compute(){
+    var destId = $("d-dest").value;
+    var d = DESTS[destId];
+    var w = parseFloat($("d-weight").value);
+    if (!isFinite(w)) w = 0.5;
+    w = Math.min(30, Math.max(0.5, Math.round(w * 100) / 100));
+    var box = BOX_BY_ID[$("d-box").value] || BOX_BY_ID.none;
+    var online = $("f-online").checked;
+    var flags = {
+      food: $("f-food").checked, skin: $("f-skin").checked, batt: $("f-batt").checked,
+      fragile: $("f-fragile").checked, baggage: $("f-baggage").checked
+    };
+    var vol = box.vol;
+    var bw = Math.max(w, vol);
+    var boxPrice = box.price;
+    var r = REG[d.region];
+    var svc = [];
+
+    /* EMS */
+    var ie = stepIndex(EMS_W, bw);
+    var emsOk = ie >= 0 && EMS_W[ie] <= d.maxEms + 1e-9;
+    var emsBase = emsOk ? DATA.EMS[destId][ie] : null;
+    var emsDisc = emsOk ? Math.round(emsBase * (online ? 0.95 : 1)) : null;
+    var emsPrice = emsOk ? emsDisc + boxPrice : null;
+    svc.push({ id:"ems", name:"EMS (국제특급)", price: emsPrice, base: emsBase, step: emsOk ? EMS_W[ie] : null, ok: emsOk,
+      days: r.ems, track:"Yes — 59+ countries", trackShort:"Yes — EM… number", max:"≤ " + d.maxEms + " kg",
+      note: emsOk ? (online ? "5% online pre-registration discount applied." : "Fastest; insurance available; 5% off if pre-registered online.") : ("Over the " + d.maxEms + " kg EMS limit for " + d.name + ".") });
+
+    /* Air Parcel */
+    var ia = stepIndex(AIR_W, bw);
+    var airOk = ia >= 0;
+    var airBase = airOk ? DATA.AIR[destId][ia] : null;
+    var airPrice = airOk ? airBase + boxPrice : null;
+    svc.push({ id:"air", name:"Air Parcel (항공소포)", price: airPrice, base: airBase, step: airOk ? AIR_W[ia] : null, ok: airOk,
+      days: r.air, track:"Yes — Korea → destination", trackShort:"Yes — CP… number", max:"≤ 20 kg",
+      note: airOk ? "Cheapest tracked air option for 3–20 kg; insurance available." : "Over the 20 kg Air Parcel limit — split the box or use EMS." });
+
+    /* Surface Parcel (actual weight only) */
+    var is = stepIndex(SURF_W, w);
+    var surfOk = is >= 0;
+    var surfBase = surfOk ? DATA.SURF[d.surf][is] : null;
+    var surfPrice = surfOk ? surfBase + boxPrice : null;
+    svc.push({ id:"surface", name:"Surface Parcel (선편소포)", price: surfPrice, base: surfBase, step: surfOk ? SURF_W[is] : null, ok: surfOk,
+      days: r.surf, track:"Yes — same as Air Parcel", trackShort:"Yes — CP… number", max:"≤ 20 kg",
+      note: surfOk ? "Cheapest of all — no deadline (Korea Post: can take months). No volumetric weight." : "Over the 20 kg Surface Parcel limit." });
+
+    /* K-Packet */
+    var kpData = DATA.KP[destId];
+    var ik = stepIndex(KP_W, bw * 1000);
+    var kpOk = !!kpData && ik >= 0;
+    var kpBase = kpOk ? kpData[ik] : null;
+    var kpPrice = kpOk ? kpBase + boxPrice : null;
+    var kpReason = !kpData ? ("K-Packet is not offered to " + d.name + " (19 countries only).") : (ik < 0 ? ("K-Packet is limited to 2 kg — this parcel bills at " + fmt1(bw) + " kg.") : "");
+    svc.push({ id:"kp", name:"K-Packet", price: kpPrice, base: kpBase, step: kpOk ? KP_W[ik] : null, ok: kpOk,
+      days:"4–7 days (main cities)", track:"Yes — L… number", trackShort:"Yes — L… number", max:"≤ 2 kg",
+      note: kpOk ? "Online pre-registration required; no signature; no insurance." : kpReason });
+
+    /* Small Packet */
+    var ism = stepIndex(SM_W, bw * 1000);
+    var smOk = ism >= 0;
+    var smBase = smOk ? DATA.SMALL[d.small][ism] : null;
+    var smPrice = smOk ? smBase + boxPrice : null;
+    svc.push({ id:"small", name:"Small Packet (항공소형포장물)", price: smPrice, base: smBase, step: smOk ? SM_W[ism] : null, ok: smOk,
+      days: r.small, track:"No", trackShort:"No tracking", max:"≤ 2 kg",
+      note: smOk ? "Cheapest air option, but no tracking or insurance; max side 60 cm, L+W+H ≤ 90 cm." : ("Small Packet is limited to 2 kg — this parcel bills at " + fmt1(bw) + " kg.") });
+
+    /* Recommendation: cheapest tracked service that is not surface (EMS / Air / K-Packet) */
+    var tracked = svc.filter(function(s){ return s.ok && s.id !== "surface" && s.id !== "small"; });
+    tracked.sort(function(a, b){ return a.price - b.price; });
+    var best = tracked.length ? tracked[0] : null;
+    var all = svc.filter(function(s){ return s.ok; }).slice();
+    all.sort(function(a, b){ return a.price - b.price; });
+    var cheapest = all.length ? all[0] : null;
+    var fastest = svc.filter(function(s){ return s.ok && s.id === "ems"; })[0] || null;
+
+    return { destId: destId, d: d, w: w, box: box, vol: vol, bw: bw, online: online, flags: flags, svc: svc,
+      best: best, cheapest: cheapest, fastest: fastest };
+  }
+
+  function renderCalc(){
+    var c = compute();
+    var d = c.d;
+    var byId = {};
+    for (var i = 0; i < c.svc.length; i++) byId[c.svc[i].id] = c.svc[i];
+
+    /* verdict */
+    var v = $("c-verdict");
+    if (!c.best){
+      v.className = "verdict state-danger";
+      $("c-vlabel").textContent = "Over the weight limit";
+      $("c-vtitle").textContent = "No service for this parcel";
+      $("c-vsub").innerHTML = "This parcel bills at <b>" + fmt1(c.bw) + " kg</b> — over the limit for EMS, Air Parcel, Surface Parcel, K-Packet and Small Packet to " + esc(d.name) + ". Split it into smaller boxes.";
+    } else {
+      v.className = "verdict state-info";
+      $("c-vlabel").textContent = "Best value — tracked";
+      $("c-vtitle").textContent = c.best.name + " — " + won(c.best.price);
+      var sub = "Billed at the " + stepLabel(c.best) + " step · " + usd(c.best.price) + (c.box.price ? " · includes " + c.box.name.split(" — ")[0] + " box " + won(c.box.price) : " · no box");
+      if (c.fastest && c.fastest.id !== c.best.id) sub += " · fastest: " + c.fastest.name.split(" (")[0] + " " + won(c.fastest.price);
+      if (c.cheapest && c.cheapest.id !== c.best.id) sub += " · cheapest overall: " + c.cheapest.name.split(" (")[0] + " " + won(c.cheapest.price) + (c.cheapest.id === "small" ? " (no tracking)" : "");
+      $("c-vsub").innerHTML = sub;
+    }
+
+    /* metrics */
+    if (c.best){
+      $("c-m-total").textContent = won(c.best.price);
+      $("c-m-usd").textContent = usd(c.best.price) + (c.box.price ? " · incl. box " + won(c.box.price) : " · no box");
+      $("c-m-days").textContent = c.best.days;
+      $("c-m-daysnote").textContent = c.best.name.split(" (")[0] + " · customs adds days";
+      $("c-m-track").textContent = c.best.trackShort;
+      $("c-m-tracknote").textContent = c.best.id === "kp" ? "Traceable · no signature" : c.best.id === "ems" ? "epost.go.kr · 59+ countries" : (c.best.id === "air" ? "CP… · Korea → destination" : "epost.go.kr");
+      $("c-break").innerHTML = '<div class="bhead">Price breakdown — ' + esc(c.best.name) + '</div>' +
+        '<div class="brow"><span class="bname">Postage at ' + stepLabel(c.best) + ' step' + (c.best.id === "ems" && c.online ? " (5% online discount applied)" : "") + '<span class="bdet">' + esc(c.best.note) + '</span></span><span class="bval">' + won(c.best.base) + (c.best.id === "ems" && c.online ? " → " + won(c.best.price - c.box.price) : "") + '</span></div>' +
+        '<div class="brow"><span class="bname">Box' + (c.box.price ? "" : " (none)") + '<span class="bdet">' + (c.box.price ? esc(c.box.name) + " · volumetric " + fmt1(c.vol) + " kg" : "own packaging — volumetric weight is not calculated") + '</span></span><span class="bval">' + (c.box.price ? won(c.box.price) : "₩0") + '</span></div>' +
+        '<div class="brow"><span class="bname">Total</span><span class="bval">' + won(c.best.price) + '</span></div>';
+    } else {
+      $("c-m-total").textContent = "—";
+      $("c-m-usd").textContent = "over the limit";
+      $("c-m-days").textContent = "—";
+      $("c-m-daysnote").textContent = "—";
+      $("c-m-track").textContent = "—";
+      $("c-m-tracknote").textContent = "—";
+      $("c-break").innerHTML = "";
+    }
+    $("c-m-bill").textContent = fmt1(c.bw) + " kg";
+    $("c-m-vol").textContent = "Actual " + fmt1(c.w) + " kg" + (c.vol > 0 ? " · box vol " + fmt1(c.vol) + " kg" : " · no box");
+
+    /* notes */
+    var notes = [];
+    if (c.flags.batt) notes.push(["danger", "Lithium batteries &amp; electronics", BATT_TEXT]);
+    if (c.flags.skin){ var sk = SKIN[c.destId] || SKIN_DEFAULT; notes.push([sk[0], "Skincare &amp; cosmetics", sk[1]]); }
+    if (c.flags.food){ var fd = FOOD[c.destId]; notes.push([fd[0], "Food &amp; snacks — " + esc(d.name), fd[1]]); }
+    if (c.flags.fragile) notes.push(["warn", "Fragile items", FRAGILE_TEXT]);
+    if (c.flags.baggage) notes.push(["warn", "Excess luggage / heavy box", BAGGAGE_TEXT]);
+    if (c.vol > c.w + 0.005) notes.push(["warn", "Volumetric weight is higher than actual", "This box (" + fmt1(c.vol) + " kg volumetric = L×W×H ÷ 6,000) bills higher than the actual " + fmt1(c.w) + " kg. EMS, Air Parcel, K-Packet and Small Packet use the higher weight; Surface Parcel uses actual weight only."]);
+    if (c.w > 20) notes.push(["warn", "Over 20 kg", "Air Parcel and Surface Parcel stop at 20 kg, and K-Packet and Small Packet at 2 kg. Only EMS goes higher — up to 30 kg (20 kg to Spain and Australia). Split the parcel into two boxes."]);
+    else if (c.w > d.maxEms) notes.push(["warn", "Over the EMS limit", "EMS to " + esc(d.name) + " is limited to " + d.maxEms + " kg (" + esc(d.size) + ")."]);
+    if (c.best && c.best.id === "kp" && c.flags.fragile) notes.push(["warn", "K-Packet has no insurance", "K-Packet cannot add insurance or other services. For fragile or valuable items, compare EMS insurance."]);
+    if (c.best && c.best.id === "small") notes.push(["warn", "Small Packet has no tracking", "Small Packet is ordinary air mail: no tracking number, no insurance. Use K-Packet or Air Parcel if you need to follow the parcel."]);
+    notes.push(["", "Customs at destination — " + esc(d.name), d.duty + " <span class=\"mini\">(size limit: " + esc(d.size) + "; Korea Post conditions, 31 Dec 2026)</span>"]);
+    var nh = "";
+    for (var n = 0; n < notes.length; n++){
+      nh += '<div class="notebox' + (notes[n][0] ? " " + notes[n][0] : "") + '"><strong>' + notes[n][1] + '</strong>' + notes[n][2] + '</div>';
+    }
+    $("c-notes").innerHTML = nh;
+
+    /* table */
+    var order = ["ems", "air", "surface", "kp", "small"];
+    var tb = "";
+    for (var k = 0; k < order.length; k++){
+      var s = byId[order[k]];
+      var badges = "";
+      if (s.ok && c.best && s.id === c.best.id) badges += ' <span class="badge best">Best value</span>';
+      if (s.ok && c.fastest && s.id === "ems" && c.best && c.best.id !== "ems") badges += ' <span class="badge">Fastest</span>';
+      if (s.ok && c.cheapest && s.id === c.cheapest.id && c.best && c.best.id !== s.id) badges += ' <span class="badge">Cheapest</span>';
+      if (s.ok && s.id === "small") badges += ' <span class="badge worst">No tracking</span>';
+      var rowCls = (s.ok && c.best && s.id === c.best.id) ? ' class="bestrow"' : '';
+      tb += '<tr' + rowCls + '><td><b>' + esc(s.name) + '</b>' + badges + '</td>' +
+        '<td class="num">' + (s.ok ? won(s.price) : "—") + '</td>' +
+        '<td class="num">' + (s.ok ? usd(s.price) : "—") + '</td>' +
+        '<td>' + esc(s.days) + '</td>' +
+        '<td>' + esc(s.track) + '</td>' +
+        '<td>' + esc(s.max) + '</td>' +
+        '<td' + (s.ok ? '' : ' class="muted"') + '>' + esc(s.note) + (s.ok && s.step ? ' <span class="mini">(' + stepLabel(s) + ' step)</span>' : '') + '</td></tr>';
+    }
+    $("c-tbody").innerHTML = tb;
+  }
+
+  /* weight sync + presets */
+  function setWeight(w){
+    w = Math.min(30, Math.max(0.5, Math.round(w * 10) / 10));
+    $("d-weight").value = w;
+    $("d-weight-range").value = w;
+    var chips = document.querySelectorAll(".presetbar .chip");
+    for (var i = 0; i < chips.length; i++){
+      chips[i].setAttribute("aria-pressed", (parseFloat(chips[i].getAttribute("data-w")) === w) ? "true" : "false");
+    }
+    renderCalc();
+  }
+  $("d-weight").addEventListener("input", function(){ var x = parseFloat($("d-weight").value); if (isFinite(x)) { $("d-weight-range").value = Math.min(30, Math.max(0.5, x)); } renderCalc(); });
+  $("d-weight").addEventListener("change", function(){ var x = parseFloat($("d-weight").value); setWeight(isFinite(x) ? x : 0.5); });
+  $("d-weight-range").addEventListener("input", function(){ setWeight(parseFloat($("d-weight-range").value)); });
+  (function(){
+    var chips = document.querySelectorAll(".presetbar .chip");
+    for (var i = 0; i < chips.length; i++){
+      (function(btn){ btn.addEventListener("click", function(){ setWeight(parseFloat(btn.getAttribute("data-w"))); }); })(chips[i]);
+    }
+  })();
+  $("d-dest").addEventListener("change", renderCalc);
+  $("d-box").addEventListener("change", renderCalc);
+  ["f-food","f-skin","f-batt","f-fragile","f-baggage","f-online"].forEach(function(id){ $(id).addEventListener("change", renderCalc); });
+
+  /* ================= ITEM CHECKER ================= */
+  function renderItem(){
+    var it = ITEM_BY_ID[$("i-item").value];
+    var dId = $("i-dest").value;
+    var d = DESTS[dId];
+    var v = it.base, note = it.note;
+    if (it.overrides && it.overrides[dId]){
+      v = it.overrides[dId][0];
+      if (it.overrides[dId][1]) note = it.overrides[dId][1];
+    }
+    var box = $("i-verdict");
+    box.className = "verdict " + (v === "no" ? "state-danger" : v === "check" ? "state-warn" : "state-info");
+    $("i-vlabel").textContent = v === "no" ? "Not allowed by Korea Post" : (v === "check" ? "Check at the counter" : "Usually OK");
+    $("i-vtitle").textContent = it.label;
+    $("i-vsub").innerHTML = "Destination: <b>" + esc(d.name) + "</b> — " + note;
+  }
+  $("i-item").addEventListener("change", renderItem);
+  $("i-dest").addEventListener("change", renderItem);
+  renderItem();
+
+  /* ================= CHECKLIST ================= */
+  var CHECKS = [
+    {t:"Weigh the packed parcel on a kitchen scale", m:"Before you go — 1", pts:["Korea Post charges the next weight step up: EMS 0.25 kg steps to 2 kg then 0.5 kg; Air Parcel 0.5 kg; K-Packet and Small Packet 100 g; Surface Parcel at 1, 2, 4, 6 … 20 kg.","2.1 kg by EMS is billed at 2.5 kg."]},
+    {t:"Check the box's volumetric weight", m:"Before you go — 2", pts:["L × W × H (cm) ÷ 6,000 — the higher of actual and volumetric is billed for EMS (non-documents), Air Parcel, K-Packet and Small Packet.","A 5호 box is 10.34 kg volumetric; a 3호 box is 2.98 kg. Use the calculators on this page to compare."]},
+    {t:"Choose the smallest Korea Post box that fits", m:"Before you go — 3", pts:["1호 ₩700 · 2호 ₩800 · 2-1호 ₩900 · 3호 ₩1,100 · 4호 ₩1,700 · 5호 ₩2,300 (box price is extra).","Pack densely and cut down a big box rather than paying a higher weight step."]},
+    {t:"Check the prohibited list: batteries, perfume, aerosols", m:"Before you go — 4", pts:["No power banks and no device with a built-in lithium battery (phone, laptop, tablet, earbuds, e-cigarette).","No perfume, no aerosol or compressed-gas sprays. Disposable AA/AAA are fine; button cells only inside a device (max 2)."]},
+    {t:"Look up the destination's food rules", m:"Before you go — 5", pts:["US: no meat, no ramen (including the soup sachet); kimchi only in a metal can.","Australia: quarantine destroys most food; Germany, Spain, Vietnam: kimchi suspended. Use the item checker above."]},
+    {t:"Kimchi (if allowed): metal can, ≤70%, EMS sticker", m:"Before you go — 6", pts:["Korea Post accepts kimchi only in a metal can filled to 70% or less, with a separate EMS handling sticker — ask at the counter.","Not to Alaska/Hawaii (US) or Okinawa (Japan); suspended for Germany, Spain, Vietnam."]},
+    {t:"Write the address in English — recipient, street, postal code, phone", m:"Before you go — 7", pts:["The recipient's name must match the doorbell/mailbox; include apartment/Ste number, ZIP, mobile number and e-mail (customs SMS).","US returns take a month+ if the apartment number is missing; EU customs needs the phone number."]},
+    {t:"Fill in the customs declaration (CN22 / CN23) honestly", m:"At the post office — 8", pts:["Item description, quantity, weight and value in English. CN22 up to 300 SDR; CN23 above that.","Write 'gift' only if it is a gift; a vague description like 'goods' delays clearance."]},
+    {t:"Pick the service at the counter", m:"At the post office — 9", pts:["K-Packet needs online pre-registration (국제우편 스마트접수 at epost.go.kr) before the counter; EMS gives 5% off if pre-registered.","Ask for the tracking number and keep the receipt — EMS codes start EM, K-Packet L, parcels CP."]},
+    {t:"Attach invoices if the destination asks", m:"At the post office — 10", pts:["Japan (2 English copies), France (proforma/commercial invoice, signed), EU and Germany commercial goods: attach outside the box.","Commercial goods need a commercial invoice; the recipient's phone and e-mail go in the pre-advice data."]},
+    {t:"Tell the counter about fragile or valuable contents", m:"At the post office — 11", pts:["Mark the box 취급주의 (FRAGILE), double-box with ≥5 cm cushioning, and add EMS insurance for valuables (K-Packet has no insurance).","Keep the declared value realistic — customs and compensation follow the declared value."]},
+    {t:"Pay and keep the receipt with the tracking number", m:"At the post office — 12", pts:["Card is accepted at major post offices; paying with stamps forfeits the 5% online discount.","Check the service and the amount on the receipt before you leave."]},
+    {t:"Save the tracking number and check it after 2–3 days", m:"After you post — 13", pts:["Track on epost.go.kr or koreapost.go.kr; EMS is traceable in 59+ countries, K-Packet everywhere it is offered, Small Packet nowhere.","Allow extra days for customs."]},
+    {t:"Tell the recipient to expect a customs notice and duty", m:"After you post — 14", pts:["US: duty on all postal parcels (de minimis suspended); EU: VAT + flat €3 duty up to €150 from 26 Jun 2026; Japan: ¥200 fee; UK/Canada/Australia: see the customs box.","If the recipient refuses to pay, the parcel can be returned at your cost."]},
+    {t:"If it is returned: collect it at the accepting post office", m:"After you post — 15", pts:["Parcels caught by the X-ray or refused by customs come back to the post office that accepted them — collect in person; the postage is refunded after a fee.","Do not re-post the same item; remove the prohibited item first."]}
+  ];
+  var CHK_KEY = "korea-post-shipping-checklist-2026";
+  var chkState = {};
+  function chkSave(){ try { localStorage.setItem(CHK_KEY, JSON.stringify(chkState)); } catch (e) {} }
+  function chkLoad(){ try { var s = JSON.parse(localStorage.getItem(CHK_KEY) || "null"); if (s && typeof s === "object") chkState = s; } catch (e) { chkState = {}; } }
+  function chkRender(){
+    var done = 0;
+    for (var k = 0; k < CHECKS.length; k++){
+      if (chkState[k]) done++;
+      var el = $("chk" + k);
+      if (el){ el.checked = !!chkState[k]; }
+      var box = $("chkbox" + k);
+      if (box){ box.className = chkState[k] ? "step done" : "step"; }
+    }
+    $("chk-count").textContent = done + " of " + CHECKS.length + " items ready";
+    $("chk-bar").style.width = Math.round(done / CHECKS.length * 100) + "%";
+  }
+  function buildChecklist(){
+    var html = "", group = "", gno = 0;
+    for (var k = 0; k < CHECKS.length; k++){
+      var it = CHECKS[k];
+      var g = it.m.split(" — ")[0];
+      if (g !== group){ group = g; gno++; }
+      html += '<div class="step" id="chkbox' + k + '"><label class="stephead"><input type="checkbox" id="chk' + k + '"><span class="t"><span class="stepno">' + g + ' · ' + (k + 1) + '</span><span class="steptitle">' + it.t + '</span><span class="stepmeta">' + it.m + '</span></span></label><ul class="steppts">';
+      for (var p = 0; p < it.pts.length; p++) html += '<li>' + it.pts[p] + '</li>';
+      html += '</ul></div>';
+    }
+    $("chk-list").innerHTML = html;
+    for (var q = 0; q < CHECKS.length; q++){
+      (function(idx){
+        var el = $("chk" + idx);
+        if (!el) return;
+        el.addEventListener("change", function(){ chkState[idx] = !!el.checked; chkSave(); chkRender(); });
+      })(q);
+    }
+  }
+  chkLoad();
+  buildChecklist();
+  chkRender();
+  $("chk-all").addEventListener("click", function(){
+    for (var k = 0; k < CHECKS.length; k++) chkState[k] = true;
+    chkSave(); chkRender();
+  });
+  $("chk-reset").addEventListener("click", function(){
+    chkState = {}; chkSave(); chkRender();
+  });
+
+  /* ================= PHRASE CARD ================= */
+  var CATS = [
+    {id:"office", label:"Post office &amp; service"},
+    {id:"box", label:"Box &amp; packing"},
+    {id:"customs", label:"Customs &amp; contents"},
+    {id:"delivery", label:"Fragile &amp; delivery"},
+    {id:"address", label:"Address &amp; payment"}
+  ];
+  var PHRASES = [
+    {id:"o1", cat:"office", def:true, ko:"우체국이 어디에 있어요?", rom:"Ucheguk-i eodie isseoyo?", en:"Where is the post office?"},
+    {id:"o2", cat:"office", def:true, ko:"이거 해외로 보내려고요.", rom:"Igeo haeoe-ro bonaeryeogoyo.", en:"I'd like to send this abroad."},
+    {id:"o3", cat:"office", ko:"EMS로 보내 주세요.", rom:"EMS-ro bonae juseyo.", en:"EMS, please."},
+    {id:"o4", cat:"office", ko:"가장 빠른 걸로 보내 주세요.", rom:"Gajang ppareun geol-lo bonae juseyo.", en:"Please send it the fastest way."},
+    {id:"o5", cat:"office", ko:"가장 싼 걸로 보내 주세요.", rom:"Gajang ssin geol-lo bonae juseyo.", en:"Please send it the cheapest way."},
+    {id:"o6", cat:"office", ko:"항공소포로 해 주세요.", rom:"Hanggong sopo-ro hae juseyo.", en:"Air parcel, please."},
+    {id:"o7", cat:"office", ko:"선편소포로 해 주세요.", rom:"Seonpyeon sopo-ro hae juseyo.", en:"Surface parcel (by sea), please."},
+    {id:"o8", cat:"office", ko:"K-패킷으로 보낼 수 있어요?", rom:"K-Paekit-euro bolnal su isseoyo?", en:"Can I send this by K-Packet?"},
+    {id:"o9", cat:"office", ko:"인터넷으로 미리 접수했어요.", rom:"Inteones-euro miri jeopsuhaesseoyo.", en:"I pre-registered it online."},
+    {id:"o10", cat:"office", ko:"이거 보낼 수 있나요?", rom:"Igeo bolnal su innayo?", en:"Can this be sent?"},
+    {id:"b1", cat:"box", def:true, ko:"이 상자에 들어갈까요?", rom:"I sangja-e deureogalkkayo?", en:"Will it fit in this box?"},
+    {id:"b2", cat:"box", ko:"박스 하나 주세요.", rom:"Bakseu hana juseyo.", en:"One box, please."},
+    {id:"b3", cat:"box", ko:"3호 박스 주세요.", rom:"Sam-ho bakseu juseyo.", en:"A No. 3 box, please."},
+    {id:"b4", cat:"box", ko:"뽁뽁이 좀 주세요.", rom:"Ppokppogi jom juseyo.", en:"Some bubble wrap, please."},
+    {id:"b5", cat:"box", ko:"테이프 좀 주세요.", rom:"Teipeu jom juseyo.", en:"Some tape, please."},
+    {id:"b6", cat:"box", ko:"여기서 포장해 주세요.", rom:"Yeogiseo pojanghae juseyo.", en:"Please pack it here."},
+    {id:"b7", cat:"box", ko:"무게 좀 재 주세요.", rom:"Muge jom jae juseyo.", en:"Please weigh it."},
+    {id:"b8", cat:"box", ko:"이거 깨질 수 있어요.", rom:"Igeo kkaejil su isseoyo.", en:"This can break."},
+    {id:"b9", cat:"box", ko:"취급주의 스티커 있어요?", rom:"Chwigeupju-ui seutikeo isseoyo?", en:"Do you have a “Fragile” sticker?"},
+    {id:"c1", cat:"customs", def:true, ko:"세관신고서 어떻게 써요?", rom:"Segwan singoseo eotteoke sseoyo?", en:"How do I fill in the customs declaration?"},
+    {id:"c2", cat:"customs", ko:"선물이에요.", rom:"Seonmur-ieyo.", en:"It's a gift."},
+    {id:"c3", cat:"customs", ko:"내용물은 과자예요.", rom:"Naeyongmul-eun gwaja-yeyo.", en:"The contents are snacks."},
+    {id:"c4", cat:"customs", ko:"화장품이에요.", rom:"Hwajangpum-ieyo.", en:"They are cosmetics."},
+    {id:"c5", cat:"customs", ko:"김치예요.", rom:"Gimchi-yeyo.", en:"It's kimchi."},
+    {id:"c6", cat:"customs", ko:"라면이에요.", rom:"Ramyeon-ieyo.", en:"It's ramen."},
+    {id:"c7", cat:"customs", ko:"중고품이에요.", rom:"Junggopum-ieyo.", en:"It's used goods."},
+    {id:"c8", cat:"customs", ko:"보험 들 수 있나요?", rom:"Boheom deul su innayo?", en:"Can I add insurance?"},
+    {id:"c9", cat:"customs", ko:"영수증 챙겨 주세요.", rom:"Yeongsujeung chaenggyeo juseyo.", en:"Please give me the receipt."},
+    {id:"d1", cat:"delivery", def:true, ko:"도착까지 얼마나 걸려요?", rom:"Dokak-kkaji eolmana geollyeoyo?", en:"How long does it take to arrive?"},
+    {id:"d2", cat:"delivery", ko:"깨지기 쉬워요.", rom:"Kkaejigi swiwoyo.", en:"It's fragile."},
+    {id:"d3", cat:"delivery", ko:"조심히 다뤄 주세요.", rom:"Josimhi darwo juseyo.", en:"Please handle it with care."},
+    {id:"d4", cat:"delivery", ko:"추적 번호 있어요?", rom:"Chujeok beonho isseoyo?", en:"Is there a tracking number?"},
+    {id:"d5", cat:"delivery", ko:"어디까지 조회돼요?", rom:"Eodikkaji johoidwaeyo?", en:"How far can it be tracked?"},
+    {id:"d6", cat:"delivery", ko:"아직 안 왔어요.", rom:"Ajik an wasseoyo.", en:"It hasn't arrived yet."},
+    {id:"d7", cat:"delivery", ko:"배달 안 됐어요.", rom:"Baedal an dwaesseoyo.", en:"It wasn't delivered."},
+    {id:"d8", cat:"delivery", ko:"반송됐어요.", rom:"Bansong-dwaesseoyo.", en:"It was returned."},
+    {id:"a1", cat:"address", def:true, ko:"영문 주소로 써야 하나요?", rom:"Yeongmun juso-ro sseoya hanayo?", en:"Do I have to write the address in English?"},
+    {id:"a2", cat:"address", def:true, ko:"받는 사람 전화번호예요.", rom:"Badneun saram jeonhwabeonho-yeyo.", en:"That's the recipient's phone number."},
+    {id:"a3", cat:"address", ko:"우편번호는 여기예요.", rom:"Upyeonbeonho-neun yeogi-yeyo.", en:"The postal code is here."},
+    {id:"a4", cat:"address", ko:"영문 주소 좀 봐 주세요.", rom:"Yeongmun juso jom bwa juseyo.", en:"Please check my English address."},
+    {id:"a5", cat:"address", ko:"카드로 낼 수 있나요?", rom:"Kadeu-ro nael su innayo?", en:"Can I pay by card?"},
+    {id:"a6", cat:"address", ko:"얼마예요?", rom:"Eolmayeyo?", en:"How much is it?"},
+    {id:"a7", cat:"address", ko:"영수증 주세요.", rom:"Yeongsujeung juseyo.", en:"Receipt, please."},
+    {id:"a8", cat:"address", ko:"카드로 낼게요.", rom:"Kadeu-ro naelgeyo.", en:"I'll pay by card."}
+  ];
+
+  var pCat = "all";
+  var pSel = {};
+  (function(){ for (var k = 0; k < PHRASES.length; k++){ if (PHRASES[k].def) pSel[PHRASES[k].id] = true; } })();
+
+  function renderPhraseList(){
+    var html = "", ci, k, p, cat, any;
+    for (ci = 0; ci < CATS.length; ci++){
+      cat = CATS[ci];
+      if (pCat !== "all" && pCat !== cat.id) continue;
+      any = false;
+      var block = "";
+      for (k = 0; k < PHRASES.length; k++){
+        p = PHRASES[k];
+        if (p.cat !== cat.id) continue;
+        any = true;
+        block += '<label><input type="checkbox" id="ph-' + p.id + '"' + (pSel[p.id] ? " checked" : "") + '><span><span class="ko">' + p.ko + '</span><br><span class="en">' + p.en + '</span></span></label>';
+      }
+      if (any) html += '<div class="phrasegroup"><h3>' + cat.label + '</h3><div class="plist">' + block + '</div></div>';
+    }
+    $("p-list").innerHTML = html;
+    for (k = 0; k < PHRASES.length; k++){
+      (function(ph){
+        var el = $("ph-" + ph.id);
+        if (!el) return;
+        el.addEventListener("change", function(){ pSel[ph.id] = !!el.checked; renderPhraseCard(); });
+      })(PHRASES[k]);
+    }
+  }
+
+  function selectedPhrases(){
+    var out = [], k;
+    for (k = 0; k < PHRASES.length; k++){ if (pSel[PHRASES[k].id]) out.push(PHRASES[k]); }
+    return out;
+  }
+
+  function renderPhraseCard(){
+    var sel2 = selectedPhrases(), html = "", k, p;
+    if (!sel2.length){
+      $("p-card").innerHTML = '<span class="mini">Tick a phrase on the left and it appears here in large Korean text.</span>';
+      $("p-vlabel").textContent = "Show this card at the counter";
+      return;
+    }
+    for (k = 0; k < sel2.length; k++){
+      p = sel2[k];
+      html += '<div class="row">' + p.ko + '<span class="rom">' + p.rom + '</span><span class="en">' + p.en + '</span></div>';
+    }
+    $("p-card").innerHTML = html;
+    $("p-vlabel").textContent = "Show this card at the counter · " + sel2.length + " phrase" + (sel2.length === 1 ? "" : "s");
+  }
+
+  function koreanText(){
+    var sel2 = selectedPhrases(), out = [], k;
+    for (k = 0; k < sel2.length; k++) out.push(sel2[k].ko);
+    return out.join("\n");
+  }
+
+  function copyFallback(text){
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+    } catch (e) {}
+  }
+
+  $("p-copy").addEventListener("click", function(){
+    var btn = $("p-copy");
+    var text = koreanText() || "저기요";
+    function done(){ btn.textContent = "Copied!"; if (typeof setTimeout === "function") setTimeout(function(){ btn.textContent = "Copy Korean text"; }, 1800); }
+    try {
+      if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, function(){ copyFallback(text); done(); });
+        return;
+      }
+    } catch (e) {}
+    copyFallback(text);
+    done();
+  });
+
+  function setCat(id){
+    pCat = id;
+    var ids = ["all", "office", "box", "customs", "delivery", "address"];
+    for (var i = 0; i < ids.length; i++){
+      var el = $("p-chip-" + ids[i]);
+      if (el) el.setAttribute("aria-pressed", (ids[i] === id) ? "true" : "false");
+    }
+    renderPhraseList();
+  }
+  (function(){
+    var ids = ["all", "office", "box", "customs", "delivery", "address"];
+    for (var i = 0; i < ids.length; i++){
+      (function(id){ var el = $("p-chip-" + id); if (el) el.addEventListener("click", function(){ setCat(id); }); })(ids[i]);
+    }
+  })();
+  renderPhraseList();
+  renderPhraseCard();
+
+  /* initial render */
+  renderCalc();
+})();
+</script>
+</body>
+</html>
