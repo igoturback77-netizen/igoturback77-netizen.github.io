@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Nineteen static pages, no build step, no third-party requests.
+Twenty static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -78,6 +78,14 @@ Nineteen static pages, no build step, no third-party requests.
   box sizes and prices (0호–5호), volumetric weight, a prohibited and restricted items checker
   (lithium batteries, perfume, kimchi and ramen rules by country), a 15-item shipping checklist,
   a 44-phrase Korean post office card builder and Seoul and Incheon Airport post office hours.
+- `seoul-free-observatories-night-views/index.html` — **Seoul Free Observatories & Night View Guide
+  (2026–2027)** (page 20): 15 viewpoints compared — 12 free (City Hall Sky Observatory, Jeongdong
+  Observatory, Namsan Palgakjeong, Naksan Park, Eungbongsan Octagonal Pavilion, Banpo Moonlight
+  Rainbow Fountain, Haneul Park, Seonyudo Park, Bugak Skyway Palgakjeong, Nodeul Island, Seoullo
+  7017, DDP) and 3 paid (N Seoul Tower ₩29,000 — observatory closed 1 Jan–31 Mar 2027; Seoul Sky
+  ₩33,000; 63 SkyPicnic ₩27,000) — with verified hours, closed days, January 2027 notices, subway
+  exits, a viewpoint matcher and budget calculator, an 18-item winter night checklist and 38 Korean
+  phrase cards.
 
 ---
 
@@ -918,3 +926,53 @@ Korean post office card builder** (Deployed 31 December 2026, linked from the si
   + 16×23 grid; checklist 0→2→15→0 + localStorage reload; 44 phrases / 7 defaults / chip filter (9) /
   copy "Copied!" and empty → "저기요"; JSON-LD `WebApplication` + `FAQPage` (12); 6 affiliate anchors
   with `sponsored noopener noreferrer` + `target="_blank"`; 18 topnav links.
+
+---
+
+# Page 20 — Seoul Free Observatories & Night View Guide (2026–2027)
+
+`seoul-free-observatories-night-views/index.html` — **Seoul night-view and observatory guide** built
+from Seoul Metropolitan Government notices (2 Sep and 19 Nov 2026), VisitSeoul attraction pages
+(updated Sep–Nov 2026), YTN Seoul Tower's 22 Dec 2026 closure notice, Seoul Sky's January 2027
+calendar, the 63 SkyPicnic official site, Seocho-gu / Hangang Park fountain pages, World Cup Park
+monthly hours, Seoul parks pages, the Jongno facilities corporation and SFAC / Nodeul notices,
+checked 31 December 2026 – 1 January 2027. USD at ₩1,334.80 (Bank of Korea reference rate,
+31 Dec 2026).
+
+- 15 viewpoints: 12 free — City Hall Sky Observatory (서울시청 하늘전망대), Jeongdong Observatory
+  (정동전망대), Namsan Summit & Palgakjeong (남산 팔각정), Naksan Park (낙산공원), Eungbongsan
+  Octagonal Pavilion (응봉산 팔각정), Banpo Moonlight Rainbow Fountain (반포 달빛무지개분수),
+  Haneul Park (하늘공원), Seonyudo Park (선유도공원), Bugak Skyway Palgakjeong (북악스카이웨이
+  팔각정), Nodeul Island (노들섬 수변문화공간), Seoullo 7017 (서울로7017), DDP & Heunginjimun Park
+  (동대문디자인플라자·흥인지문공원) — and 3 paid: N Seoul Tower Observatory (₩29,000 adult /
+  ₩23,000 child), Seoul Sky (₩33,000 / ₩29,000) and 63 SkyPicnic (₩27,000 / ₩23,000; 63 Art closed
+  30 Jun 2024, reopened 4 Jun 2026).
+- January 2027 notices: N Seoul Tower observatory closed 1 Jan–31 Mar 2027 (Plaza 1F–4F open,
+  reopening April 2027 TBA); Nodeul Island cultural complex building & car parks closed from
+  1 Jan 2027 (waterside 24 h); Banpo fountain off until mid-March (2026 season 16 Mar–31 Oct);
+  Haneul Park closes 18:00 in Dec–Feb (no night entry); Seoul Sky January hours 10:00–21:00
+  Sun–Thu / 10:00–22:00 Fri–Sat (Sky Bridge closed to 28 Feb 2027); City Hall Sky Observatory
+  opens every day only to 9 Feb 2027; Bugak Palgakjeong reopened 1 Oct 2026 — confirm by phone.
+- Hours & exits: City Hall Sky Observatory — winter extension 11 Dec 2026–9 Feb 2027 daily
+  (Mon–Thu 07:30–21:00, Fri–Sat 09:00–22:00, Sun 10:00–21:00), City Hall Stn Exit 5 (147 m),
+  lift to 9F; Jeongdong Observatory — Mon–Thu 13:30–17:30, Fri 13:30–21:00, Sat 09:00–21:00,
+  Sun 09:00–17:30 (winter), closed public holidays incl. 1 Jan, Exit 12 (185 m), lift 3 to 13F;
+  Namsan bus 01A/01B 06:30–23:00 (₩1,400–1,500 T-money only), cable car 10:00–23:00 (₩15,000
+  return); Eungbong Stn Exit 1 (886 m); Hyehwa Stn Exit 2 (661 m); Seonyudo Stn Exit 2 (782 m);
+  Express Bus Terminal Stn Exit 8-1; Nodeul Stn Exit 2 (738 m); Seoul Station Exit 7 (148 m);
+  Dongdaemun History & Culture Park Stn Exit 1 (37 m); Jamsil Stn Exit 2 (311 m).
+- Interactive tools: (1) Viewpoint Matcher & Budget Calculator — budget × vibe × access × time ×
+  season × adults 1–8 + children 0–4 × optional Namsan cable car → ranked top 5 cards + 15-row
+  table with total admission in KRW/US$, status, hours, exits, warnings (900 combos tested, 0
+  errors). (2) 18-item Winter & Night View Prep Checklist — progress bar, localStorage
+  `seoul-night-view-checklist-2026`, Check all / Reset. (3) Korean phrase card builder — 38 phrases
+  in 5 categories, category chips, copy "Copied!" (empty → "저기요").
+- Affiliate links (existing verified only; all `rel="sponsored noopener noreferrer"`,
+  `target="_blank"`): Klook `?aid=147870` 412 N Seoul Tower (with the 1 Jan–31 Mar 2027 closure
+  notice), 3819 Discover Seoul Pass, 86208 WOWPASS, 74292 SKT eSIM + T-money; KKday `?cid=28807`
+  121499 eSIM + CHECK iN SEOUL. No `s.klook.com` links; free viewpoints carry no affiliate link.
+- Validation: quickjs DOM harness 900 combinations; presets; checklist 0→2→18→0 + localStorage;
+  38 phrases / 7 defaults / chip filters / copy; JSON-LD `WebApplication` + `FAQPage` (12),
+  12 `<details>`, 19 topnav links, 5 affiliate anchors. sitemap.xml 20 URLs, llms.txt Tool 20
+  section, README and root/tool 12–19 nav and footer updated.
+
