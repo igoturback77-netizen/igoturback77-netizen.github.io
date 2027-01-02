@@ -1,6 +1,6 @@
 # Seoul travel tools (2026)
 
-Twenty static pages, no build step, no third-party requests.
+Twenty-one static pages, no build step, no third-party requests.
 
 - `index.html` — **Seoul Transit Card Comparison and Calculator** (page 1 below).
 - `incheon-airport-late-night-transport/index.html` — **Incheon Airport Late-Night Transport
@@ -86,6 +86,12 @@ Twenty static pages, no build step, no third-party requests.
   ₩33,000; 63 SkyPicnic ₩27,000) — with verified hours, closed days, January 2027 notices, subway
   exits, a viewpoint matcher and budget calculator, an 18-item winter night checklist and 38 Korean
   phrase cards.
+- `seoul-palaces-hanbok-guide/index.html` — **Seoul Royal Palaces & Hanbok Rental Guide & Fee
+  Calculator (2026–2027)** (page 21): Gyeongbokgung, Changdeokgung (palace + Huwon),
+  Changgyeonggung, Deoksugung, Jongmyo and Gyeonghuigung compared on 2027 hours, Monday/Tuesday
+  closures, fees (₩3,000/₩1,000; the 2027 increase was postponed), the ₩6,000 Royal Palace Pass,
+  Culture Day Wednesdays, hanbok free-entry rules, guard ceremonies, night openings, hanbok rental
+  prices (5 shops), a palace fee calculator, a 17-item checklist and 35 Korean phrase cards.
 
 ---
 
@@ -975,4 +981,49 @@ checked 31 December 2026 – 1 January 2027. USD at ₩1,334.80 (Bank of Korea r
   38 phrases / 7 defaults / chip filters / copy; JSON-LD `WebApplication` + `FAQPage` (12),
   12 `<details>`, 19 topnav links, 5 affiliate anchors. sitemap.xml 20 URLs, llms.txt Tool 20
   section, README and root/tool 12–19 nav and footer updated.
+
+---
+
+# Page 21 — Seoul Royal Palaces & Hanbok Rental Guide & Fee Calculator (2026–2027)
+
+`seoul-palaces-hanbok-guide/index.html` — **Seoul royal palaces and hanbok guide** built from Korea
+Heritage Service (Royal Palaces and Tombs Center) hours, fees, hanbok free-viewing guideline,
+rules and notices, VisitSeoul pages, Seoul Museum of History (Gyeonghuigung) and the Discover
+Seoul Pass official site, checked 1–2 January 2027. USD at ₩1,334.80 (Bank of Korea reference
+rate, 31 Dec 2026).
+
+- Six palaces + Huwon: Gyeongbokgung (₩3,000; closed Tue; 09:00–17:00 / 16:00 in winter),
+  Changdeokgung palace (₩3,000; closed Mon) and Huwon (₩5,000 adult, ₩2,500 7–18, timed tour,
+  palace ticket also needed, no hanbok free entry), Changgyeonggung (₩1,000; closed Mon;
+  09:00–21:00), Deoksugung (₩1,000; closed Mon; 09:00–21:00), Jongmyo (₩1,000; closed Tue; timed
+  tours Mon/Thu/Fri, free-flow Sat/Sun/holiday/Wed) and Gyeonghuigung (free; closed Mon and 1 Jan).
+- Free entry: 65+, foreign 18 and under, Korean 24 and under, children 6 and under, hanbok wearers
+  (jeogori + skirt or sapok-style trousers) — not Changdeokgung Huwon. Culture Day every Wednesday:
+  free at Changdeokgung palace, Changgyeonggung, Deoksugung, Jongmyo; Gyeongbokgung and Huwon
+  excluded. Royal Palace Pass ₩6,000 (6 months, one entry each to the five ticketed sites, no
+  Huwon). Discover Seoul Pass ₩49,000–₩130,000 (foreign visitors only, same five palaces, no Huwon).
+- January 2027 notices: online tickets at ticket.khs.go.kr with QR entry from 1 Jan 2027;
+  Changdeokgung Donhwamun closed for repair (enter Geumhomun, exit fire gate; target Oct 2028);
+  Changgyeonggung greenhouse interior closed at night 1 Dec 2026–28 Feb 2027; Gyeongbokgung no
+  winter night opening; fee increase postponed (fees unchanged); hanbok free-entry system under
+  review; Gyeongbokgung safety-inspection notice 4 Jan (routine); Jongmyo no January rites.
+- Guard ceremonies: Gyeongbokgung changing 10:00 & 14:00, Gwanghwamun guard 11:00 & 13:00,
+  training 09:35 & 13:35 (no Tuesdays); Deoksugung Daehanmun 11:00 & 14:00 (no Mondays).
+- Hanbok rental (shop-published, Nov–Dec 2026; not official): basic 2 h ₩10,000–20,000, 4 h
+  ₩15,000–25,000, day ₩30,000–40,000; premium 4 h ₩25,000–55,000; deposits and late fees noted.
+- Interactive tools: (1) Palace Day Planner & Fee Calculator — weekday × month × holiday toggle ×
+  6 palaces + Huwon × party (adults 19–64, Korean 19–24, youth 7–18, senior 65+, children ≤6) ×
+  hanbok toggle × evening toggle → individual vs Royal Palace Pass vs Discover Seoul Pass totals in
+  KRW/US$, per-palace status table and route tips (3,584 combos tested, 0 errors). (2) 17-item
+  Palace & Hanbok Prep Checklist — localStorage `seoul-palace-hanbok-checklist-2027`, Check all /
+  Reset. (3) Korean phrase card builder — 35 phrases in 5 categories, chips, copy "Copied!"
+  (empty → "저기요").
+- Affiliate links (existing verified only; all `rel="sponsored noopener noreferrer"`,
+  `target="_blank"`): Klook `?aid=147870` 3819 Discover Seoul Pass, 86208 WOWPASS, 74292 SKT eSIM +
+  T-money, 1163 AREX; KKday `?cid=28807` 121499 eSIM + CHECK iN SEOUL. No `s.klook.com` links;
+  palace tickets are never sold through affiliate links.
+- Validation: quickjs DOM harness 3,584 combinations; presets; checklist 0→2→17→0 + localStorage;
+  35 phrases / 7 defaults / category counts 7-7-6-7-8 / copy; JSON-LD `WebApplication` + `FAQPage`
+  (12), 12 `<details>`, 20 topnav links, 5 affiliate anchors. sitemap.xml 21 URLs, llms.txt Tool 21
+  section, README and root/tool 12–20 nav and footer updated.
 
